@@ -3,9 +3,13 @@ import 'dart:io';
 
 import 'package:aditok/api.dart';
 import 'package:aditok/main.dart';
+import 'package:aditok/screens/nav.dart';
+import 'package:aditok/server.dart';
 import 'package:aditok/session.dart';
+import 'package:aditok/sound.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' show Navigator, NavigatorState;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -24,12 +28,47 @@ class MemoryTokens implements TokenStore {
   Future<void> write(String? value) async => token = value;
 }
 
+class FakeSounds implements Sounds {
+  bool allowed = true, recording = false;
+  int played = 0;
+
+  @override
+  Future<void> play(Uint8List wav) async => played++;
+
+  @override
+  Future<void> stop() async {}
+
+  @override
+  Future<bool> record() async => recording = allowed;
+
+  @override
+  Future<Recording?> finish() async {
+    if (!recording) return null;
+    recording = false;
+    return Recording(Uint8List(44), const Duration(seconds: 3));
+  }
+}
+
 /// Answers like the backend does for a two-exercise course.
 class FakeServer {
   bool offline = false, missed = false, deleted = false;
   int loseReplies = 0;
+  final sounds = FakeSounds();
   final attempts = <Json>[];
   final calls = <String>[];
+  bool mara = true, clearSpeech = true;
+
+  /// Real replies of the backend, for the parts that do not depend on what a test does.
+  static final replies = jsonDecode(File('test/replies.json').readAsStringSync()) as Json;
+  final Json _me = {
+    'display_name': 'Ada',
+    'streaks_on': true,
+    'xp_on': true,
+    'keep_history': true,
+    'slow_speech': false,
+    'immersion': false,
+    'corrections': 'immediate',
+  };
 
   static const _exercises = [
     {
@@ -63,15 +102,21 @@ class FakeServer {
     if (offline) throw http.ClientException('offline');
     final call = '${request.method} ${request.url.path}';
     calls.add(call);
-    final body = request.body.isEmpty ? null : jsonDecode(request.body);
+    final json = request.headers['content-type']?.startsWith('application/json') ?? false;
+    final body = json ? jsonDecode(request.body) : null;
+    if (request.url.path == '/v1/speech' || request.url.path.endsWith('/sound')) {
+      return http.Response.bytes(List.filled(44, 0), 200);
+    }
     Object? reply;
     switch (call) {
       case 'POST /v1/guest':
         reply = {'token': 'token'};
+      case 'GET /v1/health':
+        reply = {'status': 'ok'};
       case 'GET /v1/me' when deleted:
         return http.Response('{"code": "no_profile"}', 401);
       case 'GET /v1/me':
-        reply = {'display_name': 'Ada'};
+        reply = _me;
       case 'GET /v1/me/export':
         reply = {'profile': []};
       case 'DELETE /v1/me':
@@ -82,8 +127,17 @@ class FakeServer {
         ];
       case 'POST /v1/enrolments':
         reply = {'id': 'e1'};
+      case 'PATCH /v1/me':
+        reply = _me..addAll(body);
+      case 'GET /v1/abilities':
+        reply = {
+          for (final key in ['mara', 'corrections', 'hears', 'speaks', 'sees']) key: mara,
+        };
       case 'GET /v1/home':
         reply = {
+          'today': {'minutes_today': 5, 'minutes_goal': 15, 'streak': 2, 'xp': 40},
+          'words_due': 0,
+          'weak': [],
           'missed': missed
               ? {
                   'activity_id': 'a2',
@@ -145,6 +199,7 @@ class FakeServer {
           'results': [
             {
               'outcome': right ? 'correct' : 'form',
+              if (attempt['help_used'] == true && !right) 'solution': 'Ich habe einen Bruder.',
               'message': right
                   ? 'Right. After haben, der words take einen.'
                   : 'The order is right. Bruder is a der word, so which form follows habe?',
@@ -152,17 +207,50 @@ class FakeServer {
           ],
         };
       default:
-        return http.Response('{"code": "not_found"}', 404);
+        reply = _recorded(call);
+        if (reply == null) return http.Response('{"code": "not_found"}', 404);
     }
     return http.Response.bytes(utf8.encode(jsonEncode(reply)), 200);
   }
 
-  Session session({String? token = 'token'}) {
+  Object? _recorded(String call) {
+    final [method, path] = call.split(' ');
+    final part = path.split('/').skip(2).toList();
+    final name = switch ((method, part)) {
+      ('GET', ['words', 'due']) => 'due',
+      ('GET', ['conversations']) => 'talks',
+      ('GET', ['conversations', _]) || ('POST', ['conversations', _, 'end']) => 'report',
+      ('POST', ['conversations']) => 'talk',
+      ('POST', ['conversations', _, 'help']) => 'help',
+      ('POST', ['conversations', _, 'turns']) => 'turn',
+      ('POST', ['turns', _, 'check']) => 'check',
+      ('POST', ['turns', _, 'corrections', _, 'again']) => 'again',
+      ('POST', ['turns', _, 'dispute']) => 'nothing',
+      ('POST', ['writings']) => 'writing',
+      ('POST', ['placement']) => 'placed',
+      ('POST', ['words', _, 'review']) || ('POST', ['words']) => 'nothing',
+      ('GET', [final only]) => only,
+      _ => '',
+    };
+    return switch (name) {
+      'nothing' => <String, Object>{},
+      'placed' => {'first_unit': 1, 'title': 'Numbers and details'},
+      'again' => {'heard': 'Ich habe einen Bruder.', 'right': true},
+      'turn' when !clearSpeech => {'unclear': true},
+      _ => replies[name],
+    };
+  }
+
+  Session session({String? token = 'token', bool phone = false}) {
     SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
+    final settings = SharedPreferencesAsync();
+    final client = MockClient(_handle);
     return Session(
-      api: Api(Uri.parse('http://test'), MockClient(_handle)),
+      api: Api(client),
+      server: phone ? HomeServer(settings, client) : FixedServer(Uri.parse('http://test')),
       tokens: MemoryTokens(token),
-      settings: SharedPreferencesAsync(),
+      settings: settings,
+      sounds: sounds,
     );
   }
 }
@@ -203,6 +291,18 @@ Future<void> openApp(
   addTearDown(tester.platformDispatcher.clearAllTestValues);
   await tester.pumpWidget(AditokApp(session: session));
   await session.start();
+  await tester.pumpAndSettle();
+}
+
+/// Opens a main area, whether or not the bar at the bottom has room for it.
+Future<void> go(WidgetTester tester, Area area) async {
+  Nav.of(tester.element(find.byType(AreaPage))).open(area);
+  await tester.pumpAndSettle();
+}
+
+/// Closes the screen on top.
+Future<void> back(WidgetTester tester) async {
+  tester.state<NavigatorState>(find.byType(Navigator).first).pop();
   await tester.pumpAndSettle();
 }
 

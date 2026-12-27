@@ -12,11 +12,9 @@ https://github.com/adrianeboyd/boyd-wnut2018
 
 import json
 import random
-import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from difflib import SequenceMatcher
 from itertools import combinations
 from pathlib import Path
 from typing import Any
@@ -25,70 +23,17 @@ import httpx
 
 from aditok.ai_gateway import AiUnavailable, Gateway
 from aditok.config import ProviderConfig, get_settings
+from aditok.corrections import PROMPT, SCHEMA, VERSION, Edit, edits
 from aditok.db import open_pool
 
 WITH_ERRORS, WITHOUT_ERRORS, BATCH = 300, 200, 10
-PROMPT_VERSION = "correct-v1"
-PROMPT = """You check German sentences written by learners.
-For each sentence, return it with only its definite mistakes in spelling, grammar and word choice \
-corrected.
-Change as few words as possible. Never improve style, never rephrase, never change the meaning.
-If a sentence is acceptable German, return it exactly as it is. Most teachers must agree that what \
-you change is wrong.
-Keep the spaces between words and punctuation as they are.
-Set sure to false if another reading would make the sentence correct, or if you are guessing what \
-the learner meant."""
-SCHEMA = {
-    "type": "object",
-    "additionalProperties": False,
-    "required": ["sentences"],
-    "properties": {
-        "sentences": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "additionalProperties": False,
-                "required": ["id", "corrected", "sure"],
-                "properties": {
-                    "id": {"type": "integer"},
-                    "corrected": {"type": "string"},
-                    "sure": {"type": "boolean"},
-                },
-            },
-        }
-    },
-}
+
 # Name, model, dollars per million tokens in and out, settings.
 MODELS = [
     ("120b", "openai/gpt-oss-120b", 0.15, 0.60, {"reasoning_effort": "low"}),
     ("20b", "openai/gpt-oss-20b", 0.075, 0.30, {"reasoning_effort": "low"}),
     ("qwen", "qwen/qwen3.8-27b", 0.80, 4.00, {"reasoning_effort": "none"}),
 ]
-
-Edit = tuple[int, int, str]
-
-
-def words(sentence: str) -> list[str]:
-    """Words only: spacing and punctuation are not what this trial is about.
-
-    Swiss "ss" for "ß" is not a mistake, and neither is the case of the first word, because many
-    of the sentences are cut from the middle of a longer one.
-    """
-    found = re.findall(r"\w+(?:[-'/]\w+)*", sentence.replace("ß", "ss"))
-    return [found[0].lower(), *found[1:]] if found else []
-
-
-def edits(before: str, after: str) -> set[Edit]:
-    a, b = words(before), words(after)
-    found: set[Edit] = set()
-    for kind, i1, i2, j1, j2 in SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-        if kind == "equal":
-            continue
-        if i2 - i1 == j2 - j1:
-            found |= {(i, i + 1, b[j]) for i, j in zip(range(i1, i2), range(j1, j2), strict=True)}
-        else:
-            found.add((i1, i2, " ".join(b[j1:j2])))
-    return found
 
 
 def sample(corpus: Path) -> list[tuple[str, str]]:
@@ -120,7 +65,7 @@ def ask(gateway: Gateway, name: str, pairs: list[tuple[str, str]], out: Path) ->
             began = time.monotonic()
             try:
                 reply = gateway.chat(
-                    "correction-trial", PROMPT_VERSION, messages, schema=SCHEMA, max_tokens=3000
+                    "correction-trial", VERSION, messages, schema=SCHEMA, max_tokens=3000
                 )
             except AiUnavailable:
                 time.sleep(30)

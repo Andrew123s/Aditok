@@ -1,12 +1,10 @@
 """Applies migrations/*.sql in name order, each once and in its own transaction."""
 
-from pathlib import Path
-
 import psycopg
 
-from aditok.config import get_settings
+from aditok.config import ROOT, get_settings
 
-FOLDER = Path(__file__).parents[2] / "migrations"
+FOLDER = ROOT / "migrations"
 
 
 def migrate(url: str) -> list[str]:

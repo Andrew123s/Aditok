@@ -1,6 +1,7 @@
 import 'package:aditok/api.dart';
 import 'package:aditok/screens/home.dart';
 import 'package:aditok/screens/lesson.dart';
+import 'package:aditok/screens/nav.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -105,7 +106,7 @@ void main() {
 
   testWidgets('deleting asks first', (tester) async {
     await openApp(tester, server.session());
-    await press(tester, 'Profile');
+    await go(tester, Area.profile);
     await press(tester, 'Delete my account');
     expect(server.calls, isNot(contains('DELETE /v1/me')));
     await press(tester, 'Delete for good');
@@ -116,7 +117,7 @@ void main() {
   testWidgets('dark mode is remembered on the device', (tester) async {
     final session = server.session();
     await openApp(tester, session);
-    await press(tester, 'Profile');
+    await go(tester, Area.profile);
     await press(tester, 'Dark mode');
     expect(session.dark, isTrue);
     expect(await session.settings.getBool('dark'), isTrue);
@@ -148,9 +149,10 @@ void main() {
     testWidgets('every page fits: $name', (tester) async {
       server.missed = true;
       await openApp(tester, server.session(), size: size, textScale: scale);
-      await press(tester, 'Learn');
-      await press(tester, 'Profile');
-      await press(tester, 'Home');
+      for (final area in Area.values) {
+        await go(tester, area);
+      }
+      await go(tester, Area.home);
       await press(tester, 'Start, 5 minutes');
       await tester.scrollUntilVisible(
         find.text('einen'),
@@ -182,11 +184,21 @@ void main() {
       }
 
       await check();
-      await press(tester, 'Learn');
+      for (final area in Area.values) {
+        await go(tester, area);
+        await check();
+      }
+      await go(tester, Area.speak);
+      await press(tester, 'Start talking');
       await check();
-      await press(tester, 'Profile');
+      await press(tester, 'Type');
+      await tester.enterText(find.byType(TextField), 'Ich habe ein Bruder.');
+      await press(tester, 'Send');
       await check();
-      await press(tester, 'Home');
+      await press(tester, 'End');
+      await check();
+      await press(tester, 'Done');
+      await go(tester, Area.home);
       await press(tester, 'Start, 5 minutes');
       await check();
       handle.dispose();

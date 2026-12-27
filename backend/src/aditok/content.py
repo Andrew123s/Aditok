@@ -2,7 +2,6 @@
 
 import json
 import sys
-from pathlib import Path
 from typing import Any
 from uuid import NAMESPACE_URL, UUID, uuid5
 
@@ -10,10 +9,24 @@ import psycopg
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
-from aditok.config import get_settings
+from aditok.config import ROOT, get_settings
+from aditok.course import extend
 
-FOLDER = Path(__file__).parents[2] / "content"
+FOLDER = ROOT / "content"
 ENDINGS = (".", "?", "!")
+
+
+def courses() -> list[dict[str, Any]]:
+    """Every course, with the text file of the same language joined to it."""
+    found = []
+    for path in sorted(FOLDER.glob("*.json")):
+        course = json.loads(path.read_text(encoding="utf-8"))
+        if "units" not in course:
+            continue
+        for text in sorted(FOLDER.glob(f"{course['language']}-*.txt")):
+            course = extend(course, text.read_text(encoding="utf-8"))
+        found.append(course)
+    return found
 
 
 def stable_id(*parts: str) -> UUID:
@@ -46,7 +59,7 @@ def check(course: dict[str, Any]) -> list[str]:
 
 
 def check_answer(kind: str, body: dict[str, Any]) -> list[str]:
-    answer, problems = body["answer"], []
+    answer, problems, whole = body["answer"], [], ""
     if kind == "build":
         left = list(body["tiles"])
         for word in answer:
@@ -64,12 +77,23 @@ def check_answer(kind: str, body: dict[str, Any]) -> list[str]:
         if end not in ENDINGS:
             problems.append("the sentence needs an end mark")
         whole = " ".join(answer) + end
+    elif kind in ("type", "dictate"):
+        whole = answer[0]
+        if whole[-1:] not in ENDINGS:
+            problems.append("the sentence needs an end mark")
     else:
         if len(answer) != 1 or answer[0] not in body["options"]:
             problems.append("the answer is not one of the options")
         if len(set(body["options"])) != len(body["options"]):
             problems.append("an option appears twice")
-        whole = body["before"] + answer[0] + body["after"]
+        if kind == "choose":
+            whole = body["before"] + answer[0] + body["after"]
+        elif kind == "read" and not body.get("text"):
+            problems.append("the text is missing")
+        elif kind == "picture" and not body.get("picture"):
+            problems.append("the picture is missing")
+    if kind in ("hear", "dictate", "listen") and not body.get("speech"):
+        problems.append("there is nothing to hear")
     gap = body.get("gap")
     if gap and gap["before"] + gap["missing"] + gap["after"] != whole:
         problems.append(f"the gap does not spell the answer {whole!r}")
@@ -95,33 +119,53 @@ def load(url: str, course: dict[str, Any]) -> None:
         )
         for item in course["items"]:
             conn.execute(
-                "insert into learning_item (id, language_code, kind, name, cefr) "
-                "values (%s, %s, %s, %s, %s) on conflict (id) do update set name = excluded.name",
+                "insert into learning_item (id, language_code, kind, name, cefr, detail) "
+                "values (%s, %s, %s, %s, %s, %s) on conflict (id) do update set "
+                "name = excluded.name, detail = excluded.detail",
                 [
                     stable_id(language, "item", item["key"]),
                     language,
                     item["kind"],
                     item["name"],
                     item["cefr"],
+                    Jsonb(item.get("detail") or {}),
                 ],
             )
         kept: list[UUID] = []
         for u, unit in enumerate(course["units"]):
             unit_id = stable_id(course["key"], unit["key"])
             conn.execute(
-                "insert into unit (id, course_id, cefr, position, title, example) "
-                "values (%s, %s, %s, %s, %s, %s) on conflict (id) do update set "
-                "position = excluded.position, title = excluded.title, example = excluded.example",
-                [unit_id, course_id, unit["cefr"], u, unit["title"], unit["example"]],
+                "insert into unit (id, course_id, cefr, position, title, example, "
+                "writing_task, scene_key) values (%s, %s, %s, %s, %s, %s, %s, %s) "
+                "on conflict (id) do update set position = excluded.position, "
+                "title = excluded.title, example = excluded.example, "
+                "writing_task = excluded.writing_task, scene_key = excluded.scene_key",
+                [
+                    unit_id,
+                    course_id,
+                    unit["cefr"],
+                    u,
+                    unit["title"],
+                    unit["example"],
+                    unit.get("writing_task"),
+                    unit.get("scene"),
+                ],
             )
             for n, lesson in enumerate(unit["lessons"]):
                 lesson_id = stable_id(course["key"], unit["key"], lesson["key"])
                 conn.execute(
-                    "insert into lesson (id, unit_id, position, title, minutes) "
-                    "values (%s, %s, %s, %s, %s) on conflict (id) do update set "
+                    "insert into lesson (id, unit_id, position, title, minutes, intro) "
+                    "values (%s, %s, %s, %s, %s, %s) on conflict (id) do update set "
                     "position = excluded.position, title = excluded.title, "
-                    "minutes = excluded.minutes",
-                    [lesson_id, unit_id, n, lesson["title"], lesson["minutes"]],
+                    "minutes = excluded.minutes, intro = excluded.intro",
+                    [
+                        lesson_id,
+                        unit_id,
+                        n,
+                        lesson["title"],
+                        lesson["minutes"],
+                        Jsonb(lesson.get("intro") or {}),
+                    ],
                 )
                 for p, a in enumerate(lesson["activities"]):
                     kept.append(load_activity(conn, course, lesson_id, p, a))
@@ -172,13 +216,18 @@ def load_activity(
     return activity_id
 
 
+def load_all(url: str) -> list[str]:
+    found = courses()
+    for course in found:
+        load(url, course)
+    return [course["key"] for course in found]
+
+
 def main() -> None:
-    for path in sorted(FOLDER.glob("*.json")):
-        try:
-            load(get_settings().database_url, json.loads(path.read_text()))
-        except ValueError as error:
-            sys.exit(f"{path.name}: {error}")
-        print(f"Loaded {path.name}")
+    try:
+        print("Loaded " + ", ".join(load_all(get_settings().database_url)))
+    except ValueError as error:
+        sys.exit(str(error))
 
 
 if __name__ == "__main__":

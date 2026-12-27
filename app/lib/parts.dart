@@ -354,13 +354,20 @@ class Choice extends StatelessWidget {
   }
 }
 
-/// A German word that can be moved or chosen.
+/// A word that can be moved or chosen.
 class WordTile extends StatelessWidget {
-  const WordTile(this.word, {super.key, required this.onTap, this.placed = false});
+  const WordTile(
+    this.word, {
+    super.key,
+    required this.onTap,
+    this.placed = false,
+    this.locale = german,
+  });
 
   final String word;
   final VoidCallback? onTap;
   final bool placed;
+  final Locale? locale;
 
   @override
   Widget build(BuildContext context) {
@@ -378,7 +385,7 @@ class WordTile extends StatelessWidget {
         ),
         child: Text(
           word,
-          locale: german,
+          locale: locale,
           style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
         ),
       ),
@@ -666,11 +673,26 @@ class Loaded<T> extends StatelessWidget {
   );
 }
 
+InputDecoration field(Palette p, String hint) => InputDecoration(
+  hintText: hint,
+  hintStyle: TextStyle(color: p.muted),
+  counterText: '',
+  enabledBorder: OutlineInputBorder(
+    borderRadius: BorderRadius.circular(16),
+    borderSide: BorderSide(color: p.ink, width: 2),
+  ),
+  focusedBorder: OutlineInputBorder(
+    borderRadius: BorderRadius.circular(16),
+    borderSide: BorderSide(color: p.cobaltText, width: 3),
+  ),
+);
+
 class Problem extends StatelessWidget {
-  const Problem({super.key, required this.message, required this.retry});
+  const Problem({super.key, required this.message, required this.retry, this.other});
 
   final String message;
   final VoidCallback retry;
+  final (String, VoidCallback)? other;
 
   @override
   Widget build(BuildContext context) => Center(
@@ -685,6 +707,10 @@ class Problem extends StatelessWidget {
               Text(message, style: Theme.of(context).textTheme.titleMedium),
               const SizedBox(height: 14),
               AditokButton('Try again', onPressed: retry),
+              if (other case (final label, final action)) ...[
+                const SizedBox(height: 10),
+                AditokButton(label, onPressed: action),
+              ],
             ],
           ),
         ),

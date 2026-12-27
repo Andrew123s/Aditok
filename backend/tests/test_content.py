@@ -48,11 +48,11 @@ def test_editing_an_exercise_keeps_the_old_version(database, course):
     count = "select count(*), count(*) filter (where status = 'retired') from activity_version"
     with psycopg.connect(database, autocommit=True) as conn:
         load(database, course)
-        assert conn.execute(count).fetchone() == (12, 0)
+        total, retired = conn.execute(count).fetchone()
         load(database, edited)
-        assert conn.execute(count).fetchone() == (13, 1)
+        assert conn.execute(count).fetchone() == (total + 1, retired + 1)
         load(database, course)
-        assert conn.execute(count).fetchone() == (14, 2)
+        assert conn.execute(count).fetchone() == (total + 2, retired + 2)
 
 
 def test_marking_tells_a_wrong_form_from_a_wrong_order(course):

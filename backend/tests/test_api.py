@@ -61,7 +61,7 @@ def test_the_answer_is_not_sent_to_the_app(learner):
 
 def test_a_missed_ending_comes_back_on_home(learner):
     assert learner.home()["missed"] is None
-    bruder = learner.lesson(1)["activities"][0]
+    bruder = learner.lesson(2)["activities"][0]
     reply = learner.answer(bruder, FORM).json()["results"][0]
     assert reply["outcome"] == "form"
     assert "der word" in reply["message"]
@@ -76,24 +76,35 @@ def test_a_missed_ending_comes_back_on_home(learner):
 
 
 def test_a_wrong_order_is_not_shown_as_a_missing_ending(learner):
-    learner.answer(learner.lesson(1)["activities"][0], RIGHT[::-1])
+    learner.answer(learner.lesson(2)["activities"][0], RIGHT[::-1])
     assert learner.home()["missed"] is None
 
 
-def test_finishing_lessons_moves_the_course_on(learner, course):
-    assert [u["state"] for u in learner.map()["units"]] == ["current", "open"]
-    for unit in (0, 1):
-        source = course["units"][unit]["lessons"][0]["activities"]
-        for activity, original in zip(learner.lesson(unit)["activities"], source, strict=True):
+def finish(learner, course, unit):
+    shown = learner.map()["units"][unit]["lessons"]
+    for lesson, source in zip(shown, course["units"][unit]["lessons"], strict=True):
+        got = learner.call("GET", f"/lessons/{lesson['id']}").json()
+        for activity, original in zip(got["activities"], source["activities"], strict=True):
             result = learner.answer(activity, original["body"]["answer"]).json()["results"][0]
-            assert result["outcome"] == "correct"
-        assert learner.home()["lessons_done"] == unit + 1
-    assert [u["state"] for u in learner.map()["units"]] == ["done", "done"]
-    assert learner.home()["next_lesson"] is None
+            assert result["outcome"] == "correct", original
+
+
+def test_every_exercise_accepts_its_answer_and_moves_the_course_on(learner, course):
+    for unit in range(len(course["units"])):
+        states = [u["state"] for u in learner.map()["units"]]
+        assert states[: unit + 1] == ["done"] * unit + ["current"]
+        finish(learner, course, unit)
+    home = learner.home()
+    assert home["next_lesson"] is None
+    assert home["lessons_done"] == home["lessons_total"] == 74
+    # The new words of finished lessons are in the library, ready to review.
+    words = learner.call("GET", f"/words?course_id={learner.course}").json()
+    assert len(words) == home["words_due"] == 180
+    assert {w["status"] for w in words} == {"new"}
 
 
 def test_sending_an_attempt_twice_counts_once(learner):
-    bruder = learner.lesson(1)["activities"][0]
+    bruder = learner.lesson(2)["activities"][0]
     same = {"id": str(uuid4())}
     first, second = (learner.answer(bruder, FORM, **same).json() for _ in range(2))
     assert first == second
@@ -102,7 +113,7 @@ def test_sending_an_attempt_twice_counts_once(learner):
 
 
 def test_offline_answers_are_replayed_in_time_order(learner):
-    bruder = learner.lesson(1)["activities"][0]
+    bruder = learner.lesson(2)["activities"][0]
     now = datetime.now(UTC)
     late, early = (
         {
@@ -119,7 +130,7 @@ def test_offline_answers_are_replayed_in_time_order(learner):
 
 
 def test_a_wrong_device_clock_cannot_write_the_future(learner):
-    learner.answer(learner.lesson(1)["activities"][0], RIGHT, device_time="2099-01-01T00:00:00Z")
+    learner.answer(learner.lesson(2)["activities"][0], RIGHT, device_time="2099-01-01T00:00:00Z")
     stored = learner.call("GET", "/me/export").json()["attempt"][0]["occurred_at"]
     assert datetime.fromisoformat(stored) <= datetime.now(UTC)
 
@@ -133,7 +144,7 @@ def test_joining_comes_first(new_learner):
 
 def test_learners_cannot_reach_each_other(learner, new_learner):
     other = new_learner().join()
-    bruder = learner.lesson(1)["activities"][0]
+    bruder = learner.lesson(2)["activities"][0]
     used = str(uuid4())
     learner.answer(bruder, FORM, id=used)
     assert other.home()["missed"] is None
@@ -144,7 +155,7 @@ def test_learners_cannot_reach_each_other(learner, new_learner):
 
 
 def test_row_rules_hold_even_without_a_where_clause(database, learner):
-    learner.answer(learner.lesson(1)["activities"][0], FORM)
+    learner.answer(learner.lesson(2)["activities"][0], FORM)
     with psycopg.connect(database) as conn:
         conn.execute("set local role aditok_api")
         for table in EXPORTED:
@@ -157,7 +168,7 @@ def test_every_table_about_a_learner_has_row_rules_and_is_exported(database):
             "select distinct table_name from information_schema.columns "
             "where table_schema = 'public' and column_name in ('profile_id', 'enrolment_id')"
         )
-        personal = {row[0] for row in linked} | {"profile"}
+        personal = {row[0] for row in linked} | {"profile", "turn"}
         guarded = conn.execute(
             "select relname from pg_class where relrowsecurity "
             "and relnamespace = 'public'::regnamespace"
@@ -166,18 +177,23 @@ def test_every_table_about_a_learner_has_row_rules_and_is_exported(database):
 
 
 def test_deletion_removes_everything(database, learner):
-    learner.answer(learner.lesson(1)["activities"][0], FORM)
+    learner.answer(learner.lesson(2)["activities"][0], FORM)
     data = learner.call("GET", "/me/export").json()
-    assert all(data[t] for t in EXPORTED if t != "consent")
+    empty = {t for t in EXPORTED if not data[t]}
+    assert empty == {"consent", "card", "conversation", "turn", "writing", "tutor_memory"} | {
+        "content_report"
+    }
     profile, enrolment = data["profile"][0]["id"], data["enrolment"][0]["id"]
     assert learner.call("DELETE", "/me").status_code == 204
     assert learner.call("GET", "/me").json()["code"] == "no_profile"
     with psycopg.connect(database) as conn:
         for table in EXPORTED:
-            key = {"profile": "id", "preference": "profile_id", "consent": "profile_id"}.get(
-                table, "id" if table == "enrolment" else "enrolment_id"
-            )
-            owner = profile if table in ("profile", "preference", "consent") else enrolment
+            if table == "turn":  # goes with its conversation
+                continue
+            key = {"profile": "id", "preference": "profile_id", "consent": "profile_id"}
+            key["content_report"] = "profile_id"
+            key = key.get(table, "id" if table == "enrolment" else "enrolment_id")
+            owner = enrolment if key == "enrolment_id" or table == "enrolment" else profile
             found = conn.execute(f"select count(*) from {table} where {key} = %s", [owner])
             assert found.fetchone() == (0,), table
 

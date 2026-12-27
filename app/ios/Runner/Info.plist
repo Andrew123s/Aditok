@@ -66,5 +66,11 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Aditok listens when you talk to Mara or practise your pronunciation.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Aditok finds German words in the photos you take for it.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Aditok finds German words in the photos you choose.</string>
 </dict>
 </plist>

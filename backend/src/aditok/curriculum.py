@@ -5,7 +5,7 @@ from uuid import UUID
 
 from aditok.db import Conn, Row
 
-HIDDEN = {"answer", "hint", "order_hint", "praise", "focus", "gap"}
+HIDDEN = {"answer", "hint", "order_hint", "praise", "focus", "gap", "speech"}
 
 
 def courses(conn: Conn) -> list[Row]:
@@ -16,7 +16,8 @@ def courses(conn: Conn) -> list[Row]:
 
 def units(conn: Conn, course_id: UUID) -> list[Row]:
     return conn.execute(
-        "select id, cefr, title, example from unit where course_id = %s order by position",
+        "select id, cefr, title, example, writing_task, scene_key from unit "
+        "where course_id = %s order by position",
         [course_id],
     ).fetchall()
 
@@ -35,7 +36,7 @@ def lessons(conn: Conn, course_id: UUID, statuses: list[str]) -> list[Row]:
 
 def lesson(conn: Conn, lesson_id: UUID, statuses: list[str]) -> Row | None:
     found = conn.execute(
-        "select l.id, l.title, l.minutes, u.course_id, u.title as unit_title "
+        "select l.id, l.title, l.minutes, l.intro, u.course_id, u.title as unit_title "
         "from lesson l join unit u on u.id = l.unit_id where l.id = %s",
         [lesson_id],
     ).fetchone()
@@ -52,14 +53,16 @@ def lesson(conn: Conn, lesson_id: UUID, statuses: list[str]) -> Row | None:
 
 
 def public_body(body: dict[str, Any]) -> dict[str, Any]:
-    return {key: value for key, value in body.items() if key not in HIDDEN}
+    """What the app may see. For something to hear it learns only that there is a sound."""
+    shown = {key: value for key, value in body.items() if key not in HIDDEN}
+    return shown | {"sound": True} if "speech" in body else shown
 
 
 def version(conn: Conn, version_id: UUID, statuses: list[str]) -> Row | None:
     """One activity version with its course and items, for marking. Retired versions still count,
     because an answer may arrive after the content has changed."""
     return conn.execute(
-        "select v.id, v.body, a.kind, a.skill, u.course_id, "
+        "select v.id, v.body, a.id as activity_id, a.kind, a.skill, a.lesson_id, u.course_id, "
         "array(select item_id from activity_item i where i.activity_id = a.id) as item_ids "
         "from activity_version v join activity a on a.id = v.activity_id "
         "join lesson l on l.id = a.lesson_id join unit u on u.id = l.unit_id "

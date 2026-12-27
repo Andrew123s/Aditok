@@ -91,7 +91,8 @@ def new_id() -> UUID:
 def read_profile(conn: Conn) -> Row | None:
     return conn.execute(
         "select p.id, display_name, interface_language, time_zone, streaks_on, xp_on, "
-        "reminders_on, keep_history from profile p join preference on profile_id = p.id"
+        "reminders_on, keep_history, corrections, slow_speech, immersion "
+        "from profile p join preference on profile_id = p.id"
     ).fetchone()
 
 
@@ -137,6 +138,13 @@ EXPORTED = (
     "attempt",
     "learning_event",
     "item_state",
+    "card",
+    "conversation",
+    "turn",
+    "writing",
+    "tutor_memory",
+    "practice_log",
+    "content_report",
 )
 
 

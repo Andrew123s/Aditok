@@ -1,6 +1,6 @@
 [project]
 name = "aditok"
-version = "0.1.0"
+version = "0.2.0"
 description = "Aditok backend"
 requires-python = ">=3.12"
 dependencies = [
@@ -12,6 +12,10 @@ dependencies = [
   "httpx",
   "jsonschema",
   "tzdata",
+  "sherpa-onnx>=2.0.4",
+  "numpy>=2.5.5",
+  "fsrs>=6.3.4",
+  "python-multipart>=0.0.37",
 ]
 
 [dependency-groups]
@@ -20,6 +24,8 @@ dev = ["pytest", "ruff", "mypy", "types-jsonschema"]
 [project.scripts]
 aditok-migrate = "aditok.migrate:main"
 aditok-content = "aditok.content:main"
+aditok-server = "aditok.desktop:main"
+aditok-voice = "aditok.voice:main"
 
 [build-system]
 requires = ["hatchling"]

@@ -1,4 +1,3 @@
-import json
 import os
 from datetime import UTC, datetime
 from uuid import uuid4
@@ -8,7 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from aditok.config import Settings
-from aditok.content import FOLDER, load
+from aditok.content import courses, load
 from aditok.main import create_app
 from aditok.migrate import migrate
 
@@ -17,7 +16,7 @@ URL = os.environ.get("TEST_DATABASE_URL", "postgresql://aditok_owner:local@local
 
 @pytest.fixture(scope="session")
 def course():
-    return json.loads((FOLDER / "de-from-en.json").read_text())
+    return courses()[0]
 
 
 @pytest.fixture(scope="session")

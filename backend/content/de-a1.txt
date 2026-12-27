@@ -1,0 +1,431 @@
+# German A1, taught in English. aditok.course turns this file into lessons and exercises.
+#
+# unit    key | title | example
+# grammar key | title | explanation
+# word    picture | German | plural | English
+# say     German = English | word in focus | wrong forms | hint
+# read    title | text
+# hear    title | text
+# ask     question | right answer | wrong answers        (belongs to the read or hear above it)
+# write   task
+# scene   key of the conversation that fits the unit
+
+unit introduce | Introduce yourself | Ich heiße Anna.
+grammar verb-first-person | Verbs after ich, du and er | The verb changes its ending with the person. After ich it usually ends in e: ich komme. After du it ends in st: du kommst. After er, sie or es it ends in t: er kommt. The verb sein (to be) is irregular: ich bin, du bist, er ist, wir sind.
+word 👋 | hallo | | hello
+word 🌅 | guten Morgen | | good morning
+word 🌙 | gute Nacht | | good night
+word 🙏 | danke | | thank you
+word 🙂 | bitte | | please
+word 🏷️ | der Name | die Namen | name
+word 👩 | die Frau | die Frauen | woman
+word 👨 | der Mann | die Männer | man
+word 🧒 | das Kind | die Kinder | child
+word 🌍 | das Land | die Länder | country
+word 🏙️ | die Stadt | die Städte | city
+word 💬 | die Sprache | die Sprachen | language
+word 👫 | der Freund | die Freunde | friend
+word 🗣️ | sprechen | | to speak
+word 🏡 | wohnen | | to live
+say Ich wohne in Berlin. = I live in Berlin. | wohne | wohnst, wohnt | After ich, this verb ends in e.
+say Du sprichst gut Deutsch. = You speak German well. | sprichst | spreche, spricht | After du, this verb ends in st.
+say Er kommt aus Spanien. = He comes from Spain. | kommt | komme, kommst | After er, this verb ends in t.
+say Wo wohnst du? = Where do you live? | wohnst | wohne, wohnt | After du, this verb ends in st.
+say Wir sind aus England. = We are from England. | sind | seid, bin | We are is wir sind.
+say Bist du müde? = Are you tired? | Bist | Ist, Bin | You are is du bist.
+say Sie spricht Englisch und Deutsch. = She speaks English and German. | spricht | sprichst, sprechen | After sie for one person, this verb ends in t.
+say Wie geht es dir? = How are you? | geht | gehst, gehen | Here the verb goes with es, so it ends in t.
+read A new student | Hallo! Ich heiße Lena und ich komme aus Polen. Ich wohne jetzt in Köln. Ich spreche Polnisch, Englisch und ein bisschen Deutsch. Mein Freund heißt Paul. Er kommt aus Köln.
+ask Where does Lena live now? | In Cologne | In Poland, In Berlin
+ask Which language does Lena speak only a little? | German | Polish, English
+ask Who is Paul? | Her friend | Her teacher, Her brother
+hear Two people meet | Guten Morgen! Ich bin Tom. Wie heißt du? Ich heiße Sara. Woher kommst du, Sara? Ich komme aus Italien, aber ich wohne in Hamburg.
+ask Where is Sara from? | Italy | Hamburg, England
+ask Where does Sara live? | In Hamburg | In Italy, In Berlin
+write Introduce yourself in three sentences: your name, where you come from and where you live.
+scene meet
+
+unit numbers | Numbers and details | Ich bin dreißig Jahre alt.
+grammar questions | Asking questions | A question with a question word starts with that word, and the verb comes second: Wo wohnst du? A yes or no question starts with the verb: Wohnst du in Berlin? To be polite with a stranger, use Sie with a capital letter and the verb form that ends in en: Wo wohnen Sie?
+word 1️⃣ | eins | | one
+word 2️⃣ | zwei | | two
+word 3️⃣ | drei | | three
+word 🔟 | zehn | | ten
+word 💯 | hundert | | hundred
+word 📅 | das Jahr | die Jahre | year
+word 🎂 | der Geburtstag | die Geburtstage | birthday
+word 📱 | das Handy | die Handys | mobile phone
+word 🔢 | die Nummer | die Nummern | number
+word 📧 | die E-Mail | die E-Mails | email
+word 🏠 | die Adresse | die Adressen | address
+word 🛣️ | die Straße | die Straßen | street
+word 👵 | alt | | old
+word 🌱 | jung | | young
+word ❓ | die Frage | die Fragen | question
+say Wie alt bist du? = How old are you? | bist | ist, bin | You are is du bist.
+say Ich bin dreißig Jahre alt. = I am thirty years old. | bin | habe, ist | In German you are years old, you do not have them.
+say Wie ist deine Adresse? = What is your address? | deine | dein, deinen | Adresse is a die word, so it is deine.
+say Meine Nummer ist neu. = My number is new. | Meine | Mein, Meinen | Nummer is a die word, so it is meine.
+say Wo wohnen Sie? = Where do you live, sir? | wohnen | wohnst, wohnt | After the polite Sie, the verb ends in en.
+say Haben Sie ein Handy? = Do you have a mobile phone, madam? | Haben | Hast, Hat | After the polite Sie, the verb ends in en.
+say Wann hast du Geburtstag? = When is your birthday? | hast | habe, hat | You have is du hast.
+say Er ist zwanzig Jahre alt. = He is twenty years old. | ist | hat, bist | In German he is years old, he does not have them.
+read The form | Name: Maria Santos. Alter: 28 Jahre. Land: Portugal. Adresse: Gartenstraße 12, Bonn. Maria hat ein Handy, aber sie hat keine E-Mail-Adresse.
+ask How old is Maria? | 28 | 12, 18
+ask What does Maria not have? | An email address | A phone, An address
+ask What is the number of her house? | 12 | 28, 2
+hear At the front desk | Guten Tag. Wie heißen Sie? Mein Name ist David Klein. Und wie alt sind Sie? Ich bin vierzig Jahre alt. Wo wohnen Sie? Ich wohne in Bonn.
+ask How old is David? | Forty | Fourteen, Fifty
+ask Where does he live? | In Bonn | In Berlin, In Cologne
+write Fill in a form about a person you know: name, age, country and city. Use whole sentences.
+scene desk
+
+unit family | Talk about your family | Ich habe einen Bruder.
+grammar accusative-ein | Einen, eine or ein after haben | Every German noun is a der, die or das word. After haben, a der word takes einen: ich habe einen Bruder. A die word takes eine: ich habe eine Schwester. A das word takes ein: ich habe ein Kind. The same endings go on mein, dein and kein.
+word 👨‍👩‍👧 | die Familie | die Familien | family
+word 👦 | der Bruder | die Brüder | brother
+word 👧 | die Schwester | die Schwestern | sister
+word 👩‍🦰 | die Mutter | die Mütter | mother
+word 🧔 | der Vater | die Väter | father
+word 👪 | die Eltern | die Eltern | parents
+word 👴 | der Großvater | die Großväter | grandfather
+word 👵 | die Großmutter | die Großmütter | grandmother
+word 👶 | das Baby | die Babys | baby
+word 👦 | der Sohn | die Söhne | son
+word 👧 | die Tochter | die Töchter | daughter
+word 🐶 | der Hund | die Hunde | dog
+word 🐱 | die Katze | die Katzen | cat
+word 💍 | verheiratet | | married
+word 😊 | nett | | nice
+say Ich habe einen Hund. = I have a dog. | einen | ein, eine | Hund is a der word, so after haben it is einen.
+say Sie hat eine Tochter. = She has a daughter. | eine | einen, ein | Tochter is a die word, so it is eine.
+say Mein Vater ist sehr nett. = My father is very nice. | Mein | Meine, Meinen | Vater is a der word and it does the action, so it is mein.
+say Meine Mutter wohnt in Wien. = My mother lives in Vienna. | Meine | Mein, Meinen | Mutter is a die word, so it is meine.
+say Er hat keinen Bruder. = He has no brother. | keinen | kein, keine | Bruder is a der word, so after haben it is keinen.
+say Wir haben ein Kind. = We have a child. | ein | einen, eine | Kind is a das word, so it is ein.
+say Hast du eine Katze? = Do you have a cat? | eine | einen, ein | Katze is a die word, so it is eine.
+say Meine Eltern haben zwei Hunde. = My parents have two dogs. | haben | hat, habt | Eltern are more than one person, so it is haben.
+read Jonas and his family | Ich heiße Jonas. Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Meine Schwester heißt Mia und ist verheiratet. Sie hat einen Sohn. Meine Eltern wohnen in Bremen. Sie haben einen Hund und keine Katze.
+ask How many brothers does Jonas have? | Two | One, None
+ask What does Mia have? | A son | A daughter, A dog
+ask Which animal do his parents have? | A dog | A cat, None
+hear Family photo | Das ist meine Mutter. Sie heißt Karin. Und das ist mein Bruder Felix. Er ist zwanzig Jahre alt. Ich habe keine Schwester, aber ich habe eine Katze.
+ask Who is Karin? | The speaker's mother | The speaker's sister, The speaker's cat
+ask How old is Felix? | Twenty | Twelve, Twenty-two
+write Describe your family in three or four sentences. Use haben at least once.
+scene family
+
+unit home | My home | Die Wohnung ist klein.
+grammar der-die-das | Der, die, das and er, sie, es | The word for the depends on the noun: der Tisch, die Lampe, das Bett. When you speak about a thing again, use the word that fits: der Tisch, er ist neu; die Lampe, sie ist alt; das Bett, es ist groß. For more than one thing, it is always die: die Stühle, sie sind alt.
+word 🏢 | die Wohnung | die Wohnungen | flat
+word 🏠 | das Haus | die Häuser | house
+word 🚪 | das Zimmer | die Zimmer | room
+word 🍳 | die Küche | die Küchen | kitchen
+word 🛁 | das Bad | die Bäder | bathroom
+word 🛏️ | das Bett | die Betten | bed
+word 🪑 | der Stuhl | die Stühle | chair
+word 🍽️ | der Tisch | die Tische | table
+word 💡 | die Lampe | die Lampen | lamp
+word 🪟 | das Fenster | die Fenster | window
+word 🌳 | der Garten | die Gärten | garden
+word 🐘 | groß | | big
+word 🐭 | klein | | small
+word ✨ | neu | | new
+word 💶 | teuer | | expensive
+say Der Tisch ist neu. = The table is new. | Der | Die, Das | Tisch is a der word.
+say Die Küche ist klein. = The kitchen is small. | Die | Der, Das | Küche is a die word.
+say Das Zimmer hat ein Fenster. = The room has a window. | Das | Der, Die | Zimmer is a das word.
+say Die Stühle sind alt. = The chairs are old. | sind | ist, bin | There is more than one chair, so it is sind.
+say Wo ist das Bad? = Where is the bathroom? | das | der, die | Bad is a das word.
+say Die Lampe ist schön, aber sie ist teuer. = The lamp is beautiful, but it is expensive. | sie | er, es | Lampe is a die word, so it becomes sie.
+say Ich habe keinen Garten. = I have no garden. | keinen | kein, keine | Garten is a der word, so after haben it is keinen.
+say Unsere Wohnung hat drei Zimmer. = Our flat has three rooms. | Unsere | Unser, Unseren | Wohnung is a die word, so it is unsere.
+read Flat to rent | Wohnung in Leipzig: Die Wohnung hat zwei Zimmer, eine Küche und ein Bad. Das Bad ist klein, aber die Küche ist groß und neu. Es gibt einen Garten. Die Wohnung ist nicht teuer.
+ask How many rooms does the flat have? | Two | Three, One
+ask What is small? | The bathroom | The kitchen, The garden
+ask What does the text say about the price? | It is not expensive | It is expensive, It is not mentioned
+hear My new room | Mein Zimmer ist klein, aber schön. Ich habe ein Bett, einen Tisch und zwei Stühle. Die Lampe ist neu. Das Fenster ist sehr groß.
+ask How many chairs are there? | Two | One, Three
+ask What is very big? | The window | The bed, The table
+write Describe your home or your room in three or four sentences.
+scene flat
+
+unit food | Food and shopping | Ich möchte einen Kaffee.
+grammar moechte | Ordering with ich möchte | Ich möchte means I would like. What you order takes the same endings as after haben: ich möchte einen Kaffee, eine Suppe, ein Brot. A second verb goes to the end of the sentence: ich möchte Brot kaufen.
+word 🍞 | das Brot | die Brote | bread
+word 🧀 | der Käse | | cheese
+word 🍎 | der Apfel | die Äpfel | apple
+word 🥚 | das Ei | die Eier | egg
+word 🥛 | die Milch | | milk
+word 💧 | das Wasser | | water
+word ☕ | der Kaffee | | coffee
+word 🍵 | der Tee | | tea
+word 🍲 | die Suppe | die Suppen | soup
+word 🍰 | der Kuchen | die Kuchen | cake
+word 🥔 | die Kartoffel | die Kartoffeln | potato
+word 🧾 | die Rechnung | die Rechnungen | bill
+word 🛒 | der Supermarkt | die Supermärkte | supermarket
+word 🍴 | essen | | to eat
+word 🥤 | trinken | | to drink
+say Ich möchte einen Kaffee, bitte. = I would like a coffee, please. | einen | ein, eine | Kaffee is a der word, so here it is einen.
+say Ich möchte eine Suppe. = I would like a soup. | eine | einen, ein | Suppe is a die word, so it is eine.
+say Was kostet das Brot? = How much is the bread? | kostet | kosten, koste | One bread costs, so the verb ends in t.
+say Die Äpfel kosten zwei Euro. = The apples cost two euros. | kosten | kostet, kostest | There is more than one apple, so the verb ends in en.
+say Trinkst du gern Tee? = Do you like drinking tea? | Trinkst | Trinke, Trinkt | After du, this verb ends in st.
+say Er isst keinen Käse. = He does not eat cheese. | keinen | kein, keine | Käse is a der word, so it is keinen.
+say Wir möchten Brot kaufen. = We would like to buy bread. | kaufen | kauft, kaufe | After möchten, the second verb keeps its basic form.
+say Die Rechnung, bitte! = The bill, please! | Die | Der, Das | Rechnung is a die word.
+read Shopping list | Heute kocht Ben Suppe. Er braucht Kartoffeln, Wasser und Milch. Er hat noch Brot, aber er hat keinen Käse. Im Supermarkt kostet der Käse drei Euro. Ben kauft auch einen Kuchen.
+ask What is Ben cooking? | Soup | Cake, Potatoes only
+ask What does he still have at home? | Bread | Cheese, Milk
+ask How much is the cheese? | Three euros | Two euros, Four euros
+hear In the café | Guten Tag, was möchten Sie? Ich möchte einen Tee und einen Kuchen, bitte. Möchten Sie den Tee mit Milch? Nein, danke. Das macht fünf Euro.
+ask What does the guest drink? | Tea without milk | Tea with milk, Coffee
+ask How much does it cost? | Five euros | Four euros, Fifty euros
+write Write what you like to eat and drink, and what you do not like. Three or four sentences.
+scene cafe
+
+unit time | My day | Ich stehe um sieben Uhr auf.
+grammar separable-verbs | Verbs that split | Some verbs have two parts, such as aufstehen (to get up) and einkaufen (to shop). In a sentence the first part goes to the end: ich stehe um sieben Uhr auf. For clock times use um, for days use am: um acht Uhr, am Montag.
+word ⏰ | die Uhr | die Uhren | clock
+word 🕐 | die Stunde | die Stunden | hour
+word ☀️ | der Tag | die Tage | day
+word 🌇 | der Abend | die Abende | evening
+word 📆 | die Woche | die Wochen | week
+word 🌄 | der Morgen | die Morgen | morning
+word 🎉 | das Wochenende | die Wochenenden | weekend
+word 🥐 | das Frühstück | die Frühstücke | breakfast
+word 👉 | heute | | today
+word ⏭️ | morgen | | tomorrow
+word 🛌 | schlafen | | to sleep
+word 🥱 | aufstehen | | to get up
+word 🛍️ | einkaufen | | to go shopping
+word 🏁 | anfangen | | to begin
+word 🐢 | spät | | late
+say Ich stehe um sieben Uhr auf. = I get up at seven o'clock. | auf | an, ein | Get up is aufstehen, and its first part goes to the end.
+say Wann fängt der Film an? = When does the film begin? | an | auf, ein | Begin is anfangen, and its first part goes to the end.
+say Am Montag kaufe ich ein. = On Monday I go shopping. | ein | an, auf | Go shopping is einkaufen, and its first part goes to the end.
+say Wie spät ist es? = What time is it? | ist | hat, sind | German asks how late it is.
+say Der Kurs beginnt um neun Uhr. = The course starts at nine o'clock. | um | am, im | With clock times, use um.
+say Am Abend lese ich ein Buch. = In the evening I read a book. | Am | Um, Im | With parts of the day, use am.
+say Sie schläft bis zehn Uhr. = She sleeps until ten o'clock. | schläft | schlafe, schlaft | After sie for one person, schlafen changes its vowel to ä.
+say Heute arbeite ich nicht. = I am not working today. | arbeite | arbeitet, arbeitest | After ich, this verb ends in e.
+read Nina's Monday | Am Montag steht Nina um sechs Uhr auf. Sie trinkt Kaffee, aber sie isst kein Frühstück. Um acht Uhr fängt die Arbeit an. Am Abend kauft sie ein und kocht. Um elf Uhr geht sie ins Bett.
+ask When does Nina get up? | At six | At eight, At eleven
+ask What does she not have in the morning? | Breakfast | Coffee, Work
+ask What does she do in the evening? | She shops and cooks | She works, She sleeps until ten
+hear Making a plan | Hast du am Samstag Zeit? Nein, am Samstag arbeite ich. Und am Sonntag? Ja, am Sonntag habe ich Zeit. Gut, dann um drei Uhr im Café.
+ask On which day do they meet? | Sunday | Saturday, Monday
+ask At what time? | At three | At two, At four
+write Describe a normal day: when you get up, what you do and when you go to bed. Four sentences.
+scene plan
+
+unit freetime | Free time | Ich spiele gern Fußball.
+grammar koennen | Können, wollen and gern | With können (can) and wollen (to want), the second verb goes to the end in its basic form: ich kann gut schwimmen. To say you like doing something, put gern after the verb: ich spiele gern Fußball.
+word ⚽ | der Fußball | die Fußbälle | football
+word 🎵 | die Musik | | music
+word 📖 | das Buch | die Bücher | book
+word 🎬 | der Film | die Filme | film
+word 🎸 | die Gitarre | die Gitarren | guitar
+word 🏊 | schwimmen | | to swim
+word 💃 | tanzen | | to dance
+word 👨‍🍳 | kochen | | to cook
+word 📚 | lesen | | to read
+word 🎮 | spielen | | to play
+word 🚲 | das Fahrrad | die Fahrräder | bicycle
+word 🖼️ | das Museum | die Museen | museum
+word 🎈 | die Party | die Partys | party
+word 😴 | langweilig | | boring
+word 🤩 | toll | | great
+say Ich kann gut schwimmen. = I can swim well. | schwimmen | schwimme, schwimmt | After können, the second verb keeps its basic form.
+say Kannst du Gitarre spielen? = Can you play the guitar? | Kannst | Kann, Könnt | After du, it is kannst.
+say Er will ins Kino gehen. = He wants to go to the cinema. | will | wollt, wollen | He wants is er will, without an ending.
+say Ich spiele gern Fußball. = I like playing football. | gern | gut, gerade | Gern after the verb means that you like doing it.
+say Sie liest ein Buch. = She is reading a book. | liest | lest, lese | After sie for one person, lesen changes to liest.
+say Wir hören am Abend Musik. = We listen to music in the evening. | hören | hört, höre | After wir, the verb ends in en.
+say Was machst du am Wochenende? = What do you do at the weekend? | machst | macht, mache | After du, this verb ends in st.
+say Der Film ist nicht langweilig. = The film is not boring. | nicht | kein, keine | Before an adjective, not is nicht.
+read Tim's weekend | Am Samstag spielt Tim Fußball. Am Abend will er tanzen, aber er kann nicht gut tanzen. Am Sonntag liest er ein Buch oder kocht mit Freunden. Ins Museum geht er nicht gern. Das findet er langweilig.
+ask What does Tim do on Saturday? | He plays football | He reads, He cooks
+ask What can he not do well? | Dance | Cook, Read
+ask What does he find boring? | Museums | Books, Films
+hear What shall we do? | Willst du heute ins Kino gehen? Nein, ich möchte lieber schwimmen. Ich kann leider nicht schwimmen. Dann kochen wir zusammen!
+ask What do they decide to do? | Cook together | Go to the cinema, Go swimming
+ask What can one of them not do? | Swim | Cook, Read
+write Write about your free time: what you like doing, what you can do well and what you find boring.
+scene hobbies
+
+unit city | In the city | Wo ist der Bahnhof?
+grammar directions | Asking the way and giving it | Ask with wo ist: Wo ist die Bank? To tell someone what to do politely, put the verb first and then Sie: Gehen Sie links. With a friend, use the short form: Geh links! Es gibt means there is or there are: Hier gibt es einen Park.
+word 🚉 | der Bahnhof | die Bahnhöfe | station
+word 🏦 | die Bank | die Banken | bank
+word 🏥 | das Krankenhaus | die Krankenhäuser | hospital
+word 🌲 | der Park | die Parks | park
+word ⛪ | die Kirche | die Kirchen | church
+word 💊 | die Apotheke | die Apotheken | pharmacy
+word 📮 | die Post | | post office
+word 🏫 | die Schule | die Schulen | school
+word 🏨 | das Hotel | die Hotels | hotel
+word 🌉 | die Brücke | die Brücken | bridge
+word ⬅️ | links | | left
+word ➡️ | rechts | | right
+word ⬆️ | geradeaus | | straight on
+word 📍 | hier | | here
+word 🔭 | weit | | far
+say Wo ist der Bahnhof? = Where is the station? | der | die, das | Bahnhof is a der word.
+say Gehen Sie geradeaus. = Go straight on, please. | Gehen | Geht, Gehst | For the polite Sie, the verb ends in en and comes first.
+say Die Bank ist links. = The bank is on the left. | Die | Der, Das | Bank is a die word.
+say Hier gibt es einen Park. = There is a park here. | einen | ein, eine | Park is a der word, so after es gibt it is einen.
+say Ist das Hotel weit von hier? = Is the hotel far from here? | das | der, die | Hotel is a das word.
+say Ich suche die Post. = I am looking for the post office. | suche | sucht, suchen | After ich, this verb ends in e.
+say Gibt es hier eine Apotheke? = Is there a pharmacy here? | eine | einen, ein | Apotheke is a die word, so it is eine.
+say Entschuldigung, ich verstehe das nicht. = Sorry, I do not understand that. | verstehe | verstehen, versteht | After ich, this verb ends in e.
+read Our street | In unserer Straße gibt es eine Schule, eine Bank und einen Park. Die Apotheke ist links, das Hotel ist rechts. Der Bahnhof ist nicht weit: Gehen Sie zehn Minuten geradeaus. Ein Krankenhaus gibt es hier nicht.
+ask What is on the right? | The hotel | The pharmacy, The bank
+ask How do you get to the station? | Ten minutes straight on | Two minutes left, By bus
+ask What is not there? | A hospital | A school, A park
+hear Asking the way | Entschuldigung, wo ist die Post? Gehen Sie geradeaus und dann links. Ist das weit? Nein, nur fünf Minuten. Vielen Dank!
+ask What is the person looking for? | The post office | The bank, The station
+ask How far is it? | Five minutes | Fifteen minutes, Nine minutes
+write A friend visits you. Write what there is near your home, and how to get to one place.
+scene directions
+
+unit travel | Travel | Ich fahre mit dem Zug.
+grammar dative-mit | Mit dem Zug, mit der Bahn | After mit, the word for the changes. Der and das become dem: mit dem Zug, mit dem Auto. Die becomes der: mit der Bahn. To say where you are going, use nach for cities and most countries: ich fahre nach Wien.
+word 🚆 | der Zug | die Züge | train
+word 🚌 | der Bus | die Busse | bus
+word 🚗 | das Auto | die Autos | car
+word ✈️ | das Flugzeug | die Flugzeuge | aeroplane
+word 🎫 | die Fahrkarte | die Fahrkarten | ticket
+word 🧳 | der Koffer | die Koffer | suitcase
+word 🛂 | der Pass | die Pässe | passport
+word 🏖️ | der Urlaub | die Urlaube | holiday
+word 🌊 | das Meer | die Meere | sea
+word ⛰️ | der Berg | die Berge | mountain
+word 🌧️ | der Regen | | rain
+word 🚃 | die Bahn | die Bahnen | railway
+word 🧭 | die Reise | die Reisen | trip
+word 🐇 | schnell | | fast
+word 🥶 | kalt | | cold
+say Ich fahre mit dem Zug. = I go by train. | dem | der, den | Zug is a der word, and after mit der becomes dem.
+say Sie fährt mit der Bahn. = She goes by rail. | der | dem, die | Bahn is a die word, and after mit die becomes der.
+say Fährst du mit dem Auto? = Are you going by car? | dem | das, der | Auto is a das word, and after mit das becomes dem.
+say Wir fliegen nach Wien. = We are flying to Vienna. | nach | zu, in | For cities, to is nach.
+say Wann fährt der Bus? = When does the bus leave? | fährt | fahrt, fahre | With one bus, fahren changes its vowel to ä.
+say Eine Fahrkarte nach Köln, bitte. = A ticket to Cologne, please. | nach | zu, in | For cities, to is nach.
+say Mein Koffer ist zu groß. = My suitcase is too big. | Mein | Meine, Meinen | Koffer is a der word and it is what we speak about, so it is mein.
+say Im Winter ist es kalt. = In winter it is cold. | Im | Am, Um | With seasons, use im.
+read A postcard | Liebe Oma, wir sind in Italien am Meer. Das Wasser ist warm, aber heute ist es kalt und es gibt Regen. Morgen fahren wir mit dem Bus nach Rom. Am Freitag fliegen wir nach Hause. Deine Emma
+ask How is the weather today? | Cold and rainy | Warm and sunny, Snowy
+ask How do they get to Rome? | By bus | By train, By plane
+ask When do they fly home? | On Friday | Tomorrow, On Sunday
+hear At the station | Wann fährt der Zug nach Hamburg? Um zehn Uhr. Was kostet eine Fahrkarte? Dreißig Euro. Ist der Zug schnell? Ja, nur zwei Stunden.
+ask When does the train leave? | At ten | At two, At three
+ask How long does the trip take? | Two hours | Ten hours, Thirty minutes
+write Write a postcard to a friend: where you are, how the weather is and what you are doing tomorrow.
+scene ticket
+
+unit health | Health | Ich habe Kopfschmerzen.
+grammar muessen | Müssen and dürfen | Müssen means must or have to, and dürfen means may. The second verb goes to the end: ich muss zum Arzt gehen. After ich and er these verbs have no ending: ich muss, er darf. To say that something hurts, name the part first: mein Kopf tut weh.
+word 🤕 | der Kopf | die Köpfe | head
+word 🦵 | das Bein | die Beine | leg
+word 💪 | der Arm | die Arme | arm
+word ✋ | die Hand | die Hände | hand
+word 👁️ | das Auge | die Augen | eye
+word 👂 | das Ohr | die Ohren | ear
+word 🦷 | der Zahn | die Zähne | tooth
+word 🧑‍⚕️ | der Arzt | die Ärzte | doctor
+word 🤒 | das Fieber | | fever
+word 🤧 | die Erkältung | die Erkältungen | cold
+word 💊 | die Tablette | die Tabletten | tablet
+word 📋 | der Termin | die Termine | appointment
+word 🤢 | krank | | ill
+word 🏃 | gesund | | healthy
+word 🥴 | müde | | tired
+say Ich habe Fieber. = I have a fever. | habe | bin, hat | In German you have a fever with haben.
+say Mein Kopf tut weh. = My head hurts. | tut | tun, tue | One head hurts, so it is tut.
+say Meine Beine tun weh. = My legs hurt. | tun | tut, tue | There are two legs, so it is tun.
+say Du musst zum Arzt gehen. = You have to go to the doctor. | musst | muss, müssen | After du, it is musst.
+say Er muss im Bett bleiben. = He has to stay in bed. | muss | müsst, müssen | He must is er muss, without an ending.
+say Darf ich hier sitzen? = May I sit here? | Darf | Dürfen, Dürft | After ich, it is darf, without an ending.
+say Ich brauche einen Termin. = I need an appointment. | einen | ein, eine | Termin is a der word, so after brauchen it is einen.
+say Seit wann sind Sie krank? = Since when have you been ill, sir? | sind | bist, haben | With the polite Sie, you are is Sie sind.
+read A message to work | Guten Morgen, Frau Weber. Ich bin krank. Ich habe Fieber und mein Kopf tut weh. Um elf Uhr habe ich einen Termin beim Arzt. Ich kann heute nicht arbeiten. Viele Grüße, Ali
+ask Why does Ali write? | He is ill and cannot work | He is late, He wants a holiday
+ask What hurts? | His head | His arm, His leg
+ask When is his appointment? | At eleven | At twelve, Tomorrow
+hear At the doctor's | Was fehlt Ihnen? Mein Arm tut weh. Seit wann? Seit drei Tagen. Haben Sie Fieber? Nein. Gut. Nehmen Sie zwei Tabletten am Tag.
+ask What hurts? | The arm | The head, The tooth
+ask How many tablets a day? | Two | Three, One
+write You are ill and cannot come to class. Write a short message to your teacher and say why.
+scene doctor
+
+unit work | Work and study | Ich arbeite als Lehrerin.
+grammar word-order-weil | Because: weil and denn | Weil means because, and it sends the verb to the end: ich lerne Deutsch, weil ich in Berlin arbeite. Denn also means because, but the order stays normal: denn ich arbeite in Berlin. For a job, German uses no article: ich bin Lehrer.
+word 💼 | die Arbeit | die Arbeiten | work
+word 🏢 | das Büro | die Büros | office
+word 🧑‍🏫 | der Lehrer | die Lehrer | teacher
+word 🎓 | die Universität | die Universitäten | university
+word 🧑‍🎓 | der Student | die Studenten | student
+word 💻 | der Computer | die Computer | computer
+word 👥 | die Kollegin | die Kolleginnen | colleague
+word 💰 | das Geld | | money
+word 📝 | die Prüfung | die Prüfungen | exam
+word 🖊️ | der Stift | die Stifte | pen
+word 📓 | das Heft | die Hefte | notebook
+word 🏗️ | der Beruf | die Berufe | profession
+word 🧠 | lernen | | to learn
+word 📞 | anrufen | | to call
+word ⏸️ | die Pause | die Pausen | break
+say Ich lerne Deutsch, weil ich in Berlin arbeite. = I am learning German because I work in Berlin. | weil | aber, oder | Because is weil, and the verb goes to the end after it.
+say Sie arbeitet in einem Büro. = She works in an office. | arbeitet | arbeite, arbeiten | After sie for one person, this verb ends in et.
+say Was sind Sie von Beruf? = What is your profession, madam? | sind | bist, ist | With the polite Sie, you are is Sie sind.
+say Er ist Lehrer. = He is a teacher. | ist | hat, sind | He is is er ist, and the job has no article.
+say Ich muss am Freitag eine Prüfung schreiben. = I have to take an exam on Friday. | schreiben | schreibe, schreibt | After müssen, the second verb keeps its basic form.
+say Ich rufe dich morgen an. = I will call you tomorrow. | an | auf, ein | Call is anrufen, and its first part goes to the end.
+say Wir machen um zwölf Uhr eine Pause. = We take a break at twelve o'clock. | eine | einen, ein | Pause is a die word, so it is eine.
+say Mein Computer ist kaputt. = My computer is broken. | Mein | Meine, Meinen | Computer is a der word and it is what we speak about, so it is mein.
+read Two jobs | Samira ist Studentin. Sie studiert in Dresden. Am Wochenende arbeitet sie in einem Café, weil sie Geld braucht. Die Arbeit ist nicht langweilig, denn die Kollegen sind nett. Am Donnerstag schreibt sie eine Prüfung.
+ask Why does Samira work? | She needs money | She is bored, She wants to be a cook
+ask When does she work? | At the weekend | On Thursday, Every evening
+ask What does she think of her colleagues? | They are nice | They are boring, They are new
+hear First day | Guten Tag, ich bin die neue Kollegin. Willkommen! Das ist Ihr Büro und das ist Ihr Computer. Wann machen wir Pause? Um halb eins.
+ask Who is speaking first? | A new colleague | A customer, A teacher
+ask When is the break? | At half past twelve | At half past one, At one
+write Write about your work or your studies, or the job you want. Use weil once.
+scene firstday
+
+unit past | What I did | Ich habe Pizza gegessen.
+grammar perfekt | Talking about the past | To say what you did, use haben and a past form at the end: ich habe Kaffee getrunken. Many past forms start with ge and end in t: gemacht, gekauft. Others end in en: gegessen, getrunken. Verbs of moving from place to place take sein: ich bin nach Hause gegangen.
+word ⏪ | gestern | | yesterday
+word 🗓️ | letzte Woche | | last week
+word 🛍️ | gekauft | | bought
+word 🍽️ | gegessen | | eaten
+word 🥤 | getrunken | | drunk
+word 🎬 | gesehen | | seen
+word 🚶 | gegangen | | gone
+word 🚆 | gefahren | | travelled
+word ✅ | gemacht | | done
+word 🎲 | gespielt | | played
+word 💼 | gearbeitet | | worked
+word 🎁 | das Geschenk | die Geschenke | present
+word 🍕 | die Pizza | die Pizzas | pizza
+word ❄️ | der Schnee | | snow
+word 📷 | das Foto | die Fotos | photo
+say Ich habe gestern Pizza gegessen. = I ate pizza yesterday. | gegessen | geessen, isst | The past form of essen is gegessen.
+say Wir sind nach Hause gegangen. = We went home. | sind | haben, bin | Gehen is moving from place to place, so it takes sein.
+say Hast du den Film gesehen? = Have you seen the film? | Hast | Bist, Habe | Sehen takes haben, and you have is du hast.
+say Sie hat ein Geschenk gekauft. = She bought a present. | gekauft | kauft, gekaufen | The past form of kaufen is gekauft.
+say Er ist nach München gefahren. = He travelled to Munich. | ist | hat, bist | Fahren is moving from place to place, so it takes sein.
+say Was hast du am Wochenende gemacht? = What did you do at the weekend? | gemacht | macht, gemachen | The past form of machen is gemacht.
+say Ich habe viel gearbeitet. = I worked a lot. | gearbeitet | gearbeiten, arbeitet | The past form of arbeiten is gearbeitet.
+say Wir haben Fußball gespielt. = We played football. | haben | sind, hat | Spielen takes haben, and we have is wir haben.
+read Yesterday | Gestern ist Oskar um zehn Uhr aufgestanden. Er hat Brot gegessen und Kaffee getrunken. Dann ist er in die Stadt gefahren und hat ein Geschenk gekauft. Am Abend hat er mit Freunden einen Film gesehen.
+ask When did Oskar get up? | At ten | At eight, At two
+ask What did he buy? | A present | Bread, A film
+ask What did he do in the evening? | He watched a film | He cooked, He worked
+hear After the weekend | Was hast du am Samstag gemacht? Ich bin nach Köln gefahren. Schön! Und was hast du dort gemacht? Ich habe ein Museum besucht und viele Fotos gemacht.
+ask Where did the person go? | To Cologne | To Munich, To the sea
+ask What did the person do there? | Took many photos | Bought presents, Played football
+write Write four sentences about what you did yesterday.
+scene weekend

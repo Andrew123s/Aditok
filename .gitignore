@@ -7,3 +7,8 @@ __pycache__/
 .ruff_cache/
 .idea/
 *.iml
+/windows/work/
+/windows/out/
+/voice/
+*.jks
+signing.properties

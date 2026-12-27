@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:uuid/uuid.dart';
@@ -6,6 +8,8 @@ import '../api.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
+import 'library.dart';
+import 'nav.dart';
 import 'start.dart';
 
 /// The exercises to do now: the missed one first, then those not yet solved.
@@ -20,31 +24,40 @@ class LessonScreen extends StatefulWidget {
   const LessonScreen({
     super.key,
     required this.session,
-    required this.lessonId,
+    required this.load,
     this.firstExercise,
+    this.timed = false,
   });
 
   final Session session;
-  final String lessonId;
+
+  /// Gets a lesson of the course or a set of practice exercises.
+  final Future<Lesson> Function() load;
   final String? firstExercise;
+
+  /// Shows how long each answer took, to practise without translating first.
+  final bool timed;
 
   @override
   State<LessonScreen> createState() => _LessonScreenState();
 }
 
 class _LessonScreenState extends State<LessonScreen> {
-  late Future<Lesson> _lesson = widget.session.lesson(widget.lessonId);
+  late Future<Lesson> _lesson = widget.load();
 
   @override
   Widget build(BuildContext context) => Scaffold(
     body: SafeArea(
       child: Loaded(
         future: _lesson,
-        retry: () => setState(() => _lesson = widget.session.lesson(widget.lessonId)),
+        retry: () => setState(() => _lesson = widget.load()),
         builder: (context, lesson) => _Run(
           session: widget.session,
-          title: lesson.title,
+          lesson: lesson,
           exercises: plan(lesson.exercises, widget.firstExercise),
+          // Someone who comes for one missed sentence has seen the start already.
+          introduce: widget.firstExercise == null,
+          timed: widget.timed,
         ),
       ),
     ),
@@ -52,11 +65,18 @@ class _LessonScreenState extends State<LessonScreen> {
 }
 
 class _Run extends StatefulWidget {
-  const _Run({required this.session, required this.title, required this.exercises});
+  const _Run({
+    required this.session,
+    required this.lesson,
+    required this.exercises,
+    required this.introduce,
+    required this.timed,
+  });
 
   final Session session;
-  final String title;
+  final Lesson lesson;
   final List<Exercise> exercises;
+  final bool introduce, timed;
 
   @override
   State<_Run> createState() => _RunState();
@@ -65,8 +85,10 @@ class _Run extends StatefulWidget {
 class _RunState extends State<_Run> {
   // Made once so that rebuilding, for example on a theme change, keeps the same plan.
   late final _exercises = widget.exercises;
+  late bool _introducing =
+      widget.introduce && (widget.lesson.newWords.isNotEmpty || widget.lesson.note.isNotEmpty);
   int _at = 0, _firstTry = 0;
-  bool _finished = false;
+  late bool _finished = _exercises.isEmpty;
 
   void _solved(bool firstTry) => setState(() {
     if (firstTry) _firstTry++;
@@ -80,7 +102,14 @@ class _RunState extends State<_Run> {
   @override
   Widget build(BuildContext context) {
     if (_finished) {
-      return _Finished(title: widget.title, right: _firstTry, total: _exercises.length);
+      return _Finished(title: widget.lesson.title, right: _firstTry, total: _exercises.length);
+    }
+    if (_introducing) {
+      return _Intro(
+        session: widget.session,
+        lesson: widget.lesson,
+        start: () => setState(() => _introducing = false),
+      );
     }
     final p = Palette.of(context);
     return Center(
@@ -122,7 +151,8 @@ class _RunState extends State<_Run> {
                 key: ValueKey(_at),
                 session: widget.session,
                 exercise: _exercises[_at],
-                onSolved: _solved,
+                timed: widget.timed,
+                onDone: _solved,
               ),
             ),
           ],
@@ -132,17 +162,70 @@ class _RunState extends State<_Run> {
   }
 }
 
+/// What a lesson teaches, before the first exercise.
+class _Intro extends StatelessWidget {
+  const _Intro({required this.session, required this.lesson, required this.start});
+
+  final Session session;
+  final Lesson lesson;
+  final VoidCallback start;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context);
+    return TaskPage(
+      leave: 'Leave lesson',
+      foot: AditokButton('Start the exercises', look: ButtonLook.learn, onPressed: start),
+      children: [
+        Text(lesson.unitTitle, style: Theme.of(context).textTheme.bodySmall),
+        const SizedBox(height: 4),
+        Headline('', lesson.title, ''),
+        const SizedBox(height: 16),
+        if (lesson.note.isNotEmpty) Panel(color: p.sky, child: Text(lesson.note)),
+        if (lesson.newWords.isNotEmpty) ...[
+          if (session.can.speaks) const Text('Tap a word to hear it.'),
+          const SizedBox(height: 6),
+          Rows([
+            for (final word in lesson.newWords)
+              IconRow(
+                tile: PictureTile(word.picture),
+                title: word.german,
+                detail: [
+                  if (!session.preferences.immersion || word.picture.isEmpty) word.english,
+                  if (word.plural.isNotEmpty) 'plural ${word.plural}',
+                ].join(', '),
+                onTap: session.can.speaks ? () => _say(word.german) : null,
+              ),
+          ]),
+        ],
+      ],
+    );
+  }
+
+  Future<void> _say(String word) async {
+    try {
+      await session.say(word);
+    } on ApiException {
+      // Not hearing a word here changes nothing. The exercises say what is wrong.
+    }
+  }
+}
+
 class ExerciseView extends StatefulWidget {
   const ExerciseView({
     super.key,
     required this.session,
     required this.exercise,
-    required this.onSolved,
+    required this.onDone,
+    this.timed = false,
   });
 
   final Session session;
   final Exercise exercise;
-  final ValueChanged<bool> onSolved;
+  final bool timed;
+
+  /// Tells whether the first try without help was right.
+  final ValueChanged<bool> onDone;
 
   @override
   State<ExerciseView> createState() => _ExerciseViewState();
@@ -150,20 +233,41 @@ class ExerciseView extends StatefulWidget {
 
 class _ExerciseViewState extends State<ExerciseView> {
   final _chosen = <int>[];
+  final _typed = TextEditingController();
   final _clock = Stopwatch()..start();
   Marked? _marked;
   String? _problem;
-  bool _busy = false, _hinted = false;
+  bool _busy = false, _hinted = false, _reporting = false, _reported = false;
 
   // Kept until the server has answered, so a repeated send is counted once.
   ({String id, List<String> answer, DateTime at, Duration took})? _unsent;
 
   Exercise get _exercise => widget.exercise;
-  bool get _builds => _exercise.kind == 'build';
   bool get _right => _marked?.correct ?? false;
 
+  @override
+  void initState() {
+    super.initState();
+    if (_exercise.sound) unawaited(_play());
+  }
+
+  @override
+  void dispose() {
+    if (_exercise.sound) unawaited(widget.session.sounds.stop());
+    _typed.dispose();
+    super.dispose();
+  }
+
+  Future<void> _play({bool slow = false}) async {
+    try {
+      await widget.session.sayExercise(_exercise, slow: slow);
+    } on ApiException catch (error) {
+      if (mounted) setState(() => _problem = error.message);
+    }
+  }
+
   void _pick(int index) => setState(() {
-    if (_builds) {
+    if (_exercise.builds) {
       _chosen.contains(index) ? _chosen.remove(index) : _chosen.add(index);
     } else {
       _chosen
@@ -175,9 +279,14 @@ class _ExerciseViewState extends State<ExerciseView> {
   });
 
   Future<void> _check() async {
-    final answer = [for (final index in _chosen) _exercise.words[index]];
+    final typed = _typed.text.trim();
+    final answer = _exercise.typed
+        ? [if (typed.isNotEmpty) typed]
+        : [for (final index in _chosen) _exercise.words[index]];
     if (answer.isEmpty) {
-      setState(() => _problem = 'Tap a word to begin.');
+      setState(
+        () => _problem = _exercise.typed ? 'Write your answer first.' : 'Tap a word to begin.',
+      );
       return;
     }
     if (_unsent == null || !listEquals(_unsent!.answer, answer)) {
@@ -208,21 +317,45 @@ class _ExerciseViewState extends State<ExerciseView> {
       _busy = false;
       _marked = marked;
       _problem = problem;
+      if (marked?.correct ?? false) _clock.stop();
       // The reply to a wrong answer is a hint, so later tries count as helped.
       if (marked != null && !marked.correct) _hinted = true;
     });
   }
 
+  Future<void> _report(String reason) async {
+    setState(() => _reporting = false);
+    try {
+      await widget.session.reportProblem('exercise:${_exercise.versionId}', reason);
+      if (mounted) setState(() => _reported = true);
+    } on ApiException catch (error) {
+      if (mounted) setState(() => _problem = error.message);
+    }
+  }
+
+  (String, String) get _headline => switch (_exercise.kind) {
+    'build' => ('Build the ', 'sentence'),
+    'choose' => ('Choose the ', 'word'),
+    'picture' => ('Find the ', 'word'),
+    'hear' => ('Listen for the ', 'meaning'),
+    'listen' => ('Listen and ', 'answer'),
+    'dictate' => ('Write what you ', 'hear'),
+    'read' => ('Read and ', 'answer'),
+    _ => ('Write it in ', 'German'),
+  };
+
+  String get _help => switch (_exercise.kind) {
+    'build' => 'Tap words to build the sentence. Tap again to put one back.',
+    'dictate' => 'Listen as often as you like. Capitals and full stops do not matter.',
+    'type' => 'You can write ae, oe, ue and ss if your keyboard has no umlauts.',
+    'choose' || 'picture' => 'Tap the word that fits.',
+    _ => 'Tap the right answer.',
+  };
+
   @override
   Widget build(BuildContext context) {
     final p = Palette.of(context);
-    final locked = _busy || _right;
-    final message =
-        _problem ??
-        _marked?.message ??
-        (_builds
-            ? 'Tap words to build the sentence. Tap again to put one back.'
-            : 'Tap the word that fits.');
+    final (before, accent) = _headline;
     final color = _problem != null
         ? p.paper
         : switch (_marked?.correct) {
@@ -230,87 +363,60 @@ class _ExerciseViewState extends State<ExerciseView> {
             false => p.rose,
             null => p.paper,
           };
+    final solution = _marked?.solution;
+    final seconds = (_clock.elapsedMilliseconds / 1000).toStringAsFixed(1);
+    final message = [
+      _problem ?? _marked?.message ?? _help,
+      if (_problem == null && solution != null) 'It is: $solution',
+      if (_problem == null && widget.timed && _right) 'You needed $seconds seconds.',
+    ].join(' ');
     return Column(
       children: [
         Expanded(
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
             children: [
-              Headline(_builds ? 'Build the ' : 'Choose the ', _builds ? 'sentence' : 'word', ''),
+              Headline(before, accent, ''),
               const SizedBox(height: 16),
-              Panel(
-                color: p.paper,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+              ..._question(p),
+              const SizedBox(height: 18),
+              _answer(p),
+              const SizedBox(height: 22),
+              if (_reported)
+                const Text('Thank you. The problem is noted.')
+              else if (_reporting)
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
                   children: [
-                    Text(_exercise.prompt, style: display(23, color: p.ink)),
-                    if (_exercise.word != null)
-                      Padding(
-                        padding: const EdgeInsets.only(top: 4),
-                        child: Text.rich(
-                          TextSpan(
-                            children: [
-                              TextSpan(
-                                text: '${_exercise.word} ',
-                                locale: german,
-                                style: const TextStyle(fontWeight: FontWeight.w700),
-                              ),
-                              if (_exercise.ipa != null)
-                                TextSpan(text: '[${_exercise.ipa}]', style: sounds),
-                            ],
-                          ),
-                        ),
-                      ),
+                    for (final reason in const [
+                      'The German is wrong',
+                      'My answer should be right',
+                      'The sound is wrong',
+                      'Something else',
+                    ])
+                      Choice(reason, chosen: false, onTap: () => _report(reason)),
                   ],
-                ),
-              ),
-              const SizedBox(height: 18),
-              if (_builds) ...[
-                DashedFrame(
-                  minHeight: 140,
-                  child: _chosen.isEmpty
-                      ? Text('Your sentence goes here', style: TextStyle(color: p.muted))
-                      : Wrap(
-                          spacing: 10,
-                          runSpacing: 10,
-                          children: [
-                            for (final index in _chosen)
-                              WordTile(
-                                _exercise.words[index],
-                                placed: true,
-                                onTap: locked ? null : () => _pick(index),
-                              ),
-                          ],
+                )
+              else
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: Tappable(
+                    onTap: () => setState(() => _reporting = true),
+                    button: true,
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                      child: Text(
+                        'Something wrong here?',
+                        style: TextStyle(
+                          color: p.muted,
+                          fontWeight: FontWeight.w600,
+                          decoration: TextDecoration.underline,
                         ),
-                ),
-              ] else
-                Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 20),
-                  child: GapSentence(
-                    before: _exercise.before,
-                    after: _exercise.after,
-                    filled: _chosen.isEmpty ? null : _exercise.words[_chosen.single],
-                    size: 38,
-                    color: p.ink,
-                  ),
-                ),
-              const SizedBox(height: 18),
-              Wrap(
-                spacing: 10,
-                runSpacing: 10,
-                children: [
-                  for (final (index, word) in _exercise.words.indexed)
-                    // A used word leaves its space, so the others stay where they are.
-                    Visibility.maintain(
-                      visible: !_builds || !_chosen.contains(index),
-                      child: WordTile(
-                        word,
-                        placed: _chosen.contains(index),
-                        onTap: locked ? null : () => _pick(index),
                       ),
                     ),
-                ],
-              ),
+                  ),
+                ),
             ],
           ),
         ),
@@ -328,20 +434,167 @@ class _ExerciseViewState extends State<ExerciseView> {
                 ),
               ),
               const SizedBox(height: 14),
-              _right
-                  ? AditokButton(
-                      'Next',
-                      look: ButtonLook.learn,
-                      onPressed: () => widget.onSolved(!_hinted),
-                    )
-                  : AditokButton(
-                      _problem != null && _unsent != null ? 'Send again' : 'Check answer',
-                      look: ButtonLook.learn,
-                      busy: _busy,
-                      onPressed: _check,
-                    ),
+              if (_right)
+                AditokButton(
+                  'Next',
+                  look: ButtonLook.learn,
+                  onPressed: () => widget.onDone(!_hinted),
+                )
+              else ...[
+                AditokButton(
+                  _problem != null && _unsent != null ? 'Send again' : 'Check answer',
+                  look: ButtonLook.learn,
+                  busy: _busy,
+                  onPressed: _check,
+                ),
+                if (solution != null) ...[
+                  const SizedBox(height: 10),
+                  AditokButton('Leave it for later', onPressed: () => widget.onDone(false)),
+                ],
+              ],
             ],
           ),
+        ),
+      ],
+    );
+  }
+
+  List<Widget> _question(Palette p) {
+    final e = _exercise;
+    // The pictures replace the English, or there would be nothing to think about in German.
+    final prompt = widget.timed && e.picture.isNotEmpty ? 'What is this in German?' : e.prompt;
+    return [
+      if (e.title.isNotEmpty)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Text(e.title, style: Theme.of(context).textTheme.titleMedium),
+        ),
+      if (e.text.isNotEmpty)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 16),
+          child: Panel(
+            child: Text(e.text, locale: german, style: const TextStyle(fontSize: 18, height: 1.55)),
+          ),
+        ),
+      if (e.sound)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 16),
+          child: Row(
+            children: [
+              RoundButton(Icons.volume_up_rounded, label: 'Listen', size: 64, onTap: _play),
+              const SizedBox(width: 14),
+              RoundButton(
+                Icons.slow_motion_video_rounded,
+                label: 'Listen slowly',
+                size: 52,
+                onTap: () => _play(slow: true),
+              ),
+            ],
+          ),
+        ),
+      if (e.picture.isNotEmpty)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 16),
+          child: Center(child: PictureTile(e.picture, size: 128)),
+        ),
+      Panel(
+        color: p.paper,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(prompt, style: display(23, color: p.ink)),
+            if (e.word != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(
+                        text: '${e.word} ',
+                        locale: german,
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                      if (e.ipa != null) TextSpan(text: '[${e.ipa}]', style: sounds),
+                    ],
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    ];
+  }
+
+  Widget _answer(Palette p) {
+    final e = _exercise, locked = _busy || _right;
+    if (e.typed) {
+      return TextField(
+        controller: _typed,
+        enabled: !locked,
+        minLines: 1,
+        maxLines: 3,
+        maxLength: 300,
+        autocorrect: false,
+        enableSuggestions: false,
+        textInputAction: TextInputAction.done,
+        style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+        decoration: field(p, 'Your answer'),
+        onChanged: (_) => setState(() => _marked = _problem = null),
+        onSubmitted: (_) => _check(),
+      );
+    }
+    final gap = e.before.isNotEmpty || e.after.isNotEmpty;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (e.builds)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 18),
+            child: DashedFrame(
+              minHeight: 140,
+              child: _chosen.isEmpty
+                  ? Text('Your sentence goes here', style: TextStyle(color: p.muted))
+                  : Wrap(
+                      spacing: 10,
+                      runSpacing: 10,
+                      children: [
+                        for (final index in _chosen)
+                          WordTile(
+                            e.words[index],
+                            placed: true,
+                            onTap: locked ? null : () => _pick(index),
+                          ),
+                      ],
+                    ),
+            ),
+          )
+        else if (gap)
+          Padding(
+            padding: const EdgeInsets.only(top: 20, bottom: 38),
+            child: GapSentence(
+              before: e.before,
+              after: e.after,
+              filled: _chosen.isEmpty ? null : e.words[_chosen.single],
+              size: 38,
+              color: p.ink,
+            ),
+          ),
+        Wrap(
+          spacing: 10,
+          runSpacing: 10,
+          children: [
+            for (final (index, word) in e.words.indexed)
+              // A used word leaves its space, so the others stay where they are.
+              Visibility.maintain(
+                visible: !e.builds || !_chosen.contains(index),
+                child: WordTile(
+                  word,
+                  locale: e.germanOptions ? german : null,
+                  placed: _chosen.contains(index),
+                  onTap: locked ? null : () => _pick(index),
+                ),
+              ),
+          ],
         ),
       ],
     );
@@ -366,7 +619,9 @@ class _Finished extends StatelessWidget {
           Panel(
             color: p.mint,
             child: Text(
-              right == total
+              total == 0
+                  ? 'Nothing to practise here yet. Finish a lesson first.'
+                  : right == total
                   ? 'All $total right on the first try.'
                   : '$right of $total right on the first try. '
                         'The others come back on Home until they work without a hint.',

@@ -1,0 +1,651 @@
+{
+ "scenes": [
+  {
+   "key": "meet",
+   "group": "First steps",
+   "title": "Meet someone new",
+   "goal": "Say your name, where you come from and where you live",
+   "readiness": "new"
+  },
+  {
+   "key": "desk",
+   "group": "First steps",
+   "title": "At the front desk",
+   "goal": "Give your name, age and address for a form",
+   "readiness": "new"
+  },
+  {
+   "key": "family",
+   "group": "Everyday",
+   "title": "Talk about your family",
+   "goal": "Describe two people in your family",
+   "readiness": "new"
+  },
+  {
+   "key": "flat",
+   "group": "Everyday",
+   "title": "Look at a flat",
+   "goal": "Ask about the rooms and the price",
+   "readiness": "new"
+  }
+ ],
+ "words": [
+  {
+   "id": "ea6c98bc-9f69-4929-91d2-127b84e6632b",
+   "german": "der Baum",
+   "english": "tree",
+   "source": "own",
+   "status": "new",
+   "due": true,
+   "plural": "",
+   "picture": "",
+   "unit": ""
+  },
+  {
+   "id": "fcb7a743-0603-42d5-b44c-9e1eb9293608",
+   "german": "kommen",
+   "english": "to come",
+   "source": "own",
+   "status": "new",
+   "due": true,
+   "plural": "",
+   "picture": "",
+   "unit": ""
+  }
+ ],
+ "due": [
+  {
+   "id": "ea6c98bc-9f69-4929-91d2-127b84e6632b",
+   "german": "der Baum",
+   "english": "tree",
+   "source": "own",
+   "status": "new",
+   "due": true,
+   "plural": "",
+   "picture": "",
+   "unit": "",
+   "returns_in_minutes": {
+    "again": 1,
+    "hard": 6,
+    "good": 10,
+    "easy": 10080
+   }
+  },
+  {
+   "id": "fcb7a743-0603-42d5-b44c-9e1eb9293608",
+   "german": "kommen",
+   "english": "to come",
+   "source": "own",
+   "status": "new",
+   "due": true,
+   "plural": "",
+   "picture": "",
+   "unit": "",
+   "returns_in_minutes": {
+    "again": 1,
+    "hard": 6,
+    "good": 10,
+    "easy": 10080
+   }
+  }
+ ],
+ "progress": {
+  "minutes_today": 0,
+  "minutes_goal": 15,
+  "streak": 0,
+  "xp": 0,
+  "week": [
+   {
+    "day": "2026-12-21",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-22",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-23",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-24",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-25",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-26",
+    "minutes": 0
+   },
+   {
+    "day": "2026-12-27",
+    "minutes": 0
+   }
+  ],
+  "month": {
+   "days": 0,
+   "minutes": 0,
+   "talks": 0,
+   "reviews": 0
+  },
+  "minutes_total": 0,
+  "lessons_done": 0,
+  "lessons_total": 74,
+  "skills": [
+   {
+    "skill": "reading",
+    "right": 0.8,
+    "answers": 0,
+    "unsure": 0.5
+   },
+   {
+    "skill": "listening",
+    "right": 0.8,
+    "answers": 0,
+    "unsure": 0.5
+   },
+   {
+    "skill": "vocabulary",
+    "right": null,
+    "answers": 0,
+    "unsure": 1.0
+   },
+   {
+    "skill": "writing",
+    "right": null,
+    "answers": 0,
+    "unsure": 1.0
+   },
+   {
+    "skill": "speaking",
+    "right": null,
+    "answers": 0,
+    "unsure": 1.0
+   },
+   {
+    "skill": "grammar",
+    "right": null,
+    "answers": 0,
+    "unsure": 1.0
+   }
+  ],
+  "recordings": 0,
+  "challenges": [
+   {
+    "period": "Today",
+    "title": "Review 10 words",
+    "done": 0,
+    "of": 10
+   },
+   {
+    "period": "This week",
+    "title": "Talk to Mara 3 times",
+    "done": 0,
+    "of": 3
+   },
+   {
+    "period": "This month",
+    "title": "Practise on 12 days",
+    "done": 0,
+    "of": 12
+   }
+  ],
+  "achievements": [
+   {
+    "title": "First lesson finished",
+    "done": 0,
+    "of": 1
+   },
+   {
+    "title": "First conversation with Mara",
+    "done": 0,
+    "of": 1
+   },
+   {
+    "title": "Reached a goal in German without a hint",
+    "done": 0,
+    "of": 1
+   },
+   {
+    "title": "Wrote five texts",
+    "done": 0,
+    "of": 5
+   },
+   {
+    "title": "Reached the goal of five scenes",
+    "done": 0,
+    "of": 5
+   },
+   {
+    "title": "Ten grammar points or words mastered",
+    "done": 0,
+    "of": 10
+   },
+   {
+    "title": "50 words that stay for three weeks",
+    "done": 0,
+    "of": 50
+   },
+   {
+    "title": "Every A1 lesson finished",
+    "done": 0,
+    "of": 74
+   }
+  ],
+  "path": {
+   "goal": "Work",
+   "goal_date": null,
+   "at_goal": "2027-02-21",
+   "at_pace": null,
+   "minutes_needed": null
+  },
+  "weak": []
+ },
+ "placement": {
+  "questions": [
+   {
+    "unit": 0,
+    "version_id": "6ca4866d-723a-5bdf-b37b-1ce7981454f3",
+    "id": "7de463d7-b439-5011-9df4-06c5d983a594",
+    "kind": "choose",
+    "done": false,
+    "body": {
+     "after": " Englisch und Deutsch.",
+     "before": "Sie ",
+     "prompt": "She speaks English and German.",
+     "options": [
+      "spricht",
+      "sprichst",
+      "sprechen"
+     ]
+    }
+   },
+   {
+    "unit": 0,
+    "version_id": "bab977f8-6086-5c3d-ae17-802126f5b75a",
+    "id": "5c90a6fa-b9c7-5d3d-9b07-b663becb97f7",
+    "kind": "choose",
+    "done": false,
+    "body": {
+     "after": " es dir?",
+     "before": "Wie ",
+     "prompt": "How are you?",
+     "options": [
+      "gehst",
+      "gehen",
+      "geht"
+     ]
+    }
+   }
+  ]
+ },
+ "practice": {
+  "title": "Mixed",
+  "unit_title": "Practice",
+  "minutes": 5,
+  "intro": {},
+  "activities": [
+   {
+    "id": "ae2bec8a-a1b4-50e8-b9b0-e331ee7437f9",
+    "version_id": "1a0a66b4-d9ac-50b3-8655-fd98ba65a2c9",
+    "kind": "build",
+    "body": {
+     "end": ".",
+     "tiles": [
+      "Anna",
+      "heiße",
+      "Ich",
+      "heißt"
+     ],
+     "prompt": "My name is Anna."
+    },
+    "done": false
+   },
+   {
+    "id": "2d5d7229-6ebe-5e64-8fd9-64ddd1158c9c",
+    "version_id": "98660d0f-15e3-5791-a49d-bb52b0c23cad",
+    "kind": "choose",
+    "body": {
+     "after": " du?",
+     "before": "Wie ",
+     "prompt": "What is your name?",
+     "options": [
+      "heiße",
+      "heißt",
+      "heißen"
+     ]
+    },
+    "done": false
+   },
+   {
+    "id": "9ac0e5d1-573a-50f8-8399-a5919a7bf66f",
+    "version_id": "8c3d3136-97d4-5409-b3a6-372f1b715a79",
+    "kind": "picture",
+    "body": {
+     "prompt": "Which one is it: hello?",
+     "options": [
+      "hallo",
+      "bitte",
+      "das Land"
+     ],
+     "picture": "👋"
+    },
+    "done": false
+   },
+   {
+    "id": "49a418ba-1c37-5f7c-a17e-19e6c2c171cc",
+    "version_id": "10654027-4d2c-5357-8b8c-68e170ab4bd7",
+    "kind": "hear",
+    "body": {
+     "prompt": "What does the word you hear mean?",
+     "options": [
+      "name",
+      "city",
+      "good morning"
+     ],
+     "sound": true
+    },
+    "done": false
+   },
+   {
+    "id": "d8258760-6211-547d-92be-db9eae6c8da8",
+    "version_id": "ec2d7fc7-5251-59b1-9617-9f7eb221a015",
+    "kind": "type",
+    "body": {
+     "prompt": "I live in Berlin."
+    },
+    "done": false
+   },
+   {
+    "id": "4d851d63-0c61-5152-9a26-939ccf38436c",
+    "version_id": "04077907-c7d3-5cb5-8380-1f9b406193a5",
+    "kind": "listen",
+    "body": {
+     "title": "Two people meet",
+     "prompt": "Where is Sara from?",
+     "options": [
+      "Italy",
+      "Hamburg",
+      "England"
+     ],
+     "sound": true
+    },
+    "done": false
+   },
+   {
+    "id": "72cb2c13-9a19-595c-88d6-5b23ee52b457",
+    "version_id": "c2874201-a7f4-5720-9798-1f15380ab0ab",
+    "kind": "dictate",
+    "body": {
+     "prompt": "Write what you hear.",
+     "sound": true
+    },
+    "done": false
+   },
+   {
+    "id": "44ce278b-deb6-5082-a9a9-28e53e1a777f",
+    "version_id": "cdf9e717-8af0-5207-857b-4a0a2ac93493",
+    "kind": "read",
+    "body": {
+     "text": "Hallo! Ich heiße Lena und ich komme aus Polen. Ich wohne jetzt in Köln. Ich spreche Polnisch, Englisch und ein bisschen Deutsch. Mein Freund heißt Paul. Er kommt aus Köln.",
+     "title": "A new student",
+     "prompt": "Where does Lena live now?",
+     "options": [
+      "In Poland",
+      "In Berlin",
+      "In Cologne"
+     ]
+    },
+    "done": false
+   }
+  ]
+ },
+ "words-lesson": {
+  "id": "17debbdf-2604-5edb-bb23-9eb87b7bb504",
+  "title": "New words",
+  "minutes": 4,
+  "intro": {
+   "words": [
+    {
+     "german": "hallo",
+     "plural": "",
+     "english": "hello",
+     "picture": "👋"
+    },
+    {
+     "german": "guten Morgen",
+     "plural": "",
+     "english": "good morning",
+     "picture": "🌅"
+    },
+    {
+     "german": "gute Nacht",
+     "plural": "",
+     "english": "good night",
+     "picture": "🌙"
+    },
+    {
+     "german": "danke",
+     "plural": "",
+     "english": "thank you",
+     "picture": "🙏"
+    },
+    {
+     "german": "bitte",
+     "plural": "",
+     "english": "please",
+     "picture": "🙂"
+    },
+    {
+     "german": "der Name",
+     "plural": "die Namen",
+     "english": "name",
+     "picture": "🏷️"
+    },
+    {
+     "german": "die Frau",
+     "plural": "die Frauen",
+     "english": "woman",
+     "picture": "👩"
+    },
+    {
+     "german": "der Mann",
+     "plural": "die Männer",
+     "english": "man",
+     "picture": "👨"
+    }
+   ]
+  },
+  "course_id": "cfc2797c-d6c4-5c87-8a00-0b550a04caf7",
+  "unit_title": "Introduce yourself",
+  "activities": [
+   {
+    "id": "9ac0e5d1-573a-50f8-8399-a5919a7bf66f",
+    "version_id": "8c3d3136-97d4-5409-b3a6-372f1b715a79",
+    "kind": "picture",
+    "body": {
+     "prompt": "Which one is it: hello?",
+     "options": [
+      "hallo",
+      "bitte",
+      "das Land"
+     ],
+     "picture": "👋"
+    },
+    "done": false
+   }
+  ]
+ },
+ "talk": {
+  "id": "a9815ac2-8aa5-4df5-b7f1-b51c678cf711",
+  "scene": {
+   "key": "family",
+   "group": "Everyday",
+   "title": "Talk about your family",
+   "role": "Mara, a friend who is curious about the learner's family",
+   "goal": "Describe two people in your family",
+   "opening": "Hast du Geschwister?",
+   "english": "Do you have brothers or sisters?"
+  },
+  "german": "Hast du Geschwister?",
+  "english": "Do you have brothers or sisters?"
+ },
+ "turn": {
+  "unclear": false,
+  "turn_id": "feebd374-b8de-4e6d-a2be-d7bc468ae425",
+  "heard": "Ich habe ein Bruder.",
+  "german": "Wie heißt dein Bruder?",
+  "english": "What is your brother's name?",
+  "goal_reached": false
+ },
+ "check": {
+  "known": true,
+  "corrections": [
+   {
+    "said": "Ich habe ein Bruder.",
+    "parts": [
+     {
+      "text": "Ich habe "
+     },
+     {
+      "text": "einen",
+      "was": "ein"
+     },
+     {
+      "text": " Bruder."
+     }
+    ],
+    "reason": "After haben, masculine nouns require accusative 'einen' instead of 'ein'.",
+    "point": "Einen, eine or ein after haben",
+    "maybe": false
+   }
+  ]
+ },
+ "help": {
+  "german": "Er heißt Lukas...",
+  "english": "His name is Lukas..."
+ },
+ "report": {
+  "id": "a9815ac2-8aa5-4df5-b7f1-b51c678cf711",
+  "title": "Talk about your family",
+  "goal": "Describe two people in your family",
+  "goal_met": false,
+  "started_at": "2026-12-27T14:38:08.321438Z",
+  "report": {
+   "turns": 1,
+   "words": [
+    {
+     "german": "Geschwister",
+     "english": "siblings"
+    },
+    {
+     "german": "Wie heißt",
+     "english": "What is the name of"
+    },
+    {
+     "german": "dein",
+     "english": "your (possessive)"
+    }
+   ],
+   "seconds": 3,
+   "help_used": 0,
+   "next_step": "Practice using the correct article and describing a family member: \"Ich habe einen Bruder.\" Then add his/her name: \"Mein Bruder heißt ...\".",
+   "went_well": "The learner said \"Ich habe ein Bruder.\"",
+   "words_said": 4,
+   "words_a_minute": null,
+   "different_words": 4
+  },
+  "turns": [
+   {
+    "id": "96d3a942-bb7e-4956-8905-a517673a1508",
+    "speaker": "mara",
+    "text": "Hast du Geschwister?",
+    "english": "Do you have brothers or sisters?",
+    "corrections": []
+   },
+   {
+    "id": "feebd374-b8de-4e6d-a2be-d7bc468ae425",
+    "speaker": "learner",
+    "text": "Ich habe ein Bruder.",
+    "english": null,
+    "corrections": [
+     {
+      "said": "Ich habe ein Bruder.",
+      "maybe": false,
+      "parts": [
+       {
+        "text": "Ich habe "
+       },
+       {
+        "was": "ein",
+        "text": "einen"
+       },
+       {
+        "text": " Bruder."
+       }
+      ],
+      "point": "Einen, eine or ein after haben",
+      "reason": "After haben, masculine nouns require accusative 'einen' instead of 'ein'."
+     }
+    ]
+   },
+   {
+    "id": "f5a226b8-70d3-4725-8add-a0e73487ef69",
+    "speaker": "mara",
+    "text": "Wie heißt dein Bruder?",
+    "english": "What is your brother's name?",
+    "corrections": []
+   }
+  ]
+ },
+ "talks": [
+  {
+   "id": "a9815ac2-8aa5-4df5-b7f1-b51c678cf711",
+   "title": "Talk about your family",
+   "goal_met": false,
+   "started_at": "2026-12-27T14:38:08.321438Z",
+   "seconds": 3
+  }
+ ],
+ "memories": [
+  {
+   "id": "03d7b081-e8e8-466b-9cb4-a93762b7a174",
+   "text": "Has a brother",
+   "created_at": "2026-12-27T14:38:11.147736Z"
+  }
+ ],
+ "writing": {
+  "id": "af550eac-5847-4d5f-8394-9ccef23ab7c3",
+  "known": true,
+  "corrections": [
+   {
+    "said": "Ich habe ein Bruder.",
+    "parts": [
+     {
+      "text": "Ich habe "
+     },
+     {
+      "text": "einen",
+      "was": "ein"
+     },
+     {
+      "text": " Bruder."
+     }
+    ],
+    "reason": "After haben, masculine nouns require accusative 'einen' instead of 'ein'.",
+    "point": "Einen, eine or ein after haben",
+    "maybe": false
+   }
+  ],
+  "comments": {
+   "good": "You say clearly who is in your family.",
+   "structure": "One short sentence. Add a second one about your brother.",
+   "vocabulary": "",
+   "natural": "",
+   "tone": "",
+   "next_step": "Say your brother's name with “Er heißt …”."
+  }
+ }
+}

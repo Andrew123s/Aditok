@@ -6,19 +6,12 @@ import '../theme.dart';
 import 'home.dart';
 import 'learn.dart';
 import 'lesson.dart';
+import 'library.dart';
+import 'nav.dart';
+import 'practice.dart';
 import 'profile.dart';
-
-/// Areas appear here once they work. Speak, Practice, Library and Progress are still to come.
-enum Area {
-  home('Home', Icons.home_outlined),
-  learn('Learn', Icons.menu_book_outlined),
-  profile('Profile', Icons.person_outline_rounded);
-
-  const Area(this.label, this.icon);
-
-  final String label;
-  final IconData icon;
-}
+import 'progress.dart';
+import 'speak.dart';
 
 /// The bottom bar on phones and the sidebar on wide windows.
 class Shell extends StatefulWidget {
@@ -41,36 +34,54 @@ class _ShellState extends State<Shell> {
     _visit++;
   });
 
-  Future<void> _startLesson(String id, {String? first}) async {
+  Future<void> _show(Widget screen) async {
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => LessonScreen(session: widget.session, lessonId: id, firstExercise: first),
+        // Screens on top can lead on to others, so they get the same way to move.
+        builder: (_) => _nav(wide: false, child: screen),
       ),
     );
-    // Results change what Home and Learn say.
+    // What was done there changes what the areas say.
     if (mounted) setState(() => _visit++);
   }
 
+  void _startLesson(String id, {String? first}) => _show(
+    LessonScreen(
+      session: widget.session,
+      load: () => widget.session.lesson(id),
+      firstExercise: first,
+    ),
+  );
+
+  Widget _nav({required bool wide, required Widget child}) => Nav(
+    wide: wide,
+    initial: widget.session.name.characters.firstOrNull?.toUpperCase() ?? '',
+    open: _open,
+    show: _show,
+    startLesson: _startLesson,
+    child: child,
+  );
+
   @override
   Widget build(BuildContext context) {
-    final p = Palette.of(context);
     final wide = MediaQuery.sizeOf(context).width >= _wide;
-    final key = ValueKey((_area, _visit));
+    return _nav(
+      wide: wide,
+      child: Builder(builder: (context) => _frame(context, wide)),
+    );
+  }
+
+  Widget _frame(BuildContext context, bool wide) {
+    final p = Palette.of(context);
+    final key = ValueKey((_area, _visit)), session = widget.session;
     final page = switch (_area) {
-      Area.home => HomeScreen(
-        key: key,
-        session: widget.session,
-        wide: wide,
-        startLesson: _startLesson,
-        openLearn: () => _open(Area.learn),
-      ),
-      Area.learn => LearnScreen(
-        key: key,
-        session: widget.session,
-        wide: wide,
-        startLesson: _startLesson,
-      ),
-      Area.profile => ProfileScreen(key: key, session: widget.session, wide: wide),
+      Area.home => HomeScreen(key: key, session: session),
+      Area.learn => LearnScreen(key: key, session: session),
+      Area.speak => SpeakScreen(key: key, session: session),
+      Area.practice => PracticeScreen(key: key, session: session),
+      Area.library => LibraryScreen(key: key, session: session),
+      Area.progress => ProgressScreen(key: key, session: session),
+      Area.profile => ProfileScreen(key: key, session: session),
     };
     if (!wide) {
       return Scaffold(
@@ -83,9 +94,7 @@ class _ShellState extends State<Shell> {
           child: SafeArea(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(8, 8, 8, 10),
-              child: Row(
-                children: [for (final area in Area.values) Expanded(child: _tab(area, p))],
-              ),
+              child: Row(children: [for (final area in Area.bar) Expanded(child: _tab(area, p))]),
             ),
           ),
         ),
@@ -167,12 +176,17 @@ class _ShellState extends State<Shell> {
             children: [
               Icon(area.icon, size: 22, color: color),
               const SizedBox(width: 12),
-              Text(
-                area.label,
-                style: TextStyle(
-                  fontSize: 17,
-                  fontWeight: on ? FontWeight.w800 : FontWeight.w600,
-                  color: color,
+              Flexible(
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    area.label,
+                    style: TextStyle(
+                      fontSize: 17,
+                      fontWeight: on ? FontWeight.w800 : FontWeight.w600,
+                      color: color,
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -181,26 +195,4 @@ class _ShellState extends State<Shell> {
       ),
     );
   }
-}
-
-/// The scrolling frame shared by the main areas.
-class AreaPage extends StatelessWidget {
-  const AreaPage({super.key, required this.wide, required this.children});
-
-  final bool wide;
-  final List<Widget> children;
-
-  @override
-  Widget build(BuildContext context) => ListView(
-    padding: wide
-        ? const EdgeInsets.symmetric(horizontal: 48, vertical: 44)
-        : const EdgeInsets.fromLTRB(20, 22, 20, 28),
-    children: [
-      for (final child in children)
-        Align(
-          alignment: Alignment.topLeft,
-          child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 1000), child: child),
-        ),
-    ],
-  );
 }

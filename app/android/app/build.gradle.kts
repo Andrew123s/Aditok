@@ -1,3 +1,6 @@
+import java.io.File
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -15,7 +18,6 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "app.aditok.aditok"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
@@ -29,11 +31,23 @@ android {
         versionName = flutter.versionName
     }
 
+    // Releases are signed with the key in the file that ADITOK_SIGNING names, which is never
+    // committed. Without it the debug key signs them, which is enough to run them.
+    val signing = System.getenv("ADITOK_SIGNING")?.let { file ->
+        Properties().apply { File(file).inputStream().use(::load) }
+    }
+    if (signing != null) {
+        signingConfigs.create("release") {
+            storeFile = File(signing.getProperty("storeFile"))
+            storePassword = signing.getProperty("password")
+            keyAlias = signing.getProperty("alias")
+            keyPassword = signing.getProperty("password")
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName(if (signing != null) "release" else "debug")
         }
     }
 }

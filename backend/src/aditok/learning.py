@@ -1,24 +1,31 @@
 """Events, mastery, and what to do next. The only writer of learning records."""
 
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from typing import Any
 from uuid import UUID
 
 from psycopg.types.json import Jsonb
 
-from aditok import curriculum, mastery
+from aditok import curriculum, library, mastery, progress
 from aditok.db import Conn, Row
 from aditok.errors import ApiError
 from aditok.marking import mark, weight
 
 
-def enrol(conn: Conn, profile_id: UUID, course_id: UUID, goal: str | None, minutes: int) -> Row:
+def enrol(
+    conn: Conn,
+    profile_id: UUID,
+    course_id: UUID,
+    goal: str | None,
+    minutes: int,
+    goal_date: date | None = None,
+) -> Row:
     row = conn.execute(
-        "insert into enrolment (profile_id, course_id, goal, daily_minutes) "
-        "values (%s, %s, %s, %s) on conflict (profile_id, course_id) "
-        "do update set goal = excluded.goal, daily_minutes = excluded.daily_minutes "
-        "returning id, course_id, goal, daily_minutes",
-        [profile_id, course_id, goal, minutes],
+        "insert into enrolment (profile_id, course_id, goal, daily_minutes, goal_date) "
+        "values (%s, %s, %s, %s, %s) on conflict (profile_id, course_id) "
+        "do update set goal = excluded.goal, daily_minutes = excluded.daily_minutes, "
+        "goal_date = excluded.goal_date returning id, course_id, goal, daily_minutes, goal_date",
+        [profile_id, course_id, goal, minutes, goal_date],
     ).fetchone()
     assert row  # noqa: S101
     return row
@@ -26,7 +33,9 @@ def enrol(conn: Conn, profile_id: UUID, course_id: UUID, goal: str | None, minut
 
 def enrolment_for(conn: Conn, course_id: UUID) -> Row:
     row = conn.execute(
-        "select id, course_id, goal, daily_minutes from enrolment where course_id = %s", [course_id]
+        "select id, course_id, goal, daily_minutes, first_unit, goal_date from enrolment "
+        "where course_id = %s",
+        [course_id],
     ).fetchone()
     if not row:
         raise ApiError(409, "not_enrolled", "Join the course first.")
@@ -48,7 +57,8 @@ def submit(
     if not activity:
         raise ApiError(404, "activity_not_found", "This exercise is not available.")
     enrolment = enrolment_for(conn, activity["course_id"])
-    result = mark(activity["kind"], activity["body"], answer)
+    kind = activity["kind"]
+    result = mark(kind, activity["body"], answer)
     occurred_at = min(device_time, datetime.now(UTC))
     inserted = conn.execute(
         "insert into attempt (id, enrolment_id, activity_version_id, answer, outcome, help_used, "
@@ -90,7 +100,152 @@ def submit(
                 ],
             )
             rebuild(conn, enrolment["id"], item_id)
-    return {"id": attempt_id, "outcome": result.outcome, "message": result.message}
+        known = already_right(conn, enrolment["id"], activity["activity_id"], attempt_id)
+        # Repeating something easy earns almost nothing.
+        xp = 0 if not result.correct else 1 if known else 5 if help_used else 10
+        progress.log(conn, enrolment["id"], "exercise", xp, min(duration_ms // 1000, 180))
+        if result.correct and not known and activity["lesson_id"]:
+            lesson = curriculum.lesson(conn, activity["lesson_id"], statuses)
+            done = solved(conn, enrolment["id"])
+            if lesson and done.issuperset(a["id"] for a in lesson["activities"]):
+                library.add_lesson_words(conn, enrolment["id"], activity["lesson_id"])
+    reply = {"id": attempt_id, "outcome": result.outcome, "message": result.message}
+    if help_used and not result.correct:
+        body = activity["body"]
+        reply["solution"] = " ".join(body["answer"]) + body.get("end", "")
+    return reply
+
+
+def already_right(conn: Conn, enrolment_id: UUID, activity_id: UUID, attempt_id: UUID) -> bool:
+    return bool(
+        conn.execute(
+            "select from attempt t join activity_version v on v.id = t.activity_version_id "
+            "where t.enrolment_id = %s and v.activity_id = %s and t.id <> %s "
+            "and t.outcome = 'correct' limit 1",
+            [enrolment_id, activity_id, attempt_id],
+        ).fetchone()
+    )
+
+
+def note(
+    conn: Conn, enrolment_id: UUID, item_id: UUID, skill: str, source: str, success: bool, w: float
+) -> None:
+    """Evidence from free speech or writing."""
+    conn.execute(
+        "insert into learning_event (enrolment_id, item_id, skill, source_kind, success, weight, "
+        "occurred_at) values (%s, %s, %s, %s, %s, %s, now())",
+        [enrolment_id, item_id, skill, source, success, w],
+    )
+    rebuild(conn, enrolment_id, item_id)
+
+
+def weakest(conn: Conn, enrolment_id: UUID, limit: int = 4) -> list[Row]:
+    """What went wrong lately and is not firm yet."""
+    return conn.execute(
+        "select i.id, i.name, i.kind, s.mastery from item_state s "
+        "join learning_item i on i.id = s.item_id where s.enrolment_id = %s and s.mastery < 0.6 "
+        "and exists (select from learning_event e where e.enrolment_id = s.enrolment_id "
+        "and e.item_id = s.item_id and not e.success) order by s.mastery, i.name limit %s",
+        [enrolment_id, limit],
+    ).fetchall()
+
+
+SKILL_KINDS = {
+    "listening": ["listen", "dictate", "hear"],
+    "reading": ["read"],
+    "grammar": ["choose", "build"],
+    "writing": ["type"],
+    "pictures": ["picture"],
+}
+
+
+def practice(conn: Conn, course_id: UUID, statuses: list[str], skill: str) -> dict[str, Any]:
+    """Eight exercises for one skill: weak points first, then what was not seen for longest."""
+    enrolment = enrolment_for(conn, course_id)
+    done = solved(conn, enrolment["id"])
+    reached = {
+        u["id"] for u in course_map(conn, course_id, statuses)["units"] if u["state"] != "open"
+    }
+    kinds = [k for each in SKILL_KINDS.values() for k in each]
+    rows = conn.execute(
+        "select a.id, v.id as version_id, a.kind, v.body, l.unit_id, "
+        "coalesce((select min(s.mastery) from activity_item x join item_state s "
+        "  on s.item_id = x.item_id and s.enrolment_id = %(e)s where x.activity_id = a.id), 1) "
+        "  as mastery, "
+        "(select max(t.occurred_at) from attempt t join activity_version w "
+        "  on w.id = t.activity_version_id where w.activity_id = a.id "
+        "  and t.enrolment_id = %(e)s) as seen "
+        "from activity a join lesson l on l.id = a.lesson_id join unit u on u.id = l.unit_id "
+        "join activity_version v on v.activity_id = a.id and v.status = any(%(st)s) "
+        "where u.course_id = %(c)s and a.kind = any(%(k)s)",
+        {
+            "e": enrolment["id"],
+            "st": statuses,
+            "c": course_id,
+            "k": SKILL_KINDS.get(skill, kinds),
+        },
+    ).fetchall()
+    rows = [r for r in rows if r["unit_id"] in reached]
+    never = datetime.min.replace(tzinfo=UTC)
+    rows.sort(key=lambda r: (r["seen"] is None, r["mastery"], r["seen"] or never, str(r["id"])))
+    # Questions about one text stay together, so it is read or heard once.
+    chosen = sorted(rows[:8], key=lambda r: (r["body"].get("title") or "", r["kind"]))
+    return {
+        "title": skill.capitalize(),
+        "unit_title": "Practice",
+        "minutes": 5,
+        "intro": {},
+        "activities": [
+            {
+                "id": r["id"],
+                "version_id": r["version_id"],
+                "kind": r["kind"],
+                "body": curriculum.public_body(r["body"]),
+                "done": False,
+                "solved": r["id"] in done,
+            }
+            for r in chosen
+        ],
+    }
+
+
+def placement(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any]:
+    """Two questions for each unit, from easy to hard."""
+    rows = conn.execute(
+        "select * from (select a.id, v.id as version_id, a.kind, v.body, u.position as unit, "
+        "a.position, row_number() over (partition by u.id order by a.position desc) as n "
+        "from activity a join lesson l on l.id = a.lesson_id join unit u on u.id = l.unit_id "
+        "join activity_version v on v.activity_id = a.id and v.status = any(%s) "
+        "where u.course_id = %s and a.kind = 'choose' and a.skill = 'grammar' "
+        "and jsonb_array_length(v.body -> 'options') = 3) q where n <= 2 order by unit, position",
+        [statuses, course_id],
+    )
+    return {
+        "questions": [
+            {"unit": r["unit"], "version_id": r["version_id"], "id": r["id"], "kind": r["kind"]}
+            | {"done": False, "body": curriculum.public_body(r["body"])}
+            for r in rows
+        ]
+    }
+
+
+def place(
+    conn: Conn, course_id: UUID, statuses: list[str], answers: dict[UUID, str]
+) -> dict[str, Any]:
+    """Starts the course at the first unit that was not fully right. Every unit stays open."""
+    enrolment = enrolment_for(conn, course_id)
+    first = 0
+    units = curriculum.units(conn, course_id)
+    asked: dict[int, list[bool]] = {}
+    for question in placement(conn, course_id, statuses)["questions"]:
+        activity = curriculum.version(conn, question["version_id"], statuses)
+        given = answers.get(question["version_id"])
+        right = bool(activity and given is not None and activity["body"]["answer"] == [given])
+        asked.setdefault(question["unit"], []).append(right)
+    while first < len(units) - 1 and all(asked.get(first, [False])):
+        first += 1
+    conn.execute("update enrolment set first_unit = %s where id = %s", [first, enrolment["id"]])
+    return {"first_unit": first, "title": units[first]["title"]}
 
 
 def rebuild(conn: Conn, enrolment_id: UUID, item_id: UUID) -> None:
@@ -127,11 +282,12 @@ def solved(conn: Conn, enrolment_id: UUID) -> set[UUID]:
 
 def course_map(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any]:
     """Every unit is open. One is marked as current: the first with a lesson left to finish."""
-    done = solved(conn, enrolment_for(conn, course_id)["id"])
+    enrolment = enrolment_for(conn, course_id)
+    done = solved(conn, enrolment["id"])
     lessons = curriculum.lessons(conn, course_id, statuses)
     current_found = False
     units = []
-    for unit in curriculum.units(conn, course_id):
+    for n, unit in enumerate(curriculum.units(conn, course_id)):
         own = [
             {
                 "id": x["id"],
@@ -146,6 +302,8 @@ def course_map(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, An
             continue
         if all(x["done"] for x in own):
             state = "done"
+        elif n < enrolment["first_unit"]:
+            state = "skipped"
         elif current_found:
             state = "open"
         else:
@@ -158,8 +316,23 @@ def home(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any]:
     enrolment = enrolment_for(conn, course_id)
     done = solved(conn, enrolment["id"])
     lessons = curriculum.lessons(conn, course_id, statuses)
-    following = next((x for x in lessons if not done.issuperset(x["activity_ids"])), None)
+    skipped = {u["id"] for u in curriculum.units(conn, course_id)[: enrolment["first_unit"]]}
+    following = next(
+        (
+            x
+            for x in lessons
+            if x["unit_id"] not in skipped and not done.issuperset(x["activity_ids"])
+        ),
+        None,
+    )
+    words = conn.execute(
+        "select count(*)::int as n from card where enrolment_id = %s and due_at <= now()",
+        [enrolment["id"]],
+    ).fetchone()
     return {
+        "today": progress.goal(conn, enrolment),
+        "words_due": words["n"] if words else 0,
+        "weak": [{"name": w["name"]} for w in weakest(conn, enrolment["id"], 2)],
         "missed": missed_sentence(conn, enrolment["id"], statuses),
         "next_lesson": following
         and {
@@ -170,6 +343,17 @@ def home(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any]:
         },
         "lessons_done": sum(done.issuperset(x["activity_ids"]) for x in lessons),
         "lessons_total": len(lessons),
+    }
+
+
+def full_progress(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any]:
+    enrolment = enrolment_for(conn, course_id)
+    done = solved(conn, enrolment["id"])
+    lessons = curriculum.lessons(conn, course_id, statuses)
+    finished = [x for x in lessons if done.issuperset(x["activity_ids"])]
+    left = sum(x["minutes"] for x in lessons) - sum(x["minutes"] for x in finished)
+    return progress.overview(conn, enrolment, len(finished), len(lessons), left) | {
+        "weak": [{"name": w["name"]} for w in weakest(conn, enrolment["id"])]
     }
 
 

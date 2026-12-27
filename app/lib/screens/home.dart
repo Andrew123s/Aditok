@@ -4,9 +4,8 @@ import '../api.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
-import 'shell.dart';
-
-typedef StartLesson = void Function(String id, {String? first});
+import 'nav.dart';
+import 'placement.dart';
 
 String greeting(DateTime now) => switch (now.hour) {
   >= 4 && < 12 => 'Good morning',
@@ -15,18 +14,9 @@ String greeting(DateTime now) => switch (now.hour) {
 };
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({
-    super.key,
-    required this.session,
-    required this.wide,
-    required this.startLesson,
-    required this.openLearn,
-  });
+  const HomeScreen({super.key, required this.session});
 
   final Session session;
-  final bool wide;
-  final StartLesson startLesson;
-  final VoidCallback openLearn;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -41,18 +31,17 @@ class _HomeScreenState extends State<HomeScreen> {
     retry: () => setState(() => _data = widget.session.home()),
     builder: (context, data) {
       final p = Palette.of(context);
-      final wide = widget.wide;
+      final nav = Nav.of(context), wide = nav.wide;
+      final prefs = widget.session.preferences, today = data.today;
       return AreaPage(
-        wide: wide,
+        headline: (size) => Headline(
+          '${greeting(DateTime.now())}, ${widget.session.name}. Ready to ',
+          'speak',
+          '?',
+          size: size,
+          color: p.vermilionText,
+        ),
         children: [
-          Headline(
-            '${greeting(DateTime.now())}, ${widget.session.name}. Ready to ',
-            'learn',
-            '?',
-            size: wide ? 46 : 32,
-            color: p.vermilionText,
-          ),
-          SizedBox(height: wide ? 28 : 16),
           Panel(
             color: p.cobalt,
             raised: true,
@@ -62,22 +51,56 @@ class _HomeScreenState extends State<HomeScreen> {
               child: _main(data),
             ),
           ),
-          const SizedBox(height: 30),
-          if (data.missed != null && data.next != null) ...[
-            Text('After that', style: display(22, color: p.ink)),
-            const SizedBox(height: 4),
-            IconRow(
-              tile: IconTile(Icons.menu_book_outlined, color: p.sky),
-              title: data.next!.title,
-              detail: _left(data.next!),
-              trailing: Text(
-                '${data.next!.minutes} min',
-                style: Theme.of(context).textTheme.bodySmall,
+          const SizedBox(height: 26),
+          Text('Today', style: display(22, color: p.ink)),
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              Pill(
+                '${today.minutes} of ${today.goal} minutes',
+                color: today.minutes >= today.goal ? p.mint : null,
               ),
-              onTap: () => widget.startLesson(data.next!.id),
+              if (prefs.streaks && today.streak > 0) Pill('${count(today.streak, 'day')} in a row'),
+              if (prefs.xp && today.xp > 0) Pill('${today.xp} XP'),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Rows([
+            if (data.missed != null && data.next != null)
+              IconRow(
+                tile: IconTile(Icons.menu_book_outlined, color: p.sky),
+                title: data.next!.title,
+                detail: _left(data.next!),
+                trailing: Text(
+                  '${data.next!.minutes} min',
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+                onTap: () => nav.startLesson(data.next!.id),
+              ),
+            if (data.wordsDue > 0)
+              IconRow(
+                tile: IconTile(Icons.layers_outlined, color: p.mint),
+                title: 'Review ${count(data.wordsDue, 'word')}',
+                detail: 'Just before you would forget them',
+                onTap: () => nav.open(Area.library),
+              ),
+            IconRow(
+              tile: IconTile(Icons.mic_none_rounded, color: p.rose),
+              title: 'Talk to Mara',
+              detail: 'Choose a scene and speak German',
+              onTap: () => nav.open(Area.speak),
             ),
-            const SizedBox(height: 22),
-          ],
+            if (data.lessonsDone == 0)
+              IconRow(
+                tile: IconTile(Icons.signpost_outlined, color: p.lilac),
+                title: 'Know some German already?',
+                detail: 'Find the unit to start with',
+                onTap: () => nav.show(PlacementScreen(session: widget.session)),
+              ),
+          ]),
+          const SizedBox(height: 26),
           Text('Your German so far', style: display(22, color: p.ink)),
           const SizedBox(height: 12),
           ProgressLine(
@@ -96,7 +119,7 @@ class _HomeScreenState extends State<HomeScreen> {
       next.exercisesLeft == 1 ? '1 exercise left' : '${next.exercisesLeft} exercises left';
 
   Widget _main(HomeData data) {
-    final wide = widget.wide;
+    final nav = Nav.of(context), wide = nav.wide;
     Widget button(String label, VoidCallback onPressed) => Align(
       alignment: Alignment.centerLeft,
       child: SizedBox(
@@ -136,7 +159,7 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 16),
         button(
           'Start, ${missed.minutes} minutes',
-          () => widget.startLesson(missed.lessonId, first: missed.activityId),
+          () => nav.startLesson(missed.lessonId, first: missed.activityId),
         ),
       ];
     } else if (next != null) {
@@ -147,7 +170,7 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 10),
         Text(_left(next)),
         const SizedBox(height: 16),
-        button('Start, ${next.minutes} minutes', () => widget.startLesson(next.id)),
+        button('Start, ${next.minutes} minutes', () => nav.startLesson(next.id)),
       ];
     } else {
       lines = [
@@ -155,7 +178,7 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 10),
         const Text('More lessons are being written. You can repeat any of these.'),
         const SizedBox(height: 16),
-        button('Choose a lesson', widget.openLearn),
+        button('Choose a lesson', () => nav.open(Area.learn)),
       ];
     }
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: lines);

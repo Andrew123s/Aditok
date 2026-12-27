@@ -56,21 +56,63 @@ class Gateway:
         pool: ConnectionPool[Conn],
         http: httpx.Client,
         monthly_budget_usd: float | None = None,
+        listeners: list[ProviderConfig] | None = None,
     ) -> None:
         self.providers, self.pool, self.http = providers, pool, http
+        self.listeners = listeners or []
         self.budget = monthly_budget_usd
-        self.health = {p.name: Health() for p in providers}
+        self.health = {p.name: Health() for p in [*providers, *self.listeners]}
+
+    def replace(self, providers: list[ProviderConfig], listeners: list[ProviderConfig]) -> None:
+        self.health = {p.name: Health() for p in [*providers, *listeners]}
+        self.providers, self.listeners = providers, listeners
 
     def chat(
         self,
         task: str,
         prompt_version: str,
-        messages: list[dict[str, str]],
+        messages: list[dict[str, Any]],
         *,
         schema: dict[str, Any] | None = None,
         max_tokens: int = 500,
+        only: str | None = None,
+        picture: bool = False,
+        careful: bool = False,
+        patience: float = 0,
     ) -> Reply:
-        ready = [p for p in self.providers if self.health[p.name].resting_until <= time.monotonic()]
+        """Asks the first provider that can answer.
+
+        `only` names one, `picture` needs eyes and `careful` a model whose advice is good enough.
+        `patience` is how many seconds to wait for one at its limit when no other can answer."""
+        able = [
+            p
+            for p in self.providers
+            if (only is None or p.name == only)
+            and (p.sees or not picture)
+            and (p.careful or not careful)
+        ]
+        until = time.monotonic() + patience
+        while True:
+            try:
+                return self._first(able, task, prompt_version, messages, schema, max_tokens)
+            except BudgetReached:
+                raise
+            except AiUnavailable:
+                free = min((self.health[p.name].resting_until for p in able), default=0)
+                if not time.monotonic() < free <= until:
+                    raise
+                time.sleep(free - time.monotonic())
+
+    def _first(
+        self,
+        able: list[ProviderConfig],
+        task: str,
+        prompt_version: str,
+        messages: list[dict[str, Any]],
+        schema: dict[str, Any] | None,
+        max_tokens: int,
+    ) -> Reply:
+        ready = [p for p in able if self.health[p.name].resting_until <= time.monotonic()]
         over_budget = False
         for provider in ready:
             if not self._affordable(provider, messages, max_tokens):
@@ -83,7 +125,54 @@ class Gateway:
             raise BudgetReached(task)
         raise AiUnavailable(task)
 
-    def _affordable(self, p: ProviderConfig, messages: list[dict[str, str]], out: int) -> bool:
+    def transcribe(self, sound: bytes, *, second: bool = False) -> str:
+        """What was said. The second opinion comes from a different, more careful model."""
+        for p in self.listeners[::-1] if second else self.listeners:
+            if self.health[p.name].resting_until > time.monotonic():
+                continue
+            text = self._hear(p, sound)
+            if text is not None:
+                return text
+            if second:
+                break
+        raise AiUnavailable("transcribe")
+
+    def _hear(self, p: ProviderConfig, sound: bytes) -> str | None:
+        started = time.monotonic()
+        text, outcome = None, "error"
+        try:
+            response = self.http.post(
+                f"{p.base_url.rstrip('/')}/audio/transcriptions",
+                files={"file": ("turn.wav", sound, "audio/wav")},
+                data={"model": p.model, "response_format": "verbose_json", **p.options},
+                headers={"Authorization": f"Bearer {p.api_key.get_secret_value()}"},
+                timeout=p.timeout_s,
+            )
+            response.raise_for_status()
+            outcome = "bad_output"
+            # Whisper invents sentences for silence, and says itself that nobody spoke.
+            spoken = [
+                s["text"]
+                for s in response.json()["segments"]
+                if s.get("no_speech_prob", 0) < 0.6 or s.get("avg_logprob", 0) > -0.5
+            ]
+            text, outcome = "".join(spoken).strip(), "ok"
+        except httpx.TimeoutException:
+            outcome = "timeout"
+        except httpx.HTTPStatusError as error:
+            if error.response.status_code == 429:
+                outcome = "limited"
+                self.health[p.name].resting_until = time.monotonic() + _wait(error.response)
+        except httpx.HTTPError:
+            pass
+        except (ValueError, LookupError, TypeError):
+            pass  # outcome already says how far it got
+        if outcome != "limited":
+            self._note_health(p, text is not None)
+        self._record(p, "transcribe", "-", {}, time.monotonic() - started, outcome)
+        return text
+
+    def _affordable(self, p: ProviderConfig, messages: list[dict[str, Any]], out: int) -> bool:
         if self.budget is None:
             return True
         with session(self.pool) as conn:
@@ -94,7 +183,7 @@ class Gateway:
             ).fetchone()
         spent = float(row["spent"]) if row else 0.0
         # A token is at least one byte, so this never underestimates the text.
-        most_in = sum(len(m["content"].encode()) + 16 for m in messages)
+        most_in = sum(len(str(m["content"]).encode()) + 16 for m in messages)
         return spent + (most_in * p.price_in + out * p.price_out) / 1e6 <= self.budget
 
     def _try(
@@ -102,7 +191,7 @@ class Gateway:
         p: ProviderConfig,
         task: str,
         prompt_version: str,
-        messages: list[dict[str, str]],
+        messages: list[dict[str, Any]],
         schema: dict[str, Any] | None,
         max_tokens: int,
     ) -> Reply | None:
@@ -168,7 +257,7 @@ class Gateway:
         seconds: float,
         outcome: str,
     ) -> None:
-        tokens_in, tokens_out = used["prompt_tokens"], used["completion_tokens"]
+        tokens_in, tokens_out = used.get("prompt_tokens", 0), used.get("completion_tokens", 0)
         with session(self.pool) as conn:
             conn.execute(
                 "insert into ai_call (task, provider, model, prompt_version, tokens_in, "

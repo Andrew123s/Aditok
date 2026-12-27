@@ -86,6 +86,8 @@ class Welcome extends StatelessWidget {
 class Setup extends StatefulWidget {
   const Setup({super.key, required this.session});
 
+  static const goals = ['University', 'Work', 'Living in Germany', 'Travel', 'Family', 'Curiosity'];
+
   final Session session;
 
   @override
@@ -93,10 +95,8 @@ class Setup extends StatefulWidget {
 }
 
 class _SetupState extends State<Setup> {
-  static const goals = ['University', 'Work', 'Living in Germany', 'Travel', 'Family', 'Curiosity'];
-
   final _name = TextEditingController();
-  String _goal = goals[2];
+  String _goal = Setup.goals[2];
   int _minutes = 15;
   bool _oldEnough = false, _busy = false;
   String? _problem;
@@ -152,26 +152,14 @@ class _SetupState extends State<Setup> {
             controller: _name,
             maxLength: 60,
             textInputAction: TextInputAction.done,
-            decoration: InputDecoration(
-              hintText: 'Your name',
-              hintStyle: TextStyle(color: p.muted),
-              counterText: '',
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(16),
-                borderSide: BorderSide(color: p.ink, width: 2),
-              ),
-              focusedBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(16),
-                borderSide: BorderSide(color: p.cobaltText, width: 3),
-              ),
-            ),
+            decoration: field(p, 'Your name'),
           ),
           title('Mostly for'),
           Wrap(
             spacing: 8,
             runSpacing: 8,
             children: [
-              for (final goal in goals)
+              for (final goal in Setup.goals)
                 Choice(goal, chosen: goal == _goal, onTap: () => setState(() => _goal = goal)),
             ],
           ),

@@ -7,13 +7,14 @@ import '../api.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
-import 'shell.dart';
+import 'keys.dart';
+import 'nav.dart';
+import 'start.dart';
 
 class ProfileScreen extends StatefulWidget {
-  const ProfileScreen({super.key, required this.session, required this.wide});
+  const ProfileScreen({super.key, required this.session});
 
   final Session session;
-  final bool wide;
 
   @override
   State<ProfileScreen> createState() => _ProfileScreenState();
@@ -42,10 +43,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
     }
   }
 
+  void _change(String name, Object value) => _run(() async {
+    await widget.session.change({name: value});
+    return null;
+  });
+
   Future<String?> _copy() async {
     final data = await widget.session.export();
     await Clipboard.setData(ClipboardData(text: const JsonEncoder.withIndent('  ').convert(data)));
     return 'Copied. Paste it into any text file to keep it.';
+  }
+
+  Future<String?> _phone() async {
+    final address = await widget.session.addressForPhone();
+    return address == null
+        ? 'This computer is not on a network. Connect it to the same Wi-Fi as your phone.'
+        : 'Open Aditok on your phone and type $address. Keep Aditok open here, and use the same '
+              'Wi-Fi. Your phone keeps its own progress.';
   }
 
   Future<String?> _delete() async {
@@ -55,32 +69,95 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final p = Palette.of(context);
-    final session = widget.session;
+    final p = Palette.of(context), nav = Nav.of(context);
+    final session = widget.session, prefs = session.preferences;
     final dark = Theme.of(context).brightness == Brightness.dark;
+    Widget toggle(String label, String name, bool on) =>
+        Toggle(label: label, on: on, onChanged: _busy ? null : (value) => _change(name, value));
+    Widget group(List<Widget> rows) =>
+        Panel(padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4), child: Rows(rows));
     return AreaPage(
-      wide: widget.wide,
+      headline: (size) => Headline('Yours to ', 'decide', '.', size: size),
       children: [
-        Headline('Yours to ', 'decide', '.', size: widget.wide ? 46 : 34),
-        const SizedBox(height: 18),
-        Panel(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
-          child: Toggle(label: 'Dark mode', on: dark, onChanged: session.setDark),
+        if (_note != null) Padding(padding: const EdgeInsets.only(bottom: 14), child: Note(_note!)),
+        group([
+          Toggle(label: 'Dark mode', on: dark, onChanged: session.setDark),
+          toggle('Show streaks', 'streaks_on', prefs.streaks),
+          toggle('Show XP', 'xp_on', prefs.xp),
+        ]),
+        const SubHeading('Mara'),
+        group([
+          toggle('Speak slowly', 'slow_speech', prefs.slow),
+          toggle('Hide English at first', 'immersion', prefs.immersion),
+          toggle('Keep what we say', 'keep_history', prefs.history),
+        ]),
+        const SizedBox(height: 16),
+        Text('Show corrections', style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final (value, label) in [
+              (Corrections.immediate, 'While we talk'),
+              (Corrections.important, 'Only sure ones'),
+              (Corrections.end, 'After we talk'),
+            ])
+              Choice(
+                label,
+                chosen: prefs.corrections == value,
+                onTap: () => _change('corrections', value.name),
+              ),
+          ],
         ),
-        const SizedBox(height: 18),
-        IconRow(
-          tile: IconTile(Icons.copy_all_outlined, color: p.sky),
-          title: 'Copy my data',
-          detail: 'Everything Aditok holds about you',
-          onTap: _busy ? null : () => _run(_copy),
-        ),
-        const DashedLine(),
-        IconRow(
-          tile: IconTile(Icons.delete_outline_rounded, color: p.rose),
-          title: 'Delete my account',
-          detail: 'Your answers and progress go with it',
-          onTap: _busy ? null : () => setState(() => _asking = true),
-        ),
+        const SubHeading('More'),
+        Rows([
+          IconRow(
+            tile: IconTile(Icons.flag_outlined, color: p.sky),
+            title: 'My goal',
+            detail: 'Minutes a day and an end date',
+            onTap: () => nav.show(GoalScreen(session: session)),
+          ),
+          IconRow(
+            tile: IconTile(Icons.psychology_outlined, color: p.lilac),
+            title: 'What Mara remembers',
+            detail: 'See it, add to it or remove it',
+            onTap: () => nav.show(MemoryScreen(session: session)),
+          ),
+          if (session.isServer) ...[
+            IconRow(
+              tile: IconTile(Icons.key_outlined, color: Palette.ochre),
+              title: 'AI keys',
+              detail: session.can.mara ? 'Mara can talk' : 'Mara needs one to talk',
+              onTap: () => nav.show(KeysScreen(session: session)),
+            ),
+            IconRow(
+              tile: IconTile(Icons.phone_android_rounded, color: p.mint),
+              title: 'Use it on my phone',
+              detail: 'Shows the address to type there',
+              onTap: _busy ? null : () => _run(_phone),
+            ),
+          ],
+          if (session.canChangeServer)
+            IconRow(
+              tile: IconTile(Icons.computer_rounded, color: p.mint),
+              title: 'Change the computer',
+              detail: 'Type a new address',
+              onTap: session.changeServer,
+            ),
+          IconRow(
+            tile: IconTile(Icons.copy_all_outlined, color: p.sky),
+            title: 'Copy my data',
+            detail: 'Everything Aditok holds about you',
+            onTap: _busy ? null : () => _run(_copy),
+          ),
+          IconRow(
+            tile: IconTile(Icons.delete_outline_rounded, color: p.rose),
+            title: 'Delete my account',
+            detail: 'Your answers and progress go with it',
+            onTap: _busy ? null : () => setState(() => _asking = true),
+          ),
+        ]),
         if (_asking)
           Padding(
             padding: const EdgeInsets.only(top: 12),
@@ -106,14 +183,208 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
           ),
-        if (_note != null)
-          Padding(
-            padding: const EdgeInsets.only(top: 14),
-            child: Semantics(
-              liveRegion: true,
-              child: Panel(color: p.paper, radius: 16, child: Text(_note!)),
-            ),
-          ),
+        const SubHeading('About'),
+        Text(
+          "Mara's voice is Supertonic 3 by Supertone (OpenRAIL-M). Her second pair of ears is "
+          'FastConformer German by NVIDIA (CC BY 4.0). Both run on the computer. What you say or '
+          'write to Mara goes to the AI service whose key is set, and nowhere else.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+      ],
+    );
+  }
+}
+
+class GoalScreen extends StatefulWidget {
+  const GoalScreen({super.key, required this.session});
+
+  final Session session;
+
+  @override
+  State<GoalScreen> createState() => _GoalScreenState();
+}
+
+class _GoalScreenState extends State<GoalScreen> {
+  late Future<ProgressData> _now = widget.session.progress();
+  String? _goal, _problem;
+  int? _minutes;
+  DateTime? _by;
+  bool _read = false, _busy = false;
+
+  Future<void> _save() async {
+    setState(() => _busy = true);
+    try {
+      await widget.session.setGoal(goal: _goal!, minutes: _minutes!, by: _by);
+      if (mounted) Navigator.of(context).pop();
+    } on ApiException catch (error) {
+      if (mounted) {
+        setState(() {
+          _busy = false;
+          _problem = error.message;
+        });
+      }
+    }
+  }
+
+  Future<void> _pickDate() async {
+    final now = DateTime.now();
+    final day = await showDatePicker(
+      context: context,
+      initialDate: _by ?? now.add(const Duration(days: 90)),
+      firstDate: now.add(const Duration(days: 7)),
+      lastDate: now.add(const Duration(days: 1500)),
+    );
+    if (day != null && mounted) setState(() => _by = day);
+  }
+
+  @override
+  Widget build(BuildContext context) => TaskPage(
+    children: [
+      const Headline('Your ', 'goal', '.'),
+      const SizedBox(height: 6),
+      FutureBuilder(
+        future: _now,
+        builder: (context, found) {
+          if (found.hasError) {
+            return Problem(
+              message: '${found.error}',
+              retry: () => setState(() => _now = widget.session.progress()),
+            );
+          }
+          final now = found.data;
+          if (now == null) return const Text('Loading');
+          if (!_read) {
+            _read = true;
+            _goal = now.goal.isEmpty ? Setup.goals.last : now.goal;
+            _minutes = now.today.goal;
+            _by = now.goalDate;
+          }
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const SubHeading('Mostly for'),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final goal in Setup.goals)
+                    Choice(goal, chosen: goal == _goal, onTap: () => setState(() => _goal = goal)),
+                ],
+              ),
+              const SubHeading('Each day'),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final minutes in [5, 15, 30, 45, 60])
+                    Choice(
+                      '$minutes min',
+                      chosen: minutes == _minutes,
+                      onTap: () => setState(() => _minutes = minutes),
+                    ),
+                ],
+              ),
+              const SubHeading('Finish A1 by'),
+              AditokButton(
+                _by == null ? 'Choose a date, if you like' : longDate(_by!),
+                onPressed: _pickDate,
+              ),
+              if (_by != null) ...[
+                const SizedBox(height: 10),
+                AditokButton('No date', onPressed: () => setState(() => _by = null)),
+              ],
+              const SizedBox(height: 26),
+              AditokButton('Save', look: ButtonLook.learn, busy: _busy, onPressed: _save),
+              if (_problem != null) Note(_problem!),
+            ],
+          );
+        },
+      ),
+    ],
+  );
+}
+
+class MemoryScreen extends StatefulWidget {
+  const MemoryScreen({super.key, required this.session});
+
+  final Session session;
+
+  @override
+  State<MemoryScreen> createState() => _MemoryScreenState();
+}
+
+class _MemoryScreenState extends State<MemoryScreen> {
+  late Future<List<Memory>> _memories = widget.session.memories();
+  final _text = TextEditingController();
+  String? _problem;
+
+  @override
+  void dispose() {
+    _text.dispose();
+    super.dispose();
+  }
+
+  Future<void> _then(Future<void> Function() work) async {
+    try {
+      await work();
+      if (!mounted) return;
+      setState(() {
+        _problem = null;
+        _memories = widget.session.memories();
+      });
+    } on ApiException catch (error) {
+      if (mounted) setState(() => _problem = error.message);
+    }
+  }
+
+  Future<void> _add() async {
+    final text = _text.text.trim();
+    if (text.isEmpty) return;
+    await _then(() => widget.session.remember(text));
+    _text.clear();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context);
+    return TaskPage(
+      children: [
+        const Headline('What Mara ', 'remembers', '.'),
+        const SizedBox(height: 10),
+        const Text('After a conversation she keeps up to three facts, so she can ask about them.'),
+        const SizedBox(height: 16),
+        FutureBuilder(
+          future: _memories,
+          builder: (context, found) {
+            if (found.hasError) return Text('${found.error}');
+            final memories = found.data;
+            if (memories == null) return const Text('Loading');
+            if (memories.isEmpty) return const Panel(child: Text('Nothing yet.'));
+            return Rows([
+              for (final memory in memories)
+                IconRow(
+                  tile: IconTile(Icons.psychology_outlined, color: p.lilac),
+                  title: memory.text,
+                  trailing: Tappable(
+                    onTap: () => _then(() => widget.session.forget(memory.id)),
+                    button: true,
+                    label: 'Forget: ${memory.text}',
+                    child: IconTile(Icons.close_rounded, color: p.rose),
+                  ),
+                ),
+            ]);
+          },
+        ),
+        const SubHeading('Tell her something'),
+        TextField(
+          controller: _text,
+          maxLength: 300,
+          decoration: field(p, 'I have a dog called Bello'),
+          onSubmitted: (_) => _add(),
+        ),
+        const SizedBox(height: 10),
+        AditokButton('Remember this', onPressed: _add),
+        if (_problem != null) Note(_problem!),
       ],
     );
   }

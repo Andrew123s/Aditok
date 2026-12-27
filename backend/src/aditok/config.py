@@ -1,8 +1,13 @@
+import sys
 from functools import lru_cache
+from pathlib import Path
 from typing import Any, Literal
 
 from pydantic import BaseModel, SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+# Where migrations and content are: beside src, or inside the packaged server.
+ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).parents[2]))
 
 
 class ProviderConfig(BaseModel):
@@ -17,6 +22,68 @@ class ProviderConfig(BaseModel):
     timeout_s: float = 20
     # Sent with every request, for settings only some models have, such as reasoning_effort.
     options: dict[str, Any] = {}
+    # True where the provider may keep what is sent and improve its products with it.
+    learns_from_content: bool = False
+    # Can look at pictures.
+    sees: bool = False
+    # Good enough to give advice in its own words.
+    careful: bool = False
+
+
+def groq(
+    key: SecretStr,
+    name: str,
+    model: str,
+    price: tuple[float, float] = (0, 0),
+    sees: bool = False,
+    careful: bool = False,
+    **options: str,
+) -> ProviderConfig:
+    return ProviderConfig(
+        name=f"groq-{name}",
+        base_url="https://api.groq.com/openai/v1",
+        api_key=key,
+        model=model,
+        price_in=price[0],
+        price_out=price[1],
+        options=options,
+        sees=sees,
+        careful=careful,
+    )
+
+
+def groq_models(key: SecretStr) -> list[ProviderConfig]:
+    return [
+        groq(
+            key, "120b", "openai/gpt-oss-120b", (0.15, 0.60), careful=True, reasoning_effort="low"
+        ),
+        groq(key, "20b", "openai/gpt-oss-20b", (0.075, 0.30), reasoning_effort="low"),
+        groq(key, "qwen", "qwen/qwen3.8-27b", (0.80, 4.00), sees=True, reasoning_effort="none"),
+    ]
+
+
+def groq_listeners(key: SecretStr) -> list[ProviderConfig]:
+    """A fast one for the reply and a careful one as a second opinion."""
+    return [
+        groq(key, "whisper-turbo", "whisper-large-v3-turbo", language="de"),
+        groq(key, "whisper", "whisper-large-v3", language="de"),
+    ]
+
+
+def google(key: SecretStr) -> ProviderConfig:
+    """Gemini's free tier, for a key without billing."""
+    return ProviderConfig(
+        name="google-helium",
+        base_url="https://generativelanguage.googleapis.com/v1beta/openai",
+        api_key=key,
+        model="gemini-helium",
+        price_in=0,
+        price_out=0,
+        options={"reasoning_effort": "minimal"},
+        learns_from_content=True,
+        sees=True,
+        careful=True,
+    )
 
 
 class Settings(BaseSettings):
@@ -31,8 +98,15 @@ class Settings(BaseSettings):
     supabase_url: str = ""
     supabase_service_key: SecretStr = SecretStr("")
 
-    # Tried in order. Empty means AI features are off and lessons still work.
+    # The usual set-up needs only these keys. Each model at Groq has its own daily limit.
+    groq_key: SecretStr | None = None
+    google_key: SecretStr | None = None
+    # Tried in order, instead of the usual set-up. Empty means AI is off and lessons still work.
     ai_providers: list[ProviderConfig] = []
+    # Speech recognition, fast one first. Without them learners type to the tutor.
+    ai_listeners: list[ProviderConfig] = []
+    # Holds the voice model, see voice.py. Unset means sentences cannot be heard.
+    voice_folder: Path | None = None
     # Unset means calls are recorded but not limited.
     ai_monthly_budget_usd: float | None = None
 
@@ -44,6 +118,22 @@ class Settings(BaseSettings):
             self.supabase_url and self.supabase_service_key.get_secret_value()
         ):
             raise ValueError("Supabase sign-in needs its address and service key")
+        return self
+
+    @model_validator(mode="after")
+    def usual_providers(self) -> "Settings":
+        if not self.ai_providers:
+            if self.groq_key:
+                self.ai_providers = groq_models(self.groq_key)
+                self.ai_listeners = groq_listeners(self.groq_key)
+            if self.google_key:
+                self.ai_providers = [
+                    *self.ai_providers[:1],
+                    google(self.google_key),
+                    *self.ai_providers[1:],
+                ]
+        if self.environment != "local" and any(p.learns_from_content for p in self.ai_providers):
+            raise ValueError("a provider that learns from content is only for testing by the owner")
         return self
 
     @property

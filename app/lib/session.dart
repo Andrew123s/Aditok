@@ -3,6 +3,8 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'api.dart';
+import 'server.dart';
+import 'sound.dart';
 
 /// Where the sign-in token is kept: Keychain, Keystore or the desktop's credential store.
 abstract interface class TokenStore {
@@ -21,21 +23,35 @@ class SecureTokenStore implements TokenStore {
   Future<void> write(String? token) => _storage.write(key: _key, value: token);
 }
 
-enum Stage { starting, startFailed, signedOut, ready }
+enum Stage { starting, startFailed, noServer, signedOut, ready }
 
 /// Who is signed in, their course, and the settings kept on this device.
 class Session extends ChangeNotifier {
-  Session({required this.api, required this.tokens, required this.settings});
+  Session({
+    required this.api,
+    required this.server,
+    required this.tokens,
+    required this.settings,
+    required this.sounds,
+    this.zone,
+  });
 
   final Api api;
+  final Server server;
   final TokenStore tokens;
   final SharedPreferencesAsync settings;
+  final Sounds sounds;
+
+  /// The time zone of this device, such as Europe/Berlin, so that a day ends when it does here.
+  final Future<String?> Function()? zone;
 
   Stage stage = Stage.starting;
   String problem = '';
   String name = '';
   String? _courseId;
   bool? dark;
+  Abilities can = Abilities.none;
+  late Preferences preferences;
 
   String get courseId => _courseId!;
 
@@ -44,6 +60,13 @@ class Session extends ChangeNotifier {
     notifyListeners();
     try {
       dark ??= await settings.getBool('dark');
+      final found = await server.find();
+      if (found == null) {
+        stage = Stage.noServer;
+        notifyListeners();
+        return;
+      }
+      api.base = found;
       api.token = await tokens.read();
       if (api.token == null) {
         stage = Stage.signedOut;
@@ -61,28 +84,74 @@ class Session extends ChangeNotifier {
     notifyListeners();
   }
 
+  bool get canChangeServer => server is HomeServer;
+  bool get isServer => server is BundledServer;
+
+  Future<void> connect(String address) async {
+    await (server as HomeServer).use(address);
+    await start();
+  }
+
+  void changeServer() {
+    stage = Stage.noServer;
+    notifyListeners();
+  }
+
+  /// What to type on a phone to use this computer's lessons. Null without a network.
+  Future<String?> addressForPhone() async =>
+      (await api.call('GET', '/this-computer'))['address'] as String?;
+
   Future<void> _load() async {
-    name = (await api.call('GET', '/me'))['display_name'];
+    final me = await api.call('GET', '/me') as Json;
+    _use(me);
+    final here = await zone?.call();
+    if (here != null && here != me['time_zone']) {
+      try {
+        await api.call('PATCH', '/me', {'time_zone': here});
+      } on ApiException {
+        // The server does not know this zone. The one it has stays.
+      }
+    }
+    can = Abilities(await api.call('GET', '/abilities'));
     _courseId = (await api.call('GET', '/courses'))[0]['id'];
     stage = Stage.ready;
   }
 
-  Future<void> join({required String name, required String goal, required int minutes}) async {
+  void _use(Json me) {
+    name = me['display_name'];
+    preferences = Preferences(me);
+  }
+
+  Future<void> change(Json changes) async {
+    _use(await api.call('PATCH', '/me', changes));
+    notifyListeners();
+  }
+
+  Future<void> join({
+    required String name,
+    required String goal,
+    required int minutes,
+    DateTime? by,
+  }) async {
     // A second try after a failure continues with the account the first one made.
     if (api.token == null) {
       final guest = await api.call('POST', '/guest', {'display_name': name, 'age_confirmed': true});
       api.token = guest['token'];
       await tokens.write(api.token);
     }
-    final courses = await api.call('GET', '/courses');
-    await api.call('POST', '/enrolments', {
-      'course_id': courses[0]['id'],
-      'goal': goal,
-      'daily_minutes': minutes,
-    });
+    _courseId = (await api.call('GET', '/courses'))[0]['id'];
+    await setGoal(goal: goal, minutes: minutes, by: by);
     await _load();
     notifyListeners();
   }
+
+  Future<void> setGoal({required String goal, required int minutes, DateTime? by}) =>
+      api.call('POST', '/enrolments', {
+        'course_id': courseId,
+        'goal': goal,
+        'daily_minutes': minutes,
+        'goal_date': by?.toIso8601String().substring(0, 10),
+      });
 
   Future<void> setDark(bool value) async {
     dark = value;
@@ -133,5 +202,153 @@ class Session extends ChangeNotifier {
       ],
     });
     return Marked(reply['results'][0]);
+  }
+
+  // Sound
+
+  /// Mara reads a German text. Finishes when she has.
+  Future<void> say(String text, {bool slow = false}) async {
+    if (!can.speaks || text.isEmpty) return;
+    final pace = slow || preferences.slow;
+    final sound = await api.bytes('/speech?text=${Uri.encodeQueryComponent(text)}&slow=$pace');
+    await sounds.play(sound);
+  }
+
+  Future<void> sayExercise(Exercise exercise, {bool slow = false}) async {
+    final pace = slow || preferences.slow;
+    await sounds.play(await api.bytes('/exercises/${exercise.versionId}/sound?slow=$pace'));
+  }
+
+  // Mara
+
+  Future<List<Scene>> scenes() async => [
+    for (final x in await api.call('GET', '/scenes?course_id=$courseId')) Scene(x),
+  ];
+
+  Future<({String id, String goal, Line opening})> startTalk(String scene) async {
+    final j = await api.call('POST', '/conversations', {'course_id': courseId, 'scene': scene});
+    return (id: j['id'] as String, goal: j['scene']['goal'] as String, opening: Line(j));
+  }
+
+  Future<Turn> answer(String talk, {String? text, Recording? spoken, bool helped = false}) async =>
+      Turn(
+        await api.upload(
+          '/conversations/$talk/turns',
+          fields: {
+            'text': ?text,
+            if (spoken != null) 'spoken_ms': '${spoken.length.inMilliseconds}',
+            'help_used': '$helped',
+          },
+          name: 'sound',
+          file: spoken?.wav,
+        ),
+      );
+
+  /// Null when too few AI models could answer, so nothing is known about the sentence.
+  Future<List<Correction>?> check(String turn) async {
+    final j = await api.call('POST', '/turns/$turn/check');
+    return j['known'] ? [for (final x in j['corrections']) Correction(x)] : null;
+  }
+
+  Future<({String heard, bool right})> sayAgain(String turn, int number, Recording spoken) async {
+    final j = await api.upload(
+      '/turns/$turn/corrections/$number/again',
+      name: 'sound',
+      file: spoken.wav,
+    );
+    return (heard: j['heard'] as String, right: j['right'] as bool);
+  }
+
+  Future<void> dispute(String turn) => api.call('POST', '/turns/$turn/dispute');
+
+  Future<Line> help(String talk, {required bool whole}) async => Line(
+    await api.call('POST', '/conversations/$talk/help', {'kind': whole ? 'answer' : 'starter'}),
+  );
+
+  /// Null when the learner said nothing, so there is nothing to report or keep.
+  Future<Report?> endTalk(String talk) async {
+    final j = await api.call('POST', '/conversations/$talk/end');
+    return j['empty'] == true ? null : Report(j);
+  }
+
+  Future<List<PastTalk>> talks() async => [
+    for (final x in await api.call('GET', '/conversations?course_id=$courseId')) PastTalk(x),
+  ];
+
+  Future<Report> report(String talk) async => Report(await api.call('GET', '/conversations/$talk'));
+
+  Future<void> deleteTalk(String talk) => api.call('DELETE', '/conversations/$talk');
+
+  Future<List<Memory>> memories() async => [
+    for (final x in await api.call('GET', '/memories?course_id=$courseId')) Memory(x),
+  ];
+
+  Future<void> remember(String text) =>
+      api.call('POST', '/memories', {'course_id': courseId, 'text': text});
+
+  Future<void> forget(String memory) => api.call('DELETE', '/memories/$memory');
+
+  // Practice
+
+  Future<Lesson> practice(String skill) async =>
+      Lesson(await api.call('GET', '/practice?course_id=$courseId&skill=$skill'));
+
+  Future<List<Exercise>> placement() async => [
+    for (final x in (await api.call('GET', '/placement?course_id=$courseId'))['questions'])
+      Exercise(x),
+  ];
+
+  /// The title of the unit to start with.
+  Future<String> place(Map<String, String> answers) async =>
+      (await api.call('POST', '/placement', {'course_id': courseId, 'answers': answers}))['title'];
+
+  Future<TextFeedback> write(String task, String text) async => TextFeedback(
+    await api.call('POST', '/writings', {'course_id': courseId, 'task': task, 'text': text}),
+  );
+
+  Future<PhotoWords> look(Uint8List picture) async => PhotoWords(
+    await api.upload('/photos', fields: {'course_id': courseId}, name: 'picture', file: picture),
+  );
+
+  Future<void> compared(Duration length) => api.call('POST', '/recordings', {
+    'course_id': courseId,
+    'seconds': length.inSeconds.clamp(1, 600),
+  });
+
+  Future<void> reportProblem(String target, String reason) =>
+      api.call('POST', '/reports', {'target': target, 'reason': reason});
+
+  // Words and progress
+
+  Future<List<Word>> words() async => [
+    for (final x in await api.call('GET', '/words?course_id=$courseId')) Word(x),
+  ];
+
+  Future<List<Word>> wordsDue() async => [
+    for (final x in await api.call('GET', '/words/due?course_id=$courseId')) Word(x),
+  ];
+
+  Future<void> saveWord(String german, String english, String source) => api.call(
+    'POST',
+    '/words',
+    {'course_id': courseId, 'german': german, 'english': english, 'source': source},
+  );
+
+  Future<void> review(String word, String answer) =>
+      api.call('POST', '/words/$word/review', {'answer': answer});
+
+  Future<void> removeWord(String word) => api.call('DELETE', '/words/$word');
+
+  Future<ProgressData> progress() async =>
+      ProgressData(await api.call('GET', '/progress?course_id=$courseId'));
+
+  // The keys of the AI services, which only the computer that runs them may change.
+
+  Future<Map<String, bool>> keys() async => (await api.call('GET', '/keys') as Json).cast();
+
+  Future<void> setKey(String service, String key) async {
+    await api.call('PUT', '/keys', {service: key});
+    can = Abilities(await api.call('GET', '/abilities'));
+    notifyListeners();
   }
 }
