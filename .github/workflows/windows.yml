@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ["app/**", "backend/**", "windows/**", ".github/workflows/windows.yml"]
 permissions:
-  contents: read
+  contents: write # for the draft release below
 jobs:
   build:
     runs-on: windows-2022
@@ -28,3 +28,9 @@ jobs:
           name: aditok-windows
           path: windows/out
           compression-level: 0
+      # Started by hand, it also leaves the installer in a draft release to check and publish.
+      - if: github.event_name == 'workflow_dispatch'
+        run: gh release create "windows-${{ github.run_number }}" --draft --title "Aditok for Windows, build ${{ github.run_number }}" --notes "Not checked by a person yet." windows/out/Aditok-Setup.exe windows/out/screen.png windows/out/guten-morgen.wav
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
