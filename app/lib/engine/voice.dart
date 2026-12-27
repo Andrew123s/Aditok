@@ -1,0 +1,245 @@
+import 'dart:async';
+import 'dart:io';
+import 'dart:isolate';
+import 'dart:math';
+import 'dart:typed_data';
+
+import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
+
+/// Reads German aloud.
+abstract interface class Voice {
+  /// The sentence as a WAV file.
+  Future<Uint8List> say(String text, {bool slow = false});
+}
+
+/// Writes down what was said without a language model that would repair the grammar.
+abstract interface class Ears {
+  /// Loads what is needed ahead of the first recording.
+  void warm();
+
+  /// Null if this is not a plain WAV file.
+  Future<String?> hear(Uint8List wav);
+}
+
+const _voiceFiles = [
+  'duration_predictor.int8.onnx',
+  'text_encoder.int8.onnx',
+  'vector_estimator.int8.onnx',
+  'vocoder.int8.onnx',
+  'tts.json',
+  'unicode_indexer.bin',
+  'voice.bin',
+];
+const _earFiles = ['model.int8.onnx', 'tokens.txt'];
+
+bool _all(String folder, List<String> names) =>
+    names.every((name) => File('$folder/$name').existsSync());
+
+/// Supertonic 3 on this device. The same speaker and pace as on the server.
+class DeviceVoice implements Voice {
+  DeviceVoice._(String folder) : _worker = _Worker(_speaker, folder)..warm();
+
+  /// Null when the voice is not in this folder. Otherwise it starts to load.
+  static DeviceVoice? from(String? folder) =>
+      folder != null && _all(folder, _voiceFiles) ? DeviceVoice._(folder) : null;
+
+  static const _kept = 40;
+
+  final _Worker _worker;
+  final _said = <(String, bool), Future<Uint8List>>{};
+
+  @override
+  Future<Uint8List> say(String text, {bool slow = false}) {
+    final key = (text, slow);
+    final known = _said.remove(key) ?? _worker.ask((text, slow)).then((x) => x! as Uint8List);
+    _said[key] = known;
+    if (_said.length > _kept) _said.remove(_said.keys.first);
+    return known;
+  }
+
+  static Object? Function(Object?) _speaker(String folder) {
+    so.initBindings();
+    String at(int n) => '$folder/${_voiceFiles[n]}';
+    final model = so.OfflineTts(
+      so.OfflineTtsConfig(
+        model: so.OfflineTtsModelConfig(
+          supertonic: so.OfflineTtsSupertonicModelConfig(
+            durationPredictor: at(0),
+            textEncoder: at(1),
+            vectorEstimator: at(2),
+            vocoder: at(3),
+            ttsJson: at(4),
+            unicodeIndexer: at(5),
+            voiceStyle: at(6),
+          ),
+          numThreads: _threads,
+        ),
+      ),
+    );
+    return (asked) {
+      final (text, slow) = asked! as (String, bool);
+      final audio = model.generateWithConfig(
+        text: text,
+        config: so.OfflineTtsGenerationConfig(
+          sid: 1,
+          numSteps: 6,
+          speed: slow ? 0.7 : 0.95,
+          extra: const {'lang': 'de'},
+        ),
+      );
+      if (audio.sampleRate == 0) throw StateError('no sound');
+      return toWav(audio.samples, audio.sampleRate);
+    };
+  }
+}
+
+/// NVIDIA's German FastConformer on this device.
+class DeviceEars implements Ears {
+  DeviceEars._(String folder) : _worker = _Worker(_listener, folder);
+
+  static DeviceEars? from(String? folder) =>
+      folder != null && _all(folder, _earFiles) ? DeviceEars._(folder) : null;
+
+  final _Worker _worker;
+
+  @override
+  void warm() => _worker.warm();
+
+  @override
+  Future<String?> hear(Uint8List wav) async {
+    try {
+      return await _worker.ask(wav) as String?;
+    } on StateError {
+      return null; // The hosted listeners are still there.
+    }
+  }
+
+  static Object? Function(Object?) _listener(String folder) {
+    so.initBindings();
+    final model = so.OfflineRecognizer(
+      so.OfflineRecognizerConfig(
+        model: so.OfflineModelConfig(
+          nemoCtc: so.OfflineNemoEncDecCtcModelConfig(model: '$folder/${_earFiles[0]}'),
+          tokens: '$folder/${_earFiles[1]}',
+          numThreads: _threads,
+          debug: false,
+        ),
+      ),
+    );
+    return (wav) {
+      final sound = readWav(wav! as Uint8List);
+      if (sound == null) return null;
+      final stream = model.createStream();
+      stream.acceptWaveform(samples: sound.samples, sampleRate: sound.rate);
+      model.decode(stream);
+      final text = model.getResult(stream).text.trim();
+      stream.free();
+      return text;
+    };
+  }
+}
+
+final _threads = min(4, max(1, Platform.numberOfProcessors ~/ 2));
+
+/// Runs a model beside the screens, so that they never stand still. It can be loaded before
+/// the first request.
+class _Worker {
+  _Worker(this._load, this._folder);
+
+  final Object? Function(Object?) Function(String folder) _load;
+  final String _folder;
+  late final Future<SendPort> _port = _start();
+
+  Future<SendPort> _start() async {
+    final ready = ReceivePort();
+    await Isolate.spawn(_run, (ready.sendPort, _load, _folder));
+    return await ready.first as SendPort;
+  }
+
+  void warm() => unawaited(ask(null).then((_) {}, onError: (_) {}));
+
+  Future<Object?> ask(Object? what) async {
+    final answer = ReceivePort();
+    (await _port).send((answer.sendPort, what));
+    final (:ok, :value) = await answer.first as ({bool ok, Object? value});
+    return ok ? value : throw StateError('$value');
+  }
+
+  static Future<void> _run(
+    (SendPort, Object? Function(Object?) Function(String), String) given,
+  ) async {
+    final (ready, load, folder) = given;
+    final requests = ReceivePort();
+    ready.send(requests.sendPort);
+    Object? Function(Object?)? work;
+    await for (final (SendPort, Object?) request in requests.cast()) {
+      final (answer, what) = request;
+      try {
+        work ??= load(folder);
+        answer.send((ok: true, value: what == null ? null : work(what)));
+        // Whatever goes wrong in here belongs to the one who asked.
+        // ignore: avoid_catches_without_on_clauses
+      } catch (error) {
+        answer.send((ok: false, value: '$error'));
+      }
+    }
+  }
+}
+
+/// With a short silence at both ends, because some devices swallow the start of a sound.
+Uint8List toWav(Float32List samples, int rate) {
+  final quiet = rate ~/ 8, count = samples.length + 2 * quiet;
+  final out = ByteData(44 + count * 2);
+  void word(int at, String text) {
+    for (var i = 0; i < 4; i++) {
+      out.setUint8(at + i, text.codeUnitAt(i));
+    }
+  }
+
+  word(0, 'RIFF');
+  out.setUint32(4, 36 + count * 2, Endian.little);
+  word(8, 'WAVE');
+  word(12, 'fmt ');
+  out
+    ..setUint32(16, 16, Endian.little)
+    ..setUint16(20, 1, Endian.little)
+    ..setUint16(22, 1, Endian.little)
+    ..setUint32(24, rate, Endian.little)
+    ..setUint32(28, rate * 2, Endian.little)
+    ..setUint16(32, 2, Endian.little)
+    ..setUint16(34, 16, Endian.little);
+  word(36, 'data');
+  out.setUint32(40, count * 2, Endian.little);
+  for (var i = 0; i < samples.length; i++) {
+    final value = (samples[i].clamp(-1.0, 1.0) * 32767).toInt();
+    out.setInt16(44 + (quiet + i) * 2, value, Endian.little);
+  }
+  return out.buffer.asUint8List();
+}
+
+/// The first channel of a 16-bit WAV file.
+({Float32List samples, int rate})? readWav(Uint8List wav) {
+  if (wav.length < 12) return null;
+  final data = ByteData.sublistView(wav);
+  String word(int at) => String.fromCharCodes(wav, at, at + 4);
+  if (word(0) != 'RIFF' || word(8) != 'WAVE') return null;
+  int? channels, rate;
+  for (var at = 12; at + 8 <= wav.length;) {
+    final size = data.getUint32(at + 4, Endian.little), start = at + 8;
+    if (word(at) == 'fmt ' && start + 16 <= wav.length) {
+      if (data.getUint16(start + 14, Endian.little) != 16) return null;
+      channels = data.getUint16(start + 2, Endian.little);
+      rate = data.getUint32(start + 4, Endian.little);
+    } else if (word(at) == 'data' && channels != null && channels > 0) {
+      // A recorder that was cut off leaves the length wrong, so the end of the file counts too.
+      final end = min(start + size, wav.length), frame = channels * 2;
+      final samples = Float32List((end - start) ~/ frame);
+      for (var i = 0; i < samples.length; i++) {
+        samples[i] = data.getInt16(start + i * frame, Endian.little) / 32768;
+      }
+      return (samples: samples, rate: rate!);
+    }
+    at = start + size + size % 2;
+  }
+  return null;
+}

@@ -61,7 +61,7 @@ def due(conn: Conn, enrolment_id: UUID, limit: int = 20) -> list[dict[str, Any]]
     rows = conn.execute(
         f"select {SHOWN} from card c left join learning_item i on i.id = c.item_id "  # noqa: S608
         "where c.enrolment_id = %s and c.due_at <= now() "
-        "order by c.reviewed_at is null, c.stability, c.created_at limit %s",
+        "order by c.reviewed_at is null, c.stability, c.created_at, c.german limit %s",
         [enrolment_id, limit],
     )
     now = datetime.now(UTC)

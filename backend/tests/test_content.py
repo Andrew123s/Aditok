@@ -1,9 +1,11 @@
 import copy
+import json
+from pathlib import Path
 
 import psycopg
 import pytest
 
-from aditok.content import check, load
+from aditok.content import bundle, check, load
 from aditok.marking import mark
 
 
@@ -62,3 +64,9 @@ def test_marking_tells_a_wrong_form_from_a_wrong_order(course):
     assert mark("build", body, "habe Ich einen Bruder".split()).outcome == "order"
     assert mark("build", body, "Ich habe einen".split()).outcome == "order"
     assert mark("build", body, "Ich ein einen Bruder".split()).outcome == "order"
+
+
+def test_the_app_carries_the_same_course():
+    """After a change: uv run aditok-content ../app/assets/course/de-a1.json"""
+    app = Path(__file__).parents[2] / "app" / "assets" / "course" / "de-a1.json"
+    assert json.loads(app.read_text(encoding="utf-8")) == bundle()

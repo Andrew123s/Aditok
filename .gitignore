@@ -10,5 +10,6 @@ __pycache__/
 /windows/work/
 /windows/out/
 /voice/
+/app/android/app/src/main/assets/voice/
 *.jks
 signing.properties

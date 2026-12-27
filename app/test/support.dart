@@ -22,10 +22,10 @@ class MemoryTokens implements TokenStore {
   String? token;
 
   @override
-  Future<String?> read() async => token;
+  Future<String?> saved() async => token;
 
   @override
-  Future<void> write(String? value) async => token = value;
+  Future<void> save(String? value) async => token = value;
 }
 
 class FakeSounds implements Sounds {
@@ -241,15 +241,13 @@ class FakeServer {
     };
   }
 
-  Session session({String? token = 'token', bool phone = false}) {
+  Session session({String? token = 'token'}) {
     SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
-    final settings = SharedPreferencesAsync();
-    final client = MockClient(_handle);
     return Session(
-      api: Api(client),
-      server: phone ? HomeServer(settings, client) : FixedServer(Uri.parse('http://test')),
+      api: Api(MockClient(_handle)),
+      server: FixedServer(Uri.parse('http://test')),
       tokens: MemoryTokens(token),
-      settings: settings,
+      settings: SharedPreferencesAsync(),
       sounds: sounds,
     );
   }

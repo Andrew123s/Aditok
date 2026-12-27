@@ -62,7 +62,10 @@ def mark_typed(body: dict[str, Any], answer: str, right: str) -> Mark:
         place = different[0]
         if place == body.get("focus"):
             return Mark("form", body["hint"])
-        return Mark("wrong", f"Almost. Look at word {place + 1} again: {answer.split()[place]}")
+        # A word such as "geht's" counts as two, so the place can lie behind the last typed word.
+        typed = answer.split()
+        word = typed[min(place, len(typed) - 1)]
+        return Mark("wrong", f"Almost. Look at word {place + 1} again: {word}")
     if sorted(given) == sorted(wanted):
         return Mark("order", f"All the words are right. Start with {right.split()[0]}.")
     return Mark("wrong", f"Not yet. The sentence has {len(wanted)} words. {body['hint']}")

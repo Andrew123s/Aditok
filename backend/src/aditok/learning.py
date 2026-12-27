@@ -213,11 +213,12 @@ def placement(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any
     """Two questions for each unit, from easy to hard."""
     rows = conn.execute(
         "select * from (select a.id, v.id as version_id, a.kind, v.body, u.position as unit, "
-        "a.position, row_number() over (partition by u.id order by a.position desc) as n "
+        "a.position, row_number() over (partition by u.id order by a.position desc, a.id) as n "
         "from activity a join lesson l on l.id = a.lesson_id join unit u on u.id = l.unit_id "
         "join activity_version v on v.activity_id = a.id and v.status = any(%s) "
         "where u.course_id = %s and a.kind = 'choose' and a.skill = 'grammar' "
-        "and jsonb_array_length(v.body -> 'options') = 3) q where n <= 2 order by unit, position",
+        "and jsonb_array_length(v.body -> 'options') = 3) q where n <= 2 "
+        "order by unit, position, id",
         [statuses, course_id],
     )
     return {

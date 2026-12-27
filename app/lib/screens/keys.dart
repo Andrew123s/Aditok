@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../api.dart';
 import '../parts.dart';
@@ -22,16 +23,15 @@ class NeedsKey extends StatelessWidget {
         Text('Mara needs a key first', style: display(24, color: Palette.of(context).ink)),
         const SizedBox(height: 8),
         Text(
-          session.isServer
+          session.usesOwnKeys
               ? 'She thinks with a free AI service. Paste its key once and she can talk.'
-              : 'Open Aditok on your computer, go to Profile and choose AI keys. Then come back '
-                    'here and try again.',
+              : 'The server has no key for an AI service yet.',
         ),
         const SizedBox(height: 14),
         AditokButton(
-          session.isServer ? 'Add the key' : 'Try again',
+          session.usesOwnKeys ? 'Add the key' : 'Try again',
           look: ButtonLook.speak,
-          onPressed: session.isServer
+          onPressed: session.usesOwnKeys
               ? () => Nav.of(context).show(KeysScreen(session: session))
               : session.start,
         ),
@@ -57,40 +57,36 @@ class _KeysScreenState extends State<KeysScreen> {
     children: [
       const Headline('Keys for the ', 'AI services', '.'),
       const SizedBox(height: 12),
-      const Text(
-        'The keys stay in a file on this computer. They are sent only to the service they belong '
-        'to, and never to your phone.',
-      ),
+      const Text('The keys stay on this device. They are sent only to the service they belong to.'),
       const SizedBox(height: 18),
-      SizedBox(
-        height: 620,
-        child: Loaded(
-          future: _keys,
-          retry: () => setState(() => _keys = widget.session.keys()),
-          builder: (context, keys) => Column(
-            children: [
-              _Key(
-                session: widget.session,
-                service: 'groq',
-                title: 'Groq',
-                about:
-                    'Needed for Mara, her corrections, writing feedback and the camera. Free, with '
-                    'a daily limit. Make a key at console.groq.com/keys.',
-                present: keys['groq'] ?? false,
-              ),
-              const SizedBox(height: 16),
-              _Key(
-                session: widget.session,
-                service: 'google',
-                title: 'Google, if you like',
-                about:
-                    'Used when Groq reaches its limit. Make a free key at '
-                    'aistudio.google.com/apikey, without billing. Google may read and learn from '
-                    'what is sent on its free plan, so do not say anything private.',
-                present: keys['google'] ?? false,
-              ),
-            ],
-          ),
+      Loaded(
+        future: _keys,
+        retry: () => setState(() => _keys = widget.session.keys()),
+        builder: (context, keys) => Column(
+          children: [
+            _Key(
+              session: widget.session,
+              service: 'groq',
+              title: 'Groq',
+              about:
+                  'Needed for Mara, her corrections, writing feedback and the camera. Free, with '
+                  'a daily limit. Sign in there, choose Create API Key, and copy it.',
+              page: 'https://console.groq.com/keys',
+              present: keys['groq'] ?? false,
+            ),
+            const SizedBox(height: 16),
+            _Key(
+              session: widget.session,
+              service: 'google',
+              title: 'Google, if you like',
+              about:
+                  'Used when Groq reaches its limit. Make the key without billing. Google may '
+                  'read and learn from what is sent on its free plan, so do not say anything '
+                  'private.',
+              page: 'https://aistudio.google.com/apikey',
+              present: keys['google'] ?? false,
+            ),
+          ],
         ),
       ),
     ],
@@ -103,11 +99,12 @@ class _Key extends StatefulWidget {
     required this.service,
     required this.title,
     required this.about,
+    required this.page,
     required this.present,
   });
 
   final Session session;
-  final String service, title, about;
+  final String service, title, about, page;
   final bool present;
 
   @override
@@ -124,6 +121,12 @@ class _KeyState extends State<_Key> {
   void dispose() {
     _text.dispose();
     super.dispose();
+  }
+
+  Future<void> _get() async {
+    if (!await launchUrl(Uri.parse(widget.page), mode: LaunchMode.externalApplication) && mounted) {
+      setState(() => _note = 'Open ${widget.page} in your browser.');
+    }
   }
 
   Future<void> _save(String key) async {
@@ -167,6 +170,10 @@ class _KeyState extends State<_Key> {
           const SizedBox(height: 6),
           Text(widget.about),
           const SizedBox(height: 12),
+          if (!_present) ...[
+            AditokButton('Get a free key', onPressed: _get),
+            const SizedBox(height: 10),
+          ],
           TextField(
             controller: _text,
             obscureText: true,

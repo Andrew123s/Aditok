@@ -54,14 +54,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return 'Copied. Paste it into any text file to keep it.';
   }
 
-  Future<String?> _phone() async {
-    final address = await widget.session.addressForPhone();
-    return address == null
-        ? 'This computer is not on a network. Connect it to the same Wi-Fi as your phone.'
-        : 'Open Aditok on your phone and type $address. Keep Aditok open here, and use the same '
-              'Wi-Fi. Your phone keeps its own progress.';
-  }
-
   Future<String?> _delete() async {
     await widget.session.deleteAccount();
     return null;
@@ -124,26 +116,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
             detail: 'See it, add to it or remove it',
             onTap: () => nav.show(MemoryScreen(session: session)),
           ),
-          if (session.isServer) ...[
+          if (session.usesOwnKeys)
             IconRow(
               tile: IconTile(Icons.key_outlined, color: Palette.ochre),
               title: 'AI keys',
               detail: session.can.mara ? 'Mara can talk' : 'Mara needs one to talk',
               onTap: () => nav.show(KeysScreen(session: session)),
-            ),
-            IconRow(
-              tile: IconTile(Icons.phone_android_rounded, color: p.mint),
-              title: 'Use it on my phone',
-              detail: 'Shows the address to type there',
-              onTap: _busy ? null : () => _run(_phone),
-            ),
-          ],
-          if (session.canChangeServer)
-            IconRow(
-              tile: IconTile(Icons.computer_rounded, color: p.mint),
-              title: 'Change the computer',
-              detail: 'Type a new address',
-              onTap: session.changeServer,
             ),
           IconRow(
             tile: IconTile(Icons.copy_all_outlined, color: p.sky),
@@ -186,7 +164,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         const SubHeading('About'),
         Text(
           "Mara's voice is Supertonic 3 by Supertone (OpenRAIL-M). Her second pair of ears is "
-          'FastConformer German by NVIDIA (CC BY 4.0). Both run on the computer. What you say or '
+          'FastConformer German by NVIDIA (CC BY 4.0). Both run on this device. What you say or '
           'write to Mara goes to the AI service whose key is set, and nowhere else.',
           style: Theme.of(context).textTheme.bodySmall,
         ),

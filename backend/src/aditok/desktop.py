@@ -3,7 +3,7 @@
     aditok-server POSTGRES_FOLDER DATA_FOLDER
 
 The app starts this and holds its input open. When the app closes, or crashes, the input ends and
-the server and its database stop. A phone on the same network can use this server too.
+the server and its database stop. Only programs on this computer can reach it.
 """
 
 import json
@@ -21,7 +21,7 @@ from typing import Annotated, Any
 
 import httpx
 import uvicorn
-from fastapi import Depends, FastAPI, Request
+from fastapi import FastAPI
 from pydantic import BaseModel, Field, SecretStr
 
 from aditok.ai_gateway import Gateway
@@ -33,16 +33,6 @@ from aditok.migrate import migrate
 
 PORT = 8317
 QUIET = getattr(subprocess, "CREATE_NO_WINDOW", 0)
-
-
-def own_address() -> str | None:
-    """This computer's address on the home network. Nothing is sent."""
-    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as probe:
-        try:
-            probe.connect(("192.0.2.1", 9))
-        except OSError:
-            return None
-        return str(probe.getsockname()[0])
 
 
 def free_port() -> int:
@@ -110,15 +100,11 @@ CHECKS = {
 
 
 def add_keys(app: FastAPI, data: Path) -> None:
-    """Lets the person at this computer, and nobody else, set the keys of the AI services."""
+    """Lets the person at this computer set the keys of the AI services."""
     file = data / "ai-keys.json"
 
     def read() -> dict[str, str]:
         return dict(json.loads(file.read_text())) if file.exists() else {}
-
-    def here(request: Request) -> None:
-        if not request.client or request.client.host != "127.0.0.1":
-            raise ApiError(403, "only_here", "Keys can be changed on the computer itself only.")
 
     def use(keys: dict[str, str]) -> None:
         found = Settings(
@@ -139,12 +125,12 @@ def add_keys(app: FastAPI, data: Path) -> None:
 
     app.router.lifespan_context = lifespan
 
-    @app.get("/v1/keys", dependencies=[Depends(here)])
+    @app.get("/v1/keys")
     def which() -> dict[str, bool]:
         keys = read()
         return {name: bool(keys.get(name)) for name in CHECKS}
 
-    @app.put("/v1/keys", dependencies=[Depends(here)])
+    @app.put("/v1/keys")
     def change(body: Keys) -> dict[str, bool]:
         keys = read()
         for name, key in body.model_dump(exclude_none=True).items():
@@ -172,7 +158,7 @@ def run(programs: Path, data: Path) -> None:
     listener = socket.socket()
     if os.name != "nt":
         listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-    listener.bind(("0.0.0.0", PORT))  # noqa: S104 - phones on the home network may connect
+    listener.bind(("127.0.0.1", PORT))
     database = Database(programs, data)
     try:
         url = database.start()
@@ -186,11 +172,6 @@ def run(programs: Path, data: Path) -> None:
         )
         app = create_app(settings)
         add_keys(app, data)
-
-        @app.get("/v1/this-computer")
-        def this_computer() -> dict[str, str | None]:
-            address = own_address()
-            return {"address": f"{address}:{PORT}" if address else None}
 
         server = uvicorn.Server(uvicorn.Config(app, log_config=None, timeout_keep_alive=75))
 

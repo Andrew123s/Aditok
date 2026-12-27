@@ -531,7 +531,7 @@ def brief(conn: Conn, enrolment_id: UUID) -> str:
     words = [
         r["german"]
         for r in conn.execute(
-            "select german from card where enrolment_id = %s order by due_at limit 8",
+            "select german from card where enrolment_id = %s order by due_at, german limit 8",
             [enrolment_id],
         )
     ]
@@ -704,7 +704,7 @@ def learn(
 def memories(conn: Conn, enrolment_id: UUID) -> list[Row]:
     return conn.execute(
         "select id, text, created_at from tutor_memory where enrolment_id = %s "
-        "order by created_at desc",
+        "order by created_at desc, text",
         [enrolment_id],
     ).fetchall()
 

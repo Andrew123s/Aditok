@@ -688,11 +688,10 @@ InputDecoration field(Palette p, String hint) => InputDecoration(
 );
 
 class Problem extends StatelessWidget {
-  const Problem({super.key, required this.message, required this.retry, this.other});
+  const Problem({super.key, required this.message, required this.retry});
 
   final String message;
   final VoidCallback retry;
-  final (String, VoidCallback)? other;
 
   @override
   Widget build(BuildContext context) => Center(
@@ -707,10 +706,6 @@ class Problem extends StatelessWidget {
               Text(message, style: Theme.of(context).textTheme.titleMedium),
               const SizedBox(height: 14),
               AditokButton('Try again', onPressed: retry),
-              if (other case (final label, final action)) ...[
-                const SizedBox(height: 10),
-                AditokButton(label, onPressed: action),
-              ],
             ],
           ),
         ),

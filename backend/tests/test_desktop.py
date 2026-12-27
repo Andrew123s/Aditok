@@ -52,7 +52,6 @@ def test_the_server_keeps_a_learner_and_stops_with_the_app(folder):
     guest = httpx.post(f"{SERVER}/guest", json={"display_name": "Ada", "age_confirmed": True})
     me = {"Authorization": f"Bearer {guest.json()['token']}"}
     assert httpx.get(f"{SERVER}/courses").json()
-    assert "address" in httpx.get(f"{SERVER}/this-computer").json()
     server.stdin.close()
     assert server.wait(30) == 0
     assert not running(folder)

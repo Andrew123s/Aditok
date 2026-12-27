@@ -8,8 +8,8 @@ import 'sound.dart';
 
 /// Where the sign-in token is kept: Keychain, Keystore or the desktop's credential store.
 abstract interface class TokenStore {
-  Future<String?> read();
-  Future<void> write(String? token);
+  Future<String?> saved();
+  Future<void> save(String? token);
 }
 
 class SecureTokenStore implements TokenStore {
@@ -17,13 +17,13 @@ class SecureTokenStore implements TokenStore {
   static const _key = 'aditok_token';
 
   @override
-  Future<String?> read() => _storage.read(key: _key);
+  Future<String?> saved() => _storage.read(key: _key);
 
   @override
-  Future<void> write(String? token) => _storage.write(key: _key, value: token);
+  Future<void> save(String? token) => _storage.write(key: _key, value: token);
 }
 
-enum Stage { starting, startFailed, noServer, signedOut, ready }
+enum Stage { starting, startFailed, signedOut, ready }
 
 /// Who is signed in, their course, and the settings kept on this device.
 class Session extends ChangeNotifier {
@@ -60,14 +60,8 @@ class Session extends ChangeNotifier {
     notifyListeners();
     try {
       dark ??= await settings.getBool('dark');
-      final found = await server.find();
-      if (found == null) {
-        stage = Stage.noServer;
-        notifyListeners();
-        return;
-      }
-      api.base = found;
-      api.token = await tokens.read();
+      api.base = await server.find();
+      api.token = await tokens.saved();
       if (api.token == null) {
         stage = Stage.signedOut;
       } else {
@@ -84,22 +78,8 @@ class Session extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool get canChangeServer => server is HomeServer;
-  bool get isServer => server is BundledServer;
-
-  Future<void> connect(String address) async {
-    await (server as HomeServer).use(address);
-    await start();
-  }
-
-  void changeServer() {
-    stage = Stage.noServer;
-    notifyListeners();
-  }
-
-  /// What to type on a phone to use this computer's lessons. Null without a network.
-  Future<String?> addressForPhone() async =>
-      (await api.call('GET', '/this-computer'))['address'] as String?;
+  /// Whether the learner's own keys open the AI services.
+  bool get usesOwnKeys => server.isOwn;
 
   Future<void> _load() async {
     final me = await api.call('GET', '/me') as Json;
@@ -137,7 +117,7 @@ class Session extends ChangeNotifier {
     if (api.token == null) {
       final guest = await api.call('POST', '/guest', {'display_name': name, 'age_confirmed': true});
       api.token = guest['token'];
-      await tokens.write(api.token);
+      await tokens.save(api.token);
     }
     _courseId = (await api.call('GET', '/courses'))[0]['id'];
     await setGoal(goal: goal, minutes: minutes, by: by);
@@ -168,7 +148,7 @@ class Session extends ChangeNotifier {
   }
 
   Future<void> _forget() async {
-    await tokens.write(null);
+    await tokens.save(null);
     api.token = null;
     stage = Stage.signedOut;
   }
@@ -342,7 +322,7 @@ class Session extends ChangeNotifier {
   Future<ProgressData> progress() async =>
       ProgressData(await api.call('GET', '/progress?course_id=$courseId'));
 
-  // The keys of the AI services, which only the computer that runs them may change.
+  // The learner's own keys for the AI services
 
   Future<Map<String, bool>> keys() async => (await api.call('GET', '/keys') as Json).cast();
 

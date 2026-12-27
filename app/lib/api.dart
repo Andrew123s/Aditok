@@ -34,13 +34,12 @@ const _wording = {
       'Mara cannot answer now. The free AI service may have reached its limit, or there is no '
       'internet. Try again in a few minutes.',
   'cannot_hear': 'Aditok could not listen this time. You can type instead.',
-  'no_voice': "Mara's voice is not installed on this server.",
+  'no_voice': "Mara's voice is not installed here.",
   'conversation_not_found': 'This conversation is over.',
   'bad_picture': 'Use a JPEG or PNG photo of at most 3 MB.',
   'too_long': 'That recording is too long. Try a shorter answer.',
   'key_refused': 'The service did not accept this key. Copy it again and check that it is whole.',
   'no_internet': 'The service did not answer. Check your internet connection.',
-  'only_here': 'Keys can be changed on the computer itself only.',
 };
 
 class Api {

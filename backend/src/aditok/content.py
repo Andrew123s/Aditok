@@ -1,7 +1,12 @@
-"""Checks a course file and loads it. Content that fails a check is never loaded."""
+"""Checks a course file and loads it. Content that fails a check is never loaded.
+
+aditok-content           loads every course into the database
+aditok-content FILE      writes the course and scenes for the app that works without a server
+"""
 
 import json
 import sys
+from pathlib import Path
 from typing import Any
 from uuid import NAMESPACE_URL, UUID, uuid5
 
@@ -223,8 +228,69 @@ def load_all(url: str) -> list[str]:
     return [course["key"] for course in found]
 
 
+def bundle() -> dict[str, Any]:
+    """The first course with the same ids as in a new database, and the scenes for Mara."""
+    course = courses()[0]
+    problems = check(course)
+    if problems:
+        raise ValueError("Course not written:\n" + "\n".join(problems))
+
+    def activity(lesson_id: UUID, a: dict[str, Any]) -> dict[str, Any]:
+        activity_id = stable_id(str(lesson_id), a["key"])
+        return {
+            "id": str(activity_id),
+            "version_id": str(stable_id(str(activity_id), "1")),
+            "kind": a["kind"],
+            "skill": a["skill"],
+            "items": [str(stable_id(course["language"], "item", key)) for key in a["items"]],
+            "body": a["body"],
+        }
+
+    def lesson(unit: dict[str, Any], x: dict[str, Any]) -> dict[str, Any]:
+        lesson_id = stable_id(course["key"], unit["key"], x["key"])
+        return {
+            "id": str(lesson_id),
+            "title": x["title"],
+            "minutes": x["minutes"],
+            "intro": x.get("intro") or {},
+            "activities": [activity(lesson_id, a) for a in x["activities"]],
+        }
+
+    return {
+        "id": str(stable_id(course["key"])),
+        "language_code": course["language"],
+        "name": course["name"],
+        "items": [
+            {
+                "id": str(stable_id(course["language"], "item", item["key"])),
+                "kind": item["kind"],
+                "name": item["name"],
+                "detail": item.get("detail") or {},
+            }
+            for item in course["items"]
+        ],
+        "units": [
+            {
+                "id": str(stable_id(course["key"], unit["key"])),
+                "cefr": unit["cefr"],
+                "title": unit["title"],
+                "example": unit["example"],
+                "writing_task": unit.get("writing_task"),
+                "scene_key": unit.get("scene"),
+                "lessons": [lesson(unit, x) for x in unit["lessons"]],
+            }
+            for unit in course["units"]
+        ],
+        "scenes": json.loads((FOLDER / "scenes.json").read_text(encoding="utf-8"))["scenes"],
+    }
+
+
 def main() -> None:
     try:
+        if len(sys.argv) > 1:
+            text = json.dumps(bundle(), ensure_ascii=False, separators=(",", ":"))
+            Path(sys.argv[1]).write_text(text + "\n", encoding="utf-8")
+            return
         print("Loaded " + ", ".join(load_all(get_settings().database_url)))
     except ValueError as error:
         sys.exit(str(error))

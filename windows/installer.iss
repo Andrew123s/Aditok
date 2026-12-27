@@ -2,7 +2,7 @@
 [Setup]
 AppId={{6E5B1C0B-6B0C-4B8E-9F0E-3A1D7C2F8A41}
 AppName=Aditok
-AppVersion=0.2.0
+AppVersion=0.3.0
 AppPublisher=Aditok
 DefaultDirName={localappdata}\Programs\Aditok
 DefaultGroupName=Aditok

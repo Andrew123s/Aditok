@@ -6,7 +6,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'api.dart';
 import 'parts.dart';
-import 'screens/connect.dart';
 import 'screens/shell.dart';
 import 'screens/start.dart';
 import 'server.dart';
@@ -14,21 +13,30 @@ import 'session.dart';
 import 'sound.dart';
 import 'theme.dart';
 
-/// Set with --dart-define=ADITOK_API=https://... Without it, a packaged desktop app starts its own
-/// backend, a packaged phone app asks where the computer is, and development uses this computer,
-/// which an Android emulator reaches at 10.0.2.2.
+/// Set with --dart-define=ADITOK_API=https://... to use a server. Without it a phone app holds
+/// everything itself, a packaged desktop app starts its own backend, and development on a computer
+/// uses the backend that runs there.
 const _configured = String.fromEnvironment('ADITOK_API');
 
-Server _server(SharedPreferencesAsync settings, http.Client client) {
-  if (_configured.isNotEmpty) return FixedServer(Uri.parse(_configured));
+Session _session() {
+  final internet = http.Client();
   final phone = switch (defaultTargetPlatform) {
     TargetPlatform.android || TargetPlatform.iOS => true,
     _ => false,
   };
-  if (phone && !kDebugMode) return HomeServer(settings, client);
-  if (!phone && BundledServer.exists) return BundledServer(client);
-  final android = defaultTargetPlatform == TargetPlatform.android;
-  return FixedServer(Uri.parse(android ? 'http://10.0.2.2:8000' : 'http://localhost:8000'));
+  final here = phone && _configured.isEmpty ? OnDevice(internet) : null;
+  return Session(
+    api: Api(here ?? internet),
+    server:
+        here ??
+        (_configured.isEmpty && BundledServer.exists
+            ? BundledServer(internet)
+            : FixedServer(Uri.parse(_configured.isEmpty ? 'http://localhost:8000' : _configured))),
+    tokens: here ?? SecureTokenStore(),
+    settings: SharedPreferencesAsync(),
+    sounds: DeviceSounds(),
+    zone: _zone,
+  );
 }
 
 Future<String?> _zone() async {
@@ -41,16 +49,7 @@ Future<String?> _zone() async {
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  final settings = SharedPreferencesAsync();
-  final client = http.Client();
-  final session = Session(
-    api: Api(client),
-    server: _server(settings, client),
-    tokens: SecureTokenStore(),
-    settings: settings,
-    sounds: DeviceSounds(),
-    zone: _zone,
-  );
+  final session = _session();
   runApp(AditokApp(session: session));
   session.start();
 }
@@ -80,7 +79,7 @@ class AditokApp extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 const Logo(size: 76),
-                if (session.isServer) ...[
+                if (session.usesOwnKeys) ...[
                   const SizedBox(height: 24),
                   const Text('Getting your lessons ready. The first time takes longer.'),
                 ],
@@ -89,13 +88,8 @@ class AditokApp extends StatelessWidget {
           ),
         ),
         Stage.startFailed => Scaffold(
-          body: Problem(
-            message: session.problem,
-            retry: session.start,
-            other: session.canChangeServer ? ('Change the address', session.changeServer) : null,
-          ),
+          body: Problem(message: session.problem, retry: session.start),
         ),
-        Stage.noServer => Connect(session: session),
         Stage.signedOut => Welcome(session: session),
         Stage.ready => Shell(session: session),
       },
