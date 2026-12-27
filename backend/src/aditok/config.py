@@ -1,5 +1,5 @@
 from functools import lru_cache
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, SecretStr, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -15,6 +15,8 @@ class ProviderConfig(BaseModel):
     price_in: float
     price_out: float
     timeout_s: float = 20
+    # Sent with every request, for settings only some models have, such as reasoning_effort.
+    options: dict[str, Any] = {}
 
 
 class Settings(BaseSettings):

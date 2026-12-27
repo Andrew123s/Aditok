@@ -105,6 +105,21 @@ def test_a_failing_provider_is_rested(make):
     assert calls.count("second") == 5
 
 
+def test_a_provider_at_its_limit_is_left_alone_as_long_as_it_asks(make, database, monkeypatch):
+    now = 1000.0
+    monkeypatch.setattr("aditok.ai_gateway.time.monotonic", lambda: now)
+    limited = httpx.Response(429, headers={"retry-after": "120"})
+    gateway, calls = make({"first": limited, "second": answer("Hallo")})
+    gateway.chat("tutor", "v1", ASK)
+    assert [row[:2] for row in log(database)] == [("first", "limited"), ("second", "ok")]
+    now += 119
+    gateway.chat("tutor", "v1", ASK)
+    assert calls.count("first") == 1
+    now += 2
+    gateway.chat("tutor", "v1", ASK)
+    assert calls.count("first") == 2
+
+
 def test_nothing_is_sent_once_the_budget_is_reached(make):
     gateway, calls = make({"first": answer("Hallo", (400, 0))}, budget=0.00043)
     gateway.chat("tutor", "v1", ASK, max_tokens=10)

@@ -28,6 +28,14 @@ class BudgetReached(AiUnavailable):
     """This month's budget would be passed."""
 
 
+def _wait(response: httpx.Response) -> float:
+    """How long a provider at its limit asks to be left alone."""
+    try:
+        return max(float(response.headers.get("retry-after", REST_SECONDS)), 1)
+    except ValueError:
+        return REST_SECONDS
+
+
 @dataclass(frozen=True)
 class Reply:
     text: str
@@ -99,6 +107,7 @@ class Gateway:
         max_tokens: int,
     ) -> Reply | None:
         request: dict[str, Any] = {
+            **p.options,
             "model": p.model,
             "messages": messages,
             "max_tokens": max_tokens,
@@ -131,11 +140,16 @@ class Gateway:
             reply, outcome = Reply(text, data, p.name), "ok"
         except httpx.TimeoutException:
             outcome = "timeout"
+        except httpx.HTTPStatusError as error:
+            if error.response.status_code == 429:
+                outcome = "limited"
+                self.health[p.name].resting_until = time.monotonic() + _wait(error.response)
         except httpx.HTTPError:
             outcome = "error"
         except (ValueError, LookupError, TypeError, AttributeError, jsonschema.ValidationError):
             pass  # outcome already says how far it got
-        self._note_health(p, reply is not None)
+        if outcome != "limited":
+            self._note_health(p, reply is not None)
         self._record(p, task, prompt_version, used, time.monotonic() - started, outcome)
         return reply
 
