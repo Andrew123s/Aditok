@@ -2,6 +2,7 @@
 
 import json
 import re
+from pathlib import Path
 
 import httpx
 import psycopg
@@ -10,6 +11,7 @@ from fastapi.testclient import TestClient
 
 from aditok.config import Settings
 from aditok.main import create_app
+from aditok.voice import Ears
 
 WAV = b"RIFF0000WAVEfmt "
 COMMENTS = ("good", "structure", "vocabulary", "natural", "tone", "next_step")
@@ -170,6 +172,14 @@ def test_silence_is_not_a_turn(learner, talk, models):
     assert talk().json() == {"unclear": True}
     learner.call("POST", f"/conversations/{learner.talk}/end")
     assert learner.call("GET", f"/conversations?course_id={learner.course}").json() == []
+
+
+def test_words_that_only_whisper_heard_were_invented(client, talk, models, monkeypatch):
+    monkeypatch.setattr(Ears, "ready", True)
+    monkeypatch.setattr(Ears, "hear", lambda self, sound: "")
+    client.app.state.tutor.ears = Ears(Path())
+    models.heard["whisper-large-v3-turbo"] = "Vielen Dank."
+    assert talk().json() == {"unclear": True}
 
 
 def test_when_groq_is_at_its_limit_the_app_says_so_in_words(learner, talk, models):

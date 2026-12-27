@@ -18,8 +18,10 @@ jobs:
           flutter-version: 3.50.4
       - run: ./windows/build.ps1
         shell: pwsh
+        timeout-minutes: 25
       - run: ./windows/check.ps1
         shell: pwsh
+        timeout-minutes: 10
       - if: always()
         uses: actions/upload-artifact@v4
         with:

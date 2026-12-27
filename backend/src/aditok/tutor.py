@@ -252,6 +252,8 @@ class Tutor:
     def _listen(self, sound: bytes) -> tuple[str, str | None]:
         """What was said, and the same as heard by the literal ears if they are installed."""
         literal = self.ears.hear(sound) if self.ears and self.ears.ready else None
+        if literal == "":  # Whisper invents a polite sentence for silence
+            return "", ""
         try:
             return self.gateway.transcribe(sound), literal
         except AiUnavailable as error:
