@@ -1,0 +1,466 @@
+{
+ "key": "de-from-en",
+ "language": "de",
+ "language_name": "German",
+ "name": "German",
+ "items": [
+  {
+   "key": "say-your-name",
+   "kind": "phrase",
+   "name": "Saying your name",
+   "cefr": "A1"
+  },
+  {
+   "key": "say-where-from",
+   "kind": "phrase",
+   "name": "Saying where you are from",
+   "cefr": "A1"
+  },
+  {
+   "key": "verb-first-person",
+   "kind": "grammar",
+   "name": "Verb endings after ich and du",
+   "cefr": "A1"
+  },
+  {
+   "key": "accusative-ein",
+   "kind": "grammar",
+   "name": "Einen, eine or ein after haben",
+   "cefr": "A1"
+  },
+  {
+   "key": "haben-forms",
+   "kind": "grammar",
+   "name": "Forms of haben",
+   "cefr": "A1"
+  },
+  {
+   "key": "family-words",
+   "kind": "word",
+   "name": "Words for family",
+   "cefr": "A1"
+  }
+ ],
+ "units": [
+  {
+   "key": "introduce",
+   "cefr": "A1",
+   "title": "Introduce yourself",
+   "example": "Ich heiße Anna.",
+   "lessons": [
+    {
+     "key": "name",
+     "title": "Say your name",
+     "minutes": 4,
+     "activities": [
+      {
+       "key": "ich-heisse",
+       "kind": "build",
+       "skill": "writing",
+       "items": [
+        "say-your-name",
+        "verb-first-person"
+       ],
+       "body": {
+        "prompt": "My name is Anna.",
+        "tiles": [
+         "Anna",
+         "heiße",
+         "Ich",
+         "heißt"
+        ],
+        "answer": [
+         "Ich",
+         "heiße",
+         "Anna"
+        ],
+        "end": ".",
+        "focus": 1,
+        "hint": "The order is right. After ich, this verb ends in e.",
+        "order_hint": "Start with who it is about, then the verb.",
+        "praise": "Right.",
+        "gap": {
+         "before": "Ich heiß",
+         "missing": "e",
+         "after": " Anna."
+        }
+       }
+      },
+      {
+       "key": "du",
+       "kind": "choose",
+       "skill": "grammar",
+       "items": [
+        "verb-first-person"
+       ],
+       "body": {
+        "prompt": "What is your name?",
+        "before": "Wie ",
+        "after": " du?",
+        "options": [
+         "heiße",
+         "heißt",
+         "heißen"
+        ],
+        "answer": [
+         "heißt"
+        ],
+        "hint": "Look at the word du. After du, this verb ends in t.",
+        "praise": "Right.",
+        "gap": {
+         "before": "Wie heiß",
+         "missing": "t",
+         "after": " du?"
+        }
+       }
+      },
+      {
+       "key": "wie-heisst-du",
+       "kind": "build",
+       "skill": "writing",
+       "items": [
+        "say-your-name",
+        "verb-first-person"
+       ],
+       "body": {
+        "prompt": "What is your name?",
+        "tiles": [
+         "du",
+         "Wie",
+         "heißt",
+         "heiße"
+        ],
+        "answer": [
+         "Wie",
+         "heißt",
+         "du"
+        ],
+        "end": "?",
+        "focus": 1,
+        "hint": "The order is right. After du, this verb ends in t.",
+        "order_hint": "Start with the question word, then the verb.",
+        "praise": "Right.",
+        "gap": {
+         "before": "Wie heiß",
+         "missing": "t",
+         "after": " du?"
+        }
+       }
+      },
+      {
+       "key": "ich-bin",
+       "kind": "build",
+       "skill": "writing",
+       "items": [
+        "say-your-name"
+       ],
+       "body": {
+        "prompt": "I am Tom.",
+        "tiles": [
+         "Tom",
+         "bin",
+         "Ich",
+         "ist"
+        ],
+        "answer": [
+         "Ich",
+         "bin",
+         "Tom"
+        ],
+        "end": ".",
+        "focus": 1,
+        "hint": "The order is right. I am is ich bin; ist goes with he, she or it.",
+        "order_hint": "Start with who it is about, then the verb.",
+        "praise": "Right."
+       }
+      },
+      {
+       "key": "komme-aus",
+       "kind": "build",
+       "skill": "writing",
+       "items": [
+        "say-where-from",
+        "verb-first-person"
+       ],
+       "body": {
+        "prompt": "I come from England.",
+        "tiles": [
+         "aus",
+         "komme",
+         "England",
+         "Ich",
+         "kommt"
+        ],
+        "answer": [
+         "Ich",
+         "komme",
+         "aus",
+         "England"
+        ],
+        "end": ".",
+        "focus": 1,
+        "hint": "The order is right. After ich, this verb ends in e.",
+        "order_hint": "Start with who it is about, then the verb. Then from, then the place.",
+        "praise": "Right.",
+        "gap": {
+         "before": "Ich komm",
+         "missing": "e",
+         "after": " aus England."
+        }
+       }
+      },
+      {
+       "key": "woher",
+       "kind": "build",
+       "skill": "writing",
+       "items": [
+        "say-where-from",
+        "verb-first-person"
+       ],
+       "body": {
+        "prompt": "Where do you come from?",
+        "tiles": [
+         "du",
+         "kommst",
+         "Woher",
+         "komme"
+        ],
+        "answer": [
+         "Woher",
+         "kommst",
+         "du"
+        ],
+        "end": "?",
+        "focus": 1,
+        "hint": "The order is right. After du, this verb ends in st.",
+        "order_hint": "Start with the question word, then the verb.",
+        "praise": "Right.",
+        "gap": {
+         "before": "Woher komm",
+         "missing": "st",
+         "after": " du?"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "family",
+   "cefr": "A1",
+   "title": "Talk about your family",
+   "example": "Ich habe einen Bruder.",
+   "lessons": [
+    {
+     "key": "einen-eine-ein",
+     "title": "Einen, eine or ein",
+     "minutes": 5,
+     "activities": [
+      {
+       "key": "bruder",
+       "kind": "build",
+       "skill": "grammar",
+       "items": [
+        "accusative-ein",
+        "family-words"
+       ],
+       "body": {
+        "prompt": "I have a brother.",
+        "tiles": [
+         "habe",
+         "ein",
+         "Ich",
+         "Bruder",
+         "einen",
+         "eine"
+        ],
+        "answer": [
+         "Ich",
+         "habe",
+         "einen",
+         "Bruder"
+        ],
+        "end": ".",
+        "focus": 2,
+        "hint": "The order is right. Bruder is a der word, so which form follows habe?",
+        "order_hint": "Start with who it is about, then the verb. Then which one, then Bruder.",
+        "praise": "Right. After haben, der words take einen.",
+        "gap": {
+         "before": "Ich habe ein",
+         "missing": "en",
+         "after": " Bruder."
+        },
+        "word": {
+         "text": "der Bruder",
+         "ipa": "ˈbʁuːdɐ"
+        }
+       }
+      },
+      {
+       "key": "schwester",
+       "kind": "build",
+       "skill": "grammar",
+       "items": [
+        "accusative-ein",
+        "family-words"
+       ],
+       "body": {
+        "prompt": "I have a sister.",
+        "tiles": [
+         "Schwester",
+         "eine",
+         "Ich",
+         "einen",
+         "habe"
+        ],
+        "answer": [
+         "Ich",
+         "habe",
+         "eine",
+         "Schwester"
+        ],
+        "end": ".",
+        "focus": 2,
+        "hint": "The order is right. Schwester is a die word, and die words keep eine.",
+        "order_hint": "Start with who it is about, then the verb. Then which one, then Schwester.",
+        "praise": "Right. Die words keep eine after haben.",
+        "gap": {
+         "before": "Ich habe ein",
+         "missing": "e",
+         "after": " Schwester."
+        },
+        "word": {
+         "text": "die Schwester",
+         "ipa": "ˈʃvɛstɐ"
+        }
+       }
+      },
+      {
+       "key": "kind",
+       "kind": "choose",
+       "skill": "grammar",
+       "items": [
+        "accusative-ein",
+        "family-words"
+       ],
+       "body": {
+        "prompt": "He has a child.",
+        "before": "Er hat ",
+        "after": " Kind.",
+        "options": [
+         "ein",
+         "einen",
+         "eine"
+        ],
+        "answer": [
+         "ein"
+        ],
+        "hint": "Kind is a das word. Das words do not add an ending here.",
+        "praise": "Right. Das words keep ein after haben."
+       }
+      },
+      {
+       "key": "hund",
+       "kind": "build",
+       "skill": "grammar",
+       "items": [
+        "accusative-ein"
+       ],
+       "body": {
+        "prompt": "We have a dog.",
+        "tiles": [
+         "einen",
+         "Wir",
+         "Hund",
+         "haben",
+         "ein",
+         "hat"
+        ],
+        "answer": [
+         "Wir",
+         "haben",
+         "einen",
+         "Hund"
+        ],
+        "end": ".",
+        "focus": 2,
+        "hint": "The order is right. Hund is a der word, so which form follows haben?",
+        "order_hint": "Start with who it is about, then the verb. Then which one, then Hund.",
+        "praise": "Right. Hund is a der word, so it takes einen.",
+        "gap": {
+         "before": "Wir haben ein",
+         "missing": "en",
+         "after": " Hund."
+        },
+        "word": {
+         "text": "der Hund",
+         "ipa": "hʊnt"
+        }
+       }
+      },
+      {
+       "key": "sie-hat",
+       "kind": "choose",
+       "skill": "grammar",
+       "items": [
+        "haben-forms"
+       ],
+       "body": {
+        "prompt": "She has a brother.",
+        "before": "Sie ",
+        "after": " einen Bruder.",
+        "options": [
+         "habe",
+         "hat",
+         "haben"
+        ],
+        "answer": [
+         "hat"
+        ],
+        "hint": "Look at sie, meaning she. She has is sie hat.",
+        "praise": "Right. She has is sie hat."
+       }
+      },
+      {
+       "key": "hast-du",
+       "kind": "build",
+       "skill": "grammar",
+       "items": [
+        "accusative-ein",
+        "haben-forms"
+       ],
+       "body": {
+        "prompt": "Do you have a brother?",
+        "tiles": [
+         "du",
+         "Bruder",
+         "einen",
+         "Hast",
+         "ein",
+         "habe"
+        ],
+        "answer": [
+         "Hast",
+         "du",
+         "einen",
+         "Bruder"
+        ],
+        "end": "?",
+        "focus": 2,
+        "hint": "The order is right. Bruder is a der word, so which form does it take?",
+        "order_hint": "A yes or no question starts with the verb. Then who, which one, and Bruder.",
+        "praise": "Right. The question starts with the verb.",
+        "gap": {
+         "before": "Hast du ein",
+         "missing": "en",
+         "after": " Bruder?"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
