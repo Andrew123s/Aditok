@@ -33,7 +33,6 @@ courses = [
 aditok-migrate = "aditok.migrate:main"
 aditok-content = "aditok.content:main"
 aditok-courses = "aditok.courses:main"
-aditok-server = "aditok.desktop:main"
 aditok-voice = "aditok.voice:main"
 
 [build-system]

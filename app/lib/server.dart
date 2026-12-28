@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -50,11 +49,14 @@ class SecureKeys implements KeyRing {
 ///
 /// It stands where the connection to a server would be, and nobody has to sign in to it.
 class OnDevice extends http.BaseClient implements Server, TokenStore {
-  OnDevice(this._internet);
+  OnDevice(this._internet, {this._home});
 
   static const _files = MethodChannel('aditok/files');
 
   final http.Client _internet;
+
+  /// Where the record is kept. Null for the usual place of this device.
+  final Directory? _home;
   Engine? _engine;
 
   @override
@@ -75,7 +77,8 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   }
 
   Future<Engine> _open() async {
-    final folder = await getApplicationSupportDirectory();
+    final folder = _home ?? await getApplicationSupportDirectory();
+    await folder.create(recursive: true);
     final models = await _models();
     final engine = Engine(
       store: Store('${folder.path}/aditok.db'),
@@ -106,8 +109,12 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
     }
   }
 
-  /// Where the voice is after unpacking it, which happens once. Null in a build without it.
+  /// Where the voice is: beside the program on a computer, and on a phone where it was unpacked,
+  /// which happens once. Null in a build without it.
   Future<String?> _models() async {
+    if (!Platform.isAndroid && !Platform.isIOS) {
+      return '${File(Platform.resolvedExecutable).parent.path}/voice';
+    }
     try {
       return await _files.invokeMethod<String>('voice');
     } on MissingPluginException {
@@ -127,66 +134,4 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
 
   @override
   Future<void> save(String? token) async {}
-}
-
-Future<bool> _answers(http.Client client, Uri address) async {
-  try {
-    final reply = await client
-        .get(address.resolve('/v1/health'))
-        .timeout(const Duration(seconds: 5));
-    return reply.statusCode == 200 && reply.body.contains('"ok"');
-  } on Exception {
-    return false;
-  }
-}
-
-/// The backend that comes with the desktop app. It stops by itself when the app closes.
-class BundledServer implements Server {
-  BundledServer(this._client);
-
-  static final _here = File(Platform.resolvedExecutable).parent.path;
-  static final _program = File('$_here/server/aditok-server${Platform.isWindows ? '.exe' : ''}');
-
-  static const _port = 8317;
-
-  static bool get exists => _program.existsSync();
-
-  final http.Client _client;
-  // Kept for as long as the app runs, because letting go would close its input and stop it.
-  // ignore: unused_field
-  Process? _process;
-
-  @override
-  bool get isOwn => true;
-
-  @override
-  Future<Uri> find() async {
-    final address = Uri.parse('http://127.0.0.1:$_port');
-    if (await _answers(_client, address)) return address;
-    final home = Platform.environment[Platform.isWindows ? 'LOCALAPPDATA' : 'HOME']!;
-    final data = '$home/Aditok';
-    var stopped = false;
-    try {
-      final process = _process = await Process.start(_program.path, [
-        '$_here/server/postgres',
-        data,
-      ]);
-      unawaited(process.stdout.drain<void>());
-      unawaited(process.stderr.drain<void>());
-      unawaited(process.exitCode.then((_) => stopped = true));
-    } on ProcessException catch (error) {
-      debugPrint('$error');
-      stopped = true;
-    }
-    final patience = Stopwatch()..start();
-    while (!stopped && patience.elapsed < const Duration(minutes: 2)) {
-      if (await _answers(_client, address)) return address;
-      await Future<void>.delayed(const Duration(milliseconds: 300));
-    }
-    throw ApiException(
-      'server_not_started',
-      'Aditok could not start its lessons on this computer. Close it and open it again. If that '
-          'does not help, the file server-problem.txt in $data says why.',
-    );
-  }
 }

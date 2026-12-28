@@ -30,7 +30,7 @@ jobs:
           compression-level: 0
       # Started by hand, it also leaves the installer in a draft release to check and publish.
       - if: github.event_name == 'workflow_dispatch'
-        run: gh release create "windows-${{ github.run_number }}" --draft --title "Aditok for Windows, build ${{ github.run_number }}" --notes "Not checked by a person yet." windows/out/Aditok-Setup.exe windows/out/screen.png windows/out/guten-morgen.wav
+        run: gh release create "windows-${{ github.run_number }}" --draft --title "Aditok for Windows, build ${{ github.run_number }}" --notes "Not checked by a person yet." windows/out/Aditok-Setup.exe windows/out/screen.png windows/out/check/de.wav windows/out/check/zh.wav windows/out/check/sw.wav
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}

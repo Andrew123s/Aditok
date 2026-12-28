@@ -38,7 +38,9 @@ void main() {
       await session.setDark(dark);
       await tester.pumpAndSettle();
       await shoot(tester, '$name-1-welcome');
-      await press(tester, 'Start with German');
+      await press(tester, 'Choose a language');
+      await press(tester, 'German');
+      await press(tester, 'Beginner');
       await shoot(tester, '$name-2-setup');
       await tester.enterText(find.byType(TextField), 'Ada');
       await press(tester, 'I am 16 or older');

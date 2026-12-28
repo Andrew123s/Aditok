@@ -2,7 +2,7 @@
 [Setup]
 AppId={{6E5B1C0B-6B0C-4B8E-9F0E-3A1D7C2F8A41}
 AppName=Aditok
-AppVersion=0.3.1
+AppVersion=0.4.0
 AppPublisher=Aditok
 DefaultDirName={localappdata}\Programs\Aditok
 DefaultGroupName=Aditok
@@ -21,6 +21,7 @@ CloseApplications=yes
 [Tasks]
 Name: desktopicon; Description: "Put Aditok on the desktop"
 
+; Versions up to 0.2 brought a backend of their own.
 [InstallDelete]
 Type: filesandordirs; Name: "{app}\server"
 Type: filesandordirs; Name: "{app}\data"
