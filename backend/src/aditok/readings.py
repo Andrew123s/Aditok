@@ -116,9 +116,15 @@ def ipa(text: str, code: str) -> str:
     return re.sub(r"\([a-z-]+\)|-", "", " ".join(found)).strip()
 
 
+_VOWELLED = set("\u064b\u064c\u064d\u064e\u064f\u0650\u0652\u0670")
+
+
 def arabic(text: str) -> str:
     """For words written with their vowels. A long vowel may stand without its short sign."""
-    if " " in text and 8 * len(re.findall("[\u064b-\u0652]", text)) < len(text):
+    signs = len(re.findall("[\u064b-\u0652]", text))
+    if " " in text and (
+        15 if text[-1].isalpha() or text[-1] in "\u064f\u064e\u0650" else 8
+    ) * signs < len(text):
         return ""
     return " ".join(_arabic_word(word) for word in text.split())
 
@@ -158,6 +164,10 @@ def _arabic_word(word: str) -> str:
             letter = _ARABIC.get(sign, "") or _STOPS.get(sign, sign if sign in ".,!?" else "")
             if letter.startswith("ʾ") and not n:
                 letter = letter[1:]
+                vowel = vowel or ("i" if sign == "إ" else "")
+            if sign in "وي" and n and before[0] not in "اوىي" and not set(before[1]) & _VOWELLED:
+                # The short sign before it is often left out: دِراسيّة is dirāsiyya.
+                out += "i" if sign == "ي" else "u" if _DOUBLE in marks else ""
             out += letter * (2 if _DOUBLE in marks else 1) + vowel
     return out
 

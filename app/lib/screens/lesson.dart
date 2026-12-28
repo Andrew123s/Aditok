@@ -209,7 +209,10 @@ class _Intro extends StatelessWidget {
           Rows([
             for (final word in lesson.newWords)
               IconRow(
-                tile: PictureTile(word.picture),
+                tile: PictureTile(
+                  word.picture,
+                  without: session.can.speaks ? Icons.volume_up_outlined : Icons.notes_rounded,
+                ),
                 title: word.target,
                 detail: [
                   if (!session.preferences.immersion || word.picture.isEmpty) word.meaning,

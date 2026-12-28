@@ -81,6 +81,8 @@ def test_mara_can_open_every_scene(code):
         ("zh", "你好", "nǐhǎo"),
         ("hi", "मैं काम करता हूँ।", "main kām kartā hūn."),
         ("ar", "صَباح الخَيْر", "ṣabāḥ alkhayr"),
+        ("ar", "مِنْحة دِراسيّة", "minḥa dirāsiyya"),
+        ("ar", "شَهادة البَكالوريوس", "shahāda albakālūrīūs"),
         ("ru", "Спасибо", "spasibo"),
     ],
 )

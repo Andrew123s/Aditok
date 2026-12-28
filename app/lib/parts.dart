@@ -284,6 +284,8 @@ class IconRow extends StatelessWidget {
                   Text(
                     detail!,
                     locale: detailLocale,
+                    textDirection: detailLocale == null ? null : directionOf(detail!),
+                    textAlign: TextAlign.left,
                     style: text.bodySmall!.copyWith(height: 1.35),
                   ),
                 if (trailing != null && below)

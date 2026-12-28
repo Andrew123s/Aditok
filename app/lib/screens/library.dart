@@ -310,10 +310,13 @@ class _LibraryState extends State<_Library> {
 
 /// A word's picture, from the emoji of the device.
 class PictureTile extends StatelessWidget {
-  const PictureTile(this.picture, {super.key, this.size = 44});
+  const PictureTile(this.picture, {super.key, this.size = 44, this.without = Icons.notes_rounded});
 
   final String picture;
   final double size;
+
+  /// Stands there when a word has no picture.
+  final IconData without;
 
   @override
   Widget build(BuildContext context) {
@@ -328,11 +331,13 @@ class PictureTile extends StatelessWidget {
           border: Border.all(color: p.ink, width: 2),
           borderRadius: BorderRadius.circular(size * .3),
         ),
-        child: Text(
-          picture,
-          textScaler: TextScaler.noScaling,
-          style: TextStyle(fontSize: size * .5, height: 1.15),
-        ),
+        child: picture.isEmpty
+            ? Icon(without, size: size * .5)
+            : Text(
+                picture,
+                textScaler: TextScaler.noScaling,
+                style: TextStyle(fontSize: size * .5, height: 1.15),
+              ),
       ),
     );
   }
