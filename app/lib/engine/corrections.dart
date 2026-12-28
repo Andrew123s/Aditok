@@ -113,17 +113,19 @@ Set<Edit> edits(String before, String after, Tongue tongue) {
 
 /// For each sentence the parts to show, or none where nothing certain was found.
 ///
-/// Null means that too few models could answer, so nothing is known. Models are asked one after
-/// another, and only about sentences where every model so far found something, which saves most of
-/// the free requests.
+/// Null means that too few models could answer, so nothing is known. Where only two models make a
+/// change, the sentence is added to [doubtful] and may be shown as a question, never as a fact.
+/// Models are asked one after another, and not about sentences that two of them left alone, which
+/// saves many of the free requests.
 Future<List<List<Part>>?> find(
   Gateway gateway,
   Tongue tongue,
   List<String> texts, {
+  required Set<int> doubtful,
   Duration patience = Duration.zero,
 }) async {
   final left = {for (final (i, text) in texts.indexed) i: text};
-  final agreed = <int, Set<Edit>>{};
+  final made = {for (final i in left.keys) i: <Set<Edit>>[]};
   // Comparing ignores "ß", so the written form is kept to show it.
   final written = <String, String>{};
   var asked = 0;
@@ -160,12 +162,17 @@ Future<List<List<Part>>?> find(
       }
     }
     for (final i in [...left.keys]) {
-      final found = answers[i] == null ? <Edit>{} : edits(texts[i], answers[i]!, tongue);
-      agreed[i] = agreed[i]?.intersection(found) ?? found;
-      if (agreed[i]!.isEmpty) left.remove(i);
+      made[i]!.add(answers[i] == null ? {} : edits(texts[i], answers[i]!, tongue));
+      if (asked == 2 && made[i]!.every((e) => e.isEmpty)) left.remove(i);
     }
   }
-  if (left.isNotEmpty && asked < agree) return null;
+  if (asked < agree && left.keys.any((i) => made[i]!.every((e) => e.isNotEmpty))) return null;
+  final agreed = {for (final i in left.keys) i: _shared(made[i]!)};
+  for (final i in [...left.keys]) {
+    if (agreed[i]!.isNotEmpty) continue;
+    agreed[i] = _pair(made[i]!);
+    agreed[i]!.isEmpty ? left.remove(i) : doubtful.add(i);
+  }
   return [
     for (final (i, text) in texts.indexed)
       if (left.containsKey(i))
@@ -176,6 +183,21 @@ Future<List<List<Part>>?> find(
       else
         [],
   ];
+}
+
+/// The changes that every model made.
+Set<Edit> _shared(List<Set<Edit>> made) => made.reduce((a, b) => a.intersection(b));
+
+/// The most changes that any two models share.
+Set<Edit> _pair(List<Set<Edit>> made) {
+  var best = <Edit>{};
+  for (var a = 0; a < made.length; a++) {
+    for (var b = a + 1; b < made.length; b++) {
+      final both = made[a].intersection(made[b]);
+      if (both.length > best.length) best = both;
+    }
+  }
+  return best;
 }
 
 String _capital(String text) => text.isEmpty ? text : text[0].toUpperCase() + text.substring(1);

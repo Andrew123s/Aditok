@@ -117,6 +117,7 @@ def test_a_spoken_mistake_is_corrected_and_reaches_the_learning_record(learner, 
     assert (turn["heard"], turn["target"]) == ("Ich habe ein Bruder.", "Schön! Wie heißt er?")
     found = check(learner, turn)["corrections"]
     assert "".join(p["text"] for p in found[0]["parts"]) == "Ich habe einen Bruder."
+    assert not found[0]["doubt"]
     assert [p for p in found[0]["parts"] if "was" in p] == [{"text": "einen", "was": "ein"}]
     assert weak(learner) == ["Einen, eine or ein after haben"]
     # The next conversation is told about it.
@@ -146,9 +147,23 @@ def test_corrections_are_written_with_sharp_s(learner, talk, models):
     assert found["parts"][1] == {"text": "heißt", "was": "heiße"}
 
 
-def test_a_change_only_two_models_make_is_not_shown(learner, talk, models):
-    models.fixes["openai/gpt-oss-120b"] = lambda s: s
+@pytest.mark.parametrize("model", ["gpt-oss-120b", "gpt-oss-20b"])
+def test_a_change_only_two_models_make_is_shown_as_a_question(learner, talk, models, model):
+    models.fixes[f"openai/{model}"] = lambda s: s
+    (found,) = check(learner, talk().json())["corrections"]
+    assert found["doubt"]
+
+
+def test_a_change_only_one_model_makes_is_not_shown(learner, talk, models):
+    for model in ("openai/gpt-oss-120b", "qwen/qwen3.8-27b"):
+        models.fixes[model] = lambda s: s
     assert check(learner, talk().json()) == {"known": True, "corrections": []}
+
+
+def test_a_third_model_is_not_asked_about_a_sentence_two_left_alone(learner, talk, models):
+    models.fixes = dict.fromkeys(models.fixes, lambda s: s)
+    check(learner, talk().json())
+    assert len([task for task, _, _ in models.asked if task == "correct"]) == 2
 
 
 def test_too_few_models_means_not_known(learner, talk, models):

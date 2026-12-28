@@ -382,10 +382,16 @@ class Correction {
     : said = j['said'],
       reason = j['reason'] ?? '',
       maybe = j['maybe'] ?? false,
+      doubt = j['doubt'] ?? false,
       parts = [for (final x in j['parts']) (text: x['text'] as String, was: x['was'] as String?)];
 
   final String said, reason;
+
+  /// The recognisers differ about what was said.
   final bool maybe;
+
+  /// Only two of three AI models would change the sentence.
+  final bool doubt;
   final List<({String text, String? was})> parts;
 
   String get better => parts.map((p) => p.text).join();

@@ -57,7 +57,13 @@ class CorrectionText extends StatelessWidget {
       Text.rich(
         TextSpan(
           children: [
-            TextSpan(text: correction.maybe ? 'I may have heard ' : '$verb '),
+            TextSpan(
+              text: correction.doubt
+                  ? 'Perhaps. Two of three AI models would change '
+                  : correction.maybe
+                  ? 'I may have heard '
+                  : '$verb ',
+            ),
             TextSpan(
               text: correction.wrong.isEmpty ? correction.said : correction.wrong,
               locale: Speaking.of(context).locale,

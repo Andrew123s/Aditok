@@ -257,7 +257,7 @@ class _TalkScreenState extends State<TalkScreen> {
       return;
     }
     if (found == null || when == Corrections.end) return;
-    final shown = found.indexWhere((c) => when == Corrections.immediate || !c.maybe);
+    final shown = found.indexWhere((c) => when == Corrections.immediate || !(c.maybe || c.doubt));
     // A late correction must not cover the next answer.
     if (shown < 0 || _now == _Now.listening || _now == _Now.thinking) return;
     final correction = found[shown];
@@ -571,7 +571,9 @@ class _TalkScreenState extends State<TalkScreen> {
           if (fix != null) ...[
             const SizedBox(height: 4),
             Text(
-              fix.correction.maybe ? 'Did you say this right?' : 'One small thing',
+              fix.correction.maybe || fix.correction.doubt
+                  ? 'Did you say this right?'
+                  : 'One small thing',
               style: strong,
             ),
             const SizedBox(height: 8),

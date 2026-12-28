@@ -270,7 +270,11 @@ class Tutor {
         for (final (i, sentence) in listed.indexed)
           i: ?corrections.asSaid(sentence, literal, _tongue),
     };
-    final answers = await corrections.find(_gateway, _tongue, [...listed, ...maybe.values]);
+    final doubtful = <int>{};
+    final answers = await corrections.find(_gateway, _tongue, [
+      ...listed,
+      ...maybe.values,
+    ], doubtful: doubtful);
     if (answers == null) return {'known': false, 'corrections': <Row>[]};
     final found = [
       for (final f in answers.take(listed.length))
@@ -279,13 +283,14 @@ class Tutor {
     final unsure = <String>{};
     for (final (n, MapEntry(key: i, value: said)) in maybe.entries.indexed) {
       final other = answers[listed.length + n];
+      if (doubtful.contains(listed.length + n)) continue;
       if (found[i].isEmpty && other.isNotEmpty && corrections.repairs(other, listed[i], _tongue)) {
         found[i] = other;
         listed[i] = said;
         unsure.add(said);
       }
     }
-    final shown = await _explain(listed, found);
+    final shown = await _explain(listed, found, doubtful);
     for (final c in shown) {
       c['maybe'] = unsure.contains(c['said']);
     }
@@ -337,10 +342,10 @@ class Tutor {
   }
 
   /// Adds a short reason and the grammar point each correction belongs to.
-  Future<List<Row>> _explain(List<String> listed, List<List<Part>> found) async {
+  Future<List<Row>> _explain(List<String> listed, List<List<Part>> found, Set<int> doubtful) async {
     final wrong = [
       for (final (i, f) in found.indexed)
-        if (f.isNotEmpty) (said: listed[i], parts: f),
+        if (f.isNotEmpty) (said: listed[i], parts: f, doubt: doubtful.contains(i)),
     ];
     if (wrong.isEmpty) return [];
     final pairs = [
@@ -368,6 +373,7 @@ class Tutor {
         {
           'said': w.said,
           'parts': w.parts,
+          'doubt': w.doubt,
           'reason': n < reasons.length ? reasons[n]['reason'] : '',
           'point': n < reasons.length && _course.grammar.containsKey(reasons[n]['point'])
               ? reasons[n]['point']
@@ -517,8 +523,15 @@ class Tutor {
 
   Future<Row> readWriting(String task, String text) async {
     final listed = corrections.sentences(text);
-    final found = await corrections.find(_gateway, _tongue, listed, patience: _patience);
-    final shown = found == null ? <Row>[] : await _explain(listed, found);
+    final doubtful = <int>{};
+    final found = await corrections.find(
+      _gateway,
+      _tongue,
+      listed,
+      doubtful: doubtful,
+      patience: _patience,
+    );
+    final shown = found == null ? <Row>[] : await _explain(listed, found, doubtful);
     final feedback = {
       'known': found != null,
       'corrections': shown,
@@ -697,7 +710,12 @@ class Tutor {
     for (final c in shown) {
       final point = _course.grammar[c['point']];
       if (point != null) {
-        _learning.note(point, skill, false, weight * (c['maybe'] == true ? 0.5 : 1));
+        _learning.note(
+          point,
+          skill,
+          false,
+          weight * (c['maybe'] == true || c['doubt'] == true ? 0.5 : 1),
+        );
       }
     }
     final wrong = {

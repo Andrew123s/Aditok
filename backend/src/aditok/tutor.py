@@ -205,7 +205,8 @@ class Tutor:
             if spoken and (said := corrections.as_said(sentence, turn["second_text"] or ""))
         }
         asked = listed + list(maybe.values())
-        answers = corrections.find(self.gateway, asked)
+        doubtful: set[int] = set()
+        answers = corrections.find(self.gateway, asked, doubtful)
         if answers is None:
             return {"known": False, "corrections": []}
         found = answers[: len(listed)]
@@ -213,11 +214,15 @@ class Tutor:
             literal = turn["second_text"] or ""
             found = [f if f and corrections.heard_twice(f, literal) else [] for f in found]
         unsure = set()
-        for (i, said), other in zip(maybe.items(), answers[len(listed) :], strict=True):
+        for n, ((i, said), other) in enumerate(
+            zip(maybe.items(), answers[len(listed) :], strict=True), len(listed)
+        ):
+            if n in doubtful:
+                continue
             if not found[i] and other and corrections.repairs(other, listed[i]):
                 found[i], listed[i] = other, said
                 unsure.add(said)
-        shown = self._explain(me, listed, found)
+        shown = self._explain(me, listed, found, doubtful)
         for correction in shown:
             correction["maybe"] = correction["said"] in unsure
         with session(self.pool, me) as conn:
@@ -265,17 +270,23 @@ class Tutor:
             ) from error
 
     def _explain(
-        self, me: UUID, listed: list[str], found: list[list[dict[str, Any]]]
+        self,
+        me: UUID,
+        listed: list[str],
+        found: list[list[dict[str, Any]]],
+        doubtful: set[int],
     ) -> list[dict[str, Any]]:
         """Adds a short reason and the grammar point each correction belongs to."""
-        wrong = [(s, f) for s, f in zip(listed, found, strict=True) if f]
+        wrong = [
+            (s, f, i in doubtful) for i, (s, f) in enumerate(zip(listed, found, strict=True)) if f
+        ]
         if not wrong:
             return []
         with session(self.pool, me) as conn:
             points = grammar_points(conn)
         pairs = "\n".join(
             f"{n + 1}. {tagged(s)} should be: {''.join(p['text'] for p in f)}"
-            for n, (s, f) in enumerate(wrong)
+            for n, (s, f, _) in enumerate(wrong)
         )
         try:
             reasons = self._ask(
@@ -294,12 +305,13 @@ class Tutor:
             {
                 "said": s,
                 "parts": f,
+                "doubt": doubt,
                 "reason": reasons[n]["reason"] if n < len(reasons) else "",
                 "point": reasons[n]["point"]
                 if n < len(reasons) and reasons[n]["point"] in points
                 else None,
             }
-            for n, (s, f) in enumerate(wrong)
+            for n, (s, f, doubt) in enumerate(wrong)
         ]
 
     def help(self, me: UUID, conversation_id: UUID, kind: str) -> dict[str, Any]:
@@ -414,8 +426,9 @@ class Tutor:
 
     def read_writing(self, me: UUID, course_id: UUID, task: str, text: str) -> dict[str, Any]:
         listed = corrections.sentences(text)
-        found = corrections.find(self.gateway, listed, PATIENCE)
-        shown = self._explain(me, listed, found) if found else []
+        doubtful: set[int] = set()
+        found = corrections.find(self.gateway, listed, doubtful, PATIENCE)
+        shown = self._explain(me, listed, found, doubtful) if found else []
         comments = self._comments(task, text)
         feedback = {"known": found is not None, "corrections": shown, "comments": comments}
         with session(self.pool, me) as conn:
@@ -686,7 +699,7 @@ def learn(
     points = grammar_points(conn)
     for c in shown:
         if c["point"] in points:
-            sure = 0.5 if c.get("maybe") else 1.0
+            sure = 0.5 if c.get("maybe") or c.get("doubt") else 1.0
             learning.note(
                 conn, enrolment_id, points[c["point"]], skill, skill, False, weight * sure
             )

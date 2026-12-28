@@ -234,6 +234,12 @@ class Recorder:
             ],
         )
         self.look_around()
+        # One model after the other sees no mistake.
+        agreed = self.models.fixes
+        for model in agreed:
+            self.models.fixes = agreed | {model: lambda s: s}
+            self.talk("family", [("Ich habe ein Bruder.", None, None, False)])
+        self.models.fixes = agreed
 
         self.wait(days=1)
         self.review()

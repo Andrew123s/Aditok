@@ -1,4 +1,4 @@
-"""Finds mistakes in German sentences, and shows only what three models agree on.
+"""Finds mistakes in German sentences, and shows as fact only what three models agree on.
 
 In our trial one model alone was right too rarely to be shown as fact. The same change made by
 three different models matched the researchers far more often.
@@ -6,6 +6,7 @@ three different models matched the researchers far more often.
 
 import re
 from difflib import SequenceMatcher
+from itertools import combinations
 from os.path import commonprefix
 from typing import Any
 
@@ -88,15 +89,16 @@ def ask(gateway: Gateway, name: str, listed: dict[int, str], patience: float) ->
 
 
 def find(
-    gateway: Gateway, texts: list[str], patience: float = 0
+    gateway: Gateway, texts: list[str], doubtful: set[int], patience: float = 0
 ) -> list[list[dict[str, Any]]] | None:
     """For each sentence, the parts to show: plain text and changed words.
 
     An empty list means nothing certain was found. None means that too few models could answer,
-    so nothing is known. Models are asked one after another, and only about sentences where every
-    model so far found something, which saves most of the free requests."""
+    so nothing is known. Where only two models make a change, the sentence is added to `doubtful`
+    and may be shown as a question, never as a fact. Models are asked one after another, and not
+    about sentences that two of them left alone, which saves many of the free requests."""
     left = dict(enumerate(texts))
-    agreed: dict[int, set[Edit]] = {}
+    made: dict[int, list[set[Edit]]] = {i: [] for i in left}
     # Comparing ignores "ß", so the written form is kept to show it.
     written: dict[str, str] = {}
     asked = 0
@@ -112,12 +114,21 @@ def find(
         for sentence in answers.values():
             written |= {w.replace("ß", "ss"): w for w in WORD.findall(sentence) if "ß" in w}
         for i in list(left):
-            found = edits(texts[i], answers[i]) if i in answers else set()
-            agreed[i] = agreed[i] & found if i in agreed else found
-            if not agreed[i]:
+            made[i].append(edits(texts[i], answers[i]) if i in answers else set())
+            if asked == 2 and not any(made[i]):
                 del left[i]
-    if left and asked < AGREE:
+    if asked < AGREE and any(all(made[i]) for i in left):
         return None
+    agreed = {i: set.intersection(*made[i]) for i in left}
+    for i in list(left):
+        if agreed[i]:
+            continue
+        # The most changes that any two models share.
+        agreed[i] = max((a & b for a, b in combinations(made[i], 2)), key=len, default=set())
+        if agreed[i]:
+            doubtful.add(i)
+        else:
+            del left[i]
 
     def shown(i: int) -> set[Edit]:
         return {

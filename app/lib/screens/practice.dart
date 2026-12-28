@@ -256,7 +256,7 @@ class _WritingScreenState extends State<WritingScreen> {
               'again in a few minutes.',
             )
           else if (feedback.corrections.isEmpty)
-            const Text('Nothing that three models agree on. Small mistakes can still be there.')
+            const Text('Nothing that two AI models agree on. Mistakes can still be there.')
           else
             for (final correction in feedback.corrections)
               Padding(
