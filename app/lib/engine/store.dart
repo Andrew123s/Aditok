@@ -50,16 +50,16 @@ create table item_state (
   last_seen_at int not null, primary key (enrolment_id, item_id));
 create table card (
   id text primary key, enrolment_id text not null references enrolment on delete cascade,
-  item_id text, german text not null, english text not null, source text not null, memory text,
+  item_id text, target text not null, meaning text not null, source text not null, memory text,
   stability real not null default 0, misses int not null default 0, due_at int not null,
-  reviewed_at int, created_at int not null, unique (enrolment_id, german));
+  reviewed_at int, created_at int not null, unique (enrolment_id, target));
 create table conversation (
   id text primary key, enrolment_id text not null references enrolment on delete cascade,
   scene_key text not null, goal_met int not null default 0, report text,
   started_at int not null, ended_at int);
 create table turn (
   id text primary key, conversation_id text not null references conversation on delete cascade,
-  position int not null, speaker text not null, text text not null, english text, spoken_ms int,
+  position int not null, speaker text not null, text text not null, meaning text, spoken_ms int,
   second_text text, help_used int not null default 0, found text,
   disputed int not null default 0, created_at int not null, unique (conversation_id, position));
 create table writing (

@@ -189,12 +189,12 @@ class _Intro extends StatelessWidget {
             for (final word in lesson.newWords)
               IconRow(
                 tile: PictureTile(word.picture),
-                title: word.german,
+                title: word.target,
                 detail: [
-                  if (!session.preferences.immersion || word.picture.isEmpty) word.english,
+                  if (!session.preferences.immersion || word.picture.isEmpty) word.meaning,
                   if (word.plural.isNotEmpty) 'plural ${word.plural}',
                 ].join(', '),
-                onTap: session.can.speaks ? () => _say(word.german) : null,
+                onTap: session.can.speaks ? () => _say(word.target) : null,
               ),
           ]),
         ],

@@ -93,8 +93,8 @@ class Review(Body):
 
 class SavedWord(Body):
     course_id: UUID
-    german: Annotated[str, Field(min_length=1, max_length=200)]
-    english: Annotated[str, Field(min_length=1, max_length=300)]
+    target: Annotated[str, Field(min_length=1, max_length=200)]
+    meaning: Annotated[str, Field(min_length=1, max_length=300)]
     source: Literal["mara", "photo", "reading", "own"] = "own"
 
 
@@ -344,7 +344,7 @@ def create_app(settings: Settings | None = None, http: httpx.Client | None = Non
 
     @app.post("/v1/words", status_code=201)
     def save_word(conn: Own, body: SavedWord) -> None:
-        library.save(conn, enrolled(conn, body.course_id), body.german, body.english, body.source)
+        library.save(conn, enrolled(conn, body.course_id), body.target, body.meaning, body.source)
 
     @app.post("/v1/words/{card_id}/review")
     def review(conn: Own, card_id: UUID, body: Review) -> dict[str, Any]:

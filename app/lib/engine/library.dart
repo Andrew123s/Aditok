@@ -23,8 +23,8 @@ class Library {
     final detail = _course.items[card['item_id']]?.detail ?? const {};
     return {
       'id': card['id'],
-      'german': card['german'],
-      'english': card['english'],
+      'target': card['target'],
+      'meaning': card['meaning'],
       'source': card['source'],
       'status': _status(card, now),
       'due': !(card['due_at'] as DateTime).isAfter(now),
@@ -36,7 +36,7 @@ class Library {
 
   List<Row> words(String enrolment) => [
     for (final card in _store.rows(
-      'select * from card where enrolment_id = ? order by due_at, created_at, german',
+      'select * from card where enrolment_id = ? order by due_at, created_at, target',
       [enrolment],
     ))
       _shown(card, _store.now),
@@ -53,7 +53,7 @@ class Library {
     return [
       for (final card in _store.rows(
         'select * from card where enrolment_id = ? and due_at <= ? '
-        'order by reviewed_at is null, stability, created_at, german limit 20',
+        'order by reviewed_at is null, stability, created_at, target limit 20',
         [enrolment, now],
       ))
         {
@@ -98,13 +98,13 @@ class Library {
     return (card['enrolment_id'], after.due!);
   }
 
-  void save(String enrolment, String german, String english, String source, {String? item}) =>
+  void save(String enrolment, String target, String meaning, String source, {String? item}) =>
       _store.insert('card', {
         'id': Store.newId(),
         'enrolment_id': enrolment,
         'item_id': item,
-        'german': german,
-        'english': english,
+        'target': target,
+        'meaning': meaning,
         'source': source,
         'due_at': _store.now,
         'created_at': _store.now,
@@ -116,9 +116,9 @@ class Library {
   void addWordsOf(String enrolment, CourseLesson lesson) {
     for (final id in {for (final a in lesson.activities) ...a.items}) {
       final item = _course.items[id]!;
-      final english = item.detail['english'];
-      if (item.kind == 'word' && english != null) {
-        save(enrolment, item.name, english, 'lesson', item: id);
+      final meaning = item.detail['meaning'];
+      if (item.kind == 'word' && meaning != null) {
+        save(enrolment, item.name, meaning, 'lesson', item: id);
       }
     }
   }

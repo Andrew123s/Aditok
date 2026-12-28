@@ -501,19 +501,19 @@ class _PhotoScreenState extends State<PhotoScreen> {
                   tile: RoundButton(
                     Icons.volume_up_rounded,
                     size: 44,
-                    label: 'Hear ${word.german}',
-                    onTap: () => _try(() => session.say(word.german)),
+                    label: 'Hear ${word.target}',
+                    onTap: () => _try(() => session.say(word.target)),
                   ),
-                  title: word.german,
-                  detail: word.english,
-                  trailing: _saved.contains(word.german)
+                  title: word.target,
+                  detail: word.meaning,
+                  trailing: _saved.contains(word.target)
                       ? Pill('In your Library', color: p.mint)
                       : const Pill('Save'),
-                  onTap: _saved.contains(word.german)
+                  onTap: _saved.contains(word.target)
                       ? null
                       : () => _try(() async {
-                          await session.saveWord(word.german, word.english, 'photo');
-                          _saved.add(word.german);
+                          await session.saveWord(word.target, word.meaning, 'photo');
+                          _saved.add(word.target);
                         }),
                 ),
             ]),
@@ -524,12 +524,12 @@ class _PhotoScreenState extends State<PhotoScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    found.sentence.german,
+                    found.sentence.target,
                     locale: german,
                     style: display(24, color: p.ink),
                   ),
                   const SizedBox(height: 4),
-                  Text(found.sentence.english),
+                  Text(found.sentence.meaning),
                 ],
               ),
             ),

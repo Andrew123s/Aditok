@@ -284,7 +284,7 @@ class Recorder:
         self.models.down = {"openai/gpt-oss-20b"}
         self.call("POST", "/writings", write | {"text": "Ich habe ein Bruder."})
         self.talk("clothes", [("Ich habe ein Bruder.", None, None, False)])
-        word = {"course_id": self.course, "german": "der Zug", "english": "train"}
+        word = {"course_id": self.course, "target": "der Zug", "meaning": "train"}
         self.call("POST", "/words", word | {"source": "mara"})
         self.call("POST", "/words", word)
         self.review()

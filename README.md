@@ -75,7 +75,7 @@ The backend and the engine in the app must give the same answers. After a change
 
 ```sh
 cd backend
-uv run aditok-content ../app/assets/course/de-a1.json
+uv run aditok-content ../app/test/de-a1.json
 uv run --with time-machine python tests/record.py
 ```
 

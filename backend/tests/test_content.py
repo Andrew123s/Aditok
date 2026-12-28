@@ -67,6 +67,6 @@ def test_marking_tells_a_wrong_form_from_a_wrong_order(course):
 
 
 def test_the_app_carries_the_same_course():
-    """After a change: uv run aditok-content ../app/assets/course/de-a1.json"""
-    app = Path(__file__).parents[2] / "app" / "assets" / "course" / "de-a1.json"
+    """After a change: uv run aditok-content ../app/test/de-a1.json"""
+    app = Path(__file__).parents[2] / "app" / "test" / "de-a1.json"
     assert json.loads(app.read_text(encoding="utf-8")) == bundle()

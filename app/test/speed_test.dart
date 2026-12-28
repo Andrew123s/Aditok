@@ -109,7 +109,7 @@ void main() {
             headers: {'content-type': 'application/json; charset=utf-8'},
           );
         }
-        return _says({'german': 'Schön!', 'english': 'Nice!', 'goal_reached': false});
+        return _says({'target': 'Schön!', 'meaning': 'Nice!', 'goal_reached': false});
       }),
       keys: MemoryKeys({'groq': 'test'}),
       ears: ears,
@@ -133,7 +133,7 @@ void main() {
         ..fields['spoken_ms'] = '2000'
         ..files.add(http.MultipartFile.fromBytes('sound', Uint8List(16))),
     ).timeout(const Duration(seconds: 2));
-    expect(turn['german'], 'Schön!');
+    expect(turn['target'], 'Schön!');
     ears.heard.complete('ich habe ein bruder');
     await Future<void>.delayed(Duration.zero);
     expect(

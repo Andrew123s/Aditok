@@ -64,15 +64,15 @@ class _Library extends StatefulWidget {
 
 class _LibraryState extends State<_Library> {
   late final _left = [...widget.due];
-  final _german = TextEditingController(), _english = TextEditingController();
+  final _target = TextEditingController(), _meaning = TextEditingController();
   String? _article;
   bool _shown = false, _busy = false;
   String? _note;
 
   @override
   void dispose() {
-    _german.dispose();
-    _english.dispose();
+    _target.dispose();
+    _meaning.dispose();
     super.dispose();
   }
 
@@ -94,7 +94,7 @@ class _LibraryState extends State<_Library> {
       _article = article;
       _shown = true;
     });
-    unawaited(_try(() => widget.session.say(_left.first.german)));
+    unawaited(_try(() => widget.session.say(_left.first.target)));
   }
 
   Future<void> _grade(String answer) => _try(() async {
@@ -129,19 +129,19 @@ class _LibraryState extends State<_Library> {
         if (_note != null) Note(_note!),
         const SubHeading('Add a word'),
         TextField(
-          controller: _german,
+          controller: _target,
           maxLength: 200,
           decoration: field(p, 'German, such as der Baum'),
         ),
         const SizedBox(height: 10),
-        TextField(controller: _english, maxLength: 300, decoration: field(p, 'What it means')),
+        TextField(controller: _meaning, maxLength: 300, decoration: field(p, 'What it means')),
         const SizedBox(height: 10),
         AditokButton(
           'Save word',
           onPressed: _busy
               ? null
               : () => _try(() async {
-                  final word = _german.text.trim(), meaning = _english.text.trim();
+                  final word = _target.text.trim(), meaning = _meaning.text.trim();
                   if (word.isEmpty || meaning.isEmpty) {
                     setState(() => _note = 'Fill in both fields.');
                     return;
@@ -158,9 +158,9 @@ class _LibraryState extends State<_Library> {
                 tile: word.picture.isEmpty
                     ? IconTile(Icons.layers_outlined, color: p.sky)
                     : PictureTile(word.picture),
-                title: word.german,
+                title: word.target,
                 detail: [
-                  word.english,
+                  word.meaning,
                   if (word.plural.isNotEmpty) 'plural ${word.plural}',
                 ].join(', '),
                 trailing: Pill(
@@ -191,7 +191,7 @@ class _LibraryState extends State<_Library> {
   Widget _card(Word word) {
     final p = Palette.of(context);
     final noun = word.article != null;
-    final base = noun ? word.german.split(' ').last : word.german;
+    final base = noun ? word.target.split(' ').last : word.target;
     final shown = _shown;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -229,7 +229,7 @@ class _LibraryState extends State<_Library> {
                     Text(noun ? 'Which article, and what does it mean?' : 'What does it mean?')
                   else ...[
                     Text(
-                      '${word.picture} ${word.english}'.trim(),
+                      '${word.picture} ${word.meaning}'.trim(),
                       style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700),
                     ),
                     if (word.plural.isNotEmpty) Text('Plural: ${word.plural}', locale: german),
@@ -370,13 +370,13 @@ class _WordScreenState extends State<_WordScreen> {
         const SizedBox(height: 16),
         DisplayScale(
           child: Text(
-            word.german,
+            word.target,
             locale: german,
             style: display(40, color: p.ink),
           ),
         ),
         const SizedBox(height: 6),
-        Text(word.english, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
+        Text(word.meaning, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
         if (word.plural.isNotEmpty) Text('Plural: ${word.plural}'),
         const SizedBox(height: 6),
         Text(
@@ -393,7 +393,7 @@ class _WordScreenState extends State<_WordScreen> {
         AditokButton(
           'Hear it',
           look: ButtonLook.learn,
-          onPressed: () => _try(() => widget.session.say(word.german)),
+          onPressed: () => _try(() => widget.session.say(word.target)),
         ),
         const SizedBox(height: 10),
         AditokButton(

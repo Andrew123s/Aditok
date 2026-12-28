@@ -266,6 +266,9 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
         "id": str(stable_id(course["key"])),
         "language_code": course["language"],
         "name": course["name"],
+        "taught_in": course.get("taught_in", "en"),
+        "taught_in_name": course.get("taught_in_name", "English"),
+        "articles": course.get("articles", ["der", "die", "das"]),
         "items": [
             {
                 "id": str(stable_id(course["language"], "item", item["key"])),

@@ -14,7 +14,7 @@ from aditok.errors import ApiError
 SCHEDULER = Scheduler(desired_retention=0.9)
 RATINGS = {"again": Rating.Again, "hard": Rating.Hard, "good": Rating.Good, "easy": Rating.Easy}
 SHOWN = (
-    "c.id, c.german, c.english, c.source, c.due_at, c.reviewed_at, c.stability, c.misses, "
+    "c.id, c.target, c.meaning, c.source, c.due_at, c.reviewed_at, c.stability, c.misses, "
     "c.memory, coalesce(i.detail, '{}') as detail"
 )
 
@@ -35,8 +35,8 @@ def _public(row: Row, now: datetime) -> dict[str, Any]:
     d = row["detail"]
     return {
         "id": row["id"],
-        "german": row["german"],
-        "english": row["english"],
+        "target": row["target"],
+        "meaning": row["meaning"],
         "source": row["source"],
         "status": status(row, now),
         "due": row["due_at"] <= now,
@@ -49,7 +49,7 @@ def _public(row: Row, now: datetime) -> dict[str, Any]:
 def words(conn: Conn, enrolment_id: UUID) -> list[dict[str, Any]]:
     rows = conn.execute(
         f"select {SHOWN} from card c left join learning_item i on i.id = c.item_id "  # noqa: S608
-        "where c.enrolment_id = %s order by c.due_at, c.created_at, c.german",
+        "where c.enrolment_id = %s order by c.due_at, c.created_at, c.target",
         [enrolment_id],
     )
     now = datetime.now(UTC)
@@ -61,7 +61,7 @@ def due(conn: Conn, enrolment_id: UUID, limit: int = 20) -> list[dict[str, Any]]
     rows = conn.execute(
         f"select {SHOWN} from card c left join learning_item i on i.id = c.item_id "  # noqa: S608
         "where c.enrolment_id = %s and c.due_at <= now() "
-        "order by c.reviewed_at is null, c.stability, c.created_at, c.german limit %s",
+        "order by c.reviewed_at is null, c.stability, c.created_at, c.target limit %s",
         [enrolment_id, limit],
     )
     now = datetime.now(UTC)
@@ -95,12 +95,12 @@ def review(conn: Conn, card_id: UUID, answer: str) -> dict[str, Any]:
 
 
 def save(
-    conn: Conn, enrolment_id: UUID, german: str, english: str, source: str, item: UUID | None = None
+    conn: Conn, enrolment_id: UUID, target: str, meaning: str, source: str, item: UUID | None = None
 ) -> None:
     conn.execute(
-        "insert into card (enrolment_id, item_id, german, english, source) "
-        "values (%s, %s, %s, %s, %s) on conflict (enrolment_id, german) do nothing",
-        [enrolment_id, item, german, english, source],
+        "insert into card (enrolment_id, item_id, target, meaning, source) "
+        "values (%s, %s, %s, %s, %s) on conflict (enrolment_id, target) do nothing",
+        [enrolment_id, item, target, meaning, source],
     )
 
 
@@ -111,11 +111,11 @@ def remove(conn: Conn, card_id: UUID) -> None:
 def add_lesson_words(conn: Conn, enrolment_id: UUID, lesson_id: UUID) -> int:
     """A finished lesson puts its new words into the library."""
     return conn.execute(
-        "insert into card (enrolment_id, item_id, german, english, source) "
-        "select distinct %s::uuid, i.id, i.name, i.detail ->> 'english', 'lesson' "
+        "insert into card (enrolment_id, item_id, target, meaning, source) "
+        "select distinct %s::uuid, i.id, i.name, i.detail ->> 'meaning', 'lesson' "
         "from learning_item i join activity_item x on x.item_id = i.id "
         "join activity a on a.id = x.activity_id "
-        "where a.lesson_id = %s and i.kind = 'word' and i.detail ? 'english' "
-        "on conflict (enrolment_id, german) do nothing",
+        "where a.lesson_id = %s and i.kind = 'word' and i.detail ? 'meaning' "
+        "on conflict (enrolment_id, target) do nothing",
         [enrolment_id, lesson_id],
     ).rowcount

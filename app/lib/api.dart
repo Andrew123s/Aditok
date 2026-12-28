@@ -221,12 +221,12 @@ class Exercise {
 
 class NewWord {
   NewWord(Json j)
-    : german = j['german'],
-      english = j['english'],
+    : target = j['target'],
+      meaning = j['meaning'],
       plural = j['plural'] ?? '',
       picture = j['picture'] ?? '';
 
-  final String german, english, plural, picture;
+  final String target, meaning, plural, picture;
 }
 
 class Lesson {
@@ -299,9 +299,9 @@ class Scene {
 
 /// Something Mara said, or a suggestion, with what it means.
 class Line {
-  Line(Json j) : german = j['german'], english = j['english'] ?? '';
+  Line(Json j) : target = j['target'], meaning = j['meaning'] ?? '';
 
-  final String german, english;
+  final String target, meaning;
 }
 
 /// One answer of the learner and Mara's reply. An unclear one was not counted.
@@ -338,11 +338,11 @@ class Said {
   Said(Json j)
     : mara = j['speaker'] == 'mara',
       text = j['text'],
-      english = j['english'] ?? '',
+      meaning = j['meaning'] ?? '',
       corrections = [for (final x in j['corrections']) Correction(x)];
 
   final bool mara;
-  final String text, english;
+  final String text, meaning;
   final List<Correction> corrections;
 }
 
@@ -387,15 +387,15 @@ class PastTalk {
 class Word {
   Word(Json j)
     : id = j['id'],
-      german = j['german'],
-      english = j['english'],
+      target = j['target'],
+      meaning = j['meaning'],
       source = j['source'],
       status = j['status'],
       plural = j['plural'],
       picture = j['picture'],
       returns = {...?(j['returns_in_minutes'] as Json?)?.cast<String, int>()};
 
-  final String id, german, english, source, status, plural, picture;
+  final String id, target, meaning, source, status, plural, picture;
 
   /// Minutes until the word comes back, for each answer.
   final Map<String, int> returns;
@@ -404,7 +404,7 @@ class Word {
 
   /// The article of a noun, or null for any other word.
   String? get article {
-    final parts = german.split(' ');
+    final parts = target.split(' ');
     return parts.length == 2 && articles.contains(parts.first) ? parts.first : null;
   }
 }
@@ -423,7 +423,7 @@ class TextFeedback {
 class PhotoWords {
   PhotoWords(Json j)
     : words = [for (final x in j['words']) Line(x)],
-      sentence = Line({'german': j['sentence'], 'english': j['sentence_english']});
+      sentence = Line({'target': j['sentence'], 'meaning': j['sentence_meaning']});
 
   final List<Line> words;
   final Line sentence;

@@ -56,8 +56,8 @@ class _ReportScreenState extends State<ReportScreen> {
   }
 
   Future<void> _save(Line word) => _try(() async {
-    await widget.session.saveWord(word.german, word.english, 'mara');
-    if (mounted) setState(() => _saved.add(word.german));
+    await widget.session.saveWord(word.target, word.meaning, 'mara');
+    if (mounted) setState(() => _saved.add(word.target));
   });
 
   Future<void> _delete() => _try(() async {
@@ -115,15 +115,15 @@ class _ReportScreenState extends State<ReportScreen> {
                 tile: RoundButton(
                   Icons.volume_up_rounded,
                   size: 44,
-                  label: 'Hear ${word.german}',
-                  onTap: () => _try(() => widget.session.say(word.german)),
+                  label: 'Hear ${word.target}',
+                  onTap: () => _try(() => widget.session.say(word.target)),
                 ),
-                title: word.german,
-                detail: word.english,
-                trailing: _saved.contains(word.german)
+                title: word.target,
+                detail: word.meaning,
+                trailing: _saved.contains(word.target)
                     ? Pill('In your Library', color: p.mint)
                     : const Pill('Save'),
-                onTap: _saved.contains(word.german) ? null : () => _save(word),
+                onTap: _saved.contains(word.target) ? null : () => _save(word),
               ),
           ]),
         ],
@@ -143,7 +143,7 @@ class _ReportScreenState extends State<ReportScreen> {
                     locale: german,
                     style: const TextStyle(fontWeight: FontWeight.w600),
                   ),
-                  if (turn.english.isNotEmpty) Text(turn.english, style: small),
+                  if (turn.meaning.isNotEmpty) Text(turn.meaning, style: small),
                 ],
               ),
             ),

@@ -93,7 +93,7 @@ def test_a_mistake_in_the_course_file_names_its_line():
 
 
 def test_words_come_back_when_they_are_due(learner):
-    body = {"course_id": learner.course, "german": "der Baum", "english": "tree", "source": "own"}
+    body = {"course_id": learner.course, "target": "der Baum", "meaning": "tree", "source": "own"}
     for _ in range(2):  # saving twice keeps one
         assert learner.call("POST", "/words", json=body).status_code == 201
     course = f"?course_id={learner.course}"

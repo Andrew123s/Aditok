@@ -205,7 +205,7 @@ class Engine extends http.BaseClient {
       case ['GET', 'words', 'due']:
         return _library.due(_enrolment);
       case ['POST', 'words']:
-        _library.save(_enrolment, body['german'], body['english'], body['source'] ?? 'own');
+        _library.save(_enrolment, body['target'], body['meaning'], body['source'] ?? 'own');
         return null;
       case ['POST', 'words', final id, 'review']:
         final (enrolment, due) = _library.review(id, Answer.values.byName(body['answer']));

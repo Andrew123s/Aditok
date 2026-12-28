@@ -94,7 +94,7 @@ class _TalkScreenState extends State<TalkScreen> {
 
   Future<void> _speak(Line line) async {
     _show(() {
-      _before = _mara?.german ?? '';
+      _before = _mara?.target ?? '';
       _mara = line;
       _now = _Now.mara;
     });
@@ -106,7 +106,7 @@ class _TalkScreenState extends State<TalkScreen> {
     if (line == null) return;
     _show(() => _now = _Now.mara);
     try {
-      await _session.say(line.german, slow: slow);
+      await _session.say(line.target, slow: slow);
     } on ApiException catch (error) {
       _show(() => _note = error.message);
     }
@@ -365,7 +365,7 @@ class _TalkScreenState extends State<TalkScreen> {
                           liveRegion: true,
                           child: DisplayScale(
                             child: Text(
-                              _mara?.german ?? '…',
+                              _mara?.target ?? '…',
                               locale: german,
                               style: display(
                                 wide
@@ -381,7 +381,7 @@ class _TalkScreenState extends State<TalkScreen> {
                         if (_mara != null && _english)
                           Padding(
                             padding: const EdgeInsets.only(top: 8),
-                            child: Text(_mara!.english, style: const TextStyle(fontSize: 17)),
+                            child: Text(_mara!.meaning, style: const TextStyle(fontSize: 17)),
                           ),
                       ],
                     ),
@@ -527,12 +527,12 @@ class _TalkScreenState extends State<TalkScreen> {
             const SizedBox(height: 6),
             DisplayScale(
               child: Text(
-                help.german,
+                help.target,
                 locale: german,
                 style: display(wide ? 40 : 30, color: Palette.onOchre),
               ),
             ),
-            if (_english) ...[const SizedBox(height: 6), Text(help.english)],
+            if (_english) ...[const SizedBox(height: 6), Text(help.meaning)],
             const SizedBox(height: 6),
             const Text('Need more? Tap Hint again.'),
           ] else if (_you.isNotEmpty) ...[

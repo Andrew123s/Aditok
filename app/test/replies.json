@@ -32,8 +32,8 @@
  "words": [
   {
    "id": "ea6c98bc-9f69-4929-91d2-127b84e6632b",
-   "german": "der Baum",
-   "english": "tree",
+   "target": "der Baum",
+   "meaning": "tree",
    "source": "own",
    "status": "new",
    "due": true,
@@ -43,8 +43,8 @@
   },
   {
    "id": "fcb7a743-0603-42d5-b44c-9e1eb9293608",
-   "german": "kommen",
-   "english": "to come",
+   "target": "kommen",
+   "meaning": "to come",
    "source": "own",
    "status": "new",
    "due": true,
@@ -56,8 +56,8 @@
  "due": [
   {
    "id": "ea6c98bc-9f69-4929-91d2-127b84e6632b",
-   "german": "der Baum",
-   "english": "tree",
+   "target": "der Baum",
+   "meaning": "tree",
    "source": "own",
    "status": "new",
    "due": true,
@@ -73,8 +73,8 @@
   },
   {
    "id": "fcb7a743-0603-42d5-b44c-9e1eb9293608",
-   "german": "kommen",
-   "english": "to come",
+   "target": "kommen",
+   "meaning": "to come",
    "source": "own",
    "status": "new",
    "due": true,
@@ -409,51 +409,51 @@
   "intro": {
    "words": [
     {
-     "german": "hallo",
+     "target": "hallo",
      "plural": "",
-     "english": "hello",
+     "meaning": "hello",
      "picture": "👋"
     },
     {
-     "german": "guten Morgen",
+     "target": "guten Morgen",
      "plural": "",
-     "english": "good morning",
+     "meaning": "good morning",
      "picture": "🌅"
     },
     {
-     "german": "gute Nacht",
+     "target": "gute Nacht",
      "plural": "",
-     "english": "good night",
+     "meaning": "good night",
      "picture": "🌙"
     },
     {
-     "german": "danke",
+     "target": "danke",
      "plural": "",
-     "english": "thank you",
+     "meaning": "thank you",
      "picture": "🙏"
     },
     {
-     "german": "bitte",
+     "target": "bitte",
      "plural": "",
-     "english": "please",
+     "meaning": "please",
      "picture": "🙂"
     },
     {
-     "german": "der Name",
+     "target": "der Name",
      "plural": "die Namen",
-     "english": "name",
+     "meaning": "name",
      "picture": "🏷️"
     },
     {
-     "german": "die Frau",
+     "target": "die Frau",
      "plural": "die Frauen",
-     "english": "woman",
+     "meaning": "woman",
      "picture": "👩"
     },
     {
-     "german": "der Mann",
+     "target": "der Mann",
      "plural": "die Männer",
-     "english": "man",
+     "meaning": "man",
      "picture": "👨"
     }
    ]
@@ -487,17 +487,17 @@
    "role": "Mara, a friend who is curious about the learner's family",
    "goal": "Describe two people in your family",
    "opening": "Hast du Geschwister?",
-   "english": "Do you have brothers or sisters?"
+   "meaning": "Do you have brothers or sisters?"
   },
-  "german": "Hast du Geschwister?",
-  "english": "Do you have brothers or sisters?"
+  "target": "Hast du Geschwister?",
+  "meaning": "Do you have brothers or sisters?"
  },
  "turn": {
   "unclear": false,
   "turn_id": "feebd374-b8de-4e6d-a2be-d7bc468ae425",
   "heard": "Ich habe ein Bruder.",
-  "german": "Wie heißt dein Bruder?",
-  "english": "What is your brother's name?",
+  "target": "Wie heißt dein Bruder?",
+  "meaning": "What is your brother's name?",
   "goal_reached": false
  },
  "check": {
@@ -524,8 +524,8 @@
   ]
  },
  "help": {
-  "german": "Er heißt Lukas...",
-  "english": "His name is Lukas..."
+  "target": "Er heißt Lukas...",
+  "meaning": "His name is Lukas..."
  },
  "report": {
   "id": "a9815ac2-8aa5-4df5-b7f1-b51c678cf711",
@@ -537,16 +537,16 @@
    "turns": 1,
    "words": [
     {
-     "german": "Geschwister",
-     "english": "siblings"
+     "target": "Geschwister",
+     "meaning": "siblings"
     },
     {
-     "german": "Wie heißt",
-     "english": "What is the name of"
+     "target": "Wie heißt",
+     "meaning": "What is the name of"
     },
     {
-     "german": "dein",
-     "english": "your (possessive)"
+     "target": "dein",
+     "meaning": "your (possessive)"
     }
    ],
    "seconds": 3,
@@ -562,14 +562,14 @@
     "id": "96d3a942-bb7e-4956-8905-a517673a1508",
     "speaker": "mara",
     "text": "Hast du Geschwister?",
-    "english": "Do you have brothers or sisters?",
+    "meaning": "Do you have brothers or sisters?",
     "corrections": []
    },
    {
     "id": "feebd374-b8de-4e6d-a2be-d7bc468ae425",
     "speaker": "learner",
     "text": "Ich habe ein Bruder.",
-    "english": null,
+    "meaning": null,
     "corrections": [
      {
       "said": "Ich habe ein Bruder.",
@@ -595,7 +595,7 @@
     "id": "f5a226b8-70d3-4725-8add-a0e73487ef69",
     "speaker": "mara",
     "text": "Wie heißt dein Bruder?",
-    "english": "What is your brother's name?",
+    "meaning": "What is your brother's name?",
     "corrections": []
    }
   ]

@@ -49,7 +49,7 @@ def place(words: list[str], focus: str) -> int:
 
 def holes(say: Part, how: Tongue) -> tuple[str, str]:
     """The sentence before and after its focus."""
-    words = say["german"].split()
+    words = say["target"].split()
     n = place(words, say["focus"])
     before, after = words[n].split(say["focus"], 1)
     return (
@@ -62,6 +62,11 @@ def whole(sentence: str, how: Tongue) -> str:
     return how.gap.join(sentence.split())
 
 
+def spelled(sentence: str, how: Tongue) -> str:
+    """The sentence in Latin letters, for a script a keyboard may not have. Mostly empty."""
+    return str(how.readings(sentence).get("latin") or "")
+
+
 def slug(text: str) -> str:
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
         text = text.lower().replace(a, b)
@@ -70,7 +75,7 @@ def slug(text: str) -> str:
 
 def key_of(thing: Part) -> str:
     """Its own key, or one made from the German words."""
-    return str(thing.get("key") or slug(thing["german"]))
+    return str(thing.get("key") or slug(thing["target"]))
 
 
 def split(text: str, mark: str = "|") -> list[str]:
@@ -97,14 +102,14 @@ def parse(source: str) -> list[Part]:
             if kind == "grammar":
                 unit["grammar"] = {"key": f[0], "title": f[1], "text": f[2]}
             elif kind == "word":
-                picture, german, plural, english = f
+                picture, target, plural, meaning = f
                 unit["words"].append(
-                    {"picture": picture, "german": german, "plural": plural, "english": english}
+                    {"picture": picture, "target": target, "plural": plural, "meaning": meaning}
                 )
             elif kind == "say":
-                german, english = split(f[0], "=")
+                target, meaning = split(f[0], "=")
                 unit["says"].append(
-                    {"german": german, "english": english, "focus": f[1]}
+                    {"target": target, "meaning": meaning, "focus": f[1]}
                     | {"wrong": split(f[2], ","), "hint": f[3]}
                 )
             elif kind in ("read", "hear"):
@@ -153,6 +158,11 @@ def tiles(answer: list[str], extra: str) -> list[str]:
     return mixed
 
 
+def praise(say: Part, how: Tongue) -> str:
+    sound = spelled(say["target"], how)
+    return f"Right. It sounds like this: {sound}" if sound else "Right."
+
+
 def choose(say: Part, items: list[str], n: int, how: Tongue) -> Part:
     hole = holes(say, how)
     return {
@@ -161,13 +171,13 @@ def choose(say: Part, items: list[str], n: int, how: Tongue) -> Part:
         "skill": "grammar",
         "items": items,
         "body": {
-            "prompt": say["english"],
+            "prompt": say["meaning"],
             "before": hole[0],
             "after": hole[1],
             "options": turned([say["focus"], *say["wrong"]], n),
             "answer": [say["focus"]],
             "hint": say["hint"],
-            "praise": "Right.",
+            "praise": praise(say, how),
             "gap": gap(say, how),
         },
     }
@@ -175,17 +185,19 @@ def choose(say: Part, items: list[str], n: int, how: Tongue) -> Part:
 
 def produce(kind: str, say: Part, items: list[str], how: Tongue) -> Part:
     """Building a sentence from words, or typing it."""
-    end = say["german"][-1]
-    answer = say["german"][:-1].split()
+    end = say["target"][-1]
+    answer = say["target"][:-1].split()
     n = place(answer, say["focus"])
     body: Part = {
-        "prompt": say["english"],
-        "answer": answer if kind == "build" else [whole(say["german"], how)],
+        "prompt": say["meaning"],
+        "answer": answer if kind == "build" else [whole(say["target"], how)],
         "focus": n,
         "hint": say["hint"],
-        "praise": "Right.",
+        "praise": praise(say, how),
         "gap": gap(say, how),
     }
+    if kind == "type" and spelled(say["target"], how):
+        body["spelled"] = spelled(say["target"], how)
     if kind == "build":
         body |= {
             "tiles": tiles(answer, bare(answer[n]).replace(say["focus"], say["wrong"][0], 1)),
@@ -211,11 +223,12 @@ def dictate(say: Part, items: list[str], how: Tongue) -> Part:
         "items": items,
         "body": {
             "prompt": "Write what you hear.",
-            "speech": whole(say["german"], how),
-            "answer": [whole(say["german"], how)],
+            "speech": whole(say["target"], how),
+            "answer": [whole(say["target"], how)],
             "hint": "Listen once more, slowly if you like.",
-            "praise": f"Right. It means: {say['english']}",
-        },
+            "praise": f"Right. It means: {say['meaning']}",
+        }
+        | ({"spelled": spelled(say["target"], how)} if spelled(say["target"], how) else {}),
     }
 
 
@@ -230,7 +243,7 @@ def ask(kind: str, text: Part, question: Part, item: str, n: int, how: Tongue) -
             "prompt": question["ask"],
             "title": text["title"],
             ("text" if read else "speech"): text["text"],
-            **({"meaning": text["english"]} if text.get("english") else {}),
+            **({"meaning": text["meaning"]} if text.get("meaning") else {}),
             "options": turned([question["right"], *question["wrong"]], n),
             "answer": [question["right"]],
             "hint": "Not that one. Look at the text again."
@@ -255,12 +268,12 @@ def word_exercises(words: list[Part], n: int, unique: set[str], how: Tongue) -> 
                 "key": f"picture-{key_of(word)}",
                 "kind": "picture",
                 "body": {
-                    "prompt": f"Which one is it: {word['english']}?",
+                    "prompt": f"Which one is it: {word['meaning']}?",
                     "picture": word["picture"],
-                    "options": turned([word["german"], *(w["german"] for w in others)], n),
-                    "answer": [word["german"]],
-                    "hint": f"That is something else. Think of {word['english']}.",
-                    "praise": f"Right. {word['german']} is {word['english']}.",
+                    "options": turned([word["target"], *(w["target"] for w in others)], n),
+                    "answer": [word["target"]],
+                    "hint": f"That is something else. Think of {word['meaning']}.",
+                    "praise": f"Right. {word['target']} is {word['meaning']}.",
                 },
             }
             | base
@@ -272,29 +285,29 @@ def word_exercises(words: list[Part], n: int, unique: set[str], how: Tongue) -> 
                 "kind": "hear",
                 "body": {
                     "prompt": "What does the word you hear mean?",
-                    "speech": word["german"],
-                    "options": turned([word["english"], *(w["english"] for w in others)], n),
-                    "answer": [word["english"]],
+                    "speech": word["target"],
+                    "options": turned([word["meaning"], *(w["meaning"] for w in others)], n),
+                    "answer": [word["meaning"]],
                     "hint": "Not that one. Listen again.",
-                    "praise": f"Right. You heard {word['german']}.",
+                    "praise": f"Right. You heard {word['target']}.",
                 },
             }
             | base
         )
-    article, _, noun = word["german"].partition(" ")
-    if article in how.articles and noun and n % 2 == 0 and word["english"] != "parents":
+    article, _, noun = word["target"].partition(" ")
+    if article in how.articles and noun and n % 2 == 0 and word["meaning"] != "parents":
         found.append(
             {
                 "key": f"article-{word.get('key') or slug(noun)}",
                 "kind": "choose",
                 "body": {
-                    "prompt": f"the {word['english']}",
+                    "prompt": f"the {word['meaning']}",
                     "before": "",
                     "after": f" {noun}",
                     "options": list(how.articles),
                     "answer": [article],
                     "hint": f"{noun} takes another word for the. Learn it together with the noun.",
-                    "praise": f"Right: {word['german']}.",
+                    "praise": f"Right: {word['target']}.",
                 },
             }
             | base
@@ -381,7 +394,7 @@ def items_of(unit: Part) -> list[Part]:
     new: list[tuple[str, str, str, Part]] = [
         (unit["grammar"]["key"], "grammar", unit["grammar"]["title"], {})
     ]
-    new += [(f"word-{key_of(w)}", "word", w["german"], w) for w in unit["words"]]
+    new += [(f"word-{key_of(w)}", "word", w["target"], w) for w in unit["words"]]
     new += [
         (f"{unit['key']}-{skill}", "can_do", f"{skill.capitalize()}: {unit['title']}", {})
         for skill in ("listening", "reading")

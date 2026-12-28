@@ -323,10 +323,10 @@ class Session extends ChangeNotifier {
     for (final x in await api.call('GET', '/words/due?course_id=$courseId')) Word(x),
   ];
 
-  Future<void> saveWord(String german, String english, String source) => api.call(
+  Future<void> saveWord(String target, String meaning, String source) => api.call(
     'POST',
     '/words',
-    {'course_id': courseId, 'german': german, 'english': english, 'source': source},
+    {'course_id': courseId, 'target': target, 'meaning': meaning, 'source': source},
   );
 
   Future<void> review(String word, String answer) =>

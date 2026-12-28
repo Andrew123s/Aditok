@@ -174,7 +174,7 @@ def joined(plan: Part, own: Part, code: str, base: Part | None) -> Part:
             fill = json.loads(
                 json.dumps(fill).replace('"Polish", "English"', '"Polish", "Spanish"')
             )
-        return {**fill, "english": meaning, "text": own[line]}
+        return {**fill, "meaning": meaning, "text": own[line]}
 
     return {
         "level": plan["level"],
@@ -183,15 +183,15 @@ def joined(plan: Part, own: Part, code: str, base: Part | None) -> Part:
         "example": how.gap.join(own["says"][0][0].split()),
         "grammar": {"key": f"grammar-{key}", "title": own["title"], "text": own["text"]},
         "words": [
-            {"key": f"{key}-{n}", "picture": picture, "german": word, "plural": plural}
-            | {"english": base["words"][n][0] if base else english}
+            {"key": f"{key}-{n}", "picture": picture, "target": word, "plural": plural}
+            | {"meaning": base["words"][n][0] if base else english}
             | how.readings(word)
             for n, ((picture, english), (word, plural)) in enumerate(
                 zip(plan["words"], own["words"], strict=True)
             )
         ],
         "says": [
-            {"key": f"{key}-{n}", "german": said, "english": say_in(n), "focus": focus}
+            {"key": f"{key}-{n}", "target": said, "meaning": say_in(n), "focus": focus}
             | {"wrong": wrong, "hint": hint}
             for n, (said, focus, wrong, hint) in enumerate(own["says"])
         ],
@@ -279,6 +279,9 @@ def build(code: str, base: str | None = None) -> Part:
         "language": code,
         "language_name": LANGUAGES[code][0],
         "name": LANGUAGES[code][0],
+        "taught_in": taught_in,
+        "taught_in_name": LANGUAGES[taught_in][0],
+        "articles": list(how.articles),
         "items": items,
         "units": units,
     }
@@ -314,7 +317,7 @@ def scenes(code: str, base: str | None = None) -> list[dict[str, str]]:
     if code == "en":
         meant = scenes(base) if base else listed
         return [
-            {**s, "opening": s["english"], "english": m["opening"]}
+            {**s, "opening": s["meaning"], "meaning": m["opening"]}
             for s, m in zip(listed, meant, strict=True)
         ]
     return [{**s, "opening": s["opening"] or said.get(s["key"], "")} for s in listed]
