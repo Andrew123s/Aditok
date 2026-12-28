@@ -25,6 +25,10 @@ class _LearnScreenState extends State<LearnScreen> {
   /// The level that is shown. Null shows the one the learner is at.
   String? _shown;
 
+  /// Units the learner opened or closed by hand. Without that, one unit per level is open, because a
+  /// level has up to 186 lessons.
+  final _opened = <String, bool>{};
+
   Future<void> _startAt(Unit unit) async {
     try {
       await widget.session.choose(widget.session.study, unit: unit.id);
@@ -48,6 +52,7 @@ class _LearnScreenState extends State<LearnScreen> {
       final now = (units.where((u) => u.state == 'current').firstOrNull ?? units.last).cefr;
       final shown = _shown ?? now;
       final here = units.where((u) => u.cefr == shown).toList();
+      final first = here.where((u) => u.state == 'current').firstOrNull ?? here.first;
       final all = {for (final u in units) u.cefr};
       return AreaPage(
         headline: (size) =>
@@ -92,19 +97,26 @@ class _LearnScreenState extends State<LearnScreen> {
             const SizedBox(height: 18),
           ],
           for (final unit in here)
-            Padding(padding: const EdgeInsets.only(bottom: 18), child: _unit(context, unit)),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 18),
+              child: _unit(context, unit, _opened[unit.id] ?? unit == first),
+            ),
         ],
       );
     },
   );
 
-  Widget _unit(BuildContext context, Unit unit) {
+  Widget _unit(BuildContext context, Unit unit, bool open) {
     final p = Palette.of(context);
     final (icon, color, note) = switch (unit.state) {
       'done' => (Icons.check_rounded, p.mint, 'Done'),
       'skipped' => (Icons.redo_rounded, p.sky, 'Skipped'),
       'current' => (Icons.menu_book_outlined, Palette.ochre, 'Now'),
-      _ => (Icons.menu_book_outlined, p.card, 'Open'),
+      _ => (
+        Icons.menu_book_outlined,
+        p.card,
+        '${unit.lessons.where((l) => l.done).length} of ${unit.lessons.length}',
+      ),
     };
     final current = unit.state == 'current';
     final next = current ? unit.lessons.where((l) => !l.done).firstOrNull : null;
@@ -113,25 +125,36 @@ class _LearnScreenState extends State<LearnScreen> {
       raised: current,
       child: Column(
         children: [
-          IconRow(
-            tile: IconTile(icon, color: color),
-            title: unit.title,
-            detail: unit.example,
-            detailLocale: Speaking.of(context).locale,
-            trailing: Pill(note, color: unit.state == 'done' ? p.mint : null),
+          Semantics(
+            expanded: open,
+            child: IconRow(
+              tile: IconTile(icon, color: color),
+              title: unit.title,
+              detail: unit.example,
+              detailLocale: Speaking.of(context).locale,
+              trailing: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Pill(note, color: unit.state == 'done' ? p.mint : null),
+                  Icon(open ? Icons.expand_less_rounded : Icons.expand_more_rounded),
+                ],
+              ),
+              onTap: () => setState(() => _opened[unit.id] = !open),
+            ),
           ),
-          if (unit.culture.isNotEmpty) ...[
+          if (open && unit.culture.isNotEmpty) ...[
             const SizedBox(height: 6),
             Panel(color: p.lilac, child: Text(unit.culture)),
           ],
-          for (final lesson in unit.lessons) ...[
-            const SizedBox(height: 10),
-            AditokButton(
-              '${lesson.done ? 'Repeat' : 'Start'}: ${lesson.title}, ${lesson.minutes} min',
-              look: lesson == next ? ButtonLook.learn : ButtonLook.plain,
-              onPressed: () => Nav.of(context).startLesson(lesson.id),
-            ),
-          ],
+          if (open)
+            for (final lesson in unit.lessons) ...[
+              const SizedBox(height: 10),
+              AditokButton(
+                '${lesson.done ? 'Repeat' : 'Start'}: ${lesson.title}, ${lesson.minutes} min',
+                look: lesson == next ? ButtonLook.learn : ButtonLook.plain,
+                onPressed: () => Nav.of(context).startLesson(lesson.id),
+              ),
+            ],
         ],
       ),
     );

@@ -117,6 +117,28 @@ void main() {
     expect(find.textContaining('B2: 0 of'), findsOneWidget);
   });
 
+  testWidgets('a level shows the lessons of one unit, and of others when tapped', (tester) async {
+    await open(tester);
+    await press(tester, 'Choose a language');
+    await press(tester, 'Spanish');
+    await press(tester, 'Upper intermediate');
+    await introduce(tester);
+    await go(tester, Area.learn);
+    Finder lessons(String unit) => find.descendant(
+      of: find.ancestor(of: find.text(unit), matching: find.byType(Panel)),
+      matching: find.textContaining(' min'),
+    );
+    for (final level in ['C1', 'B2']) {
+      await press(tester, level);
+      expect(find.textContaining(' min'), findsWidgets, reason: level);
+    }
+    const unit = 'Theatre, music and film';
+    await press(tester, unit);
+    expect(lessons(unit), findsNWidgets(9));
+    await press(tester, unit);
+    expect(lessons(unit), findsNothing);
+  });
+
   testWidgets('every new page opens, on a small phone with large text too', (tester) async {
     await open(tester);
     await press(tester, 'Choose a language');
