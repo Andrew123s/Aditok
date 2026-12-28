@@ -49,7 +49,8 @@ class MainActivity : FlutterActivity() {
         folder.listFiles().orEmpty().filter { it.name !in names }.forEach { it.delete() }
         for (name in names) {
             val file = File(folder, name)
-            val size = assets.openFd("voice/$name").use { it.length }
+            // Asked this way because the licence and other texts are compressed in the app.
+            val size = assets.open("voice/$name").use { it.available().toLong() }
             if (file.length() == size) continue
             // Under another name until it is whole, in case the app is closed meanwhile.
             val part = File(folder, "$name.part")
