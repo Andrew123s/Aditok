@@ -1,0 +1,531 @@
+# Turkish. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Merhaba works with everyone. Hoşça kal is what you say when you leave, güle güle when somebody else leaves. Lütfen is please, teşekkürler is thanks.
+w merhaba; hoşça kal; teşekkürler; lütfen; evet; hayır; günaydın; iyi geceler
+s Günaydın, Anna! | Günaydın | Akşam, Geceler | In the morning, the greeting is günaydın.
+s Evet, lütfen. | Evet | Hayır, Ev | Yes is evet.
+s Hayır, teşekkürler. | Hayır | Evet, Değil | No is hayır.
+s Hoşça kal, yarın görüşürüz! | yarın | bugün, dün | Tomorrow is yarın.
+c In Turkey, guests take off their shoes at the door and are offered tea, often before anyone says why they came.
+
+u iam | Endings instead of am and are | Turkish has no word for am or are. It adds an ending: Anna'yım is I am Anna. This is my friend: bu benim arkadaşım, where ım means my.
+w ben; sen; kadın/kadınlar; adam/adamlar; çocuk/çocuklar; arkadaş/arkadaşlar; isim/isimler; ne
+s Ben Anna. | Ben | Sen, O | I is ben.
+s Sen Paul müsün? | müsün | müyüm, mü | A yes or no question to you ends in müsün here.
+s Bu benim arkadaşım. | arkadaşım | arkadaş, arkadaşın | My friend is arkadaşım, with ım for my.
+s Adın ne? | ne | kim, nerede | What is ne.
+
+u count | Numbers and prices | After a number the word stays as it is: iki çocuk, not iki çocuklar. I have is var, with my on the thing: iki çocuğum var.
+w bir; iki; üç; dört; beş; altı; yedi; sekiz; dokuz; on
+s İki çocuğum var. | var | yok, ve | There is, or I have, is var.
+s Üç kahve, lütfen. | Üç | On üç, Üçüncü | Three is üç.
+s Bu ne kadar? | kadar | çok, kaç | How much is ne kadar.
+s Beş avro. | avro | avrolar, lira | After a number, the word stays as it is: avro.
+
+u things | No the, endings that match | Turkish has no word for the. Endings copy the vowel before them, so the same ending can look different: ev, evler; araba, arabalar. The adjective stands before the noun and never changes: büyük ev.
+w su; kahve/kahveler; ekmek/ekmekler; ev/evler; araba/arabalar; kitap/kitaplar; kırmızı; mavi; büyük; küçük
+s Bu bir kitap. | bir | iki, biri | A is bir, the same word as one.
+s Ev büyük. | büyük | küçük, büyükler | Big is büyük.
+s Araba kırmızı. | kırmızı | mavi, kırmızılar | Red is kırmızı.
+s Su istiyorum, lütfen. | istiyorum | istiyorsun, istiyor | I want ends in um: istiyorum.
+
+u introduce | Endings show who | The ending of the verb shows who does it: konuşuyorum (I speak), konuşuyorsun (you speak), konuşuyor (he or she speaks). In is da or de: Berlin'de. From is dan or den: İspanya'dan.
+w ülke/ülkeler; şehir/şehirler; dil/diller; konuşmak; yaşamak; yıl/yıllar; telefon/telefonlar; adres/adresler; yaşlı; genç; burada; biraz
+s Berlin'de yaşıyorum. | yaşıyorum | yaşıyorsun, yaşıyor | For I, the verb ends in um.
+s Çok iyi konuşuyorsun. | konuşuyorsun | konuşuyorum, konuşuyor | For you, the verb ends in sun.
+s O İspanya'dan geliyor. | geliyor | geliyorum, geliyorsun | For he or she, the verb has no more endings.
+s Nerede yaşıyorsun? | Nerede | Ne, Kim | Where is nerede.
+s Biz İngiltere'deniz. | Biz | Ben, Siz | We is biz.
+s Otuz yaşındayım. | yaşındayım | yaşındasın, yaşında | For I, the ending is yım.
+r Merhaba! Benim adım Lena, Polonya'dan geliyorum. Şimdi burada yaşıyorum. Lehçe, İngilizce ve biraz Türkçe konuşuyorum. Arkadaşımın adı Paul. O yirmi yaşında.
+h Günaydın! Ben Tom. Senin adın ne? Benim adım Sara. Nereden geliyorsun, Sara? İtalya'dan geliyorum ama Berlin'de yaşıyorum.
+o Merhaba! Ben Mara. Senin adın ne?
+
+u family | Var and yok | I have is var with my on the thing: kardeşim var. I do not have is yok: köpeği yok. My mother is annem, your mother annen, his or her mother annesi.
+w aile/aileler; erkek kardeş/erkek kardeşler; kız kardeş/kız kardeşler; anne/anneler; baba/babalar; dede/dedeler; büyükanne/büyükanneler; oğul/oğullar; kız/kızlar; köpek/köpekler; kedi/kediler; evli
+s Bir erkek kardeşim ve bir kız kardeşim var. | var | yok, ve | I have is var.
+s Onun bir kızı var. | Onun | O, Benim | Her, or his, is onun.
+s Babam çok iyi. | Babam | Baban, Baba | My father is babam.
+s Onun köpeği yok. | yok | var, değil | To not have is yok.
+s Kedin var mı? | mı | ne, mi mi | A yes or no question adds mı here.
+s Annem ve babam Roma'da yaşıyor. | Roma'da | Roma, Roma'dan | In Rome is Roma'da.
+r Benim adım Jonas. Ailem büyük. İki erkek kardeşim ve bir kız kardeşim var. Kız kardeşimin adı Mia, o evli. Onun bir oğlu var. Annemle babamın bir köpeği var ama kedisi yok.
+h Bu benim annem. Adı Karin. Bu da erkek kardeşim Felix. O yirmi yaşında. Kız kardeşim yok ama bir kedim var.
+o Kardeşin var mı?
+
+u home | On the table: masanın üstünde | There is is var, there is not yok. In is da or de: mutfakta. On is üstünde, and the table gets an ending: masanın üstünde.
+w daire/daireler; oda/odalar; mutfak/mutfaklar; banyo/banyolar; yatak/yataklar; sandalye/sandalyeler; masa/masalar; lamba/lambalar; pencere/pencereler; bahçe/bahçeler; yeni; pahalı
+s Masa yeni. | yeni | eski, yeniler | New is yeni.
+s Mutfak küçük. | küçük | büyük, küçükler | Small is küçük.
+s Odada iki pencere var. | pencere | pencereler, pencerede | After a number, the word stays as it is.
+s Banyo nerede? | nerede | ne, nereden | Where is nerede.
+s Lamba masanın üstünde. | masanın | masa, masada | On the table: masanın üstünde.
+s Dairemizin bahçesi yok. | yok | var, değil | To not have is yok.
+r Dairede iki oda, bir mutfak ve bir banyo var. Banyo küçük ama mutfak büyük ve yeni. Bir bahçe var. Daire pahalı değil.
+h Odam küçük ama güzel. Bir yatağım, bir masam ve iki sandalyem var. Lamba yeni. Pencere çok büyük.
+o Merhaba! Daire burası. Ne bilmek istersiniz?
+
+u food | Not doing something | To say not, put mi, mı, mu or mü inside the verb: yiyorum, yemiyorum; içiyorum, içmiyorum. To order, use istiyorum or alabilir miyim.
+w peynir/peynirler; elma/elmalar; yumurta/yumurtalar; süt; çay/çaylar; çorba/çorbalar; pasta/pastalar; et/etler; hesap/hesaplar; yemek; içmek; lezzetli
+s Bir kahve istiyorum, lütfen. | istiyorum | istiyorsun, istiyor | For I, the verb ends in um.
+s Et yemiyorum. | yemiyorum | yiyorum, yemiyorsun | Not sits inside the verb: yemiyorum.
+s Çay içiyor musun? | musun | muyum, mu | A question to you ends in musun here.
+s Elmalar iki avro. | Elmalar | Elma, Elmada | More than one apple: elmalar.
+s Çorba çok güzel. | çok | az, kaç | Very is çok.
+s Hesap, lütfen! | Hesap | Hesaplar, Hesabı | The bill is hesap.
+r Ben bugün çorba yapıyor. Süte ve peynire ihtiyacı var. Evde hâlâ ekmek var ama yumurta yok. Süpermarkette peynir üç avro. Ben bir de pasta alıyor.
+h Günaydın, ne istersiniz? Bir çay ve bir pasta istiyorum, lütfen. Sütlü mü? Hayır, teşekkürler. Beş avro.
+o Merhaba! Ne istersiniz?
+
+u time | Saat yedide, pazartesi günü | At seven is saat yedide: the number takes de or da. On Monday is pazartesi günü. In the evening is akşam. Until is a kadar with an ending: ona kadar.
+w saat/saatler; gün/günler; akşam/akşamlar; hafta/haftalar; hafta sonu/hafta sonları; kahvaltı/kahvaltılar; bugün; yarın; uyumak; kalkmak; çalışmak; geç
+s Saat yedide kalkıyorum. | yedide | yedi, yediden | At seven is yedide.
+s Saat kaç? | kaç | ne, kadar | Turkish asks how many the clock is: kaç.
+s Pazartesi günü çalışıyorum. | günü | gün, günler | On Monday is pazartesi günü.
+s Akşam kitap okuyorum. | okuyorum | okuyor, okuyorsun | For I, the verb ends in um.
+s O saat ona kadar uyuyor. | kadar | sonra, önce | Until is kadar.
+s Bugün çalışmıyorum. | çalışmıyorum | çalışıyorum, çalışmıyor | Not sits inside the verb: çalışmıyorum.
+r Pazartesi günü Nina saat altıda kalkıyor. Kahve içiyor ama kahvaltı yapmıyor. Saat beşe kadar çalışıyor. Akşam yemek yapıyor ve kitap okuyor. Saat on birde uyuyor.
+h Cumartesi vaktin var mı? Hayır, cumartesi çalışıyorum. Peki pazar? Evet, pazar vaktim var. İyi, saat üçte kafede.
+o Hafta sonu vaktin var mı?
+
+u freetime | Can: yüzebilirim | Can is an ending: yüzmek, yüzebilirim; çalmak, çalabilirsin. To want to do something is the verb in mek or mak and istiyorum: gitmek istiyorum. To like doing is meyi or mayı seviyorum.
+w futbol; müzik; film/filmler; gitar/gitarlar; yüzmek; dans etmek; yemek yapmak; okumak; oynamak; bisiklet/bisikletler; sıkıcı; harika
+s İyi yüzebilirim. | yüzebilirim | yüzebilirsin, yüzmek | I can swim is yüzebilirim.
+s Gitar çalabiliyor musun? | musun | muyum, mu | A question to you ends in musun here.
+s O sinemaya gitmek istiyor. | gitmek | gidiyor, git | Before istiyor, the verb keeps its basic form in mek.
+s Futbol oynamayı seviyorum. | seviyorum | seviyorsun, seviyor | I like is seviyorum.
+s Akşam müzik dinliyoruz. | dinliyoruz | dinliyorum, dinliyorlar | For we, the verb ends in uz.
+s Film sıkıcı değil. | değil | yok, hayır | Not, with an adjective, is değil.
+r Cumartesi Tim futbol oynuyor. Akşam dans etmek istiyor ama iyi dans edemiyor. Pazar günü kitap okuyor ya da arkadaşlarıyla yemek yapıyor. Müzeleri sevmiyor. Müzeler sıkıcı.
+h Bugün sinemaya gitmek ister misin? Hayır, yüzmek istiyorum. Ben yüzemiyorum. O zaman birlikte yemek yapabiliriz!
+o Ne yapmayı seversin?
+
+u city | Asking the way | Ask with nerede. A polite command ends in ın, in, un or ün: düz gidin. On the left is solda, to the left sola. From here is buradan.
+w istasyon/istasyonlar; banka/bankalar; hastane/hastaneler; park/parklar; eczane/eczaneler; okul/okullar; otel/oteller; köprü/köprüler; sol; sağ; düz; uzak
+s İstasyon nerede? | nerede | nereden, ne | Where is nerede.
+s Düz gidin, lütfen. | gidin | gidiyor, gitmek | The polite command is gidin.
+s Banka solda. | solda | sağda, sol | On the left is solda.
+s Burada bir park var. | var | yok, ve | There is, is var.
+s Otel buradan uzak mı? | uzak | yakın, uzun | Far is uzak.
+s Özür dilerim, anlamıyorum. | anlamıyorum | anlıyorum, anlamıyorsun | Not sits inside the verb: anlamıyorum.
+r Sokağımızda bir okul, bir banka ve bir park var. Eczane solda, otel sağda. İstasyon uzak değil: on dakika düz gidin. Burada hastane yok.
+h Affedersiniz, banka nerede? Düz gidin, sonra sola dönün. Uzak mı? Hayır, sadece beş dakika. Teşekkür ederim!
+o Merhaba! Yardımcı olabilir miyim?
+
+u travel | To, from, by | To a place is a or e: Roma'ya, eve. From is dan or den: Berlin'den. By train is trenle: le or la is by or with. In winter is kışın.
+w tren/trenler; otobüs/otobüsler; uçak/uçaklar; bilet/biletler; bavul/bavullar; pasaport/pasaportlar; tatil/tatiller; deniz/denizler; dağ/dağlar; yağmur/yağmurlar; hızlı; soğuk
+s İşe trenle gidiyorum. | trenle | tren, trende | By train is trenle.
+s Yarın Roma'ya uçuyoruz. | Roma'ya | Roma'da, Roma'dan | To Rome is Roma'ya.
+s Otobüs ne zaman kalkıyor? | zaman | saat, kadar | When is ne zaman.
+s Berlin'e bir bilet, lütfen. | Berlin'e | Berlin'de, Berlin'den | To Berlin is Berlin'e.
+s Bavulum çok büyük. | Bavulum | Bavulun, Bavul | My suitcase is bavulum.
+s Kışın hava soğuk. | Kışın | Kış, Yazın | In winter is kışın.
+r Sevgili büyükanne, İtalya'da deniz kenarındayız. Su sıcak ama bugün hava soğuk ve yağmur var. Yarın otobüsle Roma'ya gidiyoruz. Cuma günü uçakla eve dönüyoruz. Emma
+h Berlin treni ne zaman kalkıyor? Saat onda. Bir bilet ne kadar? Otuz avro. Tren hızlı mı? Evet, sadece iki saat.
+o Merhaba! Nereye gitmek istiyorsunuz?
+
+u health | Ağrıyor and lazım | My head hurts is başım ağrıyor. Must is the ending meli or malı: gitmelisin, or lazım: gitmen lazım. I need is ihtiyacım var, and the thing takes a or e.
+w baş/başlar; bacak/bacaklar; kol/kollar; el/eller; göz/gözler; diş/dişler; doktor/doktorlar; ateş; ilaç/ilaçlar; randevu/randevular; hasta; yorgun
+s Ateşim var. | var | yok, ağrıyor | I have a fever takes var.
+s Başım ağrıyor. | Başım | Başın, Baş | My head is başım.
+s Doktora gitmelisin. | gitmelisin | gidiyorsun, gitmek | You must go is gitmelisin.
+s O yatakta kalmalı. | kalmalı | kalıyor, kalmalıyım | He must stay is kalmalı.
+s Buraya oturabilir miyim? | miyim | misin, mi | May I ends in miyim.
+s Bir randevuya ihtiyacım var. | ihtiyacım | ihtiyaç, ihtiyacın | My need is ihtiyacım.
+r Günaydın Weber Hanım. Hastayım. Ateşim var ve başım ağrıyor. Saat on birde doktorda randevum var. Bugün çalışamıyorum. Ali
+h Neyiniz var? Kolum ağrıyor. Ne zamandan beri? Üç gündür. Ateşiniz var mı? Hayır. İyi. Bu ilacı günde iki kez alın.
+o Merhaba! Şikâyetiniz nedir?
+
+u work | Because: çünkü | Because is çünkü, and the sentence after it stays normal. For the future, use acak or ecek: arayacağım, I will call. A job needs no word for a: o öğretmen.
+w iş/işler; ofis/ofisler; öğretmen/öğretmenler; üniversite/üniversiteler; öğrenci/öğrenciler; bilgisayar/bilgisayarlar; iş arkadaşı/iş arkadaşları; para/paralar; sınav/sınavlar; öğrenmek; aramak; mola/molalar
+s Öğreniyorum çünkü burada çalışmak istiyorum. | çünkü | ama, ve | Because is çünkü.
+s O bir ofiste çalışıyor. | ofiste | ofis, ofise | In an office is ofiste.
+s Mesleğiniz nedir? | nedir | kimdir, nerede | What is it, is nedir.
+s O öğretmen. | öğretmen | öğretmenim, öğretmenler | For he or she, a job needs no ending.
+s Seni yarın arayacağım. | arayacağım | arıyorum, arayacak | I will call is arayacağım.
+s Bilgisayarım çalışmıyor. | çalışmıyor | çalışıyor, çalışmıyorum | Not sits inside the verb: çalışmıyor.
+r Samira öğrenci. Hafta sonu bir kafede çalışıyor çünkü paraya ihtiyacı var. İş sıkıcı değil çünkü iş arkadaşları iyi insanlar. Perşembe günü sınavı var.
+h Günaydın, ben yeni iş arkadaşınızım. Hoş geldiniz! Bu sizin ofisiniz, bu da bilgisayarınız. Ne zaman mola veriyoruz? Saat on ikide.
+o Merhaba! Burada yenisin, değil mi?
+
+u past | The past in di | For what you did, use di, dı, du or dü, then the person: yedim (I ate), yedin (you ate), yedi (he ate), yedik (we ate). After ç, k, p, s, ş or t it is ti: gitti.
+w dün; geçen hafta; hediye/hediyeler; pizza/pizzalar; kar; fotoğraf/fotoğraflar; satın almak; görmek; gitmek; buluşmak; müze/müzeler; gece/geceler
+s Dün pizza yedim. | yedim | yiyorum, yedi | I ate is yedim.
+s Eve gittik. | gittik | gittim, gidiyoruz | We went is gittik.
+s Filmi gördün mü? | gördün | gördüm, görüyorsun | You saw is gördün.
+s O bir hediye aldı. | aldı | aldım, alıyor | She bought is aldı.
+s Hafta sonu ne yaptın? | yaptın | yaptım, yapıyorsun | You did is yaptın.
+s Geçen hafta çalışmadım. | çalışmadım | çalıştım, çalışmıyorum | I did not work is çalışmadım.
+r Dün Oskar saat onda kalktı. Ekmek yedi ve kahve içti. Sonra şehre gitti ve bir hediye aldı. Akşam arkadaşlarıyla film izledi.
+h Cumartesi ne yaptın? Roma'ya gittim. Harika! Peki orada ne yaptın? Bir müzeye gittim ve çok fotoğraf çektim.
+o Hafta sonu ne yaptın?
+
+u compare | Daha, en, kadar | More is daha, and the thing you compare with takes dan or den: eskisinden daha ucuz. The most is en: en iyi. As ... as is kadar: mavi olan kadar ağır.
+w ucuz; ağır; hafif; sessiz; gürültülü; rahat; fiyat/fiyatlar; beden/bedenler; kalite/kaliteler; seçmek
+s Bu daire eskisinden daha ucuz. | daha | en, çok | Cheaper is daha ucuz.
+s Tren otobüsten daha hızlı. | otobüsten | otobüs, otobüse | Than the bus is otobüsten.
+s Bu, şehrin en iyi restoranı. | en | daha, çok | The best is en iyi.
+s Kırmızı çanta mavi olan kadar ağır. | kadar | daha, gibi mi | As heavy as is kadar ağır.
+s Hangisini daha çok beğeniyorsun? | Hangisini | Kimi, Nerede | Which one is hangisini.
+s Yeni ofis daha sessiz ama daha küçük. | ama | ve, çünkü | But is ama.
+r Bugün iki daireye baktık. Birincisi daha ucuz ve istasyona daha yakın ama sokak çok gürültülü. İkincisi daha büyük ve daha sessiz ama yüz avro daha pahalı. Karım ikincisini daha çok beğeniyor. Bence sessizlik paradan daha önemli, bu yüzden onu tutuyoruz.
+h Bu ceketin daha büyük bedeni var mı? Evet ama sadece siyahı var. Kırmızı olan kadar sıcak tutuyor mu? Daha da sıcak tutuyor, üstelik bugün daha ucuz. O zaman bunu alıyorum.
+
+u childhood | How it was: yordu and irdi | For habits in the past, use irdi or ardı: oynardık (we used to play), anlatırdı (she used to tell). For what was going on, use yordu: yaşıyordum. When I was a child is çocukken.
+w çocukluk; köy/köyler; komşu/komşular; oyuncak/oyuncaklar; tatil günleri; anı/anılar; hatırlamak; her zaman; sık sık; asla
+s Çocukken bir köyde yaşıyordum. | yaşıyordum | yaşıyorum, yaşadı | I was living is yaşıyordum.
+s Sık sık bahçede oynardık. | oynardık | oynuyoruz, oynardım | We used to play is oynardık.
+s Büyükannem bize hep masal anlatırdı. | bize | biz, bizi | To us is bize.
+s Asla yatağa gitmek istemezdim. | istemezdim | isterdim, istemiyorum | I never wanted is istemezdim.
+s Bir gün köpeğimizi kaybettik. | kaybettik | kaybederdik, kaybettim | One event for we: kaybettik.
+s Eski komşumuzu hatırlıyor musun? | komşumuzu | komşumuz, komşumuza | The one you remember takes u here: komşumuzu.
+r Sekiz yaşındayken her yazı büyükannemle dedemin yanında, küçük bir köyde geçirirdik. Nehirde yüzer, hava kararana kadar dışarıda oynardık. Bir gün köpeğimiz kaçtı. Bütün gece onu aradık. Sabah kapının önünde oturuyordu ve karnı açtı.
+h Fotoğraftaki kim? O benim, beş yaşındayken. O zaman büyük bir evimiz vardı. Peki bu adam kim? O komşumuzdu. Bize hep elma verirdi.
+
+u plans | The future: ecek and acak | The future is ecek or acak and the person: öğreneceğim (I will learn), yağacak (it will rain). When I have time is vaktim olunca. Not yet is henüz with a not in the verb.
+w plan/planlar; fikir/fikirler; parti/partiler; davetiye/davetiyeler; davet etmek; getirmek; unutmak; belki; yakında; gelecek yıl
+s Gelecek yıl araba kullanmayı öğreneceğim. | öğreneceğim | öğreniyorum, öğrenecek | I will learn is öğreneceğim.
+s Sanırım yarın yağmur yağacak. | yağacak | yağdı, yağıyordu | It will rain is yağacak.
+s Henüz karar vermedim. | Henüz | Hep, Artık | Not yet is henüz with a not in the verb.
+s İçecek bir şey getireceğim. | getireceğim | getirdim, getirecek | I will bring is getireceğim.
+s Vaktim olunca seni ziyaret edeceğim. | olunca | oldu, olmak | When there is, is olunca.
+s Partime gelmek ister misin? | misin | miyim, mi | A question to you ends in misin here.
+r Merhaba Maria, cumartesi doğum günümü kutlayacağım ve seni de davet etmek istiyorum. Saat yedide bizde başlayacağız. Leo yemek yapacak, Nina müzik getirecek. Hediye getirmene gerek yok ama belki bir salata yapabilirsin. Hava güzel olursa bahçede yiyeceğiz. Lütfen perşembeye kadar bana yaz. Jan
+h Merhaba, ben Jan. Cumartesi geliyor musun? Çok isterim ama saat sekize kadar çalışmam lazım. Sorun değil, daha geç gel. Kız kardeşimi getirebilir miyim? Tabii ki!
+o Merhaba! Sesin mutlu geliyor. Ne planlıyorsun?
+
+u advice | Meli, yasak, gerek yok | You should is meli or malı: içmelisin. Forbidden is yasak or a not form: içemezsin. Not necessary is gerek yok: beklemene gerek yok. If is se or sa: yorgunsan.
+w kural/kurallar; sorun/sorunlar; tavsiye/tavsiyeler; sağlık; stres; spor/sporlar; sebze/sebzeler; sigara içmek; denemek; tehlikeli
+s Daha çok su içmelisin. | içmelisin | içiyorsun, içtin | You should drink is içmelisin.
+s Burada sigara içemezsin. | içemezsin | içebilirsin, içersin | You may not is içemezsin.
+s Beklemene gerek yok. | yok | var, değil | It is not necessary is gerek yok.
+s Sekiz saat uyumaya çalış. | çalış | çalışıyor, çalıştı | Try, as a command, is çalış.
+s Yorgunsan mola ver. | Yorgunsan | Yorgunsun, Yorgunum | If you are tired is yorgunsan.
+s Sebze yemek önemli. | yemek | yiyor, ye | As a subject, the verb keeps its form in mek.
+r Yeni bir işim var ve hep yorgunum. Akşamları saatlerce telefona bakıyorum, sonra da uyuyamıyorum. Ne yapmalıyım? Doktor Lind cevap veriyor: Yatmadan bir saat önce telefonu başka bir odaya koymalısınız. Her gün aynı saatte kalkmaya çalışın. Öğlen de yürüyüşe çıkın: ışık ve hareket kahveden daha çok yardımcı olur.
+h Affedersiniz, burada yemek yiyemezsiniz. Ah, özür dilerim. Nerede yiyebilirim? Girişte bir kafe var. Bone takmam gerekiyor mu? Hayır, gerekmiyor ama önce duş almanız lazım.
+o Çok yorgunum. Yine kötü uyudum. Ne yapmalıyım?
+
+u complaint | For three days, could you please | For three days is üç gündür, with the present. Could you please is misiniz or mısınız after bilir: tamir edebilir misiniz. I would like to is istiyorum, more polite isterdim.
+w hata/hatalar; sipariş/siparişler; gecikme/gecikmeler; fiş/fişler; müşteri/müşteriler; tamir etmek; değiştirmek; şikâyet etmek; bozuk; yanlış
+s Isıtma üç gündür bozuk. | gündür | gün, günde | For three days, still going on, is üç gündür.
+s Çorba sipariş ettim, salata değil. | değil | yok, hayır | Not, with a thing, is değil.
+s Bugün tamir edebilir misiniz, lütfen? | misiniz | misin, miyim | To a stranger, the polite question ends in misiniz.
+s Bu gömleği değiştirmek istiyorum. | gömleği | gömlek, gömleğe | This shirt, as what you exchange, is gömleği.
+s Maalesef fişi kaybettim. | kaybettim | kaybediyorum, kaybetti | I have lost is kaybettim.
+s Tren iki saat gecikti. | gecikti | gecikiyor, geciktim | It was late is gecikti.
+r Sayın yetkili, geçen hafta sonu otelinizde kaldım. Maalesef memnun kalmadım. Duş bozuktu ve sıcak su yoktu. Resepsiyona iki kez söyledim ama kimse gelmedi. Kahvaltı güzeldi ve personel güler yüzlüydü. Yine de paramın bir kısmını geri almak istiyorum. Saygılarımla, Eva Novak
+h Affedersiniz, ben bunu sipariş etmedim. Ah, ne sipariş etmiştiniz? Pilavlı balık. Çok özür dilerim, hemen getiriyorum. İçecekler tabii ki bizden.
+o Merhaba. Nasıl yardımcı olabilirim?
+
+u people | The person who: en and an | The person who helped is yardım eden kişi: en or an on the verb does the work of who, and it comes before the person. With glasses is gözlüklü. To look like is benzemek, with e or a.
+w karakter/karakterler; saç/saçlar; gözlük/gözlükler; cana yakın; utangaç; komik; dürüst; sabırlı; gülmek; tanışmak
+s En iyi arkadaşım gözlüklü kadın. | gözlüklü | gözlük, gözlüksüz | With glasses is gözlüklü.
+s Babasına benziyor. | Babasına | Babası, Babasını | To look like takes a: babasına.
+s Bana yardım eden kişi o. | eden | etti, etmek | Who helped is yardım eden.
+s Onu on yıldır tanıyorum. | Onu | O, Ona | You know him: onu.
+s Üniversitede tanıştık. | tanıştık | tanıştım, tanışıyoruz | We met is tanıştık.
+s Utangaç ama çok komik. | ama | ve, çünkü | But is ama.
+r Lucia'yı on yıldır tanıyorum. Üniversitede, ikimizin de berbat bulduğu bir derste tanıştık. Kısa, koyu renk saçları var ve çok yüksek sesle gülüyor. Dürüst biri: hata yaptığımda bana söylüyor. Çok sabırlı değil ve hep geç kalıyor. Ama geçen yıl hastayken her gün gelen oydu.
+h Kardeşini nasıl tanıyacağım? Uzun boylu ve sakallı. Hep yeşil bir şapka takar. Peki nasıl biri? Biraz utangaç ama çok cana yakın. Ona futbolu sor, saatlerce konuşur.
+o Yarın arkadaşını ben karşılıyorum. Onu nasıl tanıyacağım?
+
+u experience | Before something else: gitmiştim | For what had happened before something else, use mişti: gitmiştim, I had left. After finishing is bitirdikten sonra. While waiting is beklerken. For two years is iki yıldır.
+w deneyim/deneyimler; macera/maceralar; yurt dışında; karar/kararlar; korku/korkular; cesaret; seyahat etmek; özlemek; vazgeçmek; birdenbire
+s Hiç yurt dışında yaşadın mı? | Hiç | Hep, Her | Ever, in a question, is hiç.
+s Aradığında çoktan gitmiştim. | gitmiştim | gittim, gidiyorum | I had left is gitmiştim.
+s İki yıldır öğreniyorum. | yıldır | yıl, yılda | For two years, still going on, is iki yıldır.
+s Hiç bu kadar güzel bir şey yemedim. | yemedim | yedim, yemiyorum | I have never eaten is hiç yemedim.
+s Beklerken yağmur başladı. | Beklerken | Bekledim, Beklemek | While waiting is beklerken.
+s Okulu bitirdikten sonra bir yıl seyahat ettim. | sonra | önce, kadar | After finishing is bitirdikten sonra.
+r Okulu bitirdikten sonra ne yapmak istediğimi bilmiyordum. Ailem üniversiteye gitmemi istiyordu ama ben Portekiz'e gittim ve bir çiftlikte çalıştım. İlk ay zordu: kimseyi anlamıyordum ve arkadaşlarımı özlüyordum. Ama vazgeçmedim. İlkbaharda artık Portekizce rüya görüyordum. Altı ay kalmayı planlamıştım. Sonunda iki yıl kaldım.
+h Hiç gerçekten korktun mu? Evet, bir kez dağlarda. Yolu kaybetmiştik ve hava kararıyordu. Ne yaptınız? Olduğumuz yerde kaldık ve sabahı bekledik. Doğru karardı.
+o Hiç gerçekten korktun mu?
+
+u opinion | Bence, rağmen, bu yüzden | In my opinion is bence. Although is rağmen, after a changed verb: yağmur yağmasına rağmen. Therefore is bu yüzden. To agree with someone is katılmak, with a or e: sana katılıyorum.
+w görüş/görüşler; neden/nedenler; avantaj/avantajlar; dezavantaj/dezavantajlar; toplum/toplumlar; katılmak; ikna etmek; rağmen; bu yüzden; öte yandan
+s Bence şehir çok pahalı. | Bence | Sence, Ben | In my opinion is bence.
+s Yağmur yağmasına rağmen yürüyüşe çıktık. | rağmen | için, göre | Although is rağmen.
+s Sana katılıyorum ama başka bir neden daha var. | Sana | Seni, Sen | To agree with you takes sana.
+s Bunun doğru olduğunu düşünmüyorum. | düşünmüyorum | düşünüyorum, düşünmüyor | I do not think is düşünmüyorum.
+s Birçok insan evde çalışıyor, bu yüzden sokaklar daha boş. | yüzden | kadar, rağmen | Therefore is bu yüzden.
+s Bir yandan pratik, öte yandan pahalı. | öte | bu, o zaman | On the other hand is öte yandan.
+r Belediye merkezi arabalara kapatmak istiyor. Bence bu doğru. Hava daha iyi olacak ve çocuklar dışarıda oynayabilecek. Elbette dezavantajlar da var: uzağa yürüyemeyen yaşlıların başka bir çözüme ihtiyacı var, bazı dükkânlar da müşteri kaybetmekten korkuyor. Ancak başka şehirlerde arabalar gittikten sonra dükkânlar daha çok kazandı. Bu yüzden bir yıl denemeli, sonra karar vermeliyiz.
+h Evden çalışmayı seviyorum çünkü günde iki saat kazanıyorum. Gerçekten mi? Ben iş arkadaşlarımı özlüyorum, bazıları oldukça gürültülü olsa da. Doğru, insanlarla daha az konuşuyorsun. Benim için haftada iki gün evden çalışmak ideal olurdu.
+o Merkezi arabalara kapatmak istiyorlar. Sen ne düşünüyorsun?
+
+u conditions | If: se, saydı, olsaydı | For something possible, use rsa or rse: yağmur yağarsa. For something unreal, use olsaydı and then the ending rdim: vaktim olsaydı öğrenirdim. Otherwise is yoksa.
+w koşul/koşullar; şans/şanslar; olasılık/olasılıklar; risk/riskler; sigorta/sigortalar; talih; bağlı olmak; olmak; yoksa; muhtemelen
+s Daha çok vaktim olsaydı resim yapmayı öğrenirdim. | olsaydı | olursa, oldu | For something unreal, use olsaydı.
+s Benim yerimde olsan ne yapardın? | yapardın | yapıyorsun, yaptın | You would do is yapardın.
+s Yağmur yağarsa evde kalırız. | yağarsa | yağdı, yağsaydı | A real possibility takes yağarsa.
+s Acele etsen iyi olur, yoksa treni kaçırırsın. | yoksa | çünkü, ama | Otherwise is yoksa.
+s Kaça mal olduğuna bağlı. | bağlı | bağ, bağlamak | It depends on is bağlı.
+s Gelsen sevinirdim. | sevinirdim | seviniyorum, sevindim | I would be happy is sevinirdim.
+r Sokaktaki insanlara sorduk. Kırk beş yaşındaki Teresa hemen işi bırakır ve deniz kenarında küçük bir ev alırdı. Yirmi üç yaşındaki Amir yarısını annesiyle babasına verirdi çünkü onlar olmasa asla okuyamazdı. Sadece yaşlı Holm Bey heyecanlanmadı: Bir milyonum olsaydı herhâlde kötü uyurdum, dedi. Bir bahçem, bir köpeğim ve iyi komşularım var. O para ne işime yarar?
+h Senin yerinde olsam arabayı satardım. Peki ya iş için lazım olursa? O zaman trene bin. Ya tren gelmezse? O zaman yılda bir kez geç kalırsın. Bu sigortadan daha ucuz.
+o Bir milyon kazandığını düşün. İlk önce ne yapardın?
+
+u media | What others said | She said that she had no time is vakti olmadığını söyledi: the verb takes dığı and an ending. News you did not see yourself takes miş: müze ücretsiz olacakmış. Was published is yayımlandı.
+w haber/haberler; makale/makaleler; kaynak/kaynaklar; başlık/başlıklar; reklam/reklamlar; söylenti/söylentiler; yayımlamak; iddia etmek; kontrol etmek; güvenilir
+s Vakti olmadığını söyledi. | olmadığını | olduğunu, olmadı | That she had not is olmadığını.
+s Bana makaleyi okuyup okumadığımı sordu. | sordu | söyledi, dedi | To ask is sormak: sordu.
+s Rapor dün yayımlandı. | yayımlandı | yayımladı, yayımlanıyor | Was published is yayımlandı.
+s Biri bana dükkânın kapandığını söyledi. | Biri | Bir şey, Hiç kimse | Someone is biri.
+s Bunu kimin yazdığını bilmiyorum. | kimin | neyin, kime | Who wrote it, inside the sentence, is kimin yazdığını.
+s Bana gönderdiğin fotoğraf eski. | gönderdiğin | gönderdin, gönderen | That you sent is gönderdiğin.
+r Pazartesi günü biri internette, şehrimizdeki tek sinemanın kapanacağını yazdı. Salıya kadar üç yüz kişi mesajı paylaşmış, bir gazete de yayımlamıştı. Kimse sahibine sormamıştı. Sonunda bir gazeteci onu aradığında kadın güldü. Sadece çatıyı onardığını ve sinemanın iki hafta sonra yeniden açılacağını söyledi. Mesaj hâlâ internette duruyor. Düzeltme ise on bir kez paylaşıldı.
+h Duydun mu? Müze mayıstan itibaren ücretsiz olacakmış. Kim söyledi? Bir iş arkadaşım anlattı. Ben sadece pazar günleri ücretsiz olduğunu okudum. Nerede okudun? Müzenin kendi sitesinde.
+o Şaşırmış görünüyorsun. Bir haber mi duydun?
+
+u career | Verbs with their endings | Many verbs need a fixed ending on the word before them: başvurmak takes a or e (işe başvuruyorum), sorumlu takes dan or den (beş kişiden sorumlu), alışkın takes a or e (çalışmaya alışkınım).
+w başvuru/başvurular; iş görüşmesi/iş görüşmeleri; maaş/maaşlar; eğitim/eğitimler; beceri/beceriler; sorumluluk/sorumluluklar; ekip/ekipler; başvurmak; kazanmak; başarılı
+s İlan ettiğiniz işe başvuruyorum. | işe | işi, işten | To apply takes e: işe.
+s Çocuklarla çalışmak ilgimi çekiyor. | Çocuklarla | Çocuklar, Çocuklara | With children is çocuklarla.
+s O beş çalışandan sorumlu. | çalışandan | çalışana, çalışan | Responsible takes dan: çalışandan.
+s Ne kadar kazanacağımı bilmek isterdim. | isterdim | istedim, ister | I would like is isterdim.
+s Ekip içinde çalışmaya alışkınım. | çalışmaya | çalışmak, çalışmayı | Used to takes ya: çalışmaya.
+s Son işimden ayrıldım çünkü daha çok öğrenmek istiyordum. | ayrıldım | ayrılıyorum, ayrıldı | I left is ayrıldım.
+r Sayın Berg, ilanınızı okudum ve kitapçınızdaki işe başvurmak istiyorum. Son üç yıldır bir kütüphanede çalışıyorum ve orada çocuk kitaplarından sorumluyum. İnsanlarla çalışmaya alışkınım ve üç dil konuşuyorum. Kütüphane sonbaharda kapanacağı için yeni bir iş arıyorum. Bir görüşmede size daha fazlasını anlatmaktan memnuniyet duyarım. Saygılarımla, Milan Horak
+h Neden bizimle çalışmak istiyorsunuz? Çünkü daha fazla sorumluluk almak istiyorum. Hangi konuda daha az iyisiniz? Bazen hayır demekte zorlanıyorum. Dürüst bir cevap. Ne zaman başlayabilirsiniz? Martın ilk haftasında.
+o Merhaba! Bana biraz kendinizden bahseder misiniz?
+
+u nature | Ne kadar ... o kadar | The more, the more is ne kadar çok ... o kadar çok. In order to is mek için. Instead of is mek yerine. Must be protected is korunmalı: n makes the passive.
+w çevre; iklim/iklimler; orman/ormanlar; çöp/çöpler; enerji/enerjiler; korumak; israf etmek; azaltmak; zararlı; sürdürülebilir
+s Ne kadar çok alırsak o kadar çok atıyoruz. | kadar | daha, için | The pair is ne kadar ... o kadar.
+s Orman korunmalı. | korunmalı | korumalı, koruyor | Must be protected is korunmalı.
+s Araba kullanmak yerine bisiklete biniyorum. | yerine | için, gibi | Instead of is yerine.
+s Para biriktirmek için daha az su kullanıyoruz. | için | yerine, kadar | In order to is için.
+s Nehir eskisinden daha temiz. | eskisinden | eskisi, eskisine | Than it used to be is eskisinden.
+s Ağaçlar olmasaydı şehir çok daha sıcak olurdu. | olurdu | oldu, olur | It would be is olurdu.
+r Her ayın ilk cumartesisi on gönüllü eski bir okulda buluşuyor. Başkalarının atacağı şeyleri onarıyorlar: lambalar, ekmek kızartma makineleri, pantolonlar. Para ödenmiyor ama kalıp yardım etmek gerekiyor. Kafeyi kuran Olga, insanlar nasıl yapıldığını böyle öğreniyor, diyor. Geçen yıl dört yüz şey onarıldı. En zoru, 1962'den beri çalışmayan bir saatti. Şimdi sadece beş dakika geri kalıyor.
+h Su faturamız geçen yılın iki katıydı. Nedenini buldunuz mu? Evet, tuvalet aylardır bozukmuş. Yani bahçe değil miydi? Hayır. Kendimiz onardık ve şimdi üçte bir daha az kullanıyoruz.
+o Bu binada çok fazla şey atıyoruz. Bir fikrin var mı?
+
+u process | The passive: il and in | The passive adds il, ıl, ul, ül or n to the verb: yapmak, yapılmak; yayımlamak, yayımlanmak. It is assumed that is varsayılıyor. By hand is elle.
+w süreç/süreçler; önlem/önlemler; araştırma/araştırmalar; gelişme/gelişmeler; sonuç/sonuçlar; etki/etkiler; üretmek; test etmek; geliştirmek; giderek
+s Köprü yeniden yapılıyor. | yapılıyor | yapıyor, yapıldı | Is being built is yapılıyor.
+s Sonuçlar henüz yayımlanmadı. | yayımlanmadı | yayımlamadı, yayımlandı | Have not been published is yayımlanmadı.
+s İlacın önce test edilmesi gerekiyordu. | edilmesi | etmesi, edildi | To be tested is test edilmesi.
+s Fiyatların artacağı varsayılıyor. | varsayılıyor | varsayıyor, varsaydı | It is assumed is varsayılıyor.
+s Bu şarap elle yapılıyor. | elle | el, elde | By hand is elle.
+s Bu konuda hiçbir şey yapılamadı. | yapılamadı | yapılabildi, yapamadı | Could not be done is yapılamadı.
+r Kahve içilmeden önce uzun bir yol kat eder. Meyveler elle toplanır çünkü hepsi aynı anda olgunlaşmaz. Sonra çekirdekler yıkanır, iki haftaya kadar güneşte kurutulur ve ayıklanır. Ancak taşındıktan sonra kavrulur, çünkü kavrulmuş kahve birkaç hafta içinde aromasını kaybeder. Tek bir fincan için yüzden fazla çekirdek gerektiği tahmin ediliyor. Onu yetiştiren çiftçiler, ödenen paranın yalnızca küçük bir kısmını alıyor.
+h Tiyatro bir yıldır kapalı. Yıkılacağını duymuştum. Hayır, yenileniyor. İlkbaharda bitmesi gerekiyordu ama duvarlarda asbest bulundu. Yani o temizlenene kadar hiçbir şey yapılamaz.
+o Lütfen gruba sürecinizin nasıl işlediğini açıklayın.
+
+u regret | If I had known | For an unreal past, use seydi or saydı and then the ending rdim: bilseydim gelirdim. I should have is meliydim or malıydım: sormalıydım. As if is sanki ... gibi. I wish is keşke.
+w pişmanlık/pişmanlıklar; sonuç olarak doğan şey; fırsat/fırsatlar; sitem/sitemler; suç/suçlar; kaçınmak; farkına varmak; özür dilemek; affetmek; geriye bakınca
+s Bunu bilseydim daha erken gelirdim. | bilseydim | bilirsem, biliyordum | If I had known is bilseydim.
+s Önce sana sormalıydım. | sormalıydım | sormalıyım, sordum | I should have asked is sormalıydım.
+s Bana söyleyebilirdin. | söyleyebilirdin | söyleyebilirsin, söyledin | You could have told me is söyleyebilirdin.
+s Sanki hiçbir şey olmamış gibi davranıyor. | Sanki | Keşke, Belki | As if starts with sanki.
+s Keşke daha sabırlı olsaydım. | Keşke | Sanki, Belki | I wish is keşke.
+s Senin yardımın olmadan başaramazdım. | başaramazdım | başarırım, başaramıyorum | I would not have managed is başaramazdım.
+r Henrik yirmi yıl boyunca hiç göndermediği bir mektubu yanında taşıdı. Mektupta kardeşinden özür diliyordu. Babalarının evi yüzünden kavga etmeselerdi, diye düşünürdü sık sık, çocuklarının birlikte büyüdüğünü görürlerdi. Sonunda zili çaldığında kapıyı genç bir kadın açtı. Ona sanki onu bekliyormuş gibi baktı. Siz amcam olmalısınız, dedi. Hep geleceğinizi söylerdi.
+h Şimdiye kadar plajda olabilirdik. Biliyorum, iki alarm kurmalıydım. Sadece senin suçun değil. Ben de biletleri kontrol edebilirdim. Neyse, o uçağa yetişseydik o iki müzisyenle asla tanışmazdık.
+o Bugün farklı vereceğin bir karar var mı?
+
+u argue | Concede and doubt | Even if is bile olsa or olsa bile. I doubt that is şüpheliyim, after dığından: çözeceğinden şüpheliyim. Not only ... but also is sadece ... değil, aynı zamanda. Provided that is şartıyla.
+w argüman/argümanlar; iddia/iddialar; kanıt/kanıtlar; itiraz/itirazlar; çelişki/çelişkiler; uzlaşma/uzlaşmalar; vurgulamak; şüphe etmek; yine de; şartıyla
+s Bu doğru olsa bile hiçbir şeyi değiştirmezdi. | bile | gibi, kadar | Even if is olsa bile.
+s Bunun sorunu çözeceğinden şüpheliyim. | şüpheliyim | eminim, şüpheli | I am doubtful is şüpheliyim.
+s Sadece daha ucuz değil, aynı zamanda daha güvenli. | Sadece | Hepsi, Belki | Not only is sadece ... değil.
+s İşe yaradığına dair kanıt yok. | yok | var, değil | There is no is yok.
+s Herkesin aynı miktarı ödemesi şartıyla anlaşabiliriz. | şartıyla | rağmen, yerine | Provided that is şartıyla.
+s Araştırma yeni; yine de şimdiden eleştiriliyor. | yine | gene mi, yeni | Nevertheless is yine de.
+r Dört günlük haftayı savunanlar, dinlenmiş insanların daha iyi çalıştığını öne sürüyor ve birkaç deneme onları haklı çıkarıyor gibi: üretim aynı kalırken hastalık izinleri üçte bir azaldı. Eleştirenler ise bu denemelerin çoğunlukla ofislerde yapıldığını söylüyor. Bir hemşire, cuma günü izinli diye hastalara daha hızlı bakamaz. Bu doğru, ama bu daha kısa haftalara karşı değil, daha çok hemşire işe almak için bir argüman. Yine de değişikliğin hiçbir şeye mal olmayacağına söz veren kişi gerçeğin tamamını söylemiyor.
+h Siz turizmin eski şehri mahvettiğini söylüyorsunuz. Ben kontrolsüz turizm diyorum. Ama ziyaretçiler olmasa restoranların yarısı kapanır. Bunu inkâr etmiyorum. Günde on bin ziyaretçiye ihtiyacımız olduğundan şüpheliyim. O hâlde ne öneriyorsunuz? Önce burada oturanlara sorulması şartıyla bir sınır.
+o Bence köyde yaşamak şehirde yaşamaktan daha iyi. Sen ne düşünüyorsun?
+
+u negotiate | Formal proposals | I suggest that we is meyi or mayı öneriyorum: ertelemeyi öneriyorum. As soon as is ır ırmaz: imzalanır imzalanmaz. Given is göz önüne alındığında. Under these conditions is bu koşullarda.
+w toplantı/toplantılar; öneri/öneriler; son tarih/son tarihler; sözleşme/sözleşmeler; bütçe/bütçeler; anlaşma/anlaşmalar; pazarlık etmek; ertelemek; önermek; olur olmaz
+s Toplantıyı ertelemeyi öneriyorum. | ertelemeyi | ertelemek, erteledik | What you suggest takes yi: ertelemeyi.
+s Sözleşme imzalanır imzalanmaz başlayabiliriz. | imzalanmaz | imzalandı, imzalanıyor | As soon as repeats the verb: imzalanır imzalanmaz.
+s Bu koşullarda o fiyatı kabul edemeyiz. | koşullarda | koşullar, koşulları | Under these conditions is bu koşullarda.
+s İlk noktaya geri dönebilir miyiz? | noktaya | nokta, noktada | Back to the point takes ya: noktaya.
+s Bize rakamları gönderebilirseniz iyi olur. | gönderebilirseniz | gönderdiniz, gönderin | If you could send is gönderebilirseniz.
+s Kısa süre göz önüne alındığında daha çok kişiye ihtiyacımız var. | alındığında | aldı, almak | Given is göz önüne alındığında.
+r Katılanlar: Okafor Hanım, Lind Bey, Sato Hanım. Lind Bey, tedarikçinin kararlaştırılan tarihe yetişemeyeceğini ve dört hafta daha istediğini bildirdi. Sato Hanım, bu durumda müşterinin para iadesi hakkı olacağına dikkat çekti. Okafor Hanım'ın ayın onuna kadar kısmi bir teslimat için görüşmesi kararlaştırıldı. Tedarikçi reddederse ikinci bir firmayla iletişime geçilecek. Bütçe konusu bir sonraki toplantıya ertelendi.
+h Teklifiniz ilginç ama fiyat bütçemizin üzerinde. Ne kadar harcayabilirsiniz? Yüzde on daha az. Bir yıl yerine iki yıllık sipariş verirseniz bu mümkün olur. Bunu patronumla konuşmam gerekir. Size cumaya kadar haber veririm.
+o Teklifimize bakabildiniz mi?
+
+u society | Whoever, regardless of | Whoever moves here is buraya taşınan herkes. Whose parents migrated is anne babası göç etmiş. Not this but that is değil: para değil, zaman eksik. More and more is giderek daha çok.
+w kuşak/kuşaklar; gelenek/gelenekler; önyargı/önyargılar; eşitlik; gönüllü/gönüllüler; azınlık/azınlıklar; ait olmak; uyum sağlamak; saygı duymak; giderek daha fazla
+s Giderek daha fazla insan yalnız yaşıyor. | fazla | az, çoğu | More and more is giderek daha fazla.
+s Anne babası göç etmiş insanlar çoğu zaman iki dil konuşur. | etmiş | etti, eder | Who have migrated is göç etmiş.
+s Eksik olan para değil, zaman. | değil | yok, hayır | Not this but that uses değil.
+s Buraya taşınan herkes dili öğrenmeli. | taşınan | taşındı, taşınmak | Whoever moves is taşınan herkes.
+s Yaşlandıkça bu beni daha az rahatsız ediyor. | Yaşlandıkça | Yaşlandım, Yaşlanmak | The older I get is yaşlandıkça.
+s Yaş ne olursa olsun herkes katılabilir. | herkes | biri, hiç kimse | Everyone is herkes.
+r Sokağın sonundaki binada on iki emekli, otuz öğrenciyle yan yana yaşıyor. Kira düşük, ama bir şartla: her öğrenci ayda otuz saatini yaşlı sakinlerle geçiriyor. Kimi yemek yapıyor, kimi akıllı telefonları anlatıyor, biri de sadece satranç oynuyor. Konut sıkıntısına çözüm olarak planlanan şey bambaşka bir şeye dönüştü. Ben onlara yardım ettiğimi sanıyordum, diyor kendi büyükannesiyle dedesi dört bin kilometre uzakta yaşayan Yusuf. Bunun tam tersi olduğunu fark etmem bir yılımı aldı.
+h Evde iki dil konuşuyoruz, hangisi önce gelirse. Bu çocukların kafasını karıştırmıyor mu? Eskiden öyle sanılırdı ama araştırmalar tersini gösterdi. Benim ailem bir öğretmen tavsiye ettiği için benimle kendi dilini konuşmayı bıraktı. Çok yazık. Evet, bugün o dili akşam kursunda öğreniyorum.
+o Bazen gençlerle yaşlıların farklı dünyalarda yaşadığını düşünüyorum. Katılıyor musun?
+
+u technology | Without anyone noticing | Without anyone noticing is kimse fark etmeden: meden or madan means without doing. It is worth reading is okumaya değer. Hardly ... when is daha yeni ... ki. Whether or not repeats the verb: olup olmayacağı.
+w cihaz/cihazlar; veri/veriler; gizlilik; yapay zekâ; icat/icatlar; ilerleme/ilerlemeler; yerini almak; güvenmek; saklamak; sözde
+s 2050'ye kadar arabaların çoğu değiştirilmiş olacak. | olacak | oldu, oluyor | Will have been is olacak.
+s Veriler kimse fark etmeden saklanıyor. | etmeden | etti, etmek | Without noticing is fark etmeden.
+s Küçük yazıları okumaya değer. | değer | değil, değerli | It is worth it is değer.
+s Telefonu daha yeni almıştım ki yenisi çıktı. | ki | mi, ve | Hardly ... when joins with ki.
+s Anlamadığımız makinelere güveniyoruz. | makinelere | makineler, makineleri | To rely on takes e: makinelere.
+s Soru, olup olmayacağı değil, ne zaman olacağı. | zaman | kadar, için | When is ne zaman.
+r Program iki milyon röntgen filmine bakmıştı, bir doktorun ömrü boyunca göreceğinden daha fazla. Testte uzmanlardan daha çok tümör buldu. Buna rağmen hastane onu yalnızca ikinci görüş olarak kullanmaya karar verdi. Nedeni utandırıcı bir keşifti: bazı vakalarda program hastalığı değil, tesadüfen ağır hastalar için kullanılan röntgen cihazının türünü tanımıştı. Yanlış nedenle doğru sonuca varıyordu. Bir doktora neden diye sorulabilir. Makine cevap veremiyordu.
+h Buzdolabım bana az önce çok süt içtiğimi söyledi. Şaka yapıyorsun. Hayır, aldığım her şeyi kaydediyor ve verileri üreticiye gönderiyor. Bunu kabul ettin mi? Görünüşe göre evet, koşulların kırk birinci sayfasında. Ben olsam fişini çekerdim. O zaman süt bozulur.
+o Ben diyorum ki, daha az hata yapan makine karar versin. Karşı mısın?
+
+u nuance | Careful statements | Miş marks news you did not see yourself: ülkeyi terk etmiş, he is said to have left. Olabilir softens agreement, gibi görünüyor softens a claim. By no means is hiç de.
+w varsayım/varsayımlar; eğilim/eğilimler; yaklaşık olarak; iddiaya göre; ima etmek; çıtlatmak; hatırı sayılır; belirsiz; bir dereceye kadar; bildiğim kadarıyla
+s Ülkeyi terk etmiş. | etmiş | etti, edecek | News you did not see yourself takes miş.
+s Pekâlâ öyle olabilir ama bu pek bir şey kanıtlamaz. | olabilir | olamaz, oldu | That may be is olabilir.
+s Kimseye sorulmadığı izlenimine kapılabilirsiniz. | Kimseye | Birine, Kimse | Nobody was asked takes e: kimseye.
+s Rakamlara temkinli yaklaşmak gerekir. | gerekir | gerekmez, gerekti | One should is gerekir.
+s Bir şeyi gözden kaçırmış gibi görünüyor. | gibi | kadar, için | It seems as if is gibi görünüyor.
+s Kabul edeceği hiç de kesin değil. | değil | yok, hayır | Not certain is kesin değil.
+r Bakan, herhangi bir karar alınmadığını duyurdu. Bakanlıkların dilini bilenler kulak kesildi. Karar alınmadı demek, plan yok demek değildi; plan hakkında henüz konuşulmaması gerekiyor demekti. Muhalefetin haftalar önce bir kopya aldığı söyleniyor. Bir sözcü yorum yapmayı reddetti, ki bu da bilindiği gibi bir yorumdur.
+h Yani proje başarısız mı oldu? Ben öyle demezdim. Siz nasıl derdiniz? Beklentileri tam olarak karşılamadı diyelim. Ne kadar? Hatırı sayılır ölçüde. Yani başarısız oldu. Aramızda kalsın, evet.
+o Projenizin başarısız olduğu söyleniyor. Doğru mu?
+
+u academic | Impersonal academic style | Scholarly Turkish uses the passive: incelenmektedir, sonucuna varılamaz. The ending mekte or makta sounds formal. Neither ... nor is ne ... ne de. With regard to is açısından or gelince.
+w hipotez/hipotezler; tez/tezler; yöntem/yöntemler; örneklem/örneklemler; korelasyon/korelasyonlar; sebep/sebepler; incelemek; çürütmek; anlamlı; açısından
+s Bu çalışma, uykunun belleği nasıl etkilediğini incelemektedir. | incelemektedir | incelenmektedir, inceledi mi | The study examines is incelemektedir.
+s Buradan birinin diğerine neden olduğu sonucuna varılamaz. | varılamaz | varılabilir, varamadı | It cannot be concluded is varılamaz.
+s Yöntem açısından iki itiraz dile getirilmelidir. | açısından | rağmen, yerine | With regard to is açısından.
+s Hipotez ne doğrulandı ne de çürütüldü. | ne | ve, ya | Neither ... nor is ne ... ne de.
+s Daha önce belirtildiği gibi, örneklem küçüktü. | gibi | kadar, için | As, for what was said, is gibi.
+s Sonuçlar önceki bulgularla uyumludur. | bulgularla | bulgular, bulgulara | Consistent with takes la: bulgularla.
+r Leyleklerin çok olduğu bölgelerde daha çok çocuk doğar. Sıkça alıntılanan bir makalenin gülümseyerek gösterdiği gibi, korelasyon istatistiksel olarak anlamlıdır. Elbette bebekleri leylekler getirmez. Büyük kırsal bölgelerde ikisinden de daha çok vardır: daha çok yuva ve daha çok insan. Örneği bu kadar yararlı kılan, apaçık olmasıdır. Konu beslenme, eğitim ya da ekranlar olunca aynı hata kolayca gözden kaçar, hele sonuç zaten inandığımız şeyi doğruluyorsa.
+h Örnekleminiz yirmi dört öğrenciden oluşuyordu. Bu biraz az değil mi? Az, tartışma bölümünde de bunu söylüyorum. O zaman başlıkta neden bu kadar genel sonuçlar çıkarıyorsunuz? Başlık derginin fikriydi. Benimkinde soru işareti vardı.
+o Örnekleminiz oldukça küçük. Vardığınız sonucu nasıl savunuyorsunuz?
+
+u politics | Demands and unreal pasts | They demanded that is masını or mesini talep ettiler: kaldırılmasını. If the law had been passed is yasa kabul edilseydi. However you look at it is nasıl bakılırsa bakılsın. To accuse of is ... makla suçlamak.
+w seçim/seçimler; hükümet/hükümetler; yasa/yasalar; vergi/vergiler; çoğunluk/çoğunluklar; muhalefet; oy vermek; kaldırmak; talep etmek; lehine
+s Yasa kabul edilseydi binlerce insan evini kaybederdi. | edilseydi | edilirse, edildi | If it had been passed is edilseydi.
+s Hükümet uyarıları görmezden gelmekle suçlanıyor. | gelmekle | gelmek, gelmeye | Accused of takes le: gelmekle.
+s Nasıl bakılırsa bakılsın, birinin ödemesi gerekiyor. | bakılsın | bakıldı, bakıyor | However one looks is nasıl bakılırsa bakılsın.
+s Verginin kaldırılmasını talep ettiler. | kaldırılmasını | kaldırmak, kaldırıldı | That it be abolished is kaldırılmasını.
+s Parti, özellikle genç seçmenler sayesinde kazandı. | sayesinde | yüzünden, rağmen | Thanks to is sayesinde.
+s Sözün tutulup tutulmayacağını göreceğiz. | göreceğiz | gördük, görüyoruz | We will see is göreceğiz.
+r Meclis salı günleri saat üçte toplanıyor, yani hakkında karar verdiği insanların çoğu işteyken. Yıllarca salonda boş bir sandalye durdu; eski bir belediye başkanının şakasıydı: vatandaşın yeri. Geçen ilkbaharda bir fırıncı kadın ona oturdu ve söz istedi. Bunu yasaklayan bir kural olmadığı için konuşmasına izin verildi. O günden beri sandalye her salı dolu, toplantılar bir saat daha uzun sürüyor ve iki karar geri alındı. Sandalyenin kaldırılması önerisi tek oyla reddedildi.
+h Katılım son otuz yılın en düşüğüydü. Bu akşam kim kazanırsa kazansın, onu halkın ancak dörtte biri seçmiş olacak. Bu, sonuçtan şüphe etmek için bir neden değil. Sonuçtan değil. Coşkudan şüphe etmek için bir neden.
+o Herkes konuşursa hiç bitiremeyiz. Beni ikna edin.
+
+u idioms | Fixed expressions | Idioms are learned whole. Bıkmak is to be fed up with, lafı dolandırmak (to wind the talk around) is to beat about the bush, yanına kâr kalmak is to get away with it.
+w deyim/deyimler; argo; fıkra/fıkralar; yanlış anlama/yanlış anlamalar; kelimesi kelimesine; mecazi anlamda; takılmak; abartmak; buzları eritmek; sana kalmış
+s Er ya da geç ortaya çıkacak. | geç | erken, sonra | Sooner or later is er ya da geç.
+s Beklemekten bıktım. | bıktım | baktım, bıktı | I am fed up is bıktım.
+s Lafı dolandırma, bana gerçeği söyle. | Lafı | Yolu, Suyu | Turkish winds the talk around: lafı.
+s Yine yanına kâr kaldı. | kâr | kar, zarar | It stayed with him as profit: kâr. Kar without the hat is snow.
+s Pireyi deve yapmaya değmez. | deve | at, fil | Turkish makes a camel out of a flea.
+s İti an, çomağı hazırla! | an | al, ver | Mention him is an: mention the dog and get the stick ready.
+r Buraya taşındığımda var olan bütün sınavları geçmiştim. İlk haftamda bir iş arkadaşım bardaktan boşanırcasına yağıyor dedi, ben de pencereden bardağı aradım. Ders kitapları insanların yazdığı dili öğretir. Kimse sana nasılsın sözünün bir soru olmadığını ya da ilginç sözünün berbat anlamına gelebileceğini söylemez. Söylediği şeyi kastetmeyen cümlelerin bir listesini tutuyordum. Bir yıl sonra üç yüz madde olmuştu. İki yıl sonra artık onları fark etmiyordum ve sanırım asıl sınav buydu.
+h Parti nasıldı? Buzlar çabuk eridi diyelim: Marek pastayı düşürdü. Olamaz! Kimin üstüne? Patronun üstüne. Eee? Gözünden yaş gelene kadar güldü. Sonra yerden en büyük parçayı aldı.
+o Burada tanıdığınız biri var mı, yoksa siz de yemeklerin yanına mı saklanıyorsunuz?
+
+u formal | Official letters | Official letters open with Sayın yetkili and use fixed phrases: işbu yazıyla, üzülerek bildiririz, minnettar olurum. They close with saygılarımla. Should you have questions is sorularınız olursa.
+w talep/talepler; şikâyet dilekçesi/şikâyet dilekçeleri; ek/ekler; yükümlülük/yükümlülükler; yönetmelik/yönetmelikler; başvuran/başvuranlar; bilgilendirmek; onaylamak; reddetmek; uyarınca
+s İşbu yazıyla mektubunuzu aldığımı teyit ederim. | ederim | ettim, eder | I hereby confirm is teyit ederim.
+s Başvurunuzun reddedildiğini üzülerek bildiririz. | bildiririz | bildirdi, bilirim | We inform you is bildiririz.
+s Benimle iletişime geçmekten çekinmeyin. | çekinmeyin | çekinin, çekiniyor | Do not hesitate is çekinmeyin.
+s Hızlı bir yanıt için minnettar olurum. | olurum | oldum, olur | I would be is olurum.
+s Belgeler en geç 1 Mart'a kadar teslim edilmelidir. | geç | sonra, erken | At the latest is en geç.
+s Sorularınız olursa lütfen bizi arayın. | olursa | oldu, olsaydı | Should you have is olursa.
+r Sayın yetkili, park izni başvurumun reddedildiği 4 Mayıs tarihli kararınıza itiraz ediyorum. Gerekçe olarak adresimin bölge dışında kaldığı belirtilmiş. Oysa kendi internet sitenizdeki haritaya göre 1 ile 30 arasındaki kapı numaraları bölgeye dahildir; ben 28 numarada oturuyorum. Haritanın ve kira sözleşmemin birer kopyasını ekte sunuyorum. Kararın yeniden incelenmesini ve bu mektubun alındığının yazılı olarak bildirilmesini rica ederim. Saygılarımla, Clara Moreau
+h Başvurunuz eksik. Ne eksik? 12b formu. Kimse bana bu formdan söz etmedi. Ayın üçündeki mektupta yazıyor. O mektubu hiç almadım. Biz de bu yüzden size bir tane daha gönderdik. Ne zaman? Öbür gün.
+o Başvurunuz reddedildi. Konu nedir?
+
+u arts | Judge a work | What is remarkable is dikkat çekici olan. Far from being boring is sıkıcı olmak şöyle dursun. He succeeds in is mayı or meyi başarıyor. Hardly any other is neredeyse hiçbir başka.
+w sergi/sergiler; roman/romanlar; olay örgüsü/olay örgüleri; yazar/yazarlar; izleyici/izleyiciler; sahne/sahneler; yorumlamak; duygulandırmak; dikkat çekici; yüzeysel
+s Neredeyse başka hiçbir roman beni bu kadar etkilemedi. | etkilemedi | etkiledi, etkiliyor | After hiçbir, the verb takes a not: etkilemedi.
+s Filmde dikkat çekici olan, sessizliği. | olan | oldu, olmak | What is is olan.
+s Oyun, bir savaşın kıyısındaki bir otelde geçiyor. | otelde | otel, otele | It is set in a hotel: otelde.
+s İkinci yarı sıkıcı olmak şöyle dursun, parlak. | dursun | durdu, durma | Far from being is şöyle dursun.
+s Yazar bizi kendimize güldürmeyi başarıyor. | güldürmeyi | gülmek, güldü | To make laugh is güldürmek, here güldürmeyi.
+s Kimin suçlu olduğuna karar vermeyi izleyiciye bırakıyor. | izleyiciye | izleyici, izleyiciyi | It leaves it to the audience: izleyiciye.
+r Doksan dakika boyunca bu filmde neredeyse hiçbir şey olmuyor: yaşlı bir çift bir evi boşaltıyor. Ellerine aldıkları her eşyaya birkaç saniye tanınıyor: bir fincan, bir karne, artık hiçbir kilide uymayan bir anahtar. Yönetmen, ikisinin söylemediklerinden kayıp bir çocuğun hikâyesini bizim kurmamıza güveniyor. Bu bazılarını sıkacak. Bakmaya hazır olanlar ise sinemadan çıkıp uzun süredir konuşmadıkları birini arayacak. Bir kusur gizlenmemeli: müzik, görüntülerin bize çoktan söylediğini açıklıyor.
+h Sonunu anlamadım. Benim hoşuma giden de tam buydu. Peki penceredeki adam kimdi? Belki hiç kimse. Belki de izleyen bizdik. Bu biraz zorlama. O zaman neden tam o anda koltuklarımızın üstündeki ışık yandı?
+o Hâlâ diyecek söz bulamıyorum. Sonu hakkında ne düşünüyorsun?
+
+u register | Tone between the lines | Kusura bakmayın ama announces a disagreement. En hafif deyimiyle warns that it was worse. Hepsi iyi hoş da dismisses an idea. Siz can sound warm, correct or icy, depending on who you say it to.
+w ironi; iğneleme/iğnelemeler; hafifseme; örtmece/örtmeceler; yan anlam/yan anlamlar; tepeden bakan; açık sözlü; üstü kapalı suçlamak; lafını sakınmak; şaka yollu
+s Kusura bakmayın ama bu saçmalık. | ama | ve, çünkü | The disagreement comes after ama.
+s Bu konuda yorum yapmam mümkün değil. | mümkün | mümkünse, olası mı | Possible is mümkün.
+s En hafif deyimiyle, memnun değildi. | hafif | ağır, küçük | To put it mildly is en hafif deyimiyle.
+s Hepsi iyi hoş da parayı kim ödeyecek? | kim | ne, kime | Who is kim.
+s Bu sefer gerçekten kendini aştın. | kendini | kendi, kendin | Yourself, as what you exceeded, is kendini.
+s Eleştirmek bana düşmez ama çatı eksik. | bana | beni, ben | It does not fall to me: bana.
+r Bizim şirkette kimse asla eleştirilmez. Hiçbir şey başaramayan bir çalışan her zaman çaba göstermiştir. İçki içen, girişkenliğiyle sevilmiştir; itiraz eden ise fikrini ifade etmeyi bilmiştir. Referans mektuplarının dili o kadar kibardır ki gizli bir şifreye dönüşmüş ve her gizli şifre gibi çoktan çözülmüştür. Böylece içten övgü imkânsız hâle gelmiştir. Geçenlerde bir iş arkadaşım için sadece iyi olduğunu yazdığımda, personel bölümü arayıp ne suç işlediğini sordu.
+h Ne cesur bir şapka. Cesur mu? Çoğu insan önce birine sorardı. Ben de birine sordum. Seni böyle dışarı mı bıraktı? O sendin, geçen hafta. O zaman çok kibar davranmış olmalıyım.
+o Ne cesur bir şapka. Kendin mi seçtin?
+
+u rhetoric | Figures that persuade | A question can make a point: aç olana özgürlük ne işe yarar? Contrast works in pairs: kolay olduğu için değil, doğru olduğu için. Granted is kabul ediyorum.
+w retorik; metafor/metaforlar; öncül/öncüller; safsata/safsatalar; inandırıcılık; kandırmadan ikna etmek; hitap etmek; hakkını teslim etmek; çarpıcı; tabiri caizse
+s Yiyecek hiçbir şeyi olmayan birine özgürlük ne işe yarar? | birine | biri, birini | Of use to somebody takes e: birine.
+s Kolay olduğu için değil, doğru olduğu için. | için | kadar, gibi | Because it is is olduğu için.
+s Kabul, planın zayıf yanları var; hiçbir şey yapmamanın daha çok. | çok | az, tek | More is daha çok.
+s Argüman öncülüyle ayakta durur ya da çöker. | çöker | çöktü, çökmek | A general truth takes çöker.
+s Bunu söyleyen, bundan ne çıktığını da söylemeli. | söylemeli | söyledi, söylüyor | Must say is söylemeli.
+s Daha önce hiç bu kadar az insan bu kadar çok şeye sahip olmamıştı. | olmamıştı | olmuştu, oldu | Had never been is hiç olmamıştı.
+r Hiçbir şey bir örnek kadar ikna etmez ve hiçbir şey onun kadar yanıltmaz. Sigaranın zararsız olduğunu göstermek isteyenin bize dedesini tanıtması yeter: doksan dört yaşında, günde iki paket. Dede gerçektir; öksürüğü sevimlidir; karşısında ise yalnızca kimseye sandalye ikram etmeyen rakamlar durur. İyi bir konuşmacı bunu bilir ve rakamlara bir yüz verir. Dürüst olanı, öbür tarafta kaç yüz olduğunu da ekler. İkincisinin bu kadar seyrek davet edilmesi ne yazık.
+h Geldiğiniz için teşekkürler diye başlıyorsunuz. Bunu herkes yapıyor. İşte tam da bu yüzden. Yarın hatırlamaları gereken cümleyle başlayın. Peki ya teşekkür? Sonunda, bitirdiğinize sevindiklerinde. Ya metnimi unutursam? Durun. İzleyiciler bunu derinlik sanır.
+o Buyurun. Beni ikna etmek için otuz saniyeniz var.
+
+u law | The language of law | Legal Turkish uses fixed forms: suçu ispatlanana kadar masumdur. Unless is madıkça or medikçe: kanıtlamadıkça. What is legal is yasal olan. The end justifies the means is amaç araçları meşru kılar.
+w adalet; hüküm/hükümler; delil/deliller; vicdan/vicdanlar; ikilem/ikilemler; emsal/emsaller; dava açmak; haklı çıkarmak; yükümlü olmak; bakılmaksızın
+s Kanunu bilmemek mazeret sayılmaz. | sayılmaz | sayılır, saymaz | Is not counted is sayılmaz.
+s Sanık, suçu ispatlanana kadar masum sayılır. | kadar | sonra, için | Until is kadar.
+s Sussaydı beraat ederdi. | Sussaydı | Susarsa, Sustu | Had he remained silent is sussaydı.
+s Amaç, araçları haklı çıkarmaz. | çıkarmaz | çıkarır, çıkmaz | Does not justify is haklı çıkarmaz.
+s Ev sahibi, aksini kanıtlamadıkça zarardan sorumludur. | kanıtlamadıkça | kanıtladı, kanıtlayınca | Unless he proves is kanıtlamadıkça.
+s Yasal olan her zaman adil değildir. | adil | adalet, adaleti | Just is adil; adalet is justice.
+r Bir kayıkçı bir yolcuyu karşıya geçirmeyi reddediyor çünkü onu tanıyor: bu adam yıllar önce babasını ihbar etmişti. En yakın köprü iki saat uzakta; karşı kıyıda yolcunun karısı doğum yapıyor. Yasa, kayıkçıyı parasını ödeyen herkesi taşımakla yükümlü kılıyor. Sınavda öğrencilerin neredeyse hepsi yolcunun lehine karar veriyor, haklı olarak da. Sonra profesör ikinci soruyu soruyor: peki kayıkta siz otursaydınız ne yapardınız? Otuz yılda buna kimsenin çabucak cevap vermediğini söylüyor.
+h Sanığı açıkça gördüğünüzü söylüyorsunuz. Evet. Gece, kırk metreden mi? Bir sokak lambası vardı. Lamba ağustostan beri bozuk. O zaman ay vardı. Takvime göre yeni aydı. O hâlde çok iyi bir hafızam olmalı.
+o Birine yardım etmek için yasa çiğnenebilir mi?
+
+u literature | Literary Turkish | Stories mix di for what is told as seen and miş for what is heard or wondered at. No sooner ... than is er mez: yağar yağmaz. Nothing but is ... dan başka bir şey. Without knowing is bilmeden.
+w anlatıcı/anlatıcılar; kıta/kıtalar; ritim/ritimler; gönderme/göndermeler; hüzün/hüzünler; alacakaranlık; çağrıştırmak; solmak; uçucu; âdeta
+s Ev beklemişti, ya da ona öyle geliyordu. | ona | onu, o | It seemed to him: ona.
+s Kar yağar yağmaz erimişti. | yağmaz | yağdı, yağar mı | As soon as it fell is yağar yağmaz.
+s Savaştan, başkalarının havadan söz ettiği gibi söz ederdi. | gibi | kadar, için | As, in a comparison, is gibi.
+s Yağmur kokusundan başka bir şey kalmamıştı. | başka | sonra, önce | Nothing but is başka bir şey with a not.
+s Nasıl olduğunu bilmeden, bittiğini biliyordu. | bilmeden | bilerek, bildi | Without knowing is bilmeden.
+s Zaman geçmez; geçen biziz. | biziz | biz, bizi | It is we is biziz.
+r Akşamları sokak boşalınca saatçi saatlerini kurardı, toplam kırk bir taneydiler ve hiçbir ikisi aynı zamanı göstermezdi. Yabancılar onu dikkatsiz sanırdı. Gerçekte her saati ona, almaya geri dönmemiş biri bırakmıştı ve o da onları durdurmuş, yavaşlatmış ya da ileri gitmeye bırakmıştı, tıpkı sahiplerini hatırladığı gibi: sabırsız dul kadın, hep geç kalan oğlan. Yalnızca bir saat doğruydu. Yüzü duvara dönük asılıydı ve sorulduğunda onun henüz gelmemiş bir müşteriye ait olduğunu söylerdi.
+h İlk cümle üzerinde ne kadar çalıştınız? Dört yıl. Peki kitabın kalanı üzerinde? Bir yaz. İlk cümlenin nesi yanlıştı? Hiçbir şeyi. Sadece arkasında henüz bir kitap yoktu.
+o Öykümü okudunuz. Duvara dönük saat kime ait?
+
+u science | Precision and doubt | To turn out is ortaya çıkmak or çıkmak: yanlış çıktı. The more ... the more is dıkça or dikçe: ölçtükçe. Precisely is tam da or asıl. If it were otherwise is başka türlü olsaydı.
+w belirsizlik/belirsizlikler; olgu/olgular; kuram/kuramlar; deney/deneyler; hata payı/hata payları; görüş birliği; doğrulamak; çelişmek; sezgiye aykırı; ölçüde
+s Kanıtın yokluğu, yokluğun kanıtı değildir. | değildir | yoktur, dir | Is not, in formal style, is değildir.
+s Kuram, zarif olduğu kadar doğrulanması da zor. | kadar | gibi, için | As ... as is olduğu kadar.
+s Başka türlü olsaydı gezegenler yörüngelerinde kalmazdı. | olsaydı | olursa, oldu | For something unreal, use olsaydı.
+s İnsan ne kadar kesin ölçerse o kadar çok şüphe eder. | ölçerse | ölçtü, ölçer | After ne kadar, use ölçerse.
+s Uzun süre kesin sayılan şey yanlış çıktı. | çıktı | çıkıyor, çıkardı | It turned out is çıktı.
+s Bizi asıl ilgilendiren istisnalar. | istisnalar | istisna, istisnalara | The exceptions, more than one, is istisnalar.
+r Başarısız deneyler müzesi dünyanın en büyük binası olmak zorunda kalırdı. Girişte bir uyarı asılı olurdu: burada hiçbir şey boşuna değildi. Çünkü yalnızca başarıları yayımlayan, geri kalanımızı bütün başarısızlıkları tekrarlamaya mahkûm ederdi. Oysa olan tam da budur, zira neredeyse hiçbir dergi işe yaramadı diyen bir sonucu basmaz. Böylece aynı çıkmaz sokak on laboratuvarda aynı anda yürünür ve her biri kendini yalnız sanır. Şüphenin bilimde iyi bir ünü vardır. Eksik olan şey bir adrestir.
+h Haklı olduğunuzu ne zaman anladınız? Hâlâ bilmiyorum. Ama ödülü aldınız. Ödül soru için. Peki yarın biri sizi çürütürse? O zaman umarım beni kutlamaya davet ederler.
+o Çok kuram dinledim. Sizinkini daha iyi yapan ne?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: damlaya damlaya göl olur, drop by drop it becomes a lake. Strange as it may sound is ne kadar garip gelse de. What is not written is yazılmayan.
+w atasözü/atasözleri; bilgelik; âdet/âdetler; miras; kimlik/kimlikler; memleket/memleketler; aktarmak; korumak ve yaşatmak; kök salmak; ezelden beri
+s Her dil dünyayı biraz farklı görür. | Her | Bütün, Hiç | Each is her.
+s Ne kadar garip gelse de iki dilde de rüya görüyorum. | gelse | geldi, gelir | Strange as it may sound is garip gelse de.
+s Bir köyden ayrılabilirsin ama köy senden ayrılmaz. | senden | seni, sana | To leave takes den: senden.
+s Yazılmayan şey kolayca kaybolur. | kaybolur | kaybeder, kayboldu | It gets lost is kaybolur.
+s Birlikte gülebilen kimse yabancı değildir. | gülebilen | güldü, gülmek | Who can laugh is gülebilen.
+s Yolculuk burada bitmiyor; yalnızca sessizleşiyor. | bitmiyor | bitiyor, bitmedi | It does not end is bitmiyor.
+r Kötü yolculuk eden sözcükler vardır. Biri yaprakların arasından düşen ışığın adıdır, bir başkası insanın hiç gitmediği bir yere duyduğu özlemin. Koleksiyoncular, her halkın farklı hissettiğinin kanıtı olarak onları sıralamayı sever. Ben tersine inanıyorum. Sözcük kendisine açıklanan kişi başını sallar; o duyguyu çoktan tanıyordur, yalnızca onu tutup kaldıracak kulp eksiktir. Demek ki bir dil öğrenmek başka bir dünyaya taşınmak değildir. Kendi evinde, kapısını hep duvar sandığın bir oda bulmaktır.
+h Büyükannem vadide o dili konuşan son kişiydi. Onu kaydettin mi? Üç yaz boyunca. Ne diyordu? Çoğunlukla tarifler ve küfürler. Peki bundan ne öğrendin? İnsanın ancak küçükken konuştuğu dilde doğru düzgün küfredebildiğini.
+o Senin dilinde, başka hiçbir dilde bulamadığın bir sözcük var mı?
+
+m desk | Günaydın! Adınız nedir?
+m clothes | Merhaba! Ne arıyorsunuz?
+m hotel | İyi akşamlar! Rezervasyonunuz var mı?
+m emergency | Acil çağrı merkezi, 112. Ne oldu?
+m office | Günaydın! Randevunuz var mı?
+m class | Kursa hoş geldiniz! Ne okuyorsunuz?
+m story | Gece. Şehirde yalnızsın. Açık bir kapı görüyorsun. Ne yaparsın?
+m free | Merhaba! Bugün nasılsın?
+m phone | Müşteri hizmetleri, günaydın. Nasıl yardımcı olabilirim?
+m meeting | Herkes burada. Siz başlar mısınız?
