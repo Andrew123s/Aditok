@@ -4,6 +4,7 @@ import '../api.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
+import 'languages.dart';
 
 /// Keeps a page readable on wide windows and scrollable on short ones.
 class NarrowPage extends StatelessWidget {
@@ -47,7 +48,7 @@ class Welcome extends StatelessWidget {
           const Headline('Say it in ', 'any', ' language.', size: 50),
           const SizedBox(height: 18),
           Text(
-            'Lessons that remember what you missed. German is first.',
+            'Lessons that remember what you missed, in sixteen languages and at every level.',
             style: Theme.of(context).textTheme.bodyLarge!.copyWith(fontSize: 17),
           ),
           const SizedBox(height: 22),
@@ -71,11 +72,20 @@ class Welcome extends StatelessWidget {
           const Spacer(),
           const SizedBox(height: 28),
           AditokButton(
-            'Start with German',
+            'Choose a language',
             look: ButtonLook.speak,
-            onPressed: () =>
-                Navigator.of(context)
-                    .push(MaterialPageRoute<void>(builder: (_) => Setup(session: session))),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => LanguageScreen(
+                  session: session,
+                  then: (context, start) => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => Setup(session: session, start: start),
+                    ),
+                  ),
+                ),
+              ),
+            ),
           ),
         ],
       ),
@@ -84,11 +94,20 @@ class Welcome extends StatelessWidget {
 }
 
 class Setup extends StatefulWidget {
-  const Setup({super.key, required this.session});
+  const Setup({super.key, required this.session, required this.start});
 
-  static const goals = ['University', 'Work', 'Living in Germany', 'Travel', 'Family', 'Curiosity'];
+  static const goals = [
+    'University',
+    'Work',
+    'Living abroad',
+    'An exam',
+    'Travel',
+    'Family',
+    'Curiosity',
+  ];
 
   final Session session;
+  final Start start;
 
   @override
   State<Setup> createState() => _SetupState();
@@ -96,7 +115,7 @@ class Setup extends StatefulWidget {
 
 class _SetupState extends State<Setup> {
   final _name = TextEditingController();
-  String _goal = Setup.goals[2];
+  String _goal = Setup.goals.last;
   int _minutes = 15;
   bool _oldEnough = false, _busy = false;
   String? _problem;
@@ -123,7 +142,13 @@ class _SetupState extends State<Setup> {
     });
     final navigator = Navigator.of(context);
     try {
-      await widget.session.join(name: name, goal: _goal, minutes: _minutes);
+      await widget.session.join(
+        name: name,
+        goal: _goal,
+        minutes: _minutes,
+        study: widget.start.study,
+        level: widget.start.level,
+      );
       navigator.popUntil((route) => route.isFirst);
     } on ApiException catch (error) {
       if (mounted) {
@@ -146,7 +171,7 @@ class _SetupState extends State<Setup> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Headline('What is your German ', 'for', '?', size: 36),
+          Headline('What is your ${widget.start.study.name} ', 'for', '?', size: 36),
           title('Call me'),
           TextField(
             controller: _name,

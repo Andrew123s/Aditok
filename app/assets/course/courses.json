@@ -6,6 +6,12 @@
   "own_name": "Deutsch",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "der",
+   "die",
+   "das"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -25,6 +31,11 @@
   "own_name": "Français",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "le",
+   "la"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -44,6 +55,11 @@
   "own_name": "Español",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "el",
+   "la"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -63,6 +79,8 @@
   "own_name": "Čeština",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -82,6 +100,12 @@
   "own_name": "Italiano",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "il",
+   "la",
+   "lo"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -101,6 +125,11 @@
   "own_name": "Português",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "o",
+   "a"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -120,6 +149,11 @@
   "own_name": "Nederlands",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [
+   "de",
+   "het"
+  ],
   "levels": [
    "Pre-A1",
    "A1",
@@ -139,6 +173,8 @@
   "own_name": "日本語",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -158,6 +194,8 @@
   "own_name": "한국어",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -177,6 +215,8 @@
   "own_name": "中文",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -196,6 +236,8 @@
   "own_name": "العربية",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -215,6 +257,8 @@
   "own_name": "Русский",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -234,6 +278,8 @@
   "own_name": "Türkçe",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -253,6 +299,8 @@
   "own_name": "हिन्दी",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -272,6 +320,8 @@
   "own_name": "Kiswahili",
   "taught_in": "en",
   "taught_in_name": "English",
+  "taught_in_own": "English",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -290,7 +340,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "de",
-  "taught_in_name": "Deutsch",
+  "taught_in_name": "German",
+  "taught_in_own": "Deutsch",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -309,7 +361,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "fr",
-  "taught_in_name": "Français",
+  "taught_in_name": "French",
+  "taught_in_own": "Français",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -328,7 +382,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "es",
-  "taught_in_name": "Español",
+  "taught_in_name": "Spanish",
+  "taught_in_own": "Español",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -347,7 +403,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "cs",
-  "taught_in_name": "Čeština",
+  "taught_in_name": "Czech",
+  "taught_in_own": "Čeština",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -366,7 +424,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "it",
-  "taught_in_name": "Italiano",
+  "taught_in_name": "Italian",
+  "taught_in_own": "Italiano",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -385,7 +445,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "pt",
-  "taught_in_name": "Português",
+  "taught_in_name": "Portuguese",
+  "taught_in_own": "Português",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -404,7 +466,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "nl",
-  "taught_in_name": "Nederlands",
+  "taught_in_name": "Dutch",
+  "taught_in_own": "Nederlands",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -423,7 +487,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "ja",
-  "taught_in_name": "日本語",
+  "taught_in_name": "Japanese",
+  "taught_in_own": "日本語",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -442,7 +508,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "ko",
-  "taught_in_name": "한국어",
+  "taught_in_name": "Korean",
+  "taught_in_own": "한국어",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -461,7 +529,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "zh",
-  "taught_in_name": "中文",
+  "taught_in_name": "Mandarin Chinese",
+  "taught_in_own": "中文",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -480,7 +550,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "ar",
-  "taught_in_name": "العربية",
+  "taught_in_name": "Arabic",
+  "taught_in_own": "العربية",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -499,7 +571,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "ru",
-  "taught_in_name": "Русский",
+  "taught_in_name": "Russian",
+  "taught_in_own": "Русский",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -518,7 +592,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "tr",
-  "taught_in_name": "Türkçe",
+  "taught_in_name": "Turkish",
+  "taught_in_own": "Türkçe",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -537,7 +613,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "hi",
-  "taught_in_name": "हिन्दी",
+  "taught_in_name": "Hindi",
+  "taught_in_own": "हिन्दी",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",
@@ -556,7 +634,9 @@
   "name": "English",
   "own_name": "English",
   "taught_in": "sw",
-  "taught_in_name": "Kiswahili",
+  "taught_in_name": "Swahili",
+  "taught_in_own": "Kiswahili",
+  "articles": [],
   "levels": [
    "Pre-A1",
    "A1",

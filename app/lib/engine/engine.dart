@@ -258,6 +258,8 @@ class Engine extends http.BaseClient {
         return learning.placement();
       case ['POST', 'placement']:
         return learning.place(body['answers']);
+      case ['POST', 'placement', 'check']:
+        return learning.allRight(body['answers']);
       case ['GET', 'progress']:
         return learning.progress();
       case ['GET', 'words']:

@@ -12,11 +12,13 @@ class CourseInfo {
       ownName = j['own_name'],
       taughtIn = j['taught_in'],
       taughtInName = j['taught_in_name'],
+      taughtInOwn = j['taught_in_own'] ?? 'English',
+      articles = [...?(j['articles'] as List?)?.cast<String>()],
       levels = (j['levels'] as List).cast(),
       file = j['file'];
 
-  final String id, languageCode, name, ownName, taughtIn, taughtInName, file;
-  final List<String> levels;
+  final String id, languageCode, name, ownName, taughtIn, taughtInName, taughtInOwn, file;
+  final List<String> levels, articles;
 
   static List<CourseInfo> read(String text) => [for (final x in jsonDecode(text)) CourseInfo(x)];
 
@@ -27,6 +29,8 @@ class CourseInfo {
     'own_name': ownName,
     'taught_in': taughtIn,
     'taught_in_name': taughtInName,
+    'taught_in_own': taughtInOwn,
+    'articles': articles,
     'levels': levels,
   };
 }

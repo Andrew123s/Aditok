@@ -72,7 +72,7 @@ class Palette extends ThemeExtension<Palette> {
   Palette lerp(Palette? other, double t) => t < 0.5 ? this : other ?? this;
 }
 
-/// Headlines and German sentences.
+/// Headlines and sentences of the language that is learned.
 TextStyle display(double size, {Color? color, bool italic = false}) => TextStyle(
   fontFamily: 'Fraunces',
   fontWeight: FontWeight.w900,

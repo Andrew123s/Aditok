@@ -345,7 +345,9 @@ def main() -> None:
         listed.append(
             {"id": written["id"], "language_code": code, "name": course["name"]}
             | {"own_name": LANGUAGES[code][1], "taught_in": base or "en"}
-            | {"taught_in_name": LANGUAGES[base or "en"][1], "levels": levels}
+            | {"taught_in_name": LANGUAGES[base or "en"][0]}
+            | {"taught_in_own": LANGUAGES[base or "en"][1]}
+            | {"articles": written["articles"], "levels": levels}
             | {"units": len(course["units"]), "file": f"{course['key']}.json"}
         )
         if out:

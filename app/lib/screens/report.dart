@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
@@ -69,6 +70,7 @@ class _ReportScreenState extends State<ReportScreen> {
   Widget build(BuildContext context) {
     final p = Palette.of(context), r = widget.report;
     final small = Theme.of(context).textTheme.bodySmall;
+    final unit = Speaking.of(context).joined ? 'sign' : 'word';
     final corrections = [for (final turn in r.turns) ...turn.corrections];
     return TaskPage(
       foot: AditokButton(
@@ -93,9 +95,9 @@ class _ReportScreenState extends State<ReportScreen> {
           spacing: 8,
           runSpacing: 8,
           children: [
-            Pill('${count(r.wordsSaid, 'word')} said'),
+            Pill('${count(r.wordsSaid, unit)} said'),
             Pill('${r.differentWords} different'),
-            if (r.pace != null) Pill('${r.pace} words a minute'),
+            if (r.pace != null) Pill('${r.pace} ${unit}s a minute'),
             Pill(r.helpUsed == 0 ? 'No hints' : count(r.helpUsed, 'hint')),
           ],
         ),
@@ -138,11 +140,7 @@ class _ReportScreenState extends State<ReportScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(turn.mara ? 'Mara' : 'You', style: small),
-                  Text(
-                    turn.text,
-                    locale: german,
-                    style: const TextStyle(fontWeight: FontWeight.w600),
-                  ),
+                  Spoken(turn.text, style: const TextStyle(fontWeight: FontWeight.w600)),
                   if (turn.meaning.isNotEmpty) Text(turn.meaning, style: small),
                 ],
               ),

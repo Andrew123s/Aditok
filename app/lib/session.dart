@@ -48,12 +48,17 @@ class Session extends ChangeNotifier {
   Stage stage = Stage.starting;
   String problem = '';
   String name = '';
-  String? _courseId;
+  Study? _study;
+
+  /// Whether the placement test comes first now. The screens clear it once they show the test.
+  bool placeFirst = false;
   bool? dark;
   Abilities can = Abilities.none;
   late Preferences preferences;
 
-  String get courseId => _courseId!;
+  /// The course in use.
+  Study get study => _study!;
+  String get courseId => study.id;
 
   Future<void> start() async {
     stage = Stage.starting;
@@ -92,9 +97,28 @@ class Session extends ChangeNotifier {
         // The server does not know this zone. The one it has stays.
       }
     }
+    await _loadStudy();
+  }
+
+  Future<void> _loadStudy() async {
+    final all = await studies();
+    _study = all.where((s) => s.current).firstOrNull;
     can = Abilities(await api.call('GET', '/abilities'));
-    _courseId = (await api.call('GET', '/courses'))[0]['id'];
-    stage = Stage.ready;
+    // Whoever closed the app before choosing a language chooses one now.
+    stage = _study == null ? Stage.signedOut : Stage.ready;
+  }
+
+  Future<List<Study>> studies() async => [
+    for (final x in await api.call('GET', '/courses')) Study(x),
+  ];
+
+  /// Changes the language, the level or both. Without a level it stays where it was, unless the
+  /// language is new or a [test] is wanted: then the placement test comes first.
+  Future<void> choose(Study study, {String? level, String? unit, bool test = false}) async {
+    await api.call('POST', '/enrolments', {'course_id': study.id, 'level': ?level, 'unit': ?unit});
+    await _loadStudy();
+    placeFirst = level == null && unit == null && (test || !study.begun);
+    notifyListeners();
   }
 
   void _use(Json me) {
@@ -112,6 +136,8 @@ class Session extends ChangeNotifier {
     required String goal,
     required int minutes,
     DateTime? by,
+    Study? study,
+    String? level,
   }) async {
     // A second try after a failure continues with the account the first one made.
     if (api.token == null) {
@@ -119,19 +145,26 @@ class Session extends ChangeNotifier {
       api.token = guest['token'];
       await tokens.save(api.token);
     }
-    _courseId = (await api.call('GET', '/courses'))[0]['id'];
-    await setGoal(goal: goal, minutes: minutes, by: by);
+    final chosen = study ?? (await studies()).first;
+    await api.call('POST', '/enrolments', {
+      'course_id': chosen.id,
+      'goal': goal,
+      'daily_minutes': minutes,
+      'goal_date': _date(by),
+      'level': ?level,
+    });
+    placeFirst = level == null && chosen.levels.length > 1;
     await _load();
     notifyListeners();
   }
 
-  Future<void> setGoal({required String goal, required int minutes, DateTime? by}) =>
-      api.call('POST', '/enrolments', {
-        'course_id': courseId,
-        'goal': goal,
-        'daily_minutes': minutes,
-        'goal_date': by?.toIso8601String().substring(0, 10),
-      });
+  Future<void> setGoal({required String goal, required int minutes, DateTime? by}) => api.call(
+    'POST',
+    '/enrolments',
+    {'course_id': courseId, 'goal': goal, 'daily_minutes': minutes, 'goal_date': _date(by)},
+  );
+
+  static String? _date(DateTime? day) => day?.toIso8601String().substring(0, 10);
 
   Future<void> setDark(bool value) async {
     dark = value;
@@ -186,7 +219,7 @@ class Session extends ChangeNotifier {
 
   // Sound
 
-  /// Mara reads a German text. Finishes when she has.
+  /// Mara reads a text aloud. Finishes when she has.
   Future<void> say(String text, {bool slow = false}) async {
     if (!can.speaks || text.isEmpty) return;
     final pace = slow || preferences.slow;
@@ -288,14 +321,28 @@ class Session extends ChangeNotifier {
   Future<Lesson> practice(String skill) async =>
       Lesson(await api.call('GET', '/practice?course_id=$courseId&skill=$skill'));
 
-  Future<List<Exercise>> placement() async => [
-    for (final x in (await api.call('GET', '/placement?course_id=$courseId'))['questions'])
-      Exercise(x),
-  ];
+  /// Questions for every unit, and the unit to begin asking at.
+  Future<({List<Exercise> questions, int from})> placement() async {
+    final j = await api.call('GET', '/placement?course_id=$courseId');
+    return (
+      questions: [for (final x in j['questions']) Exercise(x)],
+      from: (j['first_unit'] ?? 0) as int,
+    );
+  }
 
-  /// The title of the unit to start with.
-  Future<String> place(Map<String, String> answers) async =>
-      (await api.call('POST', '/placement', {'course_id': courseId, 'answers': answers}))['title'];
+  /// Whether these answers of the placement test are right.
+  Future<bool> allRight(Map<String, String> answers) async => (await api.call(
+    'POST',
+    '/placement/check',
+    {'course_id': courseId, 'answers': answers},
+  ))['right'];
+
+  /// The unit to start with and its level.
+  Future<({String title, String level})> place(Map<String, String> answers) async {
+    final j = await api.call('POST', '/placement', {'course_id': courseId, 'answers': answers});
+    await _loadStudy();
+    return (title: j['title'] as String, level: (j['cefr'] ?? '') as String);
+  }
 
   Future<TextFeedback> write(String task, String text) async => TextFeedback(
     await api.call('POST', '/writings', {'course_id': courseId, 'task': task, 'text': text}),
@@ -352,7 +399,7 @@ class Session extends ChangeNotifier {
 List<String> inSentences(String text) {
   final out = <String>[];
   var held = '';
-  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…])\s+'))) {
+  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…؟।])\s+|(?<=[。！？])\s*'))) {
     held = held.isEmpty ? piece : '$held $piece';
     if (held.length < 12) continue;
     out.add(held);

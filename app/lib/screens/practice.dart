@@ -4,6 +4,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../sound.dart';
@@ -108,8 +109,8 @@ class _PracticeScreenState extends State<PracticeScreen> {
             ),
             IconRow(
               tile: IconTile(Icons.bolt_rounded, color: Palette.ochre),
-              title: 'Think in German',
-              detail: 'A picture, no English, against the clock',
+              title: 'Think in ${Speaking.of(context).name}',
+              detail: 'A picture, no translation, against the clock',
               onTap: () => run('pictures', timed: true),
             ),
             IconRow(
@@ -149,7 +150,8 @@ class _WritingScreenState extends State<WritingScreen> {
   }
 
   Future<void> _send(String task) async {
-    if (_text.text.trim().split(RegExp(r'\s+')).length < 3) {
+    final text = _text.text.trim();
+    if (widget.session.study.joined ? text.length < 4 : text.split(RegExp(r'\s+')).length < 3) {
       setState(() => _problem = 'Write at least one sentence first.');
       return;
     }
@@ -158,7 +160,7 @@ class _WritingScreenState extends State<WritingScreen> {
       _problem = null;
     });
     try {
-      final feedback = await widget.session.write(task, _text.text.trim());
+      final feedback = await widget.session.write(task, text);
       if (mounted) setState(() => _feedback = feedback);
     } on ApiException catch (error) {
       if (mounted) setState(() => _problem = error.message);
@@ -178,7 +180,7 @@ class _WritingScreenState extends State<WritingScreen> {
   @override
   Widget build(BuildContext context) => TaskPage(
     children: [
-      const Headline('Write in ', 'German', '.'),
+      Headline('Write in ', Speaking.of(context).name, '.'),
       const SizedBox(height: 14),
       if (!widget.session.can.mara)
         NeedsKey(session: widget.session)
@@ -203,7 +205,7 @@ class _WritingScreenState extends State<WritingScreen> {
   );
 
   Widget _form(BuildContext context, List<Unit> units, Unit unit) {
-    final p = Palette.of(context), feedback = _feedback;
+    final p = Palette.of(context), feedback = _feedback, study = Speaking.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -217,7 +219,8 @@ class _WritingScreenState extends State<WritingScreen> {
           minLines: 5,
           maxLines: 12,
           maxLength: 1500,
-          decoration: field(p, 'Write here in German'),
+          textDirection: study.direction,
+          decoration: field(p, 'Write here in ${study.name}'),
         ),
         const SizedBox(height: 12),
         AditokButton(
@@ -364,11 +367,7 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
                 raised: true,
                 padding: const EdgeInsets.all(20),
                 child: DisplayScale(
-                  child: Text(
-                    sentence,
-                    locale: german,
-                    style: display(34, color: p.ink),
-                  ),
+                  child: Spoken(sentence, style: display(34, color: p.ink)),
                 ),
               ),
               const SizedBox(height: 18),
@@ -523,11 +522,7 @@ class _PhotoScreenState extends State<PhotoScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    found.sentence.target,
-                    locale: german,
-                    style: display(24, color: p.ink),
-                  ),
+                  Spoken(found.sentence.target, style: display(24, color: p.ink)),
                   const SizedBox(height: 4),
                   Text(found.sentence.meaning),
                 ],

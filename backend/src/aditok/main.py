@@ -326,6 +326,10 @@ def create_app(settings: Settings | None = None, http: httpx.Client | None = Non
     def place(conn: Own, body: Placement) -> dict[str, Any]:
         return learning.place(conn, body.course_id, visible, body.answers)
 
+    @app.post("/v1/placement/check")
+    def check_placement(conn: Own, body: Placement) -> dict[str, bool]:
+        return learning.all_right(conn, body.course_id, visible, body.answers)
+
     @app.get("/v1/progress")
     def my_progress(conn: Own, course_id: UUID) -> dict[str, Any]:
         return learning.full_progress(conn, course_id, visible)

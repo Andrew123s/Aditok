@@ -435,12 +435,7 @@ class Learning {
   /// Starts at the first unit that was not fully right, or after the hardest one that was. Units
   /// without an answer were not asked about. Every unit stays open.
   Row place(Map<String, dynamic> answers) {
-    final asked = <int, bool>{};
-    for (final (unit, a) in _questions) {
-      final given = answers[a.versionId];
-      if (given == null) continue;
-      asked[unit] = (asked[unit] ?? true) && same(a.body['answer'], [given]);
-    }
+    final asked = _asked(answers);
     final missed = [
       for (final MapEntry(key: unit, value: right) in asked.entries)
         if (!right) unit,
@@ -456,6 +451,23 @@ class Learning {
       'title': _course.units[first].title,
       'cefr': _course.units[first].cefr,
     };
+  }
+
+  /// Whether these answers are right, so that the test can go on with harder or easier units.
+  Row allRight(Map<String, dynamic> answers) {
+    final asked = _asked(answers);
+    return {'right': asked.isNotEmpty && asked.values.every((right) => right)};
+  }
+
+  /// For each unit asked about, whether every answer was right.
+  Map<int, bool> _asked(Map<String, dynamic> answers) {
+    final asked = <int, bool>{};
+    for (final (unit, a) in _questions) {
+      final given = answers[a.versionId];
+      if (given == null) continue;
+      asked[unit] = (asked[unit] ?? true) && same(a.body['answer'], [given]);
+    }
+    return asked;
   }
 
   Row home() {

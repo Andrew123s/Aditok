@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../parts.dart';
@@ -8,6 +10,7 @@ import 'learn.dart';
 import 'lesson.dart';
 import 'library.dart';
 import 'nav.dart';
+import 'placement.dart';
 import 'practice.dart';
 import 'profile.dart';
 import 'progress.dart';
@@ -28,6 +31,16 @@ class _ShellState extends State<Shell> {
 
   Area _area = Area.home;
   int _visit = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!widget.session.placeFirst) return;
+    widget.session.placeFirst = false;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) unawaited(_show(PlacementScreen(session: widget.session)));
+    });
+  }
 
   void _open(Area area) => setState(() {
     _area = area;

@@ -13,7 +13,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
-import 'engine_test.dart' show MemoryKeys, germanA1, readCourse, readCourseFile;
+import 'engine_test.dart' show MemoryKeys, germanA1, readCourseFile;
 import 'support.dart';
 
 /// The app as it is on a phone, without a server and without internet.

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
@@ -131,7 +132,7 @@ class _LibraryState extends State<_Library> {
         TextField(
           controller: _target,
           maxLength: 200,
-          decoration: field(p, 'German, such as der Baum'),
+          decoration: field(p, 'The word in ${Speaking.of(context).name}'),
         ),
         const SizedBox(height: 10),
         TextField(controller: _meaning, maxLength: 300, decoration: field(p, 'What it means')),
@@ -190,7 +191,8 @@ class _LibraryState extends State<_Library> {
 
   Widget _card(Word word) {
     final p = Palette.of(context);
-    final noun = word.article != null;
+    final articles = Speaking.of(context).articles;
+    final article = word.article(articles), noun = article != null;
     final base = noun ? word.target.split(' ').last : word.target;
     final shown = _shown;
     return Column(
@@ -212,17 +214,13 @@ class _LibraryState extends State<_Library> {
                     GapSentence(
                       before: '',
                       after: ' $base',
-                      filled: shown ? word.article : null,
+                      filled: shown ? article : null,
                       size: 36,
                       color: Palette.cream,
                     )
                   else
                     DisplayScale(
-                      child: Text(
-                        base,
-                        locale: german,
-                        style: display(36, color: Palette.cream),
-                      ),
+                      child: Spoken(base, style: display(36, color: Palette.cream)),
                     ),
                   const SizedBox(height: 14),
                   if (!shown)
@@ -232,13 +230,14 @@ class _LibraryState extends State<_Library> {
                       '${word.picture} ${word.meaning}'.trim(),
                       style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700),
                     ),
-                    if (word.plural.isNotEmpty) Text('Plural: ${word.plural}', locale: german),
+                    if (word.sound.isNotEmpty) Text('[${word.sound}]', style: sounds),
+                    if (word.plural.isNotEmpty) Text('Plural: ${word.plural}'),
                     if (_article != null) ...[
                       const SizedBox(height: 6),
                       Text(
-                        _article == word.article
+                        _article == article
                             ? 'The article is right.'
-                            : 'It is ${word.article}, not $_article.',
+                            : 'It is $article, not $_article.',
                       ),
                     ],
                   ],
@@ -251,7 +250,7 @@ class _LibraryState extends State<_Library> {
         if (!shown && noun)
           Row(
             children: [
-              for (final (n, article) in Word.articles.indexed) ...[
+              for (final (n, article) in articles.indexed) ...[
                 if (n > 0) const SizedBox(width: 10),
                 Expanded(child: AditokButton(article, onPressed: () => _show(article))),
               ],
@@ -369,14 +368,11 @@ class _WordScreenState extends State<_WordScreen> {
           Align(alignment: Alignment.centerLeft, child: PictureTile(word.picture, size: 88)),
         const SizedBox(height: 16),
         DisplayScale(
-          child: Text(
-            word.target,
-            locale: german,
-            style: display(40, color: p.ink),
-          ),
+          child: Spoken(word.target, style: display(40, color: p.ink)),
         ),
         const SizedBox(height: 6),
         Text(word.meaning, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
+        if (word.sound.isNotEmpty) Text('[${word.sound}]', style: sounds),
         if (word.plural.isNotEmpty) Text('Plural: ${word.plural}'),
         const SizedBox(height: 6),
         Text(

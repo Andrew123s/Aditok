@@ -4,10 +4,12 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'keys.dart';
+import 'languages.dart';
 import 'nav.dart';
 import 'start.dart';
 
@@ -63,6 +65,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Widget build(BuildContext context) {
     final p = Palette.of(context), nav = Nav.of(context);
     final session = widget.session, prefs = session.preferences;
+    final study = Speaking.of(context);
     final dark = Theme.of(context).brightness == Brightness.dark;
     Widget toggle(String label, String name, bool on) =>
         Toggle(label: label, on: on, onChanged: _busy ? null : (value) => _change(name, value));
@@ -72,6 +75,31 @@ class _ProfileScreenState extends State<ProfileScreen> {
       headline: (size) => Headline('Yours to ', 'decide', '.', size: size),
       children: [
         if (_note != null) Padding(padding: const EdgeInsets.only(bottom: 14), child: Note(_note!)),
+        const SubHeading('I am learning'),
+        Panel(
+          color: p.sky,
+          raised: true,
+          child: Column(
+            children: [
+              IconRow(
+                tile: CodeTile(study, color: Palette.ochre),
+                title: study.title,
+                detail: study.level.isEmpty
+                    ? null
+                    : 'Level ${study.level}, ${levels[study.level]?.$1 ?? ''}',
+              ),
+              if (study.levels.isNotEmpty) ...[
+                const SizedBox(height: 10),
+                AditokButton(
+                  'Change language or level',
+                  look: ButtonLook.learn,
+                  onPressed: () => nav.show(MyLanguages(session: session)),
+                ),
+              ],
+            ],
+          ),
+        ),
+        const SubHeading('Look'),
         group([
           Toggle(label: 'Dark mode', on: dark, onChanged: session.setDark),
           toggle('Show streaks', 'streaks_on', prefs.streaks),
@@ -80,7 +108,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         const SubHeading('Mara'),
         group([
           toggle('Speak slowly', 'slow_speech', prefs.slow),
-          toggle('Hide English at first', 'immersion', prefs.immersion),
+          toggle('Hide the meaning at first', 'immersion', prefs.immersion),
           toggle('Keep what we say', 'keep_history', prefs.history),
         ]),
         const SizedBox(height: 16),
@@ -163,8 +191,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
           ),
         const SubHeading('About'),
         Text(
-          "Mara's voice is Supertonic 3 by Supertone (OpenRAIL-M). Her second pair of ears is "
-          'FastConformer German by NVIDIA (CC BY 4.0). Both run on this device. What you say or '
+          "Mara's voice is Supertonic 3 by Supertone (OpenRAIL-M). In Chinese it is Chaowen and in "
+          'Swahili Lanfrica, both from Piper. For German her second pair of ears is FastConformer '
+          'by NVIDIA (CC BY 4.0). All of them run on this device. What you say or '
           'write to Mara goes to the AI service whose key is set, and nowhere else.',
           style: Theme.of(context).textTheme.bodySmall,
         ),
@@ -262,7 +291,7 @@ class _GoalScreenState extends State<GoalScreen> {
                     ),
                 ],
               ),
-              const SubHeading('Finish A1 by'),
+              SubHeading('Finish ${now.level} by'),
               AditokButton(
                 _by == null ? 'Choose a date, if you like' : longDate(_by!),
                 onPressed: _pickDate,

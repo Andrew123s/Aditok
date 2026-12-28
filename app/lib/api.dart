@@ -116,6 +116,34 @@ class Api {
   }
 }
 
+/// A course the learner can take, and how far they are if they have begun it.
+class Study {
+  Study(Json j)
+    : id = j['id'],
+      code = j['language_code'] ?? 'de',
+      name = j['name'] ?? 'German',
+      ownName = j['own_name'] ?? '',
+      taughtInName = j['taught_in_name'] ?? 'English',
+      taughtInOwn = j['taught_in_own'] ?? 'English',
+      levels = [...?(j['levels'] as List?)?.cast<String>()],
+      articles = [
+        ...(j['articles'] as List? ?? const ['der', 'die', 'das']).cast<String>(),
+      ],
+      current = j['current'] ?? true,
+      begun = j['begun'] ?? true,
+      level = j['level'] ?? '',
+      lessonsDone = j['lessons_done'] ?? 0,
+      lessonsTotal = j['lessons_total'] ?? 0;
+
+  final String id, code, name, ownName, taughtInName, taughtInOwn, level;
+  final List<String> levels, articles;
+  final bool current, begun;
+  final int lessonsDone, lessonsTotal;
+
+  /// Says which English course it is, because there is one for each language to learn it from.
+  String get title => taughtInName == 'English' ? name : '$name from $taughtInName';
+}
+
 class Missed {
   Missed(Json j)
     : activityId = j['activity_id'],
@@ -158,9 +186,11 @@ class HomeData {
       missed = j['missed'] == null ? null : Missed(j['missed']),
       next = j['next_lesson'] == null ? null : NextLesson(j['next_lesson']),
       lessonsDone = j['lessons_done'],
-      lessonsTotal = j['lessons_total'];
+      lessonsTotal = j['lessons_total'],
+      level = j['level'] ?? 'A1';
 
   final Today today;
+  final String level;
   final int wordsDue;
   final List<String> weak;
   final Missed? missed;
@@ -180,13 +210,15 @@ class Unit {
   Unit(Json j)
     : title = j['title'],
       example = j['example'],
+      id = j['id'] ?? '',
       cefr = j['cefr'],
+      culture = j['culture'] ?? '',
       state = j['state'],
       scene = j['scene_key'] ?? '',
       writingTask = j['writing_task'] ?? '',
       lessons = [for (final x in j['lessons']) LessonLink(x)];
 
-  final String title, example, cefr, state, scene, writingTask;
+  final String id, title, example, cefr, culture, state, scene, writingTask;
   final List<LessonLink> lessons;
 }
 
@@ -202,12 +234,18 @@ class Exercise {
       after = j['body']['after'] ?? '',
       title = j['body']['title'] ?? '',
       text = j['body']['text'] ?? '',
+      meaning = j['body']['meaning'] ?? '',
+      join = j['body']['join'] ?? ' ',
+      unit = j['unit'] ?? 0,
       picture = j['body']['picture'] ?? '',
       sound = j['body']['sound'] ?? false,
       word = j['body']['word']?['text'],
       ipa = j['body']['word']?['ipa'];
 
-  final String id, versionId, kind, prompt, before, after, title, text, picture;
+  final String id, versionId, kind, prompt, before, after, title, text, meaning, join, picture;
+
+  /// Which unit a question of the placement test belongs to.
+  final int unit;
   final String? word, ipa;
   final List<String> words;
   final bool done, sound;
@@ -215,8 +253,8 @@ class Exercise {
   bool get builds => kind == 'build';
   bool get typed => kind == 'type' || kind == 'dictate';
 
-  /// Options that are German words, and not English meanings.
-  bool get germanOptions => const {'build', 'choose', 'picture'}.contains(kind);
+  /// Options that are words of the language, and not their meanings.
+  bool get foreignOptions => const {'build', 'choose', 'picture', 'sign'}.contains(kind);
 }
 
 class NewWord {
@@ -224,9 +262,13 @@ class NewWord {
     : target = j['target'],
       meaning = j['meaning'],
       plural = j['plural'] ?? '',
-      picture = j['picture'] ?? '';
+      picture = j['picture'] ?? '',
+      sound = j['latin'] ?? j['ipa'] ?? '';
 
   final String target, meaning, plural, picture;
+
+  /// How it is said: in Latin letters for another script, and otherwise in sound signs.
+  final String sound;
 }
 
 class Lesson {
@@ -235,10 +277,15 @@ class Lesson {
       unitTitle = j['unit_title'],
       newWords = [for (final x in j['intro']?['words'] ?? const []) NewWord(x)],
       note = j['intro']?['text'] ?? '',
+      signs = [
+        for (final x in j['intro']?['signs'] ?? const [])
+          (sign: x[0] as String, sound: x[1] as String),
+      ],
       exercises = [for (final x in j['activities']) Exercise(x)];
 
   final String title, unitTitle, note;
   final List<NewWord> newWords;
+  final List<({String sign, String sound})> signs;
   final List<Exercise> exercises;
 }
 
@@ -393,17 +440,16 @@ class Word {
       status = j['status'],
       plural = j['plural'],
       picture = j['picture'],
+      sound = j['latin'] ?? j['ipa'] ?? '',
       returns = {...?(j['returns_in_minutes'] as Json?)?.cast<String, int>()};
 
-  final String id, target, meaning, source, status, plural, picture;
+  final String id, target, meaning, source, status, plural, picture, sound;
 
   /// Minutes until the word comes back, for each answer.
   final Map<String, int> returns;
 
-  static const articles = ['der', 'die', 'das'];
-
-  /// The article of a noun, or null for any other word.
-  String? get article {
+  /// The article of a noun, or null for any other word and in a language without [articles].
+  String? article(List<String> articles) {
     final parts = target.split(' ');
     return parts.length == 2 && articles.contains(parts.first) ? parts.first : null;
   }
@@ -472,6 +518,7 @@ class ProgressData {
       minutesTotal = j['minutes_total'],
       lessonsDone = j['lessons_done'],
       lessonsTotal = j['lessons_total'],
+      level = j['level'] ?? 'A1',
       recordings = j['recordings'],
       skills = [for (final x in j['skills']) Skill(x)],
       weak = [for (final x in j['weak']) x['name']],
@@ -489,6 +536,7 @@ class ProgressData {
   final List<({DateTime day, int minutes})> week;
   final int monthDays, monthMinutes, monthTalks, monthReviews, minutesTotal;
   final int lessonsDone, lessonsTotal, recordings;
+  final String level;
   final List<Skill> skills;
   final List<String> weak;
   final List<Challenge> challenges, achievements;

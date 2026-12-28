@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../sound.dart';
@@ -38,7 +39,7 @@ class _TalkScreenState extends State<TalkScreen> {
   String? _problem, _note;
   Line? _help;
   bool _helped = false, _showTyping = false, _goalReached = false, _ended = false;
-  late bool _english = !_session.preferences.immersion;
+  late bool _meant = !_session.preferences.immersion;
 
   // The correction on screen, the turn it belongs to, and whether the next recording repeats it.
   ({Correction correction, String turn, int number})? _fix;
@@ -359,14 +360,13 @@ class _TalkScreenState extends State<TalkScreen> {
                         if (_before.isNotEmpty && (wide || speaking))
                           Padding(
                             padding: const EdgeInsets.only(bottom: 14, top: 12),
-                            child: Text(_before, locale: german),
+                            child: Spoken(_before),
                           ),
                         Semantics(
                           liveRegion: true,
                           child: DisplayScale(
-                            child: Text(
+                            child: Spoken(
                               _mara?.target ?? '…',
-                              locale: german,
                               style: display(
                                 wide
                                     ? 40
@@ -378,7 +378,7 @@ class _TalkScreenState extends State<TalkScreen> {
                             ),
                           ),
                         ),
-                        if (_mara != null && _english)
+                        if (_mara != null && _meant)
                           Padding(
                             padding: const EdgeInsets.only(top: 8),
                             child: Text(_mara!.meaning, style: const TextStyle(fontSize: 17)),
@@ -399,9 +399,9 @@ class _TalkScreenState extends State<TalkScreen> {
                     _canRecord ? () => _hear(slow: true) : null,
                   ),
                   _link(
-                    _english ? 'Hide English' : 'Show English',
+                    _meant ? 'Hide the meaning' : 'Show the meaning',
                     Icons.translate_rounded,
-                    () => setState(() => _english = !_english),
+                    () => setState(() => _meant = !_meant),
                   ),
                 ],
               ),
@@ -526,23 +526,15 @@ class _TalkScreenState extends State<TalkScreen> {
             const Text('Start like this, then finish it yourself', style: strong),
             const SizedBox(height: 6),
             DisplayScale(
-              child: Text(
-                help.target,
-                locale: german,
-                style: display(wide ? 40 : 30, color: Palette.onOchre),
-              ),
+              child: Spoken(help.target, style: display(wide ? 40 : 30, color: Palette.onOchre)),
             ),
-            if (_english) ...[const SizedBox(height: 6), Text(help.meaning)],
+            if (_meant) ...[const SizedBox(height: 6), Text(help.meaning)],
             const SizedBox(height: 6),
             const Text('Need more? Tap Hint again.'),
           ] else if (_you.isNotEmpty) ...[
             const SizedBox(height: 6),
             DisplayScale(
-              child: Text(
-                _you,
-                locale: german,
-                style: display(wide ? 40 : 26, color: Palette.onOchre),
-              ),
+              child: Spoken(_you, style: display(wide ? 40 : 26, color: Palette.onOchre)),
             ),
           ],
         ],
@@ -689,7 +681,11 @@ class _TalkScreenState extends State<TalkScreen> {
           maxLength: 300,
           textInputAction: TextInputAction.send,
           style: TextStyle(color: p.ink),
-          decoration: field(p, 'Write in German').copyWith(filled: true, fillColor: p.card),
+          textDirection: Speaking.of(context).direction,
+          decoration: field(
+            p,
+            'Write in ${Speaking.of(context).name}',
+          ).copyWith(filled: true, fillColor: p.card),
           onSubmitted: (_) => send(),
         ),
         const SizedBox(height: 10),

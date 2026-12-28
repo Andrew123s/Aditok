@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'api.dart';
+import 'language.dart';
 import 'parts.dart';
 import 'screens/shell.dart';
 import 'screens/start.dart';
@@ -91,8 +92,11 @@ class AditokApp extends StatelessWidget {
           body: Problem(message: session.problem, retry: session.start),
         ),
         Stage.signedOut => Welcome(session: session),
-        Stage.ready => Shell(session: session),
+        // Another language is a fresh start for every screen.
+        Stage.ready => Shell(key: ValueKey(session.courseId), session: session),
       },
+      builder: (context, child) =>
+          session.stage == Stage.ready ? Speaking(study: session.study, child: child!) : child!,
     ),
   );
 }

@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:uuid/uuid.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
@@ -86,7 +87,10 @@ class _RunState extends State<_Run> {
   // Made once so that rebuilding, for example on a theme change, keeps the same plan.
   late final _exercises = widget.exercises;
   late bool _introducing =
-      widget.introduce && (widget.lesson.newWords.isNotEmpty || widget.lesson.note.isNotEmpty);
+      widget.introduce &&
+      (widget.lesson.newWords.isNotEmpty ||
+          widget.lesson.note.isNotEmpty ||
+          widget.lesson.signs.isNotEmpty);
   int _at = 0, _firstTry = 0;
   late bool _finished = _exercises.isEmpty;
 
@@ -182,6 +186,22 @@ class _Intro extends StatelessWidget {
         Headline('', lesson.title, ''),
         const SizedBox(height: 16),
         if (lesson.note.isNotEmpty) Panel(color: p.sky, child: Text(lesson.note)),
+        if (lesson.signs.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          if (session.can.speaks) const Text('Tap a sign to hear it.'),
+          const SizedBox(height: 10),
+          Directionality(
+            textDirection: Speaking.of(context).direction,
+            child: Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                for (final (:sign, :sound) in lesson.signs)
+                  _SignTile(sign, sound, onTap: session.can.speaks ? () => _say(sign) : null),
+              ],
+            ),
+          ),
+        ],
         if (lesson.newWords.isNotEmpty) ...[
           if (session.can.speaks) const Text('Tap a word to hear it.'),
           const SizedBox(height: 6),
@@ -193,6 +213,7 @@ class _Intro extends StatelessWidget {
                 detail: [
                   if (!session.preferences.immersion || word.picture.isEmpty) word.meaning,
                   if (word.plural.isNotEmpty) 'plural ${word.plural}',
+                  if (word.sound.isNotEmpty) '[${word.sound}]',
                 ].join(', '),
                 onTap: session.can.speaks ? () => _say(word.target) : null,
               ),
@@ -208,6 +229,38 @@ class _Intro extends StatelessWidget {
     } on ApiException {
       // Not hearing a word here changes nothing. The exercises say what is wrong.
     }
+  }
+}
+
+/// One sign of a script with its sound.
+class _SignTile extends StatelessWidget {
+  const _SignTile(this.sign, this.sound, {required this.onTap});
+
+  final String sign, sound;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context);
+    return Tappable(
+      onTap: onTap,
+      button: true,
+      child: Container(
+        constraints: const BoxConstraints(minWidth: 74),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        decoration: BoxDecoration(
+          color: p.sky,
+          border: Border.all(color: p.ink, width: 2),
+          borderRadius: BorderRadius.circular(14),
+        ),
+        child: Column(
+          children: [
+            Spoken(sign, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w700)),
+            Text(sound, style: sounds),
+          ],
+        ),
+      ),
+    );
   }
 }
 
@@ -341,14 +394,22 @@ class _ExerciseViewState extends State<ExerciseView> {
     'listen' => ('Listen and ', 'answer'),
     'dictate' => ('Write what you ', 'hear'),
     'read' => ('Read and ', 'answer'),
-    _ => ('Write it in ', 'German'),
+    'sign' => ('Find the ', 'sign'),
+    _ => ('Write it in ', Speaking.of(context).name),
   };
 
   String get _help => switch (_exercise.kind) {
     'build' => 'Tap words to build the sentence. Tap again to put one back.',
     'dictate' => 'Listen as often as you like. Capitals and full stops do not matter.',
-    'type' => 'You can write ae, oe, ue and ss if your keyboard has no umlauts.',
+    'type' => switch (Speaking.of(context).code) {
+      'de' => 'You can write ae, oe, ue and ss if your keyboard has no umlauts.',
+      'ja' => 'You can also write it in hiragana or in Latin letters.',
+      'zh' || 'ko' || 'ru' || 'hi' => 'You can also write it in Latin letters.',
+      'en' || 'sw' || 'nl' => 'Capitals and full stops do not matter.',
+      _ => 'Missing accents are fine. The right spelling is shown afterwards.',
+    },
     'choose' || 'picture' => 'Tap the word that fits.',
+    'sign' => 'Tap the sign that makes this sound.',
     _ => 'Tap the right answer.',
   };
 
@@ -381,6 +442,10 @@ class _ExerciseViewState extends State<ExerciseView> {
               ..._question(p),
               const SizedBox(height: 18),
               _answer(p),
+              if (_right && _exercise.meaning.isNotEmpty) ...[
+                const SizedBox(height: 18),
+                Panel(color: p.mint, child: Text(_exercise.meaning)),
+              ],
               const SizedBox(height: 22),
               if (_reported)
                 const Text('Thank you. The problem is noted.')
@@ -389,8 +454,8 @@ class _ExerciseViewState extends State<ExerciseView> {
                   spacing: 8,
                   runSpacing: 8,
                   children: [
-                    for (final reason in const [
-                      'The German is wrong',
+                    for (final reason in [
+                      'The ${Speaking.of(context).name} is wrong',
                       'My answer should be right',
                       'The sound is wrong',
                       'Something else',
@@ -461,8 +526,10 @@ class _ExerciseViewState extends State<ExerciseView> {
 
   List<Widget> _question(Palette p) {
     final e = _exercise;
-    // The pictures replace the English, or there would be nothing to think about in German.
-    final prompt = widget.timed && e.picture.isNotEmpty ? 'What is this in German?' : e.prompt;
+    // The picture replaces the meaning, or there would be nothing to think about.
+    final prompt = widget.timed && e.picture.isNotEmpty
+        ? 'What is this in ${Speaking.of(context).name}?'
+        : e.prompt;
     return [
       if (e.title.isNotEmpty)
         Padding(
@@ -472,9 +539,7 @@ class _ExerciseViewState extends State<ExerciseView> {
       if (e.text.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 16),
-          child: Panel(
-            child: Text(e.text, locale: german, style: const TextStyle(fontSize: 18, height: 1.55)),
-          ),
+          child: Panel(child: Spoken(e.text, style: const TextStyle(fontSize: 18, height: 1.55))),
         ),
       if (e.sound)
         Padding(
@@ -511,7 +576,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                     children: [
                       TextSpan(
                         text: '${e.word} ',
-                        locale: german,
+                        locale: Speaking.of(context).locale,
                         style: const TextStyle(fontWeight: FontWeight.w700),
                       ),
                       if (e.ipa != null) TextSpan(text: '[${e.ipa}]', style: sounds),
@@ -536,6 +601,7 @@ class _ExerciseViewState extends State<ExerciseView> {
         maxLength: 300,
         autocorrect: false,
         enableSuggestions: false,
+        textDirection: Speaking.of(context).direction,
         textInputAction: TextInputAction.done,
         style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
         decoration: field(p, 'Your answer'),
@@ -555,6 +621,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               child: _chosen.isEmpty
                   ? Text('Your sentence goes here', style: TextStyle(color: p.muted))
                   : Wrap(
+                      textDirection: Speaking.of(context).direction,
                       spacing: 10,
                       runSpacing: 10,
                       children: [
@@ -580,6 +647,7 @@ class _ExerciseViewState extends State<ExerciseView> {
             ),
           ),
         Wrap(
+          textDirection: e.foreignOptions ? Speaking.of(context).direction : null,
           spacing: 10,
           runSpacing: 10,
           children: [
@@ -589,7 +657,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                 visible: !e.builds || !_chosen.contains(index),
                 child: WordTile(
                   word,
-                  locale: e.germanOptions ? german : null,
+                  foreign: e.foreignOptions,
                   placed: _chosen.contains(index),
                   onTap: locked ? null : () => _pick(index),
                 ),
