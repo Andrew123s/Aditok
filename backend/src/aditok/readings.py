@@ -104,6 +104,9 @@ def _espeak() -> Any:
 
 
 def ipa(text: str, code: str) -> str:
+    if code == "sw" and text.startswith("ng'"):
+        # eSpeak NG knows this sound only inside a word.
+        return ipa("ku" + text, code).removeprefix("ku")
     lib = _espeak()
     if lib.espeak_SetVoiceByName(IPA[code].encode()):
         raise ValueError(f"eSpeak NG has no voice for {code}")
