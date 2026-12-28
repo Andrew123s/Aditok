@@ -11,6 +11,7 @@ import 'server.dart';
 import 'engine/melody.dart';
 import 'engine/packs.dart';
 import 'reminders.dart';
+import 'engine/course.dart' show inSentences;
 import 'sound.dart';
 
 /// Where the sign-in token is kept: Keychain, Keystore or the desktop's credential store.
@@ -323,12 +324,13 @@ class Session extends ChangeNotifier {
   Future<void> sayExercise(Exercise exercise, {bool slow = false}) async {
     final pace = slow || preferences.slow;
     await sounds.play([
-      () async {
-        final wav = await api.bytes(
-          '/exercises/${exercise.versionId}/sound?slow=$pace&voice=$voice',
-        );
-        return street ? inTheStreet(wav) : wav;
-      },
+      for (var n = 0; n < exercise.sounds; n++)
+        () async {
+          final wav = await api.bytes(
+            '/exercises/${exercise.versionId}/sound?part=$n&slow=$pace&voice=$voice',
+          );
+          return street ? inTheStreet(wav) : wav;
+        },
     ]);
   }
 
@@ -436,8 +438,8 @@ class Session extends ChangeNotifier {
 
   Future<ExamInfo> exam() async => ExamInfo(await api.call('GET', '/exam'));
 
-  Future<List<ExamPart>> startExam() async => [
-    for (final x in (await api.call('POST', '/exam'))['parts']) ExamPart(x),
+  Future<List<ExamPart>> startExam([MockExam? mock]) async => [
+    for (final x in (await api.call('POST', '/exam', {'mock': ?mock?.id}))['parts']) ExamPart(x),
   ];
 
   Future<ExamResult> finishExam(List<ExamAnswer> answers) async => ExamResult(
@@ -457,7 +459,9 @@ class Session extends ChangeNotifier {
 
   Future<String> examTask() async => (await api.call('POST', '/exam/task'))['task'];
 
-  Future<Scene> examScene() async => Scene(await api.call('POST', '/exam/scene'));
+  /// With [about] Mara takes this task, and otherwise one that she thinks of.
+  Future<Scene> examScene([String? about]) async =>
+      Scene(await api.call('POST', '/exam/scene', {'about': ?about}));
 
   // Practice
 
@@ -547,18 +551,4 @@ class Session extends ChangeNotifier {
     can = Abilities(await api.call('GET', '/abilities'));
     notifyListeners();
   }
-}
-
-/// A text in sentences. Very short ones stay with the next, because they sound better together.
-List<String> inSentences(String text) {
-  final out = <String>[];
-  var held = '';
-  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…؟।])\s+|(?<=[。！？])\s*'))) {
-    held = held.isEmpty ? piece : '$held $piece';
-    if (held.length < 12) continue;
-    out.add(held);
-    held = '';
-  }
-  if (held.isNotEmpty) out.isEmpty ? out.add(held) : out.last += ' $held';
-  return out;
 }

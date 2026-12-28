@@ -2,12 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:typed_data';
 
+import 'package:aditok/engine/course.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/gateway.dart';
 import 'package:aditok/engine/spacing.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:aditok/engine/voice.dart';
-import 'package:aditok/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';

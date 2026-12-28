@@ -165,7 +165,10 @@ class Engine extends http.BaseClient {
       case ['GET', 'exercises', final version, 'sound']:
         final text = course.byVersion[version]?.body['speech'];
         if (text == null) throw const Refusal(404, 'activity_not_found');
-        return _say(text, asked.query, course);
+        final part = int.tryParse(asked.query['part'] ?? '');
+        final said = part == null ? text : inSentences(text).elementAtOrNull(part);
+        if (said == null) throw const Refusal(404, 'activity_not_found');
+        return _say(said, asked.query, course);
       case ['POST', 'conversations', final talk, 'turns']:
         final sound = await asked.file();
         final spoken = asked.fields['spoken_ms'];
@@ -197,7 +200,7 @@ class Engine extends http.BaseClient {
       case ['POST', 'exam', 'task']:
         return coach.examTask();
       case ['POST', 'exam', 'scene']:
-        return coach.examScene();
+        return coach.examScene(body['about']);
       case ['POST', 'photos']:
         return _look(await asked.file(), tutor);
     }
@@ -332,7 +335,7 @@ class Engine extends http.BaseClient {
       case ['GET', 'exam']:
         return coach.exam;
       case ['POST', 'exam']:
-        return coach.startExam();
+        return coach.startExam(body['mock']);
       case ['POST', 'exam', 'answers']:
         return coach.finishExam(body['attempts']);
       case ['POST', 'conversations']:

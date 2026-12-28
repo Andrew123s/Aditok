@@ -1,10 +1,12 @@
 import 'dart:convert';
 
+import 'package:aditok/engine/course.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:flutter_test/flutter_test.dart' hide find;
 import 'package:http/http.dart' as http;
 
 import 'courses_test.dart' show Learner, find;
+import 'engine_test.dart' show readCourseFile;
 
 /// An AI service that answers each kind of request with what the test gives.
 Future<http.Response> Function(http.Request) scripted(
@@ -230,5 +232,41 @@ void main() {
         expect((await me.ask('GET', '/exam'))['results'], hasLength(1));
       }
     }
+  });
+
+  test('a whole exam has the parts of the real one, and only right answers count', () async {
+    final me = Learner(), course = find('de');
+    await me.join();
+    await me.choose(course, level: 'B1');
+    final own = Course.read(await readCourseFile(course.file));
+    final mock = (await me.ask('GET', '/exam'))['mocks'][0];
+    expect(
+      [for (final t in mock['tasks']) t['kind']],
+      [
+        'write', 'write', 'write', 'speak', 'speak', 'speak', //
+      ],
+    );
+    final parts = (await me.ask('POST', '/exam', {'mock': mock['id']}))['parts'] as List;
+    expect(
+      [for (final p in parts) (p['key'], p['minutes'], p['activities'].length)],
+      [('reading', 65, 30), ('listening', 40, 30)],
+    );
+    final questions = [for (final p in parts) ...p['activities'] as List];
+    expect(jsonEncode(questions), isNot(contains('"answer"')));
+    // A long recording comes in pieces, so that it starts at once.
+    expect(questions.last['body']['sounds'], greaterThan(20));
+    final result = await me.ask('POST', '/exam/answers', {
+      'attempts': [
+        for (final (n, q) in questions.indexed)
+          {
+            'id': 'mock-$n',
+            'activity_version_id': q['version_id'],
+            'answer': n == 0 ? <String>[] : own.byVersion[q['version_id']]!.body['answer'],
+            'duration_ms': 1000,
+            'device_time': DateTime.now().toUtc().toIso8601String(),
+          },
+      ],
+    });
+    expect([for (final p in result['parts']) (p['right'], p['of'])], [(29, 30), (30, 30)]);
   });
 }

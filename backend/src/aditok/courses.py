@@ -343,6 +343,51 @@ def deepen(units: list[Part], items: list[Part], code: str) -> None:
         units.insert(same[-1] + 1 if same else len(units), unit)
 
 
+def read_mocks(code: str, units: list[Part]) -> list[Part]:
+    """The practice exams of a language: `courses/more/mock/xx.txt`. The questions count for the
+    reading and listening of the first unit of their level."""
+    path = FOLDER / "more" / "mock" / f"{code}.txt"
+    mocks: list[Part] = []
+    for number, kind, rest in lines(path) if path.exists() else []:
+        f = [x.strip() for x in rest.split("|")]
+        try:
+            if kind == "exam":
+                level, name = f
+                item = next(u["key"] for u in units if u["cefr"] == level)
+                mocks.append({"key": f"mock-{level}-{len(mocks)}", "cefr": level, "name": name})
+                mocks[-1] |= {"parts": [], "tasks": []}
+            elif kind == "part":
+                part: Part = {"key": f[0], "minutes": int(f[1]), "activities": []}
+                mocks[-1]["parts"].append(part)
+            elif kind in ("r", "h"):
+                title, task, text = f
+            elif kind == "q":
+                asked, options, right = f
+                number_of = len(part["activities"])
+                reads = part["key"] == "reading"
+                part["activities"].append(
+                    {
+                        "key": f"{part['key']}-{number_of}",
+                        "kind": "read" if reads else "listen",
+                        "skill": part["key"],
+                        "items": [f"{item}-{part['key']}"],
+                        "body": {"prompt": asked, "title": title, "task": task}
+                        | {"text" if reads else "speech": text}
+                        | {"options": split(options, ";"), "answer": [right]}
+                        | {"hint": "Look at the text again.", "praise": "Right."},
+                    }
+                )
+            elif kind in ("write", "speak"):
+                mocks[-1]["tasks"].append(
+                    {"kind": kind, "title": f[0], "amount": int(f[1]), "text": f[2]}
+                )
+            else:
+                raise ValueError(f"unknown line kind {kind!r}")
+        except (ValueError, IndexError, StopIteration) as error:
+            raise ValueError(f"mock/{code}.txt, line {number}: {error}") from error
+    return mocks
+
+
 def whole_of(sentence: str) -> str:
     """Japanese and Chinese sentences are written with spaces in the files."""
     return re.sub(r"(?<=[^\x00-\u2e7f]) (?=[^\x00-\u2e7f])", "", sentence)
@@ -427,6 +472,7 @@ def build(code: str, base: str | None = None) -> Part:
         "articles": list(how.articles),
         "items": items,
         "units": units,
+        "mocks": [] if base else read_mocks(code, units),
     }
 
 
@@ -436,7 +482,8 @@ def german() -> Part:
     for part in ("units", "items"):  # de.txt has A1 only to give the English course its meanings
         rest[part] = [x for x in rest[part] if x["cefr"] != "A1"]
     by_level = sorted([*a1["units"], *rest["units"]], key=lambda u: LEVELS.index(u["cefr"]))
-    return {**a1, "items": a1["items"] + rest["items"], "units": by_level}
+    items = a1["items"] + rest["items"]
+    return {**a1, "items": items, "units": by_level, "mocks": rest["mocks"]}
 
 
 def openings(code: str) -> dict[str, str]:
@@ -484,6 +531,12 @@ def main() -> None:
             continue
         problems += [f"{course['key']}: {p}" for p in check(course)]
         written: dict[str, Any] = packed(course, scenes(code, base))
+        known = {s["key"] for s in written["scenes"]}
+        problems += [
+            f"{course['key']}/{u['key']}: there is no scene {u['scene']!r}"
+            for u in course["units"]
+            if u.get("scene") and u["scene"] not in known
+        ]
         levels = [x for x in LEVELS if any(u["cefr"] == x for u in course["units"])]
         listed.append(
             {"id": written["id"], "language_code": code, "name": course["name"]}

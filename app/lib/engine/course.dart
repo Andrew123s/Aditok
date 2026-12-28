@@ -46,7 +46,12 @@ class Course {
       articles = (j['articles'] as List? ?? const []).cast(),
       items = {for (final x in j['items']) x['id'] as String: Item._(x)},
       units = [for (final (n, x) in (j['units'] as List).indexed) CourseUnit._(n, x)],
-      scenes = [for (final x in j['scenes']) (x as Map).cast<String, String>()];
+      scenes = [for (final x in j['scenes']) (x as Map).cast<String, String>()] {
+    mocks = [for (final x in j['mocks'] ?? const []) MockExam._(x)];
+    for (final mock in mocks) {
+      mock.parts.expand((x) => x.activities).forEach(_know);
+    }
+  }
 
   final String id;
   final Tongue tongue;
@@ -57,6 +62,9 @@ class Course {
   final Map<String, Item> items;
   final List<CourseUnit> units;
   final List<Map<String, String>> scenes;
+
+  /// Whole exams to practise with. Their questions are in no lesson.
+  late final List<MockExam> mocks;
 
   String get name => tongue.name;
 
@@ -78,10 +86,12 @@ class Course {
   void add(Row lesson, CourseUnit unit) {
     final made = CourseLesson._(unit, lesson);
     _added.add(made);
-    for (final a in made.activities) {
-      byVersion[a.versionId] = a;
-      byId[a.id] = a;
-    }
+    made.activities.forEach(_know);
+  }
+
+  void _know(Activity a) {
+    byVersion[a.versionId] = a;
+    byId[a.id] = a;
   }
 
   CourseLesson? lesson(String id) =>
@@ -125,6 +135,24 @@ class CourseUnit {
   };
 }
 
+/// A practice exam in the shape of a real one, with texts of its own.
+class MockExam {
+  MockExam._(Row j)
+    : id = j['id'],
+      cefr = j['cefr'],
+      name = j['name'],
+      tasks = (j['tasks'] as List).cast() {
+    final unit = CourseUnit._(0, {...j, 'title': name, 'example': '', 'lessons': const []});
+    parts = [for (final x in j['parts']) CourseLesson._(unit, x)];
+  }
+
+  final String id, cefr, name;
+  late final List<CourseLesson> parts;
+
+  /// What to write and to say: kind, title, amount in words or minutes, and text.
+  final List<Row> tasks;
+}
+
 class CourseLesson {
   CourseLesson._(this.unit, Row j)
     : id = j['id'],
@@ -141,6 +169,20 @@ class CourseLesson {
   late final List<Activity> activities;
 
   bool finished(Set<String> solved) => activities.every((a) => solved.contains(a.id));
+}
+
+/// A text in sentences. Very short ones stay with the next, because they sound better together.
+List<String> inSentences(String text) {
+  final out = <String>[];
+  var held = '';
+  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…؟।])\s+|(?<=[。！？])\s*'))) {
+    held = held.isEmpty ? piece : '$held $piece';
+    if (held.length < 12) continue;
+    out.add(held);
+    held = '';
+  }
+  if (held.isNotEmpty) out.isEmpty ? out.add(held) : out.last += ' $held';
+  return out;
 }
 
 const _hidden = {'answer', 'hint', 'order_hint', 'praise', 'focus', 'gap', 'speech', 'spelled'};
@@ -167,7 +209,10 @@ class Activity {
     'body': {
       for (final MapEntry(:key, :value) in body.entries)
         if (!_hidden.contains(key)) key: value,
-      if (body.containsKey('speech')) 'sound': true,
+      if (body['speech'] case final String text) ...{
+        'sound': true,
+        'sounds': inSentences(text).length,
+      },
     },
   };
 }

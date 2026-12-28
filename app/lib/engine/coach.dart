@@ -229,12 +229,15 @@ class Coach {
     'Made for you',
   );
 
-  Future<Row> examScene() {
+  Future<Row> examScene(String? about) {
     final exam = examFor(_course.tongue.code, _learning.level);
     return _makeScene(
       'Make a speaking task in the style of ${exam.name}. You play the examiner, who asks follow-up '
-          'questions and stays neutral. Choose a topic that such an exam could have.',
-      'Topic number ${Random().nextInt(40) + 1} of 40, so that it is not always the same.',
+          'questions and stays neutral. '
+          '${about == null ? 'Choose a topic that such an exam could have.' : 'Use the task given.'}',
+      about == null
+          ? 'Topic number ${Random().nextInt(40) + 1} of 40, so that it is not always the same.'
+          : _tagged(about),
       'exam-scene',
       'Exam',
     );
@@ -460,6 +463,24 @@ class Coach {
           if (_fit(part.kinds, level).length case final many when many > 0)
             {'key': part.key, 'title': part.title, 'questions': min(part.most, many)},
       ],
+      'mocks': [
+        for (final mock in _course.mocks)
+          if (mock.cefr == level)
+            {
+              'id': mock.id,
+              'name': mock.name,
+              'tasks': mock.tasks,
+              'parts': [
+                for (final x in mock.parts)
+                  {
+                    'key': x.title.toLowerCase(),
+                    'title': x.title,
+                    'questions': x.activities.length,
+                    'minutes': x.minutes,
+                  },
+              ],
+            },
+      ],
       'results': [
         for (final m in _made('exam').take(20)) {'taken_at': m['created_at'], ...m['data'] as Row},
       ],
@@ -471,8 +492,28 @@ class Coach {
       if (kinds.contains(a.kind) && a.lesson.unit.cefr == level) a,
   ];
 
-  /// Questions of the learner's level, those seen least first. Nothing says what is right.
-  Row startExam() {
+  /// One of the whole exams, or questions of the learner's level, those seen least first. Nothing
+  /// says what is right.
+  Row startExam(String? mockId) {
+    if (mockId != null) {
+      final mock =
+          _course.mocks.where((x) => x.id == mockId).firstOrNull ??
+          (throw const Refusal(404, 'activity_not_found'));
+      return {
+        ...exam,
+        'parts': [
+          for (final x in mock.parts)
+            {
+              'key': x.title.toLowerCase(),
+              'title': x.title,
+              'minutes': x.minutes,
+              'activities': [
+                for (final a in x.activities) {...a.shown, 'done': false},
+              ],
+            },
+        ],
+      };
+    }
     final level = _learning.level, random = Random();
     final seen = {
       for (final r in _store.rows(

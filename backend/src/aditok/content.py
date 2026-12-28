@@ -43,7 +43,8 @@ def check(course: dict[str, Any]) -> list[str]:
     problems: list[str] = []
     seen: set[str] = set()
     items = {item["key"] for item in course["items"]}
-    for unit in course["units"]:
+    exams = [{"key": m["key"], "lessons": m["parts"]} for m in course.get("mocks", [])]
+    for unit in course["units"] + exams:
         for lesson in unit["lessons"]:
             for a in lesson["activities"]:
                 where = f"{unit['key']}/{lesson['key']}/{a['key']}"
@@ -262,6 +263,18 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
             "activities": [activity(lesson_id, a) for a in x["activities"]],
         }
 
+    mocks = [
+        {
+            "id": str(stable_id(course["key"], mock["key"])),
+            "cefr": mock["cefr"],
+            "name": mock["name"],
+            "parts": [
+                lesson(mock, {**part, "title": part["key"].capitalize()}) for part in mock["parts"]
+            ],
+            "tasks": mock["tasks"],
+        }
+        for mock in course.get("mocks", [])
+    ]
     return {
         "id": str(stable_id(course["key"])),
         "language_code": course["language"],
@@ -293,6 +306,7 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
             for unit in course["units"]
         ],
         "scenes": scenes,
+        **({"mocks": mocks} if mocks else {}),
     }
 
 

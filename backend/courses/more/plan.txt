@@ -274,3 +274,360 @@ q What must the woman avoid? | Nuts | Spicy food, Mushrooms
 q What will she have for dessert? | Fruit salad | Chocolate cake, Nothing
 t Describe a dish from your country in about 80 words: what goes into it, how it is prepared and when it is eaten.
 x cafe
+
+unit gadgets | Everyday technology
+w Devices | device; screen; keyboard; battery; charger; headphones; printer; cable; to switch on; to switch off; to charge; to install
+w Online | password; account online; file; link; message; browser; to log in; to delete; to save a file; to download; to click; secure
+w Habits | screen time; notification; distraction; privacy; to share; to scroll; to block; to do without; to get used to; addicted; constantly; private
+s The computer was repaired yesterday.
+s My account was blocked.
+s All the photos were deleted.
+s The password must be changed.
+s The battery can no longer be charged.
+s This programme was developed in Poland.
+s The file has already been sent.
+s The update could not be installed.
+s I am having my phone repaired.
+s She has her printer installed.
+s Do not leave your computer switched on.
+s Let me try it.
+s My parents never let me play for long.
+s I need a cable to charge the phone.
+s He uses an app so that he does not forget anything.
+s Without a password you cannot log in.
+r A week without a phone | It was meant to be an experiment for the school newspaper. Eighteen-year-old Nele handed her smartphone to her form teacher on a Sunday evening and got it back seven days later. The first problem came on Monday at six thirty: Nele overslept, because the phone was also her alarm clock. On the bus she did not know where to look. Everybody was looking at a screen, and I was looking at everybody, she wrote in her notebook. On Tuesday she stood for half an hour in front of a cinema because her friends had changed their plans in a group chat. On Wednesday she was angry, at first with her friends and then with herself. After that something changed. She read a whole novel. She asked an old man for directions, and he walked part of the way with her and told her about his time as a sailor. She fell asleep earlier. When the phone was switched on again on Sunday, it showed 412 new messages. I read them in twenty minutes, says Nele. Three were important. Has she changed her habits? A little. She bought an alarm clock for eight euros, and the phone now spends the night in the kitchen. She has kept the notebook too.
+q Why did Nele give up her phone? | For an article | As a punishment, Because it was broken
+q What went wrong on Monday? | She got up too late | She missed a film, She lost her way
+q Why did she wait in vain on Tuesday? | She had not heard about the new plan | The cinema was closed, Her friends were ill
+q What do the 412 messages show? | Hardly anything important was missed | Her friends were worried, She has too few friends
+q What has she kept from that week? | The phone does not sleep in her room | She no longer has a phone, She reads every evening
+r Do smartphones belong in the classroom? | Four people wrote to us. Mr Krause, teacher: I have the pupils look up words on their phones. That is quicker than a dictionary. In breaks, however, the devices stay in the bag. Otherwise nobody talks to anybody any more. Ayla, 16: Everybody says we are addicted. But who checks their emails at dinner? Our parents. Rules should apply to all. Mrs Petersen, mother: My son is eleven and has no smartphone. He is the only one in his class, and sometimes that is hard. I am still sure that he will thank me one day. Jonas, 17: At our school, phones were forbidden two years ago. At first I was against it. Now I think it is good, because in the breaks we play football again.
+q Who uses phones in lessons? | Mr Krause | Jonas, Mrs Petersen
+q What does Ayla criticise? | Adults do not follow the rules either | Phones are too expensive, Lessons are boring
+q Who has changed their mind? | Jonas | Ayla, Mr Krause
+q What does Mrs Petersen think? | Her decision is right although it is difficult | Her son should get a phone soon, The school should decide
+h Calling the hotline | Welcome to the service line, my name is Kaya, how can I help you? Hello, I have not been able to log in to my account since this morning. What does the screen say? It says that my account has been blocked. That happens when a wrong password is entered three times. Was that you? No, I only got up an hour ago. Then somebody else has probably tried it. Do not worry, the account was blocked automatically, so nothing was stolen. And what do I do now? I will send you a link by text message. Click on it and choose a new password, please a long one with numbers. I always use my dog's name. Better not, everybody who sees your photos knows that one. You are right. And should I delete the old emails? No, that is not necessary. But please have two-step login switched on. Then you get a code on your phone every time. That sounds complicated. It takes ten seconds. All right, thank you very much for your help.
+q Why was the account blocked? | Someone entered a wrong password several times | The customer had not paid, The computer was broken
+q What was stolen? | Nothing | Photos, Money
+q Why is the dog's name a bad password? | It is easy to find out | It is too long, It contains numbers
+q What does the woman recommend in addition? | A code by phone | Deleting old emails, Buying a new phone
+t Could you do without your phone for a week? Write about 80 words: what you use it for, what would be difficult and what would perhaps be better.
+x free
+
+unit festivals | Festivals and traditions
+w Celebrating | festival; public holiday; custom; wedding; birthday party; guest; invitation; costume; to celebrate; to invite; to decorate; festive
+w Giving | present; surprise; card; candle; fireworks; ribbon; to wrap; to unwrap; to give as a present; to congratulate; to be pleased about; to thank for
+w Living together | generation; relatives; religion; origin; homeland; habit; to belong to; to take place; to remind of; strange; familiar; common
+s We celebrate both Christmas and New Year.
+s He likes neither fireworks nor loud music.
+s You can either dance or watch.
+s The party was loud, but fun.
+s It is true that she is tired, but she is coming anyway.
+s Not only the children were happy, but also the grandparents.
+s She brought both a cake and flowers.
+s I know neither the bride nor the groom.
+s The smell reminds me of my childhood.
+s I am pleased about your invitation.
+s What are you looking forward to?
+s I am looking forward to seeing you.
+s She thanked him for the present.
+s Who are you waiting for?
+s We talked about our traditions.
+s I congratulate you on your birthday.
+r Two New Years in one flat | In the shared flat in Wiener Straße, the new year begins three times. The first time on 1 January, with cheese fondue and fireworks that only Tobias likes. He is from Kassel and cannot imagine the evening without noise. The second time comes in January or February, when Linh cooks for two days. For the Lunar New Year the flat has to be cleaned beforehand, not on the day itself, she explains, otherwise you sweep the luck out of the door. The others receive small red envelopes with a coin inside. The third time is on 20 or 21 March, when Shirin sets a table with seven things that all begin with the same letter in Persian, among them garlic, apples and vinegar. The new year begins with spring. That is logical, isn't it? In the first year each of them celebrated alone in their room or went to relatives. Then Shirin's parents could not come, and Tobias asked what the garlic was for. Out of politeness, he admits. They sat at the table until four in the morning. Since then the calendar in the kitchen has been full. A few customs have got mixed up in the meantime: there is now fondue in March as well, and Tobias has begun to clean before the first of January. Whether that brings luck? The deposit bottles are gone at least, says Linh.
+q Why must the flat not be cleaned on Lunar New Year's Day? | So as not to lose the luck | Because everyone is tired, Because it is too loud
+q When does Shirin's new year begin? | In spring | In January, In autumn
+q How did they start celebrating together? | Tobias asked a question | Linh invited everybody, Shirin's parents organised it
+q What has changed since then? | The customs have mixed | They celebrate only once, They have moved out
+q How does Linh see Tobias's cleaning? | With humour | With anger, With worry
+r An invitation | Dear neighbours, it is that time again: on Saturday, 21 June, our summer party takes place in the yard, for the tenth time already! We start at three in the afternoon with coffee and cake, and from six o'clock there will be a barbecue. Meat, vegetable skewers and drinks are organised by the house community; for that we collect five euros per person, children eat for free. Please bring a salad, a cake or something typical of your homeland, as well as your own plates and cutlery, because we want to avoid rubbish. Whoever plays an instrument should not leave it upstairs. From ten o'clock we will be quiet, so that the little ones can sleep and Mr Nowak on the ground floor remains our friend. If it rains, we will move into the bicycle cellar. Please enter in the list by the letterboxes by 14 June how many of you are coming and what you are bringing. Helpers for setting up are welcome from one o'clock. We look forward to seeing you! Fatma Yildiz and Bernd Kuhlmann, second floor
+q What should the guests bring? | Food and their own plates | Meat and drinks, Chairs
+q What do children pay? | Nothing | Five euros, Half
+q What happens if it rains? | They celebrate indoors | The party is cancelled, It starts later
+q Until when must you put your name down? | 14 June | 21 June, 1 June
+h What do we give them? | Have you got a present for the wedding yet? No, and it is already on Saturday. They have neither made a list nor said anything. My cousin always says: money. Money is practical, but so impersonal. We could wrap it nicely. In a book perhaps? Or we give them time. What do you mean? We offer to look after the dog while they are on their honeymoon. That is a great idea! They have been worrying about that for weeks. But we should put something in their hands as well. Then we will buy a lead, tie a ribbon around it and write a card. You write, your handwriting is better. What should I write? Not only congratulations, but something funny too. For example: we wish you all the best, and the dog a good holiday with us. Perfect. And what are you wearing? Not white, that much I know.
+q Why is it difficult to find a present? | The couple gave no hints | It is too expensive, The shops are closed
+q What do they give in the end? | Two weeks of help with the dog | Money in a book, A dog
+q What do they put into the couple's hands? | A dog lead with a card | An envelope with money, Flowers
+q What does the last sentence show? | He knows a custom for guests | He is not coming, He has no white shirt
+t Write to a friend about a festival that is important to you, in about 80 words: when it is, what people do and what you like or do not like about it.
+x invite
+
+unit city | Getting around the city
+w Places | town hall; pedestrian zone; crossing; traffic light; bridge; underground car park; suburb; district; to cross; to turn off; central; quiet
+w Transport | public transport; tram; ticket; monthly pass; inspector; cycle path; driving licence; accident; to park; to brake; to overtake; careful
+w City life | noise; inhabitant; building site; rent; green space; cultural offer; to grow; to build; to renovate; to complain about; crowded; affordable
+s Go past the town hall and then turn left.
+s The tram goes through the pedestrian zone.
+s We met at the traffic light opposite the bridge.
+s Go along the river to the park.
+s Around the lake there is a cycle path.
+s I walk from the station to the office.
+s The stop is between the bank and the bakery.
+s Come over the bridge, not through the tunnel.
+s Because parking is expensive, many people take the bus.
+s The bus was full, so I walked.
+s Cycling is dangerous here because there is no cycle path.
+s The rent is rising, which is why many people move away.
+s It was raining heavily; nevertheless he came by bike.
+s Although I have a car, I usually go by train.
+s Unless something happens, we will arrive at eight.
+s You save time by booking online.
+r The street that belongs to the children | On Wednesdays from two to six, Gärtnerstraße is closed to cars. Two residents carry red and white barriers on to the road, and five minutes later it is covered with chalk. There is skipping, football and a table on which someone has put lemonade. The idea is not new. In the past, says 78-year-old Mr Albers, who watches from his window, the street was always ours. Then came the cars, and the children went inside. Three years ago a group of parents applied to the city for a play street. It took eleven months and four forms. Not everyone was enthusiastic. The owner of the flower shop was afraid of losing customers; a man on the third floor complained about the noise. A meeting was held at which people first shouted and then drank coffee. They agreed on a trial. The result: on Wednesdays the flower shop now sells more than on Saturdays, because parents stay and talk. The man on the third floor still complains, but he has bought himself a folding chair and sits in the sun next to the goal. Someone has to be the referee, he says. This year eight more streets in the city want to follow. The form has now become shorter. It has only one page.
+q What happens on Wednesday afternoons? | Cars must stay out | There is a market, The street is cleaned
+q What does Mr Albers remember? | Children used to play outside | There used to be more cars, The street used to be longer
+q What was the florist worried about? | Business | Noise, Rubbish
+q How has the man on the third floor changed? | He takes part now | He has moved away, He sells lemonade
+q What shows that the idea was a success? | Other streets want it too | The city pays the parents, The cars have come back
+r House rules for the bicycle garage at the station | Paragraph one: the garage is open every day from five in the morning until one at night. Outside these hours you can only get in with a monthly pass. Paragraph two: the first twenty-four hours are free. After that, one euro per day is charged. Paragraph three: bicycles may only be left in the marked places. Bicycles that block the exit will be removed; collecting them costs twenty-five euros. Paragraph four: electric bicycles can be charged on the lower floor. Batteries must not be left unattended while charging for longer than four hours. Paragraph five: riding inside the garage is not allowed. Please push your bicycle. Paragraph six: the operator is not liable for theft. We recommend a good lock. Paragraph seven: bicycles that have not been moved for more than six weeks are marked with a yellow label and removed after a further two weeks.
+q You come at two at night. What do you need? | A monthly pass | One euro, A good lock
+q What does it cost to leave your bike for ten hours? | Nothing | One euro, Twenty-five euros
+q What must you do inside the garage? | Push the bicycle | Ride slowly, Switch on the light
+q What does a yellow label mean? | The bike has not been used for a long time | The bike has been paid for, The battery is empty
+h Asking the way | Excuse me, how do I get to the town hall? On foot or by tram? On foot, if it is not too far. A quarter of an hour. Go straight on as far as the traffic lights, then turn right, past the cinema. Past the cinema, all right. Then you come to a bridge. Do not go over the bridge, but down the steps and along the river. Along the river. Until you see a big building site. That was the car park. Behind it is the town hall. Is the citizens' office still open today? On Thursdays until six, I think. But you need an appointment. I have one, at half past four. Then you should hurry, it is ten past already. Oh! Is there a tram? The seven, over there at the stop opposite the pharmacy. It takes three minutes. Then I will take that one instead. You have to buy the ticket beforehand; there is no machine inside. Thank you, you have saved my day!
+q Where should the woman not go? | Over the bridge | Past the cinema, Down the steps
+q What is there now where the car park was? | A building site | The town hall, A cinema
+q Why does she take the tram in the end? | She has little time | It is raining, The way is too complicated
+q What does the man advise about the ticket? | Buy it before getting on | Buy it on the tram, Use a monthly pass
+t The city wants to close your street to cars one day a week. Write a comment of about 80 words: your opinion, an advantage, a disadvantage and a suggestion.
+x directions
+
+unit helping | Taking part
+w Volunteering | club; member; volunteer; donation; refugee; neighbourhood help; to support; to collect; to donate; to organise; voluntary; grateful
+w Politics | election; party; government; citizen; law; right; vote; mayor; to vote; to demand; to decide; democratic
+w Discussing | proposal; majority; conflict; solution; compromise; goal; to discuss; to suggest; to reject; to agree on; fair; common to all
+s The city will build a new school.
+s I will think about it.
+s Next year there will be elections.
+s That will probably cost a lot.
+s He will be at home by now.
+s You will not regret it.
+s What are you interested in? In politics.
+s What is it about?
+s I am interested in it.
+s It depends on how many people come.
+s They are fighting for the park to stay.
+s I am proud of having helped.
+s We agreed on a compromise.
+s Many people take part in the campaign.
+s He takes care of the donations.
+s Nobody had thought of it.
+r Tuesdays with Mr Brandt | Every Tuesday at four, Daniyar rings the bell on the fourth floor, twice short, once long, so that Mr Brandt knows who it is. Then the two of them go shopping, or play chess, or repair something that was not broken. Daniyar is 24 and studies mechanical engineering; Mr Brandt is 86 and used to build ships. They met through the neighbourhood help. The form asked what I could offer, says Daniyar. I wrote: carrying things. In return, I wanted to improve my German. In the beginning they had little to say to each other. Mr Brandt spoke quietly and in a dialect; Daniyar nodded and understood half of it. Then the lift broke down for three weeks. They had to stop on every floor, and on every floor there was a story. Today Daniyar corrects his fellow students when they say something wrong about ships. About three in ten people in Germany do voluntary work, in fire brigades, sports clubs or kitchens. Most of them say that they get more out of it than they give. Mr Brandt sees it more practically. He needs me because of the grammar, he says, and I need him because of the potatoes. When Daniyar was ill in winter, someone rang at his door: twice short, once long. Mr Brandt had taken the bus across the whole city, with soup in a bag.
+q How did the two meet? | Through an organisation | At university, In the lift
+q What did Daniyar want in return for his help? | Practice in German | Money, Chess lessons
+q What helped them to start talking? | A broken lift | A form, A game of chess
+q What does Mr Brandt say about their friendship? | Each needs the other | He would rather be alone, Daniyar does everything
+q What happened in winter? | The old man visited the sick student | Daniyar moved away, Mr Brandt fell ill
+r The library stays, but how? | At its meeting on Thursday, the town council discussed the future of the library in the Nordstadt district. The building is old, and the repair would cost 1.2 million euros. The mayor therefore suggested closing it and buying a library bus instead. More than sixty residents had come to the meeting, many of them with children. A pensioner said that for her it was the only warm place where you do not have to buy anything. A pupil handed over a list with 2,300 signatures. After three hours a compromise was reached: only the ground floor is to be renovated, and the upper floor will be let to a dance school. With the rent, the city will pay for the staff. Nineteen members voted for it, seven against it, and two did not vote. The work will probably begin in autumn and take about a year. During this time the books will be lent out in the school next door.
+q What did the mayor want at first? | To replace the library with a bus | To build a new library, To close the school
+q What did the pensioner say? | Many people need this place | The books are old, It is too warm
+q What was decided? | Part of the building will be repaired | The whole building will be sold, The bus will be bought
+q Where can people borrow books during the work? | In the school | On the bus, At the dance school
+h On the radio | Good morning, today with me in the studio is Paula Reis, who organises the clothes exchange in the old fire station. Ms Reis, what is it about? It is about not throwing clothes away. Everybody brings up to ten items and may take ten others home. And if I bring only two? You may take ten all the same. We do not count strictly. How did you come up with it? I moved house and had thirty pairs of trousers, of which I wore four. I was ashamed. How many people come? The first time there were twelve, and eight of them were friends of mine. Last Saturday it was three hundred. And what happens to the things that are left over? They are given to a shelter for homeless people, above all jackets and shoes. What do you need most at the moment? Not clothes! We need helpers for sorting, two hours are enough. When is the next date? On the first Saturday in May, from ten to three. We will come. Bring your trousers.
+q What is the aim? | Less waste | Making money, Buying new clothes
+q What are the rules? | They are not taken very seriously | You must bring exactly ten items, Only friends may come
+q How did the idea start? | She owned too many clothes | She had no money, She read about it
+q What does Paula need now? | People to help | More jackets, A bigger room
+t You want to start a project in your neighbourhood. Write an email of about 80 words to the others in the building: what you are planning, why, and how they can help.
+x debate
+
+unit arts | Art, music and free time
+w Culture | exhibition; painting; stage; audience; performance; director; admission; box office; to perform; to applaud; famous; sold out
+w Books and films | novel; author; chapter; character; plot; ending; review; subtitles; to act; to be set in; exciting; boring
+w My free time | hobby; choir; instrument; sports club; hike; training session; to rehearse; to collect stamps; to relax; to spend time; to train; creative
+s Tomorrow evening I am going to the theatre with my sister.
+s Yesterday we unfortunately had to stay at home.
+s I gave it to her yesterday.
+s He showed his friend the painting.
+s He showed it to him.
+s Because of the rain the concert takes place inside.
+s At weekends she likes to play chess.
+s The author wrote the novel in Paris in 1920.
+s What kind of music do you like?
+s Which film do you mean?
+s I find this one better than that one.
+s What a beautiful voice!
+s The film is about a boy who cannot sleep.
+s The novel is set in a small village.
+s I was deeply impressed by the ending.
+s I would recommend the book to anyone who likes to laugh.
+r The choir of people who cannot sing | Anyone who wants to join has to pass a test: they must be able to prove that they were once thrown out of a choir. A certificate is not necessary, a good story is enough, says Henrike Vogt, who founded the Growlers in Leipzig nine years ago. She herself was told by her music teacher in year four just to move her mouth. She moved her mouth for thirty years. Today forty-six people stand in front of her every Thursday in a former swimming pool: a judge, two bakers, a pilot, a pupil with her grandfather. Nobody has to read music, and nobody is corrected. We sing until it is beautiful or until it is funny, says Vogt. Sometimes it is both. The first performance was in front of nineteen people, eleven of whom were related to the choir. The most recent one, in the city theatre, was sold out. A critic wrote that he had never heard so many wrong notes with so much pleasure. They printed the sentence on their T-shirts. Researchers have long known that singing together lowers stress. Whether the notes are right does not seem to matter. And the teacher from back then? She wrote a letter two years ago. She is now eighty and would like to apologise. And, she asks, whether there is still a place in the second row.
+q What do new members need? | A story about being rejected | A good voice, A certificate
+q What did the teacher tell Henrike Vogt as a child? | To pretend to sing | To practise more, To sing louder
+q What is special about the rehearsals? | Mistakes are not corrected | They are in a church, Only adults may come
+q What did the choir do with the critic's sentence? | They wore it | They complained about it, They forgot it
+q What does the teacher want in the end? | To join the choir | To lead the choir, To visit the theatre
+r What is on at the weekend | Museum by the Port: Friday, long night until midnight. Painters from five countries show their studio in pictures. Admission free from eight o'clock. Small Stage: Saturday, 7.30 pm, The Last Lift. Comedy about four strangers who are stuck between two floors. With German and English subtitles. Tickets from 14 euros, reduced 8. City Library: Saturday, 11 am. Reading for children from six, afterwards everyone paints a picture for the story. Please register. Open-air cinema in the Volkspark: Saturday from dusk, a silent film with live piano music. Bring blankets; cancelled if there is a storm. Hiking Club: Sunday, 9 am, main station. Eighteen kilometres along the river, medium difficulty. Guests are welcome, shoes with a good sole are compulsory. Café Klang: Sunday, 4 pm. Open stage: whoever plays, sings or tells a story gets a piece of cake. Registration on the spot.
+q Where do you pay nothing on Friday evening? | At the museum | In the cinema, On the Small Stage
+q What suits someone who understands little German but likes theatre? | The Last Lift | The reading, The open stage
+q What depends on the weather? | The silent film | The reading, The comedy
+q What do you get if you perform at Café Klang? | Cake | Money, A ticket
+h After the film | So, how did you like it? Honestly? I nearly fell asleep. What? I thought it was wonderful! Nothing happens. A man looks out of a window for two hours. But that is the point! He is waiting for his daughter, and we wait with him. I understood that after ten minutes. All right, but the pictures were beautiful, admit it. The pictures, yes. And the music. The woman who played the neighbour was good too. She is actually not an actress. She really lives in that house. Seriously? Yes, the director met her on the stairs. Now that would have been a film: how he persuaded her. You have no patience. That may be. Next time I choose. Then we will watch something with car chases again. With an ending, above all. This one simply stopped! She rang the bell. That was the ending. Oh. I must have been looking for my jacket at that moment.
+q What did the man think of the film? | It was too slow | It was too loud, It was too short
+q What did both like? | The pictures | The plot, The ending
+q What is special about the woman who plays the neighbour? | She plays herself, more or less | She is famous, She is the director
+q Why did he not understand the ending? | He had missed it | It was in another language, He had left earlier
+t Recommend a book, a film or a series in about 80 words: what it is about, what you liked and who it is good for.
+x hobbies
+
+unit experience | Experiences
+w Feelings | joy; sadness; anger; disappointment; excitement; hope; to cry; to laugh; to be ashamed; proud; nervous; relieved
+w Moments in life | birth; childhood; youth; move; farewell; memory; to happen; to experience; to grow up; to succeed; to fail; unexpected
+s We walked through the whole city.
+s He stayed at home.
+s She got up at five.
+s I have already seen this film.
+s What happened?
+s My brother became a doctor.
+s I studied in Vienna for three years.
+s I have forgotten his name.
+r My first day without a language | When I got off the train in Graz, I knew three sentences of German: good day, thank you, and I would like a coffee. My room was supposed to be near the station. I showed a woman the address on my phone. She said a lot, very quickly, and pointed to the left. I nodded and went to the right. After an hour I was standing at the edge of a forest. It was getting dark, my suitcase had lost a wheel, and I had to laugh because otherwise I would have cried. A boy on a bicycle stopped. He could speak even less English than I could speak German. He tied my suitcase to his bike with his scarf, and we walked back together for forty minutes. On the way he pointed at things and said their names: tree, moon, dog, shoe. I repeated everything. At the door I said thank you, and because I wanted to say more, I added: I would like a coffee. He laughed so loudly that a window opened. Today I teach German in the same town. In the first lesson I always tell my students about that evening. The word for moon, I tell them, I have never had to look up.
+q What went wrong at the station? | The writer went the wrong way | The writer lost the phone, The train was late
+q How did the boy help? | He took the suitcase and the writer to the house | He called a taxi, He translated the address
+q Why did the boy laugh at the door? | The sentence did not fit | The writer had fallen, The window was broken
+q What does the writer do today? | Teaches German | Repairs bicycles, Runs a café
+r The letter in the wall | While Sabine Ott was renovating her kitchen, she found an envelope behind the old wallpaper. In it was a letter from the year 1964. A certain Karl wrote to a certain Inge that he was sorry and that he would wait for her at the harbour on Sunday at three. Had Inge ever read the letter? Sabine could not stop thinking about it. She asked the neighbours, looked in old address books and finally put a photo of the letter online. Four days later a woman from Kiel called. Inge was her grandmother. She was 83, in good health, and had never known about a letter. Sabine drove to Kiel with the envelope in her bag. Inge put on her glasses, read slowly and was silent for a long time. Then she said: I was angry with him because he did not come to say goodbye. He thought I was angry because I did not come to the harbour. She had married someone else, a good man, and did not regret it. And Karl? He had died in 2011. His son sent a photo. On the back, in the same handwriting, stood: Harbour, Sunday, half past four, still here.
+q Where was the letter? | Behind the wallpaper | In an address book, At the harbour
+q How did Sabine find Inge's family? | With a photo on the internet | Through the police, Through Karl's son
+q Why had Inge been angry in 1964? | She thought he had left without a goodbye | He had married someone else, He had lied to her
+q What does the back of the photo show? | Karl really waited | Karl did not come, Karl wrote another letter
+h The driving test | And? Did you pass? Guess. You look so serious. I failed. Oh no, for the third time? No, wait, I am only joking. I passed! You are impossible! Tell me, how was it? I was so nervous that I forgot my glasses at home. Without glasses you are not allowed to drive! Exactly. My father brought them by taxi, five minutes before it began. And then? The examiner had a cold and hardly said a word. That made me even more nervous. When I had parked, he said: that was the best parking of the week. And what are you doing now? First I am going to sleep. And at the weekend we will drive to the sea. You drive, I will bring the music.
+q What does the woman pretend at first? | That she failed | That she was ill, That she forgot the date
+q What was missing before the test? | Her glasses | Her passport, The car
+q What did the examiner praise? | Her parking | Her calm, Her speed
+q What are they planning? | A trip to the sea | A party, A second test
+
+unit opinion | Say what you think
+w Discussing | point of view; argument; topic; doubt; prejudice; agreement; to argue; to contradict; to claim something wrongly; to consider right; convinced; controversial
+w Work and life | working time; leisure; stress; break; pressure; quality of life; to work part-time; to relax; to waste time; flexible; exhausting; balanced
+s I do not agree with that.
+s He does not work on Fridays.
+s We have not decided yet.
+s I no longer read newspapers.
+s That is not a good argument.
+s She has no doubts.
+s Not everyone has the same opinion.
+s I did not understand the question.
+r Four days are enough | For a year, the thirty-two employees of a printing company in Münster have been working only four days a week, for the same salary. On Fridays the machines stand still. The boss, Ulrike Hansen, was not convinced at first. I thought we would lose customers, she says. But nobody applied for our open positions any more, so I had to come up with something. The team had to keep one condition: the orders had to be finished on time. So they shortened their meetings, from an hour to fifteen minutes and standing up. They switched off their phones when they had to concentrate. In the first three months it was exhausting, and two employees wanted the old system back. After half a year, the numbers were clear: just as many orders, fewer mistakes, and only half as many sick days as before. Hansen had fourteen applications on her desk for a single position. There are critics too. An economist from the university warns that the model does not suit every industry: a nurse cannot care for people faster. That is true, says Hansen. But we print calendars. And what does she do herself on Fridays? She hesitates. I am in the office, she admits, but nobody is allowed to know that.
+q Why did the company try the new model? | It could not find new staff | The machines were broken, The customers wanted it
+q What did the employees have to guarantee? | That the work was done on time | That they were available on Fridays, That they earned less
+q What was the result after six months? | Fewer people were ill | Fewer orders were finished, More mistakes were made
+q What does the economist say? | It does not work everywhere | It works best in hospitals, It is too expensive
+r Should zoos be closed? | Dear editors, in your article of 3 May you demand that all zoos should be closed. I do not agree. Of course a lion belongs in Africa and not in a house in the city. Nobody can seriously claim that a cage is a home. I also find it wrong when animals have to do tricks. But the matter is not as simple as you describe it. Some species only exist today because zoos have protected them. Besides, my pupils, who have grown up between blocks of flats, saw an elephant for the first time there. A film cannot replace that. After the visit they wrote letters to the city council because of a forest. In my opinion we do not need fewer zoos, but better ones: with more space, fewer species and no shows. Whoever wants to close everything makes it too easy for themselves. Renate Falk, teacher, Chemnitz
+q Why is Ms Falk writing? | She disagrees with an article | She wants to buy a ticket, She is complaining about a zoo
+q In which point does she agree with the critics? | Cages are not a home | All zoos must close, Zoos are too expensive
+q What effect did the visit have on her pupils? | They stood up for nature | They were afraid, They wanted to become zookeepers
+q What does she suggest? | Better zoos | More films, Free admission
+h Tipping | You left no tip! Yes, on purpose. The food was cold, and we waited for an hour. But that is not the waiter's fault. He was alone with fifteen tables. That is true, but then the restaurant should pay him properly. Of course it should. But until it does, he needs the money. I do not think it is right that customers have to replace the salary. In some countries it is included in the price. That would be better, I admit. But here it is different. Hm. And he did apologise twice. All right, all right. How much, would you say? Three euros. Then I will go back. But I will tell him that the soup was cold. You can tell him that. Nicely.
+q Why did the man leave no tip? | He was not satisfied | He forgot it, He had no money with him
+q What argument does the woman use? | The waiter could not help it | The food was cheap, Tips are compulsory
+q In which point do they agree? | The restaurant should pay better | The food was good, Tips should be forbidden
+q What does the man do in the end? | He gives something after all | He writes a complaint, He speaks to the boss
+
+unit conditions | What if
+w Money and safety | prize; lottery; fortune; loan; safety; damage; to win; to lose; to bet; to insure; valuable; careless
+w Wishes and dreams | wish; dream; goal in life; future; fate; coincidence; to dream of; to wish for; to imagine; to make possible; realistic; impossible
+s You could ask your neighbour.
+s We should leave earlier.
+s I would have to think about it.
+s Could you help me, please?
+s If I could fly, I would visit you every day.
+s It would be nice if you had time.
+s I wish I were braver.
+s He acts as if he knew everything.
+r What would you do with 1,000 euros a month? | Imagine that a thousand euros arrived in your account every month for three years, with no conditions. That is exactly what happened to 107 people who had been chosen by chance for a study. Nobody checked what they spent it on. The critics were sure: they would stop working. The result is less dramatic. Almost everyone went on working just as much as before. Many of them saved part of the money; some changed jobs because they could afford to look for a better one. What did change was how people felt: they slept better and met friends more often. One of them is Marko, 38, a cook. If I had known that I would only get it for three years, I would have been more careful, he says, then laughs. No, I did know. He took a course in the evening and now makes furniture. Would he give the money back if he could choose again? Never. But the best thing was not the table saw, he says. It was that I could say no. Whether such a payment for everybody would be possible, and who would pay for it, the study does not answer. For that you would need more than 107 people. And more than a dream.
+q How were the people selected? | By chance | By profession, By income
+q What had critics expected? | That people would no longer work | That they would sleep better, That they would save everything
+q What did most of the people do? | They continued to work | They moved abroad, They bought a house
+q What was most important for Marko? | The freedom to refuse something | A new table, A long holiday
+r Advice from Dr Winter | Dear Dr Winter, I am 27 and have been offered a job in Oslo. It is well paid and exactly what I wanted. My problem: my boyfriend cannot come with me because he looks after his mother. If I go, I might lose him. If I stay, I will perhaps blame him for it later. What would you do in my place? Undecided from Ulm. Dear Undecided, if I were you, I would first ask a different question: must you decide for ever? Many contracts can be signed for a year at first. A year is long, but not endless, and Oslo is two hours away by plane. You should also speak openly with your boyfriend, not about whether you may go, but about how it could work. Perhaps his mother could be looked after differently for a few weeks. And if he says that he would never forgive you? Then you would know something important, even without Oslo. Yours, Dr Winter
+q What is the problem? | A choice between a job and a relationship | A badly paid job, An illness
+q What does Dr Winter suggest first? | Trying it for a limited time | Turning down the job, Splitting up
+q What should the couple talk about? | How it could work | Who is right, Where the mother should live for ever
+q What would a refusal by the boyfriend show? | Something about the relationship | That Oslo is too far, That the job is bad
+h The lottery ticket | I have bought a lottery ticket. You? You always say that is money thrown away. The machine had no change, so I took a ticket. And what would you do if you won? I would pay off the flat. How boring! That is not boring, that is a dream. And then? Then I would work less. Three days a week perhaps. You would not stop completely? No, what would I do all day? Sleep, travel, learn the piano. I could learn the piano now too, if I wanted to. Then why don't you? Because I have no time. You watch series for two hours every evening. Hm. If you gave up one hour, you would have seven hours a week. You are worse than my mother. And how many numbers did you get right? None. Then I would start with the piano.
+q Why did the man buy the ticket? | He got it instead of change | He plays every week, It was a present
+q What would he do with the money first? | Pay for his flat | Travel, Buy a piano
+q What does the woman criticise? | How he uses his evenings | That he works too little, That he is mean
+q Did he win? | No | Yes, He does not know yet
+
+unit media | News and media
+w Media | newspaper; magazine; broadcast; programme; report; interview; reader; viewer; to report; to broadcast; to inform; up to date
+w Online news | comment; contribution; opinion poll; study; proof; lie; to spread; to doubt; to refute; to trust; public; false
+s That is the journalist who wrote the article.
+s The woman whom I interviewed is a judge.
+s The film we watched yesterday was sad.
+s The man to whom I sent the photo has replied.
+s The people who live here know the story.
+s That is all I know.
+s The town where I grew up has its own newspaper.
+s The author whose book you are reading is coming to town.
+r The smallest newspaper in the country | Every Friday at five in the morning, Hinnerk Janssen, 71, gets on his bicycle and delivers his newspaper himself. The island on which he lives has 640 inhabitants, and 580 of them are subscribers. The Island Messenger has eight pages. Janssen writes them, takes the photos, prints and folds them. What is in it? Who was born, who has died, when the ferry leaves, whose cat is missing. World politics, he says, you get on television. But that the baker is closing for two weeks, you learn from me. Once he made a mistake. He reported that a neighbour had celebrated her eightieth birthday. She was seventy-nine. She did not speak to him for a month. Since then he has checked everything twice, and the big stories three times. When a hotel company wanted to buy half the beach four years ago, he printed the plans on the front page. The meeting afterwards was so full that people stood outside in the rain. The hotel was not built. An online edition? His granddaughter would like to make one. Janssen is not against it. He only asks who will then ring the doorbell of Mrs Petersen, who lives alone and always has tea ready on Fridays.
+q What does the newspaper mainly write about? | Life on the island | World politics, The weather
+q What did Janssen learn from his mistake? | To check his facts carefully | To write less, To avoid his neighbours
+q What did his report about the hotel achieve? | Many people came to the meeting | The hotel was built faster, He lost readers
+q What worries him about an online edition? | Personal contact would be lost | It is too expensive, His granddaughter has no time
+r How to recognise false news | Not everything that looks like a news item is one. These five questions help. First: who is behind it? A serious website gives a name and an address. If you find neither, be careful. Second: how old is it? Old photos are often used for new stories. With an image search you can find out in a minute when a picture first appeared. Third: who else reports about it? If something really important has happened, more than one source writes about it. Fourth: how does the text make you feel? Whoever makes you angry or afraid wants you to share quickly. Wait ten minutes. Fifth: does the headline match the text? Many people share articles of which they have read only the first line. And if you have shared something false yourself? That happens even to journalists. Do not simply delete it, but write underneath that it was not true. That way, those who have already read it will learn it too.
+q What should a serious website show? | Who is responsible for it | Many photos, A short text
+q What can you check with an image search? | When a photo was first published | Who wrote the text, How many people read it
+q Why should you wait when a text makes you angry? | You may be being manipulated | The text will change, The author will apologise
+q What should you do after sharing something false? | Correct it publicly | Delete it quietly, Say nothing
+h The nine o'clock news | It is nine o'clock, here is the news. Berlin: the government wants to make train tickets cheaper for young people. From August, everybody under twenty-two will pay only half. The opposition doubts that there are enough trains for this. Hamburg: after the storm last night, about four thousand households are still without electricity. According to the fire brigade, nobody was injured. The schools will remain closed today. Leipzig: a man has returned a library book that his father had borrowed in 1971. The fee would have been over nine thousand euros. The library did not want the money, but asked for a photo with the book. Football: the women's national team won three-one against Denmark yesterday evening and is now in the semi-final. And the weather: cloudy in the north with showers, sunny in the south, up to nineteen degrees. The next news is at ten.
+q Who will pay less for train tickets? | People under twenty-two | Pupils only, Pensioners
+q What is the situation in Hamburg? | Many homes have no power | Several people are injured, The storm is still raging
+q What did the library ask for? | A photograph | Nine thousand euros, A new book
+q What will the weather be like in the north? | Rain at times | Sunny, Nineteen degrees and dry
+
+unit career | Finding work
+w At work | employee; employer; colleague; department; contract; working hours; overtime; meeting; to be off work; to hand in one's notice; to hire; employed
+w Applying | curriculum vitae; certificate; job advertisement; reference; experience at work; strength; weakness; internship; to apply in writing; to introduce oneself; reliable; independent
+s An acquaintance of mine is unemployed.
+s The unemployed man is looking for work.
+s She is an employee in a bank.
+s My relatives live in Poland.
+s The sick man has to stay in bed.
+s We need something new.
+s I wish you all the best.
+s A German woman founded the company.
+r From the office to the roof | At thirty-four, Samira Haddad had everything her parents had wished for: a degree, a permanent contract, an office with a view. The view was of other offices. I wrote reports about reports, she says. On a Sunday she helped a friend whose roof was leaking. She stood on the ladder, saw the whole village and thought: here. On Monday she looked for an apprenticeship as a roofer. The first master said that women were too weak for this. The second said that she was too old. The third, Herr Ziegler, asked only whether she was afraid of heights. In the apprenticeship she earned less than half as much as before, and her classmates were seventeen. In winter her hands hurt. She still did not want to go back, not for a single day. Five years later Samira is a master herself. She employs four people, among them the friend whose roof was leaking. Because of solar panels she has so much work that customers wait for months. And her parents? Her mother did not tell the neighbours anything for a long time. Then there was a storm, and eleven roofs in the street were damaged. Since then, says Samira, my mother has been giving everyone my number.
+q What bothered Samira about her old job? | It seemed pointless to her | It was badly paid, It was too dangerous
+q What did the third master want to know? | Whether she had a problem with heights | How old she was, What she had studied
+q What was hard during the apprenticeship? | Little money and cold work | The tests, The other apprentices' jokes
+q When did her mother's attitude change? | After a storm | After the exam, After a report on television
+r Job advertisements | Bakery Lindner is looking for a salesperson, part-time, twenty hours, from five in the morning. You are friendly even before sunrise? Then come in and introduce yourself, no written application necessary. Kindergarten Sonnenblume is looking for a cook for sixty children from September, Monday to Friday until two. Experience with allergies is important to us. Written application with curriculum vitae by 1 July. Hotel Seeblick is looking for staff for reception, full-time, also at weekends. Good English and another foreign language are required; we provide a room. Computer company Netzwerk 4 offers a six-month paid internship for students. You can work from home on two days. Taxi Blitz: drivers wanted, day and night, free choice of hours. You need a driving licence that you have had for at least two years. Call after six in the evening.
+q Which job suits someone who wants free afternoons and weekends and can cook? | Kindergarten | Hotel, Taxi
+q Where can you apply without any documents? | At the bakery | At the kindergarten, At the computer company
+q Which job suits someone who speaks three languages and needs a flat? | Hotel | Bakery, Internship
+q What do the taxi drivers decide themselves? | When they work | What they earn, Which car they drive
+h Asking for a rise | Do you have a moment, Ms Kern? Of course, sit down. What is it about? It is about my salary. I have been here for three years, and it has not changed. Hm. And why now? Because I have had more responsibility since January. I train the new employees and take over the orders from abroad. That is true, and you do it well. I would therefore like to ask for ten per cent more. Ten per cent is a lot. I cannot promise that; our budget for this year is almost used up. What could you offer? Four per cent from next month, and in January we will talk again. Could we also talk about training? I would like to take a course in project management. That is a good idea. The company would pay for it, and you would get the time off. Then I am satisfied for now. Could you put it in writing for me? You will have an email this afternoon.
+q What reason does the employee give? | He does more than before | He has moved, He has another offer
+q What does the boss offer at once? | Four per cent more | Ten per cent more, Nothing until January
+q What else does he get? | A course during working hours | A company car, More holiday
+q What does he ask for at the end? | A written confirmation | A new contract, Another meeting
+
+unit nature | Nature and environment
+w Climate and weather | climate change; storm; heat; drought; flood; temperature; to rise; to melt; to warm up; to cause; extreme; dry
+w Protecting nature | electricity; solar energy; waste separation; deposit bottle; packaging; endangered species; to recycle; to separate; to plant; to do without plastic; renewable; environmentally friendly
+s I moved here two years ago.
+s In a week the holidays begin.
+s From Monday the pool will be open again.
+s The shop is open until eight.
+s Within a year they planted a thousand trees.
+s It rained for the whole night.
+s During the day it is hot, at night it is cold.
+s At the weekend we were in the forest.
+r The man who plants trees | When Konrad Hübner retired, he bought a piece of land that nobody wanted. It was dry, stony and cheap. What do you want with it, the farmer asked. Shade, said Hübner. That was nineteen years ago. In the first year he planted three hundred small trees. In the summer it did not rain for eight weeks, and two hundred and eighty of them died. My wife said: well, twenty are left. He read, asked foresters and learned that he had planted the wrong species, and all of them the same. In the second year he mixed: oak, birch, lime, wild cherry. He covered the ground with leaves so that the water stayed in the soil. Today about six thousand trees stand on the hill. On hot days it is up to eight degrees cooler among them than on the field next door. Birds that had not been seen in the area for decades have come back. School classes visit him, and every child may plant a tree and give it a name. There is an oak called Batman. Hübner is now 84. He knows that he will never see most of the trees fully grown. You do not plant trees for yourself, he says. But the shade, he adds and sits down under a birch, the shade was my idea.
+q Why was the land cheap? | It was poor soil | It was far away, It was too small
+q What was his mistake in the first year? | He planted only one unsuitable species | He planted too few trees, He watered them too much
+q What effect does the forest have today? | It cools the area | It attracts tourists, It brings in money
+q What does Hübner think about the future? | He is planting for others | He wants to sell the forest, He is afraid of the heat
+r Tips for a smaller electricity bill | You can save electricity without sitting in the dark. Start with the refrigerator: it runs day and night. Seven degrees are enough, and it should not stand next to the cooker. Wash at thirty degrees instead of sixty; with normal dirt, that makes no difference to the laundry, but a big one to the bill. Only switch the machine on when it is full. Dry your laundry on the line and not in the dryer, which is one of the most expensive appliances in the household. Put a lid on the pot when you are cooking; that way you need only about a third of the energy. Many devices use electricity although they are switched off. A socket strip with a switch helps there. Replace old bulbs with LED lamps. They cost more, but last for up to fifteen years. And finally: ask your provider for a measuring device. Many people lend it out free of charge, and you often discover a secret electricity thief in the cellar.
+q Where should the refrigerator not stand? | Beside the cooker | In the cellar, Near the window
+q What does the text say about the dryer? | It uses a lot of energy | It is better than the line, It lasts for fifteen years
+q What helps against devices that use power when off? | A strip with a switch | A lid, An LED lamp
+q What can you borrow from the provider? | A measuring device | A lamp, A refrigerator
+h No plastic for a month | How is your month without plastic going? Do not ask. Yesterday I stood in front of the shelf with the noodles for ten minutes. Everything is packed in plastic. And what did you do? I made the noodles myself. It took two hours, and the kitchen looked like after a snowstorm. Is there no shop without packaging? Yes, but at the other end of the city. I go there once a week with twelve jars. By bike? By tram. It sounds like a glass orchestra. And what was the easiest? Soap instead of shower gel, and bags for vegetables. I will keep doing that. And the hardest? Toothpaste. There are tablets for it, but they taste like chalk. So will you stop at the end of the month? Not completely. My rubbish bin used to be full after three days, now it takes two weeks. That is quite something. I only want one thing back. The toothpaste? The crisps.
+q Why did she make noodles herself? | She found none without plastic | She was bored, They were too expensive
+q What will she go on doing? | Using soap | Making noodles, Using tooth tablets
+q What has changed at home? | There is much less rubbish | She spends less money, The kitchen is cleaner
+q What does she miss? | Crisps | Shower gel, Noodles

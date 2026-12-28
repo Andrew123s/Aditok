@@ -249,18 +249,26 @@ class Exercise {
       join = j['body']['join'] ?? ' ',
       unit = j['unit'] ?? 0,
       picture = j['body']['picture'] ?? '',
-      sound = j['body']['sound'] ?? false,
+      sounds = j['body']['sounds'] ?? 0,
+      task = j['body']['task'] ?? '',
       word = j['body']['word']?['text'],
       ipa = j['body']['word']?['ipa'];
 
   final String id, versionId, kind, prompt, before, after, title, text, meaning, join, picture;
 
+  /// What to do with a text in an exam.
+  final String task;
+
+  /// In how many pieces the recording comes, so that a long one starts at once.
+  final int sounds;
+
   /// Which unit a question of the placement test belongs to.
   final int unit;
   final String? word, ipa;
   final List<String> words;
-  final bool done, sound;
+  final bool done;
 
+  bool get sound => sounds > 0;
   bool get builds => kind == 'build';
   bool get typed => kind == 'type' || kind == 'dictate';
 
@@ -603,6 +611,7 @@ class ExamInfo {
         for (final x in j['parts'])
           (key: x['key'] as String, title: x['title'] as String, questions: x['questions'] as int),
       ],
+      mocks = [for (final x in j['mocks']) MockExam(x)],
       results = [for (final x in j['results']) ExamResult(x)];
 
   final String name, level, note;
@@ -610,7 +619,39 @@ class ExamInfo {
   /// Whether the exam has a writing and a speaking part.
   final bool writes, speaks;
   final List<({String key, String title, int questions})> parts;
+  final List<MockExam> mocks;
   final List<ExamResult> results;
+}
+
+/// A whole practice exam in the shape of a real one.
+class MockExam {
+  MockExam(Json j)
+    : id = j['id'],
+      name = j['name'],
+      parts = [
+        for (final x in j['parts'])
+          (
+            key: x['key'] as String,
+            title: x['title'] as String,
+            questions: x['questions'] as int,
+            minutes: x['minutes'] as int,
+          ),
+      ],
+      tasks = [
+        for (final x in j['tasks'])
+          (
+            writes: x['kind'] == 'write',
+            title: x['title'] as String,
+            amount: x['amount'] as int,
+            text: x['text'] as String,
+          ),
+      ];
+
+  final String id, name;
+  final List<({String key, String title, int questions, int minutes})> parts;
+
+  /// The amount is words to write or minutes to speak.
+  final List<({bool writes, String title, int amount, String text})> tasks;
 }
 
 class ExamPart {

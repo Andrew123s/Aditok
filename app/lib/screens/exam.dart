@@ -45,6 +45,54 @@ class _ExamScreenState extends State<ExamScreen> {
     if (mounted) setState(() => _busy = false);
   }
 
+  Future<Widget> _test([MockExam? mock]) async {
+    final parts = await widget.session.startExam(mock);
+    return _TestScreen(
+      session: widget.session,
+      parts: [
+        for (final x in parts)
+          if (x.key != 'listening' || widget.session.can.speaks) x,
+      ],
+    );
+  }
+
+  /// A whole exam: its questions in one go, and each task to write or to say by itself.
+  List<Widget> _whole(MockExam mock) {
+    final p = Palette.of(context), session = widget.session;
+    final parts = mock.parts.where((x) => x.key != 'listening' || session.can.speaks);
+    return [
+      const SubHeading('A whole practice exam'),
+      Rows([
+        IconRow(
+          tile: IconTile(Icons.timer_outlined, color: p.sky),
+          title: parts.map((x) => x.title).join(' and '),
+          detail:
+              '${parts.map((x) => '${x.title}: ${count(x.questions, 'question')} in ${x.minutes} minutes').join('. ')}. '
+              'As long and in the same parts as the real one.',
+          onTap: _busy ? null : () => _go(() => _test(mock)),
+        ),
+        if (session.can.mara)
+          for (final task in mock.tasks)
+            IconRow(
+              tile: task.writes
+                  ? IconTile(Icons.edit_outlined, color: p.lilac)
+                  : IconTile(Icons.record_voice_over_outlined, color: p.rose),
+              title: task.title,
+              detail: task.writes
+                  ? 'Writing, about ${task.amount} words'
+                  : 'Speaking, about ${count(task.amount, 'minute')}, with Mara',
+              onTap: _busy
+                  ? null
+                  : () => _go(
+                      () async => task.writes
+                          ? WritingScreen(session: session, task: task.text)
+                          : TalkScreen(session: session, scene: await session.examScene(task.text)),
+                    ),
+            ),
+      ]),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
     final p = Palette.of(context), session = widget.session;
@@ -90,21 +138,13 @@ class _ExamScreenState extends State<ExamScreen> {
                           'Start the test',
                           look: ButtonLook.onCobalt,
                           busy: _busy,
-                          onPressed: () => _go(() async {
-                            final parts = await session.startExam();
-                            return _TestScreen(
-                              session: session,
-                              parts: [
-                                for (final x in parts)
-                                  if (x.key != 'listening' || session.can.speaks) x,
-                              ],
-                            );
-                          }),
+                          onPressed: () => _go(_test),
                         ),
                       ],
                     ),
                   ),
                 ),
+                for (final mock in info.mocks) ..._whole(mock),
                 if (info.writes || info.speaks) const SubHeading('Writing and speaking'),
                 if ((info.writes || info.speaks) && !session.can.mara)
                   NeedsKey(session: session)
@@ -192,6 +232,7 @@ class _TestScreenState extends State<_TestScreen> {
   @override
   void dispose() {
     _clock?.cancel();
+    unawaited(widget.session.sounds.stop());
     super.dispose();
   }
 
@@ -216,6 +257,7 @@ class _TestScreenState extends State<_TestScreen> {
   }
 
   void _nextPart() {
+    unawaited(widget.session.sounds.stop());
     if (_part + 1 < widget.parts.length) {
       setState(() {
         _part++;
@@ -294,6 +336,8 @@ class _TestScreenState extends State<_TestScreen> {
                     exercise: part.questions[_at],
                     onDone: (_) {},
                     onAnswer: _answered,
+                    // Questions about one recording come while it goes on.
+                    plays: _at == 0 || part.questions[_at].title != part.questions[_at - 1].title,
                   ),
                 ),
               ],

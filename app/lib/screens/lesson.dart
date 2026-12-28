@@ -273,11 +273,15 @@ class ExerciseView extends StatefulWidget {
     required this.onDone,
     this.timed = false,
     this.onAnswer,
+    this.plays = true,
   });
 
   final Session session;
   final Exercise exercise;
   final bool timed;
+
+  /// Whether the recording starts by itself.
+  final bool plays;
 
   /// In an exam the answer goes here and nothing is said about it. It can be empty.
   final void Function(List<String> answer, Duration took)? onAnswer;
@@ -306,12 +310,13 @@ class _ExerciseViewState extends State<ExerciseView> {
   @override
   void initState() {
     super.initState();
-    if (_exercise.sound) unawaited(_play());
+    if (_exercise.sound && widget.plays) unawaited(_play());
   }
 
   @override
   void dispose() {
-    if (_exercise.sound) unawaited(widget.session.sounds.stop());
+    // An exam goes on playing, because several questions can belong to one recording.
+    if (_exercise.sound && widget.onAnswer == null) unawaited(widget.session.sounds.stop());
     _typed.dispose();
     super.dispose();
   }
@@ -548,6 +553,8 @@ class _ExerciseViewState extends State<ExerciseView> {
           padding: const EdgeInsets.only(bottom: 10),
           child: Text(e.title, style: Theme.of(context).textTheme.titleMedium),
         ),
+      if (e.task.isNotEmpty)
+        Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(e.task)),
       if (e.text.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 16),
