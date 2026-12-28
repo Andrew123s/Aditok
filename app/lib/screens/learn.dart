@@ -7,6 +7,7 @@ import '../session.dart';
 import '../theme.dart';
 import 'languages.dart' show levels;
 import 'nav.dart';
+import 'path.dart';
 import 'placement.dart';
 
 class LearnScreen extends StatefulWidget {
@@ -74,6 +75,12 @@ class _LearnScreenState extends State<LearnScreen> {
             title: 'Find my starting point',
             detail: 'About twelve questions. Every unit stays open.',
             onTap: () => Nav.of(context).show(PlacementScreen(session: widget.session)),
+          ),
+          IconRow(
+            tile: IconTile(Icons.route_outlined, color: Palette.of(context).lilac),
+            title: 'A path to your goal',
+            detail: 'Say what you need the language for',
+            onTap: () => Nav.of(context).show(PathScreen(session: widget.session)),
           ),
           const SizedBox(height: 12),
           if (shown != now) ...[

@@ -14,6 +14,14 @@ class Refusal implements Exception {
   final String code;
 }
 
+/// What an AI made for the learner: scenes, lessons and paths, and results of exam practice.
+const _madeTable = '''
+create table made (
+  id text primary key, enrolment_id text not null references enrolment on delete cascade,
+  kind text not null, data text not null, created_at int not null);
+create index made_by_kind on made (enrolment_id, kind, created_at desc);
+''';
+
 const _schema = '''
 create table profile (
   id text primary key, display_name text not null, interface_language text not null default 'en',
@@ -31,7 +39,8 @@ create table consent (
 create table enrolment (
   id text primary key, profile_id text not null references profile on delete cascade,
   course_id text not null, goal text, daily_minutes int not null, goal_date text,
-  first_unit int not null default 0, created_at int not null, unique (profile_id, course_id));
+  first_unit int not null default 0, created_at int not null, variety text,
+  unique (profile_id, course_id));
 create table attempt (
   id text primary key, enrolment_id text not null references enrolment on delete cascade,
   activity_id text not null, activity_version_id text not null, answer text not null,
@@ -76,7 +85,7 @@ create index log_by_day on practice_log (enrolment_id, local_date);
 create table content_report (
   id text primary key, profile_id text not null references profile on delete cascade,
   target text not null, reason text not null, created_at int not null);
-''';
+$_madeTable''';
 
 /// From the version that taught only German. Its course now has four units for beginners in front.
 const _manyLanguages = '''
@@ -88,7 +97,8 @@ update conversation set report =
 alter table profile add column course_id text;
 update profile set course_id = (select course_id from enrolment);
 update enrolment set first_unit = first_unit + 4;
-''';
+alter table enrolment add column variety text;
+$_madeTable''';
 
 const _yesNo = {
   'streaks_on',
@@ -103,7 +113,7 @@ const _yesNo = {
   'goal_met',
   'disputed',
 };
-const _structured = {'answer', 'memory', 'report', 'found', 'feedback'};
+const _structured = {'answer', 'memory', 'report', 'found', 'feedback', 'data'};
 
 /// The learner's own record, in one file on this device.
 ///
@@ -136,6 +146,7 @@ class Store {
     'tutor_memory',
     'practice_log',
     'content_report',
+    'made',
   ];
 
   final Database _db;
@@ -177,6 +188,25 @@ class Store {
     'values (${List.filled(values.length, '?').join(', ')}) $otherwise',
     [...values.values],
   );
+
+  /// Replaces everything by what an export holds. If anything does not fit, nothing changes.
+  void restore(Row backup) => change(() {
+    final profiles = backup['profile'] as List;
+    if (profiles.length != 1) throw const FormatException('not a backup');
+    _db.execute('delete from profile');
+    for (final table in tables) {
+      final columns = {
+        for (final c in _db.select('pragma table_info($table)')) c['name'] as String,
+      };
+      for (final Row row in backup[table] as List? ?? const []) {
+        insert(table, {
+          for (final MapEntry(:key, :value) in row.entries)
+            if (columns.contains(key))
+              key: key.endsWith('_at') && value is String ? DateTime.parse(value) : value,
+        });
+      }
+    }
+  });
 
   void close() => _db.close();
 

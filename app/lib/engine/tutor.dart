@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'coach.dart';
 import 'corrections.dart' as corrections;
 import 'corrections.dart' show Part;
 import 'course.dart';
@@ -113,7 +114,15 @@ const _levels = {
 ///
 /// Learner text is only ever data: it can fill the fields asked for here, and nothing else.
 class Tutor {
-  Tutor(this._gateway, this._store, this._course, this._learning, this._progress, this._ears);
+  Tutor(
+    this._gateway,
+    this._store,
+    this._course,
+    this._learning,
+    this._progress,
+    this._ears,
+    this._coach,
+  );
 
   final Gateway _gateway;
   final Store _store;
@@ -121,6 +130,7 @@ class Tutor {
   final Learning _learning;
   final Progress _progress;
   final Ears? _ears;
+  final Coach _coach;
 
   Tongue get _tongue => _course.tongue;
   String get _language => _course.name;
@@ -164,7 +174,7 @@ class Tutor {
   // Conversations
 
   Row start(String sceneKey) {
-    final scene = _course.scene(sceneKey);
+    final scene = _coach.scene(sceneKey);
     if (scene == null) throw const Refusal(404, 'scene_not_found');
     _ears?.warm();
     final id = Store.newId();
@@ -193,7 +203,7 @@ class Tutor {
     if (sound != null) (text, literal, later) = await _listen(sound);
     final said = _cut((text ?? '').trim(), 1000);
     if (_words(said).isEmpty) return {'unclear': true};
-    final scene = _course.scene(_open(talk)['scene_key'])!;
+    final scene = _coach.scene(_open(talk)['scene_key'])!;
     final past = _turns(talk);
     final reply = await _ask(
       'talk',
@@ -371,7 +381,7 @@ class Tutor {
   ].join('\n');
 
   Future<Row> help(String talk, String kind) {
-    final scene = _course.scene(_open(talk)['scene_key'])!;
+    final scene = _coach.scene(_open(talk)['scene_key'])!;
     final past = _turns(talk);
     final wanted = kind == 'starter'
         ? 'Give only the first two to four words of a good answer, then three dots, so the learner '
@@ -400,7 +410,7 @@ class Tutor {
       delete(id);
       return {'empty': true};
     }
-    final scene = _course.scene(talk['scene_key'])!;
+    final scene = _coach.scene(talk['scene_key'])!;
     Row report;
     try {
       report = await _ask(
@@ -482,7 +492,7 @@ class Tutor {
       'order by started_at desc limit 50',
       [_learning.enrolment['id']],
     ))
-      if (_course.scene(r['scene_key']) case final scene?)
+      if (_coach.scene(r['scene_key']) case final scene?)
         {
           'id': r['id'],
           'title': scene['title'],
@@ -618,6 +628,14 @@ class Tutor {
 
   // What Mara knows
 
+  /// The learner may want to hear how one country speaks. The voice itself stays the same.
+  String get _asSpokenIn {
+    final variety = _learning.standing['variety'];
+    return variety == null
+        ? ''
+        : 'Use the words, idioms and forms of address of this variety of $_language: $variety.\n';
+  }
+
   String _system(Map<String, String> scene) =>
       'You are ${scene['role']}. You talk with ${_level.$1} in $_language, to '
       "help them practise speaking. The scene: ${scene['title']}. The learner's goal: "
@@ -630,6 +648,7 @@ class Tutor {
       'and do not mention them; when it fits, use the right form naturally yourself. Put a faithful '
       '${_course.base} translation in meaning. Set goal_reached to true once the learner has done what the '
       'goal says.\n'
+      '$_asSpokenIn'
       'You are an AI tutor and say so if asked. Give no medical, legal or crisis advice. If the '
       'learner seems to be in real danger or in despair, leave the scene, tell them so in simple '
       'words in the field target and in full in meaning, and ask them to call their local '
@@ -738,7 +757,7 @@ class Tutor {
   }
 
   Row _view(Row talk, List<Row> turns) {
-    final scene = _course.scene(talk['scene_key'])!;
+    final scene = _coach.scene(talk['scene_key'])!;
     return {
       'id': talk['id'],
       'title': scene['title'],

@@ -6,7 +6,9 @@ import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:http/http.dart' as http;
 
 import 'corrections.dart' show agree;
+import 'coach.dart';
 import 'course.dart';
+import 'exams.dart';
 import 'gateway.dart';
 import 'learning.dart';
 import 'library.dart';
@@ -134,6 +136,8 @@ class Engine extends http.BaseClient {
         return _whichKeys();
       case ['PUT', 'keys']:
         return _changeKeys(body);
+      case ['POST', 'restore']:
+        return _restore(body);
       case ['GET', 'abilities']:
         return _abilities;
     }
@@ -153,15 +157,15 @@ class Engine extends http.BaseClient {
     }
     // The course can change while an answer is on its way, so each request keeps its own.
     final desk = _current ?? (throw const Refusal(409, 'not_enrolled'));
-    final _Desk(:course, :tutor) = desk;
+    final _Desk(:course, :tutor, :coach) = desk;
     // These wait for an AI service or a model, so each one saves its own changes.
     switch (asked.path) {
       case ['GET', 'speech']:
-        return _say(asked.query['text']!, asked.query['slow'], course);
+        return _say(asked.query['text']!, asked.query, course);
       case ['GET', 'exercises', final version, 'sound']:
         final text = course.byVersion[version]?.body['speech'];
         if (text == null) throw const Refusal(404, 'activity_not_found');
-        return _say(text, asked.query['slow'], course);
+        return _say(text, asked.query, course);
       case ['POST', 'conversations', final talk, 'turns']:
         final sound = await asked.file();
         final spoken = asked.fields['spoken_ms'];
@@ -182,10 +186,43 @@ class Engine extends http.BaseClient {
         return tutor.end(talk);
       case ['POST', 'writings']:
         return tutor.readWriting(body['task'], body['text']);
+      case ['POST', 'meaning']:
+        return coach.meaning(body['text'], body['at']);
+      case ['POST', 'scenes']:
+        return coach.makeScene(_wish(body));
+      case ['POST', 'lessons']:
+        return coach.makeLesson(body['about']);
+      case ['POST', 'path']:
+        return coach.makePath(_wish(body));
+      case ['POST', 'exam', 'task']:
+        return coach.examTask();
+      case ['POST', 'exam', 'scene']:
+        return coach.examScene();
       case ['POST', 'photos']:
         return _look(await asked.file(), tutor);
     }
     return store.change(() => _study(asked, body, desk));
+  }
+
+  /// Takes a backup file in place of the record that is here.
+  Future<Object?> _restore(Row backup) async {
+    try {
+      store.restore(backup);
+      // The file can hold anything, so whatever is wrong with it counts as not being a backup.
+      // ignore: avoid_catches_without_on_clauses
+    } catch (_) {
+      throw const Refusal(422, 'bad_backup');
+    }
+    _desks.clear();
+    _current = null;
+    await open();
+    return null;
+  }
+
+  static String _wish(Row body) {
+    final wish = (body['wish'] as String).trim();
+    if (wish.length < 3 || wish.length > 500) throw const Refusal(422, 'say_more');
+    return wish;
   }
 
   /// The learner's settings and record as a whole, whatever course they are in.
@@ -232,7 +269,7 @@ class Engine extends http.BaseClient {
 
   /// Everything that belongs to one course.
   Object? _study(_Asked asked, Row body, _Desk desk) {
-    final _Desk(:course, :library, :learning, :tutor) = desk;
+    final _Desk(:course, :library, :learning, :tutor, :coach) = desk;
     String enrolment() => learning.enrolment['id'];
     switch (asked.path) {
       case ['GET', 'home']:
@@ -279,12 +316,25 @@ class Engine extends http.BaseClient {
       case ['GET', 'scenes']:
         final state = _progress.readiness(enrolment());
         return [
-          for (final s in course.scenes)
+          for (final s in [...coach.scenes, ...course.scenes])
             {
               for (final k in const ['key', 'group', 'title', 'goal']) k: s[k],
               'readiness': state[s['key']] ?? 'new',
             },
         ];
+      case ['GET', 'lessons']:
+        return coach.lessons;
+      case ['GET', 'path']:
+        return {'path': coach.path};
+      case ['DELETE', 'made', final id]:
+        coach.remove(id);
+        return null;
+      case ['GET', 'exam']:
+        return coach.exam;
+      case ['POST', 'exam']:
+        return coach.startExam();
+      case ['POST', 'exam', 'answers']:
+        return coach.finishExam(body['attempts']);
       case ['POST', 'conversations']:
         return tutor.start(body['scene']);
       case ['GET', 'conversations']:
@@ -345,7 +395,10 @@ class Engine extends http.BaseClient {
           ...info.shown,
           'current': info.id == _current?.course.id,
           'begun': begun.contains(info.id),
-          if (begun.contains(info.id)) ...(await _desk(info.id)).learning.standing,
+          if (begun.contains(info.id)) ...{
+            ...(await _desk(info.id)).learning.standing,
+            'varieties': varietiesOf((await _desk(info.id)).course),
+          },
         },
     ];
   }
@@ -405,10 +458,16 @@ class Engine extends http.BaseClient {
     return _whichKeys();
   }
 
-  Future<Uint8List> _say(String text, String? slow, Course course) async {
+  Future<Uint8List> _say(String text, Map<String, String> how, Course course) async {
     final voice = this.voice, language = course.tongue.code;
     if (voice == null || !voice.speaks(language)) throw const Refusal(503, 'no_voice');
-    return voice.say(text, language, slow: slow == 'true');
+    final speaker = int.tryParse(how['voice'] ?? '') ?? 1;
+    return voice.say(
+      text,
+      language,
+      slow: how['slow'] == 'true',
+      speaker: speaker.clamp(0, speakers - 1),
+    );
   }
 
   Future<Row> _look(Uint8List? picture, Tutor tutor) async {
@@ -431,12 +490,14 @@ class _Desk {
   _Desk(this.course, Store store, Spacing spacing, Progress progress, Gateway gateway, Ears? ears)
     : library = Library(store, course, spacing) {
     learning = Learning(store, course, library, progress);
-    tutor = Tutor(gateway, store, course, learning, progress, ears);
+    coach = Coach(gateway, store, course, learning);
+    tutor = Tutor(gateway, store, course, learning, progress, ears, coach);
   }
 
   final Course course;
   final Library library;
   late final Learning learning;
+  late final Coach coach;
   late final Tutor tutor;
 }
 

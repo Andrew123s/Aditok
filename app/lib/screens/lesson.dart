@@ -12,6 +12,7 @@ import '../theme.dart';
 import 'library.dart';
 import 'nav.dart';
 import 'start.dart';
+import 'words.dart';
 
 /// The exercises to do now: the missed one first, then those not yet solved.
 /// A finished lesson is repeated in full.
@@ -271,11 +272,15 @@ class ExerciseView extends StatefulWidget {
     required this.exercise,
     required this.onDone,
     this.timed = false,
+    this.onAnswer,
   });
 
   final Session session;
   final Exercise exercise;
   final bool timed;
+
+  /// In an exam the answer goes here and nothing is said about it. It can be empty.
+  final void Function(List<String> answer, Duration took)? onAnswer;
 
   /// Tells whether the first try without help was right.
   final ValueChanged<bool> onDone;
@@ -336,6 +341,7 @@ class _ExerciseViewState extends State<ExerciseView> {
     final answer = _exercise.typed
         ? [if (typed.isNotEmpty) typed]
         : [for (final index in _chosen) _exercise.words[index]];
+    if (widget.onAnswer case final hand?) return hand(answer, _clock.elapsed);
     if (answer.isEmpty) {
       setState(
         () => _problem = _exercise.typed ? 'Write your answer first.' : 'Tap a word to begin.',
@@ -447,7 +453,9 @@ class _ExerciseViewState extends State<ExerciseView> {
                 Panel(color: p.mint, child: Text(_exercise.meaning)),
               ],
               const SizedBox(height: 22),
-              if (_reported)
+              if (widget.onAnswer != null)
+                const SizedBox()
+              else if (_reported)
                 const Text('Thank you. The problem is noted.')
               else if (_reporting)
                 Wrap(
@@ -507,7 +515,11 @@ class _ExerciseViewState extends State<ExerciseView> {
                 )
               else ...[
                 AditokButton(
-                  _problem != null && _unsent != null ? 'Send again' : 'Check answer',
+                  widget.onAnswer != null
+                      ? (_chosen.isEmpty && _typed.text.trim().isEmpty ? 'Skip' : 'Next question')
+                      : _problem != null && _unsent != null
+                      ? 'Send again'
+                      : 'Check answer',
                   look: ButtonLook.learn,
                   busy: _busy,
                   onPressed: _check,
@@ -539,7 +551,25 @@ class _ExerciseViewState extends State<ExerciseView> {
       if (e.text.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 16),
-          child: Panel(child: Spoken(e.text, style: const TextStyle(fontSize: 18, height: 1.55))),
+          child: Panel(
+            child: widget.onAnswer != null
+                ? Spoken(e.text, style: const TextStyle(fontSize: 18, height: 1.55))
+                : Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Readable(
+                        e.text,
+                        session: widget.session,
+                        style: const TextStyle(fontSize: 18, height: 1.55),
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        'Tap a word to see what it means.',
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
+                    ],
+                  ),
+          ),
         ),
       if (e.sound)
         Padding(
@@ -554,6 +584,23 @@ class _ExerciseViewState extends State<ExerciseView> {
                 size: 52,
                 onTap: () => _play(slow: true),
               ),
+              if (widget.onAnswer == null) ...[
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Align(
+                    alignment: Alignment.centerLeft,
+                    child: Choice(
+                      'Street noise',
+                      chosen: widget.session.street,
+                      onTap: () async {
+                        await widget.session.setStreet(!widget.session.street);
+                        if (mounted) setState(() {});
+                        await _play();
+                      },
+                    ),
+                  ),
+                ),
+              ],
             ],
           ),
         ),

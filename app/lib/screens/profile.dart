@@ -1,16 +1,16 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart';
+import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
 import '../language.dart';
 import '../parts.dart';
+import '../reminders.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'keys.dart';
 import 'languages.dart';
 import 'nav.dart';
+import 'voice.dart';
 import 'start.dart';
 
 class ProfileScreen extends StatefulWidget {
@@ -24,7 +24,7 @@ class ProfileScreen extends StatefulWidget {
 
 class _ProfileScreenState extends State<ProfileScreen> {
   String? _note;
-  bool _asking = false, _busy = false;
+  bool _asking = false, _replacing = false, _busy = false;
 
   Future<void> _run(Future<String?> Function() work) async {
     setState(() {
@@ -50,10 +50,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return null;
   });
 
-  Future<String?> _copy() async {
-    final data = await widget.session.export();
-    await Clipboard.setData(ClipboardData(text: const JsonEncoder.withIndent('  ').convert(data)));
-    return 'Copied. Paste it into any text file to keep it.';
+  Future<String?> _backUp() async {
+    final day = DateTime.now().toIso8601String().substring(0, 10);
+    final bytes = await widget.session.backup();
+    final path = await FilePicker.saveFile(
+      dialogTitle: 'Save your backup',
+      fileName: 'aditok-$day.json',
+      bytes: bytes,
+    );
+    return path == null ? null : 'Saved. The file holds everything except your AI keys.';
+  }
+
+  Future<String?> _restore() async {
+    setState(() => _replacing = false);
+    final chosen = await FilePicker.pickFiles();
+    if (chosen.isEmpty) return null;
+    await widget.session.restore(await chosen.single.readAsBytes());
+    return 'Your backup is back.';
   }
 
   Future<String?> _delete() async {
@@ -110,6 +123,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
           toggle('Speak slowly', 'slow_speech', prefs.slow),
           toggle('Hide the meaning at first', 'immersion', prefs.immersion),
           toggle('Keep what we say', 'keep_history', prefs.history),
+          if (session.can.hears)
+            Toggle(
+              label: 'Hands free: listen and answer by itself',
+              on: session.handsFree,
+              onChanged: session.setHandsFree,
+            ),
         ]),
         const SizedBox(height: 16),
         Text('Show corrections', style: Theme.of(context).textTheme.titleMedium),
@@ -138,6 +157,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
             detail: 'Minutes a day and an end date',
             onTap: () => nav.show(GoalScreen(session: session)),
           ),
+          if (session.can.speaks || study.varieties.isNotEmpty)
+            IconRow(
+              tile: IconTile(Icons.record_voice_over_outlined, color: p.rose),
+              title: 'Voice and region',
+              detail: study.variety ?? 'How Mara sounds and which country she speaks like',
+              onTap: () => nav.show(VoiceScreen(session: session)),
+            ),
+          if (Reminders.possible)
+            IconRow(
+              tile: IconTile(Icons.notifications_none_rounded, color: p.mint),
+              title: 'Daily reminder',
+              detail: session.remindAt == null ? 'Off' : 'Around ${session.remindAt}:00',
+              onTap: () => nav.show(ReminderScreen(session: session)),
+            ),
           IconRow(
             tile: IconTile(Icons.psychology_outlined, color: p.lilac),
             title: 'What Mara remembers',
@@ -152,11 +185,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
               onTap: () => nav.show(KeysScreen(session: session)),
             ),
           IconRow(
-            tile: IconTile(Icons.copy_all_outlined, color: p.sky),
-            title: 'Copy my data',
-            detail: 'Everything Aditok holds about you',
-            onTap: _busy ? null : () => _run(_copy),
+            tile: IconTile(Icons.save_alt_rounded, color: p.sky),
+            title: 'Save a backup',
+            detail: 'Everything Aditok holds about you, in one file',
+            onTap: _busy ? null : () => _run(_backUp),
           ),
+          if (session.usesOwnKeys)
+            IconRow(
+              tile: IconTile(Icons.restore_rounded, color: p.mint),
+              title: 'Bring back a backup',
+              detail: 'Also moves your progress between phone and computer',
+              onTap: _busy ? null : () => setState(() => _replacing = true),
+            ),
           IconRow(
             tile: IconTile(Icons.delete_outline_rounded, color: p.rose),
             title: 'Delete my account',
@@ -164,6 +204,34 @@ class _ProfileScreenState extends State<ProfileScreen> {
             onTap: _busy ? null : () => setState(() => _asking = true),
           ),
         ]),
+        if (_replacing)
+          Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: Panel(
+              color: p.rose,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text(
+                    'The backup replaces everything that is here now.',
+                    style: TextStyle(fontWeight: FontWeight.w700),
+                  ),
+                  const SizedBox(height: 14),
+                  AditokButton(
+                    'Keep what is here',
+                    onPressed: () => setState(() => _replacing = false),
+                  ),
+                  const SizedBox(height: 10),
+                  AditokButton(
+                    'Choose the file',
+                    look: ButtonLook.speak,
+                    busy: _busy,
+                    onPressed: () => _run(_restore),
+                  ),
+                ],
+              ),
+            ),
+          ),
         if (_asking)
           Padding(
             padding: const EdgeInsets.only(top: 12),

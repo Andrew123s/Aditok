@@ -37,16 +37,20 @@ Locale localeOf(String code) =>
 
 /// Words of the language that is learned.
 class Spoken extends StatelessWidget {
-  const Spoken(this.text, {super.key, this.style});
+  const Spoken(this.text, {super.key, this.textKey, this.style});
 
   final String text;
   final TextStyle? style;
+
+  /// Finds the text itself, to know what was tapped in it.
+  final Key? textKey;
 
   @override
   Widget build(BuildContext context) {
     final study = Speaking.of(context);
     return Text(
       text,
+      key: textKey,
       locale: study.locale,
       textDirection: study.direction,
       style: study.fit(style),

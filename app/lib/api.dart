@@ -34,6 +34,12 @@ const _wording = {
       'Mara cannot answer now. The free AI service may have reached its limit, or there is no '
       'internet. Try again in a few minutes.',
   'cannot_hear': 'Aditok could not listen this time. You can type instead.',
+  'word_unknown':
+      'This word is not in the course list. With an AI key Aditok can look at the sentence.',
+  'bad_backup': 'This file is not a backup from Aditok, or it is damaged. Nothing has changed.',
+  'say_more': 'Write a little more, between 3 and 500 letters.',
+  'not_good_enough':
+      'The two AI models did not agree on enough exercises this time. Try once more.',
   'no_voice': "Mara's voice is not installed here.",
   'conversation_not_found': 'This conversation is over.',
   'bad_picture': 'Use a JPEG or PNG photo of at most 3 MB.',
@@ -132,9 +138,14 @@ class Study {
       current = j['current'] ?? true,
       begun = j['begun'] ?? true,
       level = j['level'] ?? '',
+      variety = j['variety'],
+      varieties = [...?(j['varieties'] as List?)?.cast<String>()],
       lessonsDone = j['lessons_done'] ?? 0,
       lessonsTotal = j['lessons_total'] ?? 0;
 
+  /// The country whose way of speaking Mara uses, if the learner chose one.
+  final String? variety;
+  final List<String> varieties;
   final String id, code, name, ownName, taughtInName, taughtInOwn, level;
   final List<String> levels, articles;
   final bool current, begun;
@@ -544,3 +555,105 @@ class ProgressData {
   final DateTime? goalDate, endAtGoal, endAtPace;
   final int? minutesNeeded;
 }
+
+/// What a word in a text means there.
+class Meaning {
+  Meaning(Json j) : target = j['target'], meaning = j['meaning'], note = j['note'], ai = j['ai'];
+
+  final String target, meaning, note;
+  final bool ai;
+}
+
+class GoalPath {
+  GoalPath(Json j)
+    : wish = j['wish'],
+      units = [
+        for (final x in j['units'])
+          (
+            title: x['title'] as String,
+            level: x['cefr'] as String,
+            why: x['why'] as String,
+            lesson: x['lesson_id'] as String,
+            done: x['done'] as bool,
+          ),
+      ],
+      situations = [
+        for (final x in j['situations']) (title: x['title'] as String, wish: x['wish'] as String),
+      ];
+
+  final String wish;
+  final List<({String title, String level, String why, String lesson, bool done})> units;
+  final List<({String title, String wish})> situations;
+}
+
+class ExamInfo {
+  ExamInfo(Json j)
+    : name = j['name'],
+      level = j['level'],
+      note = j['note'],
+      writes = j['writes'],
+      speaks = j['speaks'],
+      parts = [
+        for (final x in j['parts'])
+          (key: x['key'] as String, title: x['title'] as String, questions: x['questions'] as int),
+      ],
+      results = [for (final x in j['results']) ExamResult(x)];
+
+  final String name, level, note;
+
+  /// Whether the exam has a writing and a speaking part.
+  final bool writes, speaks;
+  final List<({String key, String title, int questions})> parts;
+  final List<ExamResult> results;
+}
+
+class ExamPart {
+  ExamPart(Json j)
+    : key = j['key'],
+      title = j['title'],
+      time = Duration(minutes: j['minutes']),
+      questions = [for (final x in j['activities']) Exercise(x)];
+
+  final String key, title;
+  final Duration time;
+  final List<Exercise> questions;
+}
+
+class ExamAnswer {
+  ExamAnswer(this.question, this.answer, this.took) : at = DateTime.now();
+
+  final Exercise question;
+
+  /// Empty when there was none.
+  final List<String> answer;
+  final Duration took;
+  final DateTime at;
+}
+
+class ExamResult {
+  ExamResult(Json j)
+    : name = j['name'],
+      takenAt = j['taken_at'] == null ? null : DateTime.parse(j['taken_at']).toLocal(),
+      parts = [
+        for (final x in j['parts'])
+          (title: x['title'] as String, right: x['right'] as int, of: x['of'] as int),
+      ],
+      mistakes = [
+        for (final x in j['mistakes'] ?? const [])
+          (
+            prompt: x['prompt'] as String,
+            sentence: x['sentence'] as String,
+            yours: x['yours'] as String,
+            right: x['right'] as String,
+            why: x['why'] as String,
+          ),
+      ];
+
+  final String name;
+  final DateTime? takenAt;
+  final List<({String title, int right, int of})> parts;
+  final List<({String prompt, String sentence, String yours, String right, String why})> mistakes;
+}
+
+/// An extra lesson that an AI made. [made] is what to remove it by.
+typedef ExtraLesson = ({String id, String title, String made});

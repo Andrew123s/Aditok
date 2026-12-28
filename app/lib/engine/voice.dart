@@ -8,12 +8,15 @@ import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 
 import 'swahili.dart';
 
+/// How many speakers there are to choose from. The small voices and those of a phone have one.
+const speakers = 10;
+
 /// Reads aloud. Languages are given as codes such as "de".
 abstract interface class Voice {
   bool speaks(String language);
 
   /// The sentence as a WAV file.
-  Future<Uint8List> say(String text, String language, {bool slow = false});
+  Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1});
 }
 
 /// Writes down what was said without a language model that would repair the grammar.
@@ -80,11 +83,13 @@ class QuickVoice implements Voice {
   bool speaks(String language) => _own.speaks(language);
 
   @override
-  Future<Uint8List> say(String text, String language, {bool slow = false}) async {
-    if (smallVoices.containsKey(language)) return _own.say(text, language, slow: slow);
+  Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) async {
+    if (smallVoices.containsKey(language)) {
+      return _own.say(text, language, slow: slow, speaker: speaker);
+    }
     final quick = _quick ?? await _choice.timeout(_wait, onTimeout: () => false);
     return (quick ? null : await _system(text, language, slow: slow)) ??
-        await _own.say(text, language, slow: slow);
+        await _own.say(text, language, slow: slow, speaker: speaker);
   }
 }
 
@@ -116,7 +121,7 @@ class DeviceVoice implements Voice {
   Future<double> _measure() async {
     await _worker.ask(null);
     final clock = Stopwatch()..start();
-    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', 'de', false)) as Uint8List;
+    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', 'de', false, 1)) as Uint8List;
     final seconds = clock.elapsedMilliseconds / 1000;
     final rate = ByteData.sublistView(sound).getUint32(28, Endian.little);
     return seconds / ((sound.length - 44) / rate);
@@ -124,14 +129,14 @@ class DeviceVoice implements Voice {
 
   final _Worker _worker;
   final Map<String, _Worker> _small;
-  final _said = <(String, String, bool), Future<Uint8List>>{};
+  final _said = <(String, String, bool, int), Future<Uint8List>>{};
 
   @override
   bool speaks(String language) => _spoken.contains(language) || _small.containsKey(language);
 
   @override
-  Future<Uint8List> say(String text, String language, {bool slow = false}) {
-    final key = (text, language, slow);
+  Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) {
+    final key = (text, language, slow, speaker);
     final known =
         _said.remove(key) ?? (_small[language] ?? _worker).ask(key).then((x) => x! as Uint8List);
     _said[key] = known;
@@ -159,11 +164,11 @@ class DeviceVoice implements Voice {
       ),
     );
     return (asked) {
-      final (text, language, slow) = asked! as (String, String, bool);
+      final (text, language, slow, speaker) = asked! as (String, String, bool, int);
       final audio = model.generateWithConfig(
         text: text,
         config: so.OfflineTtsGenerationConfig(
-          sid: 1,
+          sid: speaker,
           numSteps: 5,
           speed: slow ? 0.7 : 0.95,
           extra: {'lang': language},
@@ -204,7 +209,7 @@ Object? Function(Object?) _chinese(String folder) {
     ].join(','),
   );
   return (asked) {
-    final (text, _, slow) = asked! as (String, String, bool);
+    final (text, _, slow, _) = asked! as (String, String, bool, int);
     return _wav(model.generate(text: text, speed: slow ? 0.7 : 0.95));
   };
 }
@@ -213,7 +218,7 @@ Object? Function(Object?) _swahili(String folder) {
   so.initBindings();
   final model = _piper(folder, 'sw');
   return (asked) {
-    final (text, _, slow) = asked! as (String, String, bool);
+    final (text, _, slow, _) = asked! as (String, String, bool, int);
     return _wav(
       model.generateWithConfig(
         text: text,

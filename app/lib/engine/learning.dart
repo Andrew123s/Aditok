@@ -67,7 +67,7 @@ class Learning {
     }, otherwise: 'on conflict do nothing');
     final here = enrolment['id'];
     for (final MapEntry(:key, :value) in {
-      for (final k in const ['goal', 'daily_minutes', 'goal_date'])
+      for (final k in const ['goal', 'daily_minutes', 'goal_date', 'variety'])
         if (body.containsKey(k)) k: body[k],
       'first_unit': ?first,
     }.entries) {
@@ -96,6 +96,9 @@ class Learning {
         _course.units.last;
   }
 
+  /// The unit with this id, or the current one if the course has changed since.
+  CourseUnit unitNamed(String id) => _course.units.where((u) => u.id == id).firstOrNull ?? unit;
+
   String get level => unit.cefr;
 
   /// How far this course is, in short.
@@ -105,6 +108,9 @@ class Learning {
     return {
       'level': now,
       'unit': unit.title,
+      'variety': _store.row('select variety from enrolment where id = ?', [
+        enrolment['id'],
+      ])!['variety'],
       'lessons_done': lessons.where((x) => x.finished(done)).length,
       'lessons_total': lessons.length,
     };
@@ -320,7 +326,7 @@ class Learning {
   }
 
   Row lesson(String id) {
-    final lesson = _course.lessons.where((x) => x.id == id).firstOrNull;
+    final lesson = _course.lesson(id);
     if (lesson == null) throw const Refusal(404, 'lesson_not_found');
     final done = solved;
     return {

@@ -5,6 +5,7 @@ import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'keys.dart';
+import 'path.dart';
 import 'nav.dart';
 import 'report.dart';
 import 'talk.dart';
@@ -69,6 +70,13 @@ class _SpeakScreenState extends State<SpeakScreen> {
                   ],
                 ),
               ),
+            ),
+            const SizedBox(height: 14),
+            IconRow(
+              tile: const IconTile(Icons.add_rounded, color: Palette.ochre),
+              title: 'Make your own scene',
+              detail: 'Say what you want to rehearse, and Mara plays along',
+              onTap: () => nav.show(OwnSceneScreen(session: session)),
             ),
             for (final group in {for (final s in scenes) s.group}) ...[
               SubHeading(group),

@@ -9,7 +9,9 @@ import '../parts.dart';
 import '../session.dart';
 import '../sound.dart';
 import '../theme.dart';
+import '../engine/melody.dart';
 import 'corrections.dart';
+import 'exam.dart';
 import 'keys.dart';
 import 'lesson.dart';
 import 'nav.dart';
@@ -114,6 +116,18 @@ class _PracticeScreenState extends State<PracticeScreen> {
               onTap: () => run('pictures', timed: true),
             ),
             IconRow(
+              tile: IconTile(Icons.fact_check_outlined, color: p.lilac),
+              title: 'Exam practice',
+              detail: 'The parts of an exam, with a clock and no hints',
+              onTap: () => nav.show(ExamScreen(session: session)),
+            ),
+            IconRow(
+              tile: IconTile(Icons.auto_awesome_outlined, color: p.sky),
+              title: 'More exercises',
+              detail: 'New ones that an AI makes for you',
+              onTap: () => nav.show(ExtraScreen(session: session, weak: data.weak)),
+            ),
+            IconRow(
               tile: IconTile(Icons.photo_camera_outlined, color: p.mint),
               title: 'Words around you',
               detail: 'Take a photo and learn what is in it',
@@ -127,9 +141,12 @@ class _PracticeScreenState extends State<PracticeScreen> {
 }
 
 class WritingScreen extends StatefulWidget {
-  const WritingScreen({super.key, required this.session});
+  const WritingScreen({super.key, required this.session, this.task});
 
   final Session session;
+
+  /// One task to do, such as in an exam. Without it the tasks of the course are offered.
+  final String? task;
 
   @override
   State<WritingScreen> createState() => _WritingScreenState();
@@ -206,12 +223,13 @@ class _WritingScreenState extends State<WritingScreen> {
 
   Widget _form(BuildContext context, List<Unit> units, Unit unit) {
     final p = Palette.of(context), feedback = _feedback, study = Speaking.of(context);
+    final task = widget.task ?? unit.writingTask;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Panel(
           color: p.lilac,
-          child: Text(unit.writingTask, style: Theme.of(context).textTheme.titleMedium),
+          child: Text(task, style: Theme.of(context).textTheme.titleMedium),
         ),
         const SizedBox(height: 14),
         TextField(
@@ -227,7 +245,7 @@ class _WritingScreenState extends State<WritingScreen> {
           feedback == null ? 'Get feedback' : 'Check it again',
           look: ButtonLook.learn,
           busy: _busy,
-          onPressed: () => _send(unit.writingTask),
+          onPressed: () => _send(task),
         ),
         if (_problem != null) Note(_problem!),
         if (feedback != null) ...[
@@ -258,10 +276,10 @@ class _WritingScreenState extends State<WritingScreen> {
               Text(feedback.comments[name]!),
             ],
         ],
-        const SubHeading('Other tasks'),
+        if (widget.task == null) const SubHeading('Other tasks'),
         Rows([
           for (final other in units)
-            if (other != unit)
+            if (widget.task == null && other != unit)
               IconRow(
                 tile: IconTile(Icons.edit_outlined, color: p.lilac),
                 title: other.title,
@@ -292,6 +310,9 @@ class PronunciationScreen extends StatefulWidget {
 class _PronunciationScreenState extends State<PronunciationScreen> {
   late Future<List<Unit>> _units = widget.session.course();
   Recording? _mine;
+
+  /// Both ways of saying the sentence, once they have been compared.
+  (Melody, Melody)? _both;
   int _at = 0;
   bool _recording = false;
   String? _note;
@@ -311,7 +332,7 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
     }
   }
 
-  Future<void> _record() async {
+  Future<void> _record(String sentence) async {
     final sounds = widget.session.sounds;
     if (!_recording) {
       final started = await sounds.record();
@@ -327,8 +348,20 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
     setState(() {
       _recording = false;
       _mine = mine;
+      _both = null;
     });
-    if (mine != null) await _try(() => widget.session.compared(mine.length));
+    if (mine == null) return;
+    await _try(() async {
+      final both = await widget.session.melodies(sentence, mine);
+      if (!mounted) return;
+      setState(() {
+        _both = both;
+        _note = both == null
+            ? 'There was too little voice in it to draw. Speak a little louder.'
+            : null;
+      });
+      await widget.session.compared(mine.length);
+    });
   }
 
   Future<void> _compare(String sentence) => _try(() async {
@@ -343,7 +376,8 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
       const SizedBox(height: 10),
       const Text(
         'Listen, record yourself, then hear both. Your recording stays on this device and is gone '
-        'when you leave. Aditok gives no score, because it cannot judge an accent reliably yet.',
+        'when you leave. The lines show how the voices go up and down. They are no score, because '
+        'Aditok cannot judge an accent reliably yet.',
       ),
       const SizedBox(height: 16),
       FutureBuilder(
@@ -390,8 +424,12 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
                     ? 'Record yourself'
                     : 'Record again',
                 look: ButtonLook.speak,
-                onPressed: _record,
+                onPressed: () => _record(sentence),
               ),
+              if (_both case final both? when !_recording) ...[
+                const SizedBox(height: 18),
+                MelodyPanel(mara: both.$1, mine: both.$2),
+              ],
               if (_mine != null && !_recording) ...[
                 const SizedBox(height: 10),
                 AditokButton(
@@ -408,6 +446,7 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
                     : () => setState(() {
                         _at++;
                         _mine = null;
+                        _both = null;
                       }),
               ),
               if (_note != null) Note(_note!),
@@ -536,6 +575,194 @@ class _PhotoScreenState extends State<PhotoScreen> {
           ],
         ],
         if (_note != null) Note(_note!),
+      ],
+    );
+  }
+}
+
+/// Two voices over each other: how high each one goes, and how long it takes.
+class MelodyPanel extends StatelessWidget {
+  const MelodyPanel({super.key, required this.mara, required this.mine});
+
+  final Melody mara, mine;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context);
+    String seconds(Melody m) => '${(m.length.inMilliseconds / 1000).toStringAsFixed(1)} seconds';
+    final slower = mine.length.inMilliseconds / mara.length.inMilliseconds;
+    final pace = slower > 1.25
+        ? 'You took longer than Mara.'
+        : slower < 0.8
+        ? 'You were quicker than Mara.'
+        : 'Your pace is close to hers.';
+    Widget name(Color color, String text) => Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Container(width: 22, height: 5, color: color),
+        const SizedBox(width: 8),
+        Text(text, style: const TextStyle(fontWeight: FontWeight.w600)),
+      ],
+    );
+    return Panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            spacing: 18,
+            runSpacing: 6,
+            children: [
+              name(p.cobalt, 'Mara, ${seconds(mara)}'),
+              name(Palette.vermilion, 'You, ${seconds(mine)}'),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Semantics(
+            label: 'Two lines that show how high the voices of Mara and you go. $pace',
+            child: SizedBox(
+              height: 150,
+              child: CustomPaint(
+                painter: _Lines([(mara, p.cobalt), (mine, Palette.vermilion)], p.dash),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text('$pace A higher line is a higher voice, a thicker one is louder.'),
+        ],
+      ),
+    );
+  }
+}
+
+class _Lines extends CustomPainter {
+  const _Lines(this.voices, this.middle);
+
+  final List<(Melody, Color)> voices;
+  final Color middle;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final centre = size.height / 2;
+    canvas.drawLine(
+      Offset(0, centre),
+      Offset(size.width, centre),
+      Paint()
+        ..color = middle
+        ..strokeWidth = 1,
+    );
+    for (final (voice, color) in voices) {
+      // Both fill the whole width, so that the same word lies in about the same place.
+      final wide = size.width / (voice.pitch.length - 1);
+      Offset at(int i) => Offset(i * wide, centre - voice.pitch[i]! / 12 * centre);
+      for (var i = 1; i < voice.pitch.length; i++) {
+        if (voice.pitch[i] == null || voice.pitch[i - 1] == null) continue;
+        canvas.drawLine(
+          at(i - 1),
+          at(i),
+          Paint()
+            ..color = color
+            ..strokeCap = StrokeCap.round
+            ..strokeWidth = 2 + 5 * voice.loudness[i],
+        );
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_Lines old) => old.voices != voices;
+}
+
+/// Exercises beyond the course. One AI model writes them and another has to solve them.
+class ExtraScreen extends StatefulWidget {
+  const ExtraScreen({super.key, required this.session, required this.weak});
+
+  final Session session;
+  final List<String> weak;
+
+  @override
+  State<ExtraScreen> createState() => _ExtraScreenState();
+}
+
+class _ExtraScreenState extends State<ExtraScreen> {
+  late Future<List<ExtraLesson>> _made = widget.session.extraLessons();
+  bool _busy = false;
+  String? _problem;
+
+  Future<void> _open(String id) async {
+    await Nav.of(context)
+        .show(LessonScreen(session: widget.session, load: () => widget.session.lesson(id)));
+  }
+
+  Future<void> _try(Future<void> Function() work) async {
+    setState(() {
+      _busy = true;
+      _problem = null;
+    });
+    try {
+      await work();
+    } on ApiException catch (error) {
+      _problem = error.message;
+    }
+    if (mounted) {
+      setState(() {
+        _busy = false;
+        _made = widget.session.extraLessons();
+      });
+    }
+  }
+
+  Future<void> _make([String? about]) => _try(() async {
+    final id = await widget.session.makeLesson(about: about);
+    if (mounted) await _open(id);
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context), session = widget.session;
+    return TaskPage(
+      children: [
+        const Headline('More ', 'exercises', '.'),
+        const SizedBox(height: 10),
+        const Text(
+          'An AI writes them for your level. A second one has to solve them, and only those stay '
+          'where both agree. No person has read them.',
+        ),
+        const SizedBox(height: 16),
+        if (!session.can.mara)
+          NeedsKey(session: session)
+        else ...[
+          AditokButton(
+            widget.weak.isEmpty ? 'Make a lesson' : 'Make one about: ${widget.weak.first}',
+            look: ButtonLook.learn,
+            busy: _busy,
+            onPressed: () => _make(widget.weak.firstOrNull),
+          ),
+          if (_busy) const Note('This takes up to a minute.'),
+        ],
+        if (_problem != null) Note(_problem!),
+        FutureBuilder(
+          future: _made,
+          builder: (context, found) => Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (found.data?.isNotEmpty ?? false) const SubHeading('Made for you'),
+              Rows([
+                for (final lesson in found.data ?? const <ExtraLesson>[])
+                  IconRow(
+                    tile: IconTile(Icons.auto_awesome_outlined, color: p.sky),
+                    title: lesson.title,
+                    trailing: RoundButton(
+                      Icons.delete_outline_rounded,
+                      size: 44,
+                      label: 'Remove ${lesson.title}',
+                      onTap: _busy ? null : () => _try(() => session.removeMade(lesson.made)),
+                    ),
+                    onTap: _busy ? null : () => _open(lesson.id),
+                  ),
+              ]),
+            ],
+          ),
+        ),
       ],
     );
   }

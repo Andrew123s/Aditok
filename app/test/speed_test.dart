@@ -50,7 +50,7 @@ class _Voice implements Voice {
   bool speaks(String language) => true;
 
   @override
-  Future<Uint8List> say(String text, String language, {bool slow = false}) async {
+  Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) async {
     said++;
     return Uint8List(1);
   }

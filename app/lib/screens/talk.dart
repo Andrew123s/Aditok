@@ -13,6 +13,7 @@ import '../theme.dart';
 import 'corrections.dart';
 import 'nav.dart';
 import 'report.dart';
+import 'words.dart';
 
 enum _Now { starting, mara, ready, listening, thinking, ending }
 
@@ -41,6 +42,9 @@ class _TalkScreenState extends State<TalkScreen> {
   bool _helped = false, _showTyping = false, _goalReached = false, _ended = false;
   late bool _meant = !_session.preferences.immersion;
 
+  /// Watches for the end of what the learner says while the hands are free.
+  StreamSubscription<double>? _ear;
+
   // The correction on screen, the turn it belongs to, and whether the next recording repeats it.
   ({Correction correction, String turn, int number})? _fix;
   bool _repeating = false;
@@ -56,6 +60,7 @@ class _TalkScreenState extends State<TalkScreen> {
 
   @override
   void dispose() {
+    unawaited(_ear?.cancel());
     unawaited(_session.sounds.stop());
     unawaited(_session.sounds.finish());
     // Leaving with the back button also ends the conversation, so it appears in the history.
@@ -112,7 +117,9 @@ class _TalkScreenState extends State<TalkScreen> {
       _show(() => _note = error.message);
     }
     // Something else may have started while she was speaking.
-    if (_now == _Now.mara && identical(line, _mara)) _show(() => _now = _Now.ready);
+    if (_now != _Now.mara || !identical(line, _mara)) return;
+    _show(() => _now = _Now.ready);
+    if (mounted && _session.handsFree && _session.can.hears && !_showTyping) await _mic();
   }
 
   Future<void> _mic() async {
@@ -123,7 +130,8 @@ class _TalkScreenState extends State<TalkScreen> {
       _note = _problem = null;
       _you = '';
       _showTyping = false;
-      if (!_repeating) _fix = null;
+      // Without hands nobody could have closed it yet, so it stays to be read.
+      if (!_repeating && !_session.handsFree) _fix = null;
     });
     bool started;
     try {
@@ -138,10 +146,42 @@ class _TalkScreenState extends State<TalkScreen> {
         _note =
             'Aditok cannot use the microphone. Allow it in the settings of this device, or type.';
       });
+    } else if (_session.handsFree) {
+      _waitForSilence();
     }
   }
 
+  /// Ends the recording when the learner has spoken and then been quiet for a while.
+  void _waitForSilence() {
+    const pause = Duration(milliseconds: 1800), patience = Duration(seconds: 15);
+    final sinceStart = Stopwatch()..start(), sinceVoice = Stopwatch();
+    var quietest = 0.0, voiced = 0;
+    unawaited(_ear?.cancel());
+    _ear = _session.sounds.loudness.listen((level) {
+      if (_now != _Now.listening) return;
+      quietest = math.min(quietest, math.max(level, -60));
+      if (level > quietest + 12) {
+        voiced++;
+        sinceVoice
+          ..reset()
+          ..start();
+      } else if (voiced >= 2 && sinceVoice.elapsed > pause) {
+        unawaited(_ear?.cancel());
+        unawaited(_done());
+      } else if (voiced < 2 && sinceStart.elapsed > patience) {
+        unawaited(_ear?.cancel());
+        unawaited(_session.sounds.finish());
+        _show(() {
+          _now = _Now.ready;
+          _repeating = false;
+          _note = 'I stopped listening. Tap when you want to go on.';
+        });
+      }
+    });
+  }
+
   Future<void> _done() async {
+    unawaited(_ear?.cancel());
     setState(() => _now = _Now.thinking);
     final spoken = await _session.sounds.finish();
     if (spoken == null || spoken.length < const Duration(milliseconds: 400)) {
@@ -365,8 +405,9 @@ class _TalkScreenState extends State<TalkScreen> {
                         Semantics(
                           liveRegion: true,
                           child: DisplayScale(
-                            child: Spoken(
+                            child: Readable(
                               _mara?.target ?? '…',
+                              session: _session,
                               style: display(
                                 wide
                                     ? 40
@@ -398,6 +439,15 @@ class _TalkScreenState extends State<TalkScreen> {
                     Icons.slow_motion_video_rounded,
                     _canRecord ? () => _hear(slow: true) : null,
                   ),
+                  if (_session.can.hears)
+                    _link(
+                      _session.handsFree ? 'Hands free: on' : 'Hands free: off',
+                      Icons.front_hand_outlined,
+                      () async {
+                        await _session.setHandsFree(!_session.handsFree);
+                        _show(() {});
+                      },
+                    ),
                   _link(
                     _meant ? 'Hide the meaning' : 'Show the meaning',
                     Icons.translate_rounded,
@@ -489,7 +539,11 @@ class _TalkScreenState extends State<TalkScreen> {
     _Now.starting => _problem == null ? 'Mara is getting ready' : '',
     _Now.mara => _session.can.speaks ? 'Mara is speaking' : '',
     _Now.listening =>
-      _repeating ? 'Say the sentence again' : 'Listening. Pause as long as you like.',
+      _repeating
+          ? 'Say the sentence again'
+          : _session.handsFree
+          ? 'Listening. I answer when you stop.'
+          : 'Listening. Pause as long as you like.',
     _Now.thinking => 'One moment',
     _Now.ending => 'Writing your report',
     _Now.ready => '',

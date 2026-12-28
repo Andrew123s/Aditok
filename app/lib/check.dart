@@ -26,7 +26,7 @@ Future<void> check(String folder) async {
     for (final {'id': String id, 'language_code': String code, 'levels': List levels}
         in courses.cast<Map<String, dynamic>>()) {
       await ask('POST', '/enrolments', {'course_id': id, 'level': levels.last});
-      final today = jsonDecode(utf8.decode((await ask('GET', '/today')).bodyBytes));
+      final today = jsonDecode(utf8.decode((await ask('GET', '/home')).bodyBytes));
       await ask('GET', '/lessons/${today['next_lesson']['id']}');
       opened.add(code);
     }

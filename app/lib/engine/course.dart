@@ -72,6 +72,21 @@ class Course {
       if (item.kind == 'grammar') item.name: item.id,
   };
 
+  /// Lessons made later for one learner. They count for no level.
+  final _added = <CourseLesson>[];
+
+  void add(Row lesson, CourseUnit unit) {
+    final made = CourseLesson._(unit, lesson);
+    _added.add(made);
+    for (final a in made.activities) {
+      byVersion[a.versionId] = a;
+      byId[a.id] = a;
+    }
+  }
+
+  CourseLesson? lesson(String id) =>
+      lessons.where((x) => x.id == id).firstOrNull ?? _added.where((x) => x.id == id).firstOrNull;
+
   Map<String, String>? scene(String key) => scenes.where((s) => s['key'] == key).firstOrNull;
 }
 

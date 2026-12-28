@@ -1,7 +1,13 @@
+import 'package:aditok/api.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/store.dart';
+import 'package:aditok/language.dart';
+import 'package:aditok/main.dart';
 import 'package:aditok/parts.dart';
 import 'package:aditok/screens/nav.dart';
+import 'package:aditok/screens/words.dart';
+import 'package:aditok/theme.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -109,5 +115,107 @@ void main() {
     await press(tester, 'Change language or level');
     expect(find.textContaining('C2: 0 of'), findsOneWidget);
     expect(find.textContaining('B2: 0 of'), findsOneWidget);
+  });
+
+  testWidgets('every new page opens, on a small phone with large text too', (tester) async {
+    await open(tester);
+    await press(tester, 'Choose a language');
+    await press(tester, 'Spanish');
+    await press(tester, 'Intermediate');
+    await introduce(tester);
+    tester.view.physicalSize = const Size(320, 640);
+    tester.platformDispatcher.textScaleFactorTestValue = 1.6;
+    await tester.pumpAndSettle();
+
+    await go(tester, Area.learn);
+    await press(tester, 'A path to your goal');
+    expect(find.text('Mara needs a key first'), findsOneWidget);
+    await back(tester);
+    await go(tester, Area.practice);
+    await press(tester, 'More exercises');
+    expect(find.text('Mara needs a key first'), findsOneWidget);
+    await back(tester);
+    await go(tester, Area.profile);
+    await press(tester, 'Voice and region');
+    await press(tester, 'Argentina');
+    await back(tester);
+    await press(tester, 'Voice and region');
+    expect(tester.widget<Choice>(find.widgetWithText(Choice, 'Argentina')).chosen, isTrue);
+  });
+
+  testWidgets('an exam is taken without hints and marked at the end', (tester) async {
+    await open(tester);
+    await press(tester, 'Choose a language');
+    await press(tester, 'French');
+    await press(tester, 'Elementary');
+    await introduce(tester);
+    await go(tester, Area.practice);
+    await press(tester, 'Exam practice');
+    expect(find.text('DELF A2'), findsOneWidget);
+    await press(tester, 'Start the test');
+    expect(find.text('Something wrong here?'), findsNothing);
+    // The first part runs out of time, and the second is skipped.
+    await tester.pump(const Duration(minutes: 10));
+    expect(find.text('Reading'), findsOneWidget);
+    while (find.text('Skip').evaluate().isNotEmpty) {
+      await tester.tap(find.text('Skip'));
+      await tester.pumpAndSettle();
+    }
+    expect(find.text('What went wrong'), findsOneWidget);
+    expect(find.textContaining('0 of 12'), findsOneWidget);
+    await press(tester, 'Done');
+    expect(find.text('Your results'), findsOneWidget);
+  });
+
+  testWidgets('a word in a text can be tapped, in Chinese too', (tester) async {
+    await open(tester);
+    await press(tester, 'Choose a language');
+    await press(tester, 'Mandarin Chinese');
+    await press(tester, 'Beginner');
+    await introduce(tester);
+    final session = tester.widget<AditokApp>(find.byType(AditokApp)).session;
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: aditokTheme(Brightness.light),
+        builder: (_, child) => Speaking(study: session.study, child: child!),
+        home: Scaffold(body: Readable('我喝水。', session: session)),
+      ),
+    );
+    final text = tester.getRect(find.text('我喝水。'));
+    await tester.tapAt(Offset(text.left + text.width * 0.62, text.center.dy));
+    await tester.pumpAndSettle();
+    expect(find.text('water'), findsOneWidget);
+    await press(tester, 'Save word');
+    expect((await session.words()).map((w) => w.target), contains('水'));
+  });
+
+  test('a backup brings everything back on another device', () async {
+    Engine device() => Engine(
+      store: Store(''),
+      shelf: shelf,
+      read: readCourseFile,
+      http: MockClient((_) async => throw http.ClientException('offline')),
+      keys: MemoryKeys(),
+    );
+    final phone = phoneSession(device());
+    await phone.start();
+    final all = await phone.studies();
+    Study named(String code) => all.firstWhere((s) => s.code == code);
+    await phone.join(name: 'Ada', goal: 'Work', minutes: 30, study: named('tr'), level: 'B1');
+    await phone.saveWord('kapı', 'door', 'own');
+    await phone.choose(named('hi'), level: 'A2');
+    await phone.setVariety('x');
+    final file = await phone.backup();
+
+    final computer = phoneSession(device());
+    await computer.start();
+    await computer.join(name: 'Other', goal: 'Travel', minutes: 5, study: named('it'), level: 'A1');
+    await expectLater(computer.restore(Uint8List(5)), throwsA(isA<ApiException>()));
+    expect(computer.name, 'Other');
+    await computer.restore(file);
+    expect((computer.name, computer.study.code, computer.study.level), ('Ada', 'hi', 'A2'));
+    await computer.choose(named('tr'));
+    expect(computer.study.level, 'B1');
+    expect((await computer.words()).single.meaning, 'door');
   });
 }

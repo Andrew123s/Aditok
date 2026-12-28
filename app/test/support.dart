@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
@@ -46,6 +47,11 @@ class FakeSounds implements Sounds {
 
   @override
   Future<bool> record() async => recording = allowed;
+
+  final heard = StreamController<double>.broadcast();
+
+  @override
+  Stream<double> get loudness => heard.stream;
 
   @override
   Future<Recording?> finish() async {
