@@ -12,7 +12,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'engine_test.dart' show MemoryKeys, readCourse;
+import 'engine_test.dart' show MemoryKeys, germanA1, readCourse, readCourseFile;
 
 const _schema = {
   'type': 'object',
@@ -47,7 +47,10 @@ class _Voice implements Voice {
   int said = 0;
 
   @override
-  Future<Uint8List> say(String text, {bool slow = false}) async {
+  bool speaks(String language) => true;
+
+  @override
+  Future<Uint8List> say(String text, String language, {bool slow = false}) async {
     said++;
     return Uint8List(1);
   }
@@ -100,7 +103,8 @@ void main() {
     final ears = _SlowEars();
     final engine = Engine(
       store: Store(''),
-      course: readCourse(),
+      shelf: [germanA1],
+      read: readCourseFile,
       http: MockClient((request) async {
         if (request.url.path.endsWith('/transcriptions')) {
           return http.Response(
@@ -150,9 +154,9 @@ void main() {
       final voice = QuickVoice(
         own,
         Future.value(pace),
-        (text, {required slow}) async => german ? Uint8List(2) : null,
+        (text, language, {required slow}) async => german ? Uint8List(2) : null,
       );
-      await voice.say('Hallo');
+      await voice.say('Hallo', 'de');
       return own.said;
     }
 

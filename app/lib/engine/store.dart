@@ -17,7 +17,7 @@ class Refusal implements Exception {
 const _schema = '''
 create table profile (
   id text primary key, display_name text not null, interface_language text not null default 'en',
-  time_zone text not null default 'UTC', age_confirmed_at int not null, created_at int not null);
+  time_zone text not null default 'UTC', course_id text, age_confirmed_at int not null, created_at int not null);
 create table preference (
   profile_id text primary key references profile on delete cascade,
   streaks_on int not null default 1, xp_on int not null default 1,
@@ -78,6 +78,18 @@ create table content_report (
   target text not null, reason text not null, created_at int not null);
 ''';
 
+/// From the version that taught only German. Its course now has four units for beginners in front.
+const _manyLanguages = '''
+alter table card rename column german to target;
+alter table card rename column english to meaning;
+alter table turn rename column english to meaning;
+update conversation set report =
+  replace(replace(report, '"german":', '"target":'), '"english":', '"meaning":');
+alter table profile add column course_id text;
+update profile set course_id = (select course_id from enrolment);
+update enrolment set first_unit = first_unit + 4;
+''';
+
 const _yesNo = {
   'streaks_on',
   'xp_on',
@@ -102,12 +114,11 @@ class Store {
     : _db = path.isEmpty ? sqlite3.openInMemory() : sqlite3.open(path),
       _clock = clock ?? DateTime.now {
     _db.execute('pragma foreign_keys = on');
-    if (_db.userVersion == 0) {
-      change(() {
-        _db.execute(_schema);
-        _db.userVersion = 1;
-      });
-    }
+    change(() {
+      if (_db.userVersion == 0) _db.execute(_schema);
+      if (_db.userVersion == 1) _db.execute(_manyLanguages);
+      _db.userVersion = 2;
+    });
   }
 
   static const tables = [

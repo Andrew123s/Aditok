@@ -125,11 +125,18 @@ class Progress {
     ];
   }
 
-  List<Row> _achievements(String enrolment, int lessonsDone, int lessons) {
+  List<Row> _achievements(
+    String enrolment, {
+    required int everFinished,
+    required int lessonsDone,
+    required int lessonsTotal,
+    required String language,
+    required String level,
+  }) {
     int count(String what) =>
         _store.row('select count(*) as n from $what', [enrolment])!['n'] as int;
     final goals = [
-      ('First lesson finished', lessonsDone, 1),
+      ('First lesson finished', everFinished, 1),
       (
         'First conversation with Mara',
         count(
@@ -138,7 +145,7 @@ class Progress {
         1,
       ),
       (
-        'Reached a goal in German without a hint',
+        'Reached a goal in $language without a hint',
         count(
           'conversation c where enrolment_id = ? and goal_met and not exists '
           '(select 1 from turn where conversation_id = c.id and help_used)',
@@ -161,7 +168,7 @@ class Progress {
         count('card where enrolment_id = ? and stability >= 21'),
         50,
       ),
-      ('Every A1 lesson finished', lessonsDone, lessons),
+      ('Every $level lesson finished', lessonsDone, lessonsTotal),
     ];
     return [
       for (final (title, done, of) in goals) {'title': title, 'done': min(done, of), 'of': of},
@@ -203,7 +210,16 @@ class Progress {
     };
   }
 
-  Row overview(Row enrolment, int lessonsDone, int lessonsTotal, int minutesLeft) {
+  /// What was done, and the way to the end of the current level.
+  Row overview(
+    Row enrolment, {
+    required int lessonsDone,
+    required int lessonsTotal,
+    required int minutesLeft,
+    required int everFinished,
+    required String language,
+    required String level,
+  }) {
     final now = today, id = enrolment['id'] as String, days = _days(id);
     final recordings = _store.row(
       "select count(*) as n from practice_log where enrolment_id = ? and kind = 'pronunciation'",
@@ -232,7 +248,14 @@ class Progress {
       'skills': _bySkill(id),
       'recordings': recordings['n'],
       'challenges': _challenges(days, now),
-      'achievements': _achievements(id, lessonsDone, lessonsTotal),
+      'achievements': _achievements(
+        id,
+        everFinished: everFinished,
+        lessonsDone: lessonsDone,
+        lessonsTotal: lessonsTotal,
+        language: language,
+        level: level,
+      ),
       'path': _path(enrolment, minutesLeft, days, now),
     };
   }

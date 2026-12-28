@@ -6,10 +6,14 @@ import 'dart:typed_data';
 
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
 
-/// Reads German aloud.
+import 'swahili.dart';
+
+/// Reads aloud. Languages are given as codes such as "de".
 abstract interface class Voice {
+  bool speaks(String language);
+
   /// The sentence as a WAV file.
-  Future<Uint8List> say(String text, {bool slow = false});
+  Future<Uint8List> say(String text, String language, {bool slow = false});
 }
 
 /// Writes down what was said without a language model that would repair the grammar.
@@ -30,6 +34,19 @@ const _voiceFiles = [
   'unicode_indexer.bin',
   'voice.bin',
 ];
+
+/// Languages with a small voice of their own. It is quick on every device.
+const smallVoices = {
+  'zh': [
+    'zh-model.onnx',
+    'zh-tokens.txt',
+    'zh-lexicon.txt',
+    'zh-phone.fst',
+    'zh-date.fst',
+    'zh-number.fst',
+  ],
+  'sw': ['sw-model.onnx', 'sw-tokens.txt'],
+};
 const _earFiles = ['model.int8.onnx', 'tokens.txt'];
 
 bool _all(String folder, List<String> names) =>
@@ -51,8 +68,8 @@ class QuickVoice implements Voice {
   /// Seconds of work for one second of speech.
   final Future<double> _pace;
 
-  /// Null when the device has no German voice.
-  final Future<Uint8List?> Function(String text, {required bool slow}) _system;
+  /// Null when the device has no voice for the language.
+  final Future<Uint8List?> Function(String text, String language, {required bool slow}) _system;
   bool? _quick;
   late final Future<bool> _choice = _pace.then(
     (pace) => _quick = pace <= _slowest,
@@ -60,15 +77,27 @@ class QuickVoice implements Voice {
   );
 
   @override
-  Future<Uint8List> say(String text, {bool slow = false}) async {
+  bool speaks(String language) => _own.speaks(language);
+
+  @override
+  Future<Uint8List> say(String text, String language, {bool slow = false}) async {
+    if (smallVoices.containsKey(language)) return _own.say(text, language, slow: slow);
     final quick = _quick ?? await _choice.timeout(_wait, onTimeout: () => false);
-    return (quick ? null : await _system(text, slow: slow)) ?? await _own.say(text, slow: slow);
+    return (quick ? null : await _system(text, language, slow: slow)) ??
+        await _own.say(text, language, slow: slow);
   }
 }
 
-/// Supertonic 3 on this device. The same speaker and pace as on the server.
+/// Supertonic 3 on this device, with the same speaker and pace as on the server, and beside it the
+/// small voices for the languages it cannot speak.
 class DeviceVoice implements Voice {
-  DeviceVoice._(String folder) : _worker = _Worker(_speaker, folder)..warm();
+  DeviceVoice._(String folder)
+    : _worker = _Worker(_speaker, folder)..warm(),
+      _small = {
+        for (final MapEntry(key: language, value: files) in smallVoices.entries)
+          if (_all(folder, files))
+            language: _Worker(language == 'zh' ? _chinese : _swahili, folder),
+      };
 
   /// Null when the voice is not in this folder. Otherwise it starts to load.
   static DeviceVoice? from(String? folder) =>
@@ -76,25 +105,35 @@ class DeviceVoice implements Voice {
 
   static const _kept = 40;
 
+  /// What Supertonic 3 can say of the languages taught here.
+  static const _spoken = {
+    'en', 'de', 'fr', 'es', 'cs', 'it', 'pt', 'nl', 'ja', 'ko', 'ar', 'ru', 'tr', 'hi', //
+  };
+
   /// Seconds of work for one second of speech, once the voice is loaded.
   late final Future<double> pace = _measure();
 
   Future<double> _measure() async {
     await _worker.ask(null);
     final clock = Stopwatch()..start();
-    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', false)) as Uint8List;
+    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', 'de', false)) as Uint8List;
     final seconds = clock.elapsedMilliseconds / 1000;
     final rate = ByteData.sublistView(sound).getUint32(28, Endian.little);
     return seconds / ((sound.length - 44) / rate);
   }
 
   final _Worker _worker;
-  final _said = <(String, bool), Future<Uint8List>>{};
+  final Map<String, _Worker> _small;
+  final _said = <(String, String, bool), Future<Uint8List>>{};
 
   @override
-  Future<Uint8List> say(String text, {bool slow = false}) {
-    final key = (text, slow);
-    final known = _said.remove(key) ?? _worker.ask((text, slow)).then((x) => x! as Uint8List);
+  bool speaks(String language) => _spoken.contains(language) || _small.containsKey(language);
+
+  @override
+  Future<Uint8List> say(String text, String language, {bool slow = false}) {
+    final key = (text, language, slow);
+    final known =
+        _said.remove(key) ?? (_small[language] ?? _worker).ask(key).then((x) => x! as Uint8List);
     _said[key] = known;
     if (_said.length > _kept) _said.remove(_said.keys.first);
     return known;
@@ -120,20 +159,74 @@ class DeviceVoice implements Voice {
       ),
     );
     return (asked) {
-      final (text, slow) = asked! as (String, bool);
+      final (text, language, slow) = asked! as (String, String, bool);
       final audio = model.generateWithConfig(
         text: text,
         config: so.OfflineTtsGenerationConfig(
           sid: 1,
           numSteps: 5,
           speed: slow ? 0.7 : 0.95,
-          extra: const {'lang': 'de'},
+          extra: {'lang': language},
         ),
       );
-      if (audio.sampleRate == 0) throw StateError('no sound');
-      return toWav(audio.samples, audio.sampleRate);
+      return _wav(audio);
     };
   }
+}
+
+so.OfflineTts _piper(String folder, String language, {String lexicon = '', String rules = ''}) =>
+    so.OfflineTts(
+      so.OfflineTtsConfig(
+        model: so.OfflineTtsModelConfig(
+          vits: so.OfflineTtsVitsModelConfig(
+            model: '$folder/$language-model.onnx',
+            tokens: '$folder/$language-tokens.txt',
+            lexicon: lexicon,
+          ),
+          numThreads: _threads,
+        ),
+        ruleFsts: rules,
+      ),
+    );
+
+Uint8List _wav(so.GeneratedAudio audio) => audio.sampleRate == 0 || audio.samples.isEmpty
+    ? throw StateError('no sound')
+    : toWav(audio.samples, audio.sampleRate);
+
+Object? Function(Object?) _chinese(String folder) {
+  so.initBindings();
+  final model = _piper(
+    folder,
+    'zh',
+    lexicon: '$folder/zh-lexicon.txt',
+    rules: [
+      for (final x in const ['phone', 'date', 'number']) '$folder/zh-$x.fst',
+    ].join(','),
+  );
+  return (asked) {
+    final (text, _, slow) = asked! as (String, String, bool);
+    return _wav(model.generate(text: text, speed: slow ? 0.7 : 0.95));
+  };
+}
+
+Object? Function(Object?) _swahili(String folder) {
+  so.initBindings();
+  final model = _piper(folder, 'sw');
+  return (asked) {
+    final (text, _, slow) = asked! as (String, String, bool);
+    return _wav(
+      model.generateWithConfig(
+        text: text,
+        config: so.OfflineTtsGenerationConfig(
+          speed: slow ? 0.7 : 0.95,
+          phonemeCodepoints: [
+            for (final m in RegExp(r'[^.!?]+[.!?]*').allMatches(swahiliSounds(text)))
+              m[0]!.trim().runes.toList(),
+          ],
+        ),
+      ),
+    );
+  };
 }
 
 /// NVIDIA's German FastConformer on this device.

@@ -47,7 +47,7 @@ android {
 
     // Speech models are stored as they are, so their size is known and copying them is quick.
     androidResources {
-        noCompress += listOf("onnx", "bin", "json", "txt")
+        noCompress += listOf("onnx", "fst", "bin", "json", "txt")
     }
 
     buildTypes {

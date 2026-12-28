@@ -1,24 +1,64 @@
 import 'dart:convert';
 
 import 'store.dart';
+import 'tongue.dart';
 
-/// The course that comes with the app. Built by `aditok-content` in the backend.
+/// A course on the shelf: enough to choose it without opening it.
+class CourseInfo {
+  CourseInfo(Row j)
+    : id = j['id'],
+      languageCode = j['language_code'],
+      name = j['name'],
+      ownName = j['own_name'],
+      taughtIn = j['taught_in'],
+      taughtInName = j['taught_in_name'],
+      levels = (j['levels'] as List).cast(),
+      file = j['file'];
+
+  final String id, languageCode, name, ownName, taughtIn, taughtInName, file;
+  final List<String> levels;
+
+  static List<CourseInfo> read(String text) => [for (final x in jsonDecode(text)) CourseInfo(x)];
+
+  Row get shown => {
+    'id': id,
+    'language_code': languageCode,
+    'name': name,
+    'own_name': ownName,
+    'taught_in': taughtIn,
+    'taught_in_name': taughtInName,
+    'levels': levels,
+  };
+}
+
+/// One course that comes with the app. Built by `aditok-courses` in the backend.
 class Course {
   factory Course.read(String text) => Course._(jsonDecode(text) as Row);
 
   Course._(Row j)
     : id = j['id'],
-      languageCode = j['language_code'],
-      name = j['name'],
+      tongue = Tongue(j['language_code'], j['name']),
+      base = j['taught_in_name'] ?? 'English',
+      articles = (j['articles'] as List? ?? const []).cast(),
       items = {for (final x in j['items']) x['id'] as String: Item._(x)},
       units = [for (final (n, x) in (j['units'] as List).indexed) CourseUnit._(n, x)],
       scenes = [for (final x in j['scenes']) (x as Map).cast<String, String>()];
 
-  final String id, languageCode, name;
+  final String id;
+  final Tongue tongue;
+
+  /// The language that meanings are given in.
+  final String base;
+  final List<String> articles;
   final Map<String, Item> items;
   final List<CourseUnit> units;
   final List<Map<String, String>> scenes;
 
+  String get name => tongue.name;
+
+  late final levels = [
+    ...{for (final unit in units) unit.cefr},
+  ];
   late final lessons = [for (final unit in units) ...unit.lessons];
   late final activities = [for (final lesson in lessons) ...lesson.activities];
   late final byVersion = {for (final a in activities) a.versionId: a};
@@ -45,13 +85,14 @@ class CourseUnit {
       title = j['title'],
       example = j['example'],
       writingTask = j['writing_task'],
-      sceneKey = j['scene_key'] {
+      sceneKey = j['scene_key'],
+      culture = j['culture'] {
     lessons = [for (final x in j['lessons']) CourseLesson._(this, x)];
   }
 
   final int position;
   final String id, cefr, title, example;
-  final String? writingTask, sceneKey;
+  final String? writingTask, sceneKey, culture;
   late final List<CourseLesson> lessons;
 
   Row get shown => {
@@ -61,6 +102,7 @@ class CourseUnit {
     'example': example,
     'writing_task': writingTask,
     'scene_key': sceneKey,
+    'culture': ?culture,
   };
 }
 
@@ -82,7 +124,7 @@ class CourseLesson {
   bool finished(Set<String> solved) => activities.every((a) => solved.contains(a.id));
 }
 
-const _hidden = {'answer', 'hint', 'order_hint', 'praise', 'focus', 'gap', 'speech'};
+const _hidden = {'answer', 'hint', 'order_hint', 'praise', 'focus', 'gap', 'speech', 'spelled'};
 
 class Activity {
   Activity._(this.lesson, Row j)

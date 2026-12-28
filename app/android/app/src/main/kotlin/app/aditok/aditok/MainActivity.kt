@@ -22,7 +22,8 @@ class MainActivity : FlutterActivity() {
                     "say" -> {
                         val text = call.argument<String>("text").orEmpty()
                         val slow = call.argument<Boolean>("slow") == true
-                        ({ speech.say(text, slow) })
+                        val language = call.argument<String>("language").orEmpty()
+                        ({ speech.say(text, language, slow) })
                     }
                     else -> return@setMethodCallHandler result.notImplemented()
                 }

@@ -13,7 +13,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
-import 'engine_test.dart' show MemoryKeys, readCourse;
+import 'engine_test.dart' show MemoryKeys, germanA1, readCourse, readCourseFile;
 import 'support.dart';
 
 /// The app as it is on a phone, without a server and without internet.
@@ -48,7 +48,9 @@ void main() {
           ? http.Response('{}', request.headers['authorization'] == 'Bearer good' ? 200 : 401)
           : throw http.ClientException('offline'),
     );
-    final here = _Phone(Engine(store: store, course: readCourse(), http: internet, keys: keys));
+    final here = _Phone(
+      Engine(store: store, shelf: [germanA1], read: readCourseFile, http: internet, keys: keys),
+    );
     return Session(
       api: Api(here.engine),
       server: here,

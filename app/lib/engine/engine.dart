@@ -33,36 +33,65 @@ const _mostBytes = 3000000;
 class Engine extends http.BaseClient {
   Engine({
     required this.store,
-    required this.course,
+    required this.shelf,
+    required this._read,
     required http.Client http,
     required this._keys,
     this.voice,
-    Ears? ears,
+    this._ears,
     Spacing? spacing,
-  }) : _ears = ears,
-       _gateway = Gateway(http) {
-    _progress = Progress(store);
-    _library = Library(store, course, spacing ?? Spacing());
-    _learning = Learning(store, course, _library, _progress);
-    _tutor = Tutor(_gateway, store, course, _learning, _progress, ears);
-  }
+  }) : _spacing = spacing ?? Spacing(),
+       _gateway = Gateway(http);
 
   final Store store;
-  final Course course;
+
+  /// The courses to choose from.
+  final List<CourseInfo> shelf;
+
+  /// Reads the text of one course file.
+  final Future<String> Function(String file) _read;
   final Voice? voice;
   final Ears? _ears;
   final KeyRing _keys;
   final Gateway _gateway;
-  late final Progress _progress;
-  late final Library _library;
-  late final Learning _learning;
-  late final Tutor _tutor;
+  final Spacing _spacing;
+  late final _progress = Progress(store);
 
-  /// Reads the saved keys. Needed once before the first request.
+  /// The open courses. All of them share one record, one voice and one gateway.
+  final _desks = <String, Future<_Desk>>{};
+  _Desk? _current;
+
+  /// Reads the saved keys and the course in use. Needed once before the first request.
   Future<void> open() async {
-    _gateway.use(
-      usual(groq: await _keys.read(_services[0]), google: await _keys.read(_services[1])),
-    );
+    await _useKeys();
+    final id = store.row('select course_id from profile')?['course_id'];
+    if (id != null) _current = await _desk(id);
+  }
+
+  Future<void> _useKeys() async => _gateway.use(
+    usual(groq: await _keys.read(_services[0]), google: await _keys.read(_services[1])),
+  );
+
+  Future<_Desk> _desk(String id) {
+    final info =
+        shelf.where((c) => c.id == id).firstOrNull ??
+        (throw const Refusal(404, 'course_not_found'));
+    return _desks[id] ??= () async {
+      try {
+        return _Desk(
+          Course.read(await _read(info.file)),
+          store,
+          _spacing,
+          _progress,
+          _gateway,
+          // The ears on this device know only German.
+          info.languageCode == 'de' ? _ears : null,
+        );
+      } catch (_) {
+        _desks.remove(id)?.ignore();
+        rethrow;
+      }
+    }();
   }
 
   bool get hasLearner => store.row('select 1 from profile') != null;
@@ -100,9 +129,7 @@ class Engine extends http.BaseClient {
       case ['POST', 'guest']:
         return store.change(() => _join(body));
       case ['GET', 'courses']:
-        return [
-          {'id': course.id, 'language_code': course.languageCode, 'name': course.name},
-        ];
+        return _courses();
       case ['GET', 'keys']:
         return _whichKeys();
       case ['PUT', 'keys']:
@@ -112,18 +139,33 @@ class Engine extends http.BaseClient {
     }
     final learner = store.row('select id from profile')?['id'] as String?;
     if (learner == null) throw const Refusal(401, 'no_profile');
+    if (asked.path case ['POST', 'enrolments']) {
+      final desk = await _desk(body['course_id']);
+      return store.change(() {
+        final enrolment = desk.learning.enrol(learner, body);
+        store.run('update profile set course_id = ?', [desk.course.id]);
+        _current = desk;
+        return enrolment;
+      });
+    }
+    if (asked.path case [_, 'me', ...] || ['POST', 'reports']) {
+      return store.change(() => _record(asked, body, learner));
+    }
+    // The course can change while an answer is on its way, so each request keeps its own.
+    final desk = _current ?? (throw const Refusal(409, 'not_enrolled'));
+    final _Desk(:course, :tutor) = desk;
     // These wait for an AI service or a model, so each one saves its own changes.
     switch (asked.path) {
       case ['GET', 'speech']:
-        return _say(asked.query['text']!, asked.query['slow']);
+        return _say(asked.query['text']!, asked.query['slow'], course);
       case ['GET', 'exercises', final version, 'sound']:
         final text = course.byVersion[version]?.body['speech'];
         if (text == null) throw const Refusal(404, 'activity_not_found');
-        return _say(text, asked.query['slow']);
+        return _say(text, asked.query['slow'], course);
       case ['POST', 'conversations', final talk, 'turns']:
         final sound = await asked.file();
         final spoken = asked.fields['spoken_ms'];
-        return _tutor.answer(
+        return tutor.answer(
           talk,
           text: asked.fields['text'],
           sound: sound,
@@ -131,22 +173,22 @@ class Engine extends http.BaseClient {
           helped: asked.fields['help_used'] == 'true',
         );
       case ['POST', 'turns', final turn, 'check']:
-        return _tutor.check(turn);
+        return tutor.check(turn);
       case ['POST', 'turns', final turn, 'corrections', final number, 'again']:
-        return _tutor.again(turn, int.parse(number), (await asked.file())!);
+        return tutor.again(turn, int.parse(number), (await asked.file())!);
       case ['POST', 'conversations', final talk, 'help']:
-        return _tutor.help(talk, body['kind']);
+        return tutor.help(talk, body['kind']);
       case ['POST', 'conversations', final talk, 'end']:
-        return _tutor.end(talk);
+        return tutor.end(talk);
       case ['POST', 'writings']:
-        return _tutor.readWriting(body['task'], body['text']);
+        return tutor.readWriting(body['task'], body['text']);
       case ['POST', 'photos']:
-        return _look(await asked.file());
+        return _look(await asked.file(), tutor);
     }
-    return store.change(() => _record(asked, body, learner));
+    return store.change(() => _study(asked, body, desk));
   }
 
-  /// Everything that only reads or changes the learner's own record.
+  /// The learner's settings and record as a whole, whatever course they are in.
   Object? _record(_Asked asked, Row body, String learner) {
     switch (asked.path) {
       case ['GET', 'me']:
@@ -160,6 +202,7 @@ class Engine extends http.BaseClient {
         return _me;
       case ['DELETE', 'me']:
         store.run('delete from profile');
+        _current = null;
         return null;
       case ['GET', 'me', 'export']:
         return {for (final table in Store.tables) table: store.rows('select * from $table')};
@@ -174,86 +217,6 @@ class Engine extends http.BaseClient {
           'decided_at': store.now,
         });
         return _consents;
-      case ['POST', 'enrolments']:
-        return _learning.enrol(learner, body);
-      case ['GET', 'home']:
-        return _learning.home();
-      case ['GET', 'courses', _]:
-        return _learning.map();
-      case ['GET', 'lessons', final id]:
-        return _learning.lesson(id);
-      case ['POST', 'attempts']:
-        final sent = (body['attempts'] as List).cast<Row>();
-        final inOrder = [...sent]
-          ..sort(
-            (a, b) => DateTime.parse(a['device_time']).compareTo(DateTime.parse(b['device_time'])),
-          );
-        final results = {for (final a in inOrder) a['id']: _learning.submit(a)};
-        return {
-          'results': [for (final a in sent) results[a['id']]],
-        };
-      case ['GET', 'practice']:
-        return _learning.practice(asked.query['skill'] ?? 'mixed');
-      case ['GET', 'placement']:
-        return _learning.placement();
-      case ['POST', 'placement']:
-        return _learning.place(body['answers']);
-      case ['GET', 'progress']:
-        return _learning.progress();
-      case ['GET', 'words']:
-        return _library.words(_enrolment);
-      case ['GET', 'words', 'due']:
-        return _library.due(_enrolment);
-      case ['POST', 'words']:
-        _library.save(_enrolment, body['target'], body['meaning'], body['source'] ?? 'own');
-        return null;
-      case ['POST', 'words', final id, 'review']:
-        final (enrolment, due) = _library.review(id, Answer.values.byName(body['answer']));
-        _progress.log(enrolment, 'review', earned['review']!, 8);
-        return {'due_at': due};
-      case ['DELETE', 'words', final id]:
-        _library.remove(id);
-        return null;
-      case ['GET', 'scenes']:
-        final state = _progress.readiness(_enrolment);
-        return [
-          for (final s in course.scenes)
-            {
-              for (final k in const ['key', 'group', 'title', 'goal']) k: s[k],
-              'readiness': state[s['key']] ?? 'new',
-            },
-        ];
-      case ['POST', 'conversations']:
-        return _tutor.start(body['scene']);
-      case ['GET', 'conversations']:
-        return _tutor.history();
-      case ['GET', 'conversations', final id]:
-        return _tutor.finished(id);
-      case ['DELETE', 'conversations', final id]:
-        _tutor.delete(id);
-        return null;
-      case ['POST', 'turns', final id, 'dispute']:
-        _tutor.dispute(id);
-        return null;
-      case ['GET', 'writings']:
-        return _tutor.writings();
-      case ['POST', 'recordings']:
-        // Only that a recording was compared. The recording itself is not kept.
-        _progress.log(
-          _enrolment,
-          'pronunciation',
-          earned['pronunciation']!,
-          min(600, body['seconds']),
-        );
-        return null;
-      case ['GET', 'memories']:
-        return _tutor.memories();
-      case ['POST', 'memories']:
-        _tutor.remember(body['text']);
-        return null;
-      case ['DELETE', 'memories', final id]:
-        _tutor.forget(id);
-        return null;
       case ['POST', 'reports']:
         store.insert('content_report', {
           'id': Store.newId(),
@@ -267,7 +230,93 @@ class Engine extends http.BaseClient {
     throw const Refusal(404, 'not_found');
   }
 
-  String get _enrolment => _learning.enrolment['id'];
+  /// Everything that belongs to one course.
+  Object? _study(_Asked asked, Row body, _Desk desk) {
+    final _Desk(:course, :library, :learning, :tutor) = desk;
+    String enrolment() => learning.enrolment['id'];
+    switch (asked.path) {
+      case ['GET', 'home']:
+        return learning.home();
+      case ['GET', 'courses', final id]:
+        if (id != course.id) throw const Refusal(404, 'course_not_found');
+        return learning.map();
+      case ['GET', 'lessons', final id]:
+        return learning.lesson(id);
+      case ['POST', 'attempts']:
+        final sent = (body['attempts'] as List).cast<Row>();
+        final inOrder = [...sent]
+          ..sort(
+            (a, b) => DateTime.parse(a['device_time']).compareTo(DateTime.parse(b['device_time'])),
+          );
+        final results = {for (final a in inOrder) a['id']: learning.submit(a)};
+        return {
+          'results': [for (final a in sent) results[a['id']]],
+        };
+      case ['GET', 'practice']:
+        return learning.practice(asked.query['skill'] ?? 'mixed');
+      case ['GET', 'placement']:
+        return learning.placement();
+      case ['POST', 'placement']:
+        return learning.place(body['answers']);
+      case ['GET', 'progress']:
+        return learning.progress();
+      case ['GET', 'words']:
+        return library.words(enrolment());
+      case ['GET', 'words', 'due']:
+        return library.due(enrolment());
+      case ['POST', 'words']:
+        library.save(enrolment(), body['target'], body['meaning'], body['source'] ?? 'own');
+        return null;
+      case ['POST', 'words', final id, 'review']:
+        final (enrolment, due) = library.review(id, Answer.values.byName(body['answer']));
+        _progress.log(enrolment, 'review', earned['review']!, 8);
+        return {'due_at': due};
+      case ['DELETE', 'words', final id]:
+        library.remove(id);
+        return null;
+      case ['GET', 'scenes']:
+        final state = _progress.readiness(enrolment());
+        return [
+          for (final s in course.scenes)
+            {
+              for (final k in const ['key', 'group', 'title', 'goal']) k: s[k],
+              'readiness': state[s['key']] ?? 'new',
+            },
+        ];
+      case ['POST', 'conversations']:
+        return tutor.start(body['scene']);
+      case ['GET', 'conversations']:
+        return tutor.history();
+      case ['GET', 'conversations', final id]:
+        return tutor.finished(id);
+      case ['DELETE', 'conversations', final id]:
+        tutor.delete(id);
+        return null;
+      case ['POST', 'turns', final id, 'dispute']:
+        tutor.dispute(id);
+        return null;
+      case ['GET', 'writings']:
+        return tutor.writings();
+      case ['POST', 'recordings']:
+        // Only that a recording was compared. The recording itself is not kept.
+        _progress.log(
+          enrolment(),
+          'pronunciation',
+          earned['pronunciation']!,
+          min(600, body['seconds']),
+        );
+        return null;
+      case ['GET', 'memories']:
+        return tutor.memories();
+      case ['POST', 'memories']:
+        tutor.remember(body['text']);
+        return null;
+      case ['DELETE', 'memories', final id]:
+        tutor.forget(id);
+        return null;
+    }
+    throw const Refusal(404, 'not_found');
+  }
 
   static const _preferences = {
     'streaks_on',
@@ -284,6 +333,20 @@ class Engine extends http.BaseClient {
     'reminders_on, keep_history, corrections, slow_speech, immersion '
     'from profile p join preference on profile_id = p.id',
   )!;
+
+  /// Every course, and for those already begun how far it is.
+  Future<List<Row>> _courses() async {
+    final begun = {for (final r in store.rows('select course_id from enrolment')) r['course_id']};
+    return [
+      for (final info in shelf)
+        {
+          ...info.shown,
+          'current': info.id == _current?.course.id,
+          'begun': begun.contains(info.id),
+          if (begun.contains(info.id)) ...(await _desk(info.id)).learning.standing,
+        },
+    ];
+  }
 
   /// One person uses this app, so joining twice continues with the record that is there.
   Row _join(Row body) {
@@ -318,7 +381,7 @@ class Engine extends http.BaseClient {
     'mara': _gateway.talkers.isNotEmpty,
     'corrections': _gateway.talkers.length >= agree,
     'hears': _gateway.listeners.isNotEmpty || _ears != null,
-    'speaks': voice != null,
+    'speaks': voice?.speaks(_current?.course.tongue.code ?? 'de') ?? false,
     'sees': _gateway.talkers.any((p) => p.sees),
   };
 
@@ -336,16 +399,17 @@ class Engine extends http.BaseClient {
       }
       await _keys.write(service, key.isEmpty ? null : key);
     }
-    await open();
+    await _useKeys();
     return _whichKeys();
   }
 
-  Future<Uint8List> _say(String text, String? slow) async {
-    if (voice == null) throw const Refusal(503, 'no_voice');
-    return voice!.say(text, slow: slow == 'true');
+  Future<Uint8List> _say(String text, String? slow, Course course) async {
+    final voice = this.voice, language = course.tongue.code;
+    if (voice == null || !voice.speaks(language)) throw const Refusal(503, 'no_voice');
+    return voice.say(text, language, slow: slow == 'true');
   }
 
-  Future<Row> _look(Uint8List? picture) async {
+  Future<Row> _look(Uint8List? picture, Tutor tutor) async {
     bool starts(List<int> bytes) =>
         picture != null &&
         picture.length > bytes.length &&
@@ -356,8 +420,22 @@ class Engine extends http.BaseClient {
         ? 'image/png'
         : null;
     if (kind == null || picture!.length > _mostBytes) throw const Refusal(422, 'bad_picture');
-    return _tutor.look(picture, kind);
+    return tutor.look(picture, kind);
   }
+}
+
+/// Everything about one course while it is in use.
+class _Desk {
+  _Desk(this.course, Store store, Spacing spacing, Progress progress, Gateway gateway, Ears? ears)
+    : library = Library(store, course, spacing) {
+    learning = Learning(store, course, library, progress);
+    tutor = Tutor(gateway, store, course, learning, progress, ears);
+  }
+
+  final Course course;
+  final Library library;
+  late final Learning learning;
+  late final Tutor tutor;
 }
 
 /// A request in the parts that matter here.

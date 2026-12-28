@@ -31,6 +31,8 @@ class Library {
       'plural': detail['plural'] ?? '',
       'picture': detail['picture'] ?? '',
       'unit': detail['unit'] ?? '',
+      'latin': ?detail['latin'],
+      'ipa': ?detail['ipa'],
     };
   }
 

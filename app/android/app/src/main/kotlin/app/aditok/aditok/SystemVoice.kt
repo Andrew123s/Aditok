@@ -3,13 +3,15 @@ package app.aditok.aditok
 import android.content.Context
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import java.io.File
+import java.util.Locale
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
 
-/** The German voice that came with this phone. It works without internet. */
+/** The voices that came with this phone. They work without internet. */
 class SystemVoice(context: Context) {
     private val folder = context.cacheDir
     private val opened = CountDownLatch(1)
@@ -23,14 +25,28 @@ class SystemVoice(context: Context) {
         opened.countDown()
     }
 
-    private val german: Boolean by lazy {
+    /** The regions that the courses teach. */
+    private val regions = mapOf(
+        "de" to "DE", "en" to "GB", "es" to "ES", "fr" to "FR", "nl" to "NL", "pt" to "BR",
+    )
+    private val best = HashMap<String, Voice?>()
+
+    private fun find(language: String): Voice? {
+        val wanted = Locale(language)
+        // Some engines say "deu" and others "de".
         val offline = engine.voices.orEmpty().filter {
-            // Some engines say "deu" and others "de".
-            it.locale.language in setOf("de", "deu") && !it.isNetworkConnectionRequired &&
+            it.locale.isO3() == wanted.isO3() && !it.isNetworkConnectionRequired &&
                 TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features
         }
-        val best = offline.filter { it.locale.country in setOf("DE", "DEU") }.ifEmpty { offline }
+        val region = regions[language]?.let { Locale(language, it).isO3Country }
+        return offline.filter { runCatching { it.locale.isO3Country }.getOrNull() == region }
+            .ifEmpty { offline }
             .maxWithOrNull(compareBy({ it.quality }, { -it.latency }))
+    }
+
+    private fun Locale.isO3() = runCatching { isO3Language }.getOrDefault(language)
+
+    private fun listen() =
         engine.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(id: String) = Unit
             override fun onDone(id: String) = finish(id)
@@ -39,12 +55,6 @@ class SystemVoice(context: Context) {
             @Deprecated("Deprecated in Java")
             override fun onError(id: String) = fail(id)
         })
-        if (best != null) {
-            engine.setVoice(best) == TextToSpeech.SUCCESS
-        } else {
-            false
-        }
-    }
 
     private fun finish(id: String) {
         waiting.remove(id)?.countDown()
@@ -55,10 +65,13 @@ class SystemVoice(context: Context) {
         finish(id)
     }
 
-    /** The sentence as a WAV file, or null when this phone has no German voice. Not on the main thread. */
+    /** The sentence as a WAV file, or null when this phone has no voice for the language. Not on the main thread. */
     @Synchronized
-    fun say(text: String, slow: Boolean): ByteArray? {
-        if (!opened.await(5, TimeUnit.SECONDS) || !works || !german) return null
+    fun say(text: String, language: String, slow: Boolean): ByteArray? {
+        if (!opened.await(5, TimeUnit.SECONDS) || !works) return null
+        if (best.isEmpty()) listen()
+        val voice = best.getOrPut(language) { find(language) } ?: return null
+        if (engine.setVoice(voice) != TextToSpeech.SUCCESS) return null
         val id = "aditok-${count.incrementAndGet()}"
         val file = File(folder, "$id.wav")
         val done = CountDownLatch(1)

@@ -79,7 +79,8 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
     final models = await _models();
     final engine = Engine(
       store: Store('${folder.path}/aditok.db'),
-      course: Course.read(await rootBundle.loadString('assets/course/de-a1.json')),
+      shelf: CourseInfo.read(await rootBundle.loadString('assets/course/courses.json')),
+      read: (file) => rootBundle.loadString('assets/course/$file', cache: false),
       http: _internet,
       keys: SecureKeys(),
       voice: _voice(DeviceVoice.from(models)),
@@ -92,9 +93,13 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   static Voice? _voice(DeviceVoice? own) =>
       own != null && Platform.isAndroid ? QuickVoice(own, own.pace, _systemVoice) : own;
 
-  static Future<Uint8List?> _systemVoice(String text, {required bool slow}) async {
+  static Future<Uint8List?> _systemVoice(String text, String language, {required bool slow}) async {
     try {
-      return await _files.invokeMethod<Uint8List>('say', {'text': text, 'slow': slow});
+      return await _files.invokeMethod<Uint8List>('say', {
+        'text': text,
+        'language': language,
+        'slow': slow,
+      });
     } on PlatformException catch (error) {
       debugPrint('$error');
       return null;
