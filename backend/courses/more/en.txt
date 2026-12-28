@@ -614,3 +614,95 @@ s Several | Each, Every | More than two, with a plural: several.
 s None | Nobody, No | Not one of them: none of.
 s few | little, much | A fairly large number: quite a few.
 s whole | all, every | After the: the whole district.
+
+u campus
+w lecture notes; seminar/seminars; lecturer/lecturers; academic year/academic years; tuition fee/tuition fees; scholarship/scholarships; bachelor's degree/bachelor's degrees; canteen/canteens; to register for a course; to drop out; to supervise; optional
+w term paper/term papers; literature list/literature lists; footnote/footnotes; outline/outlines; research question/research questions; draft/drafts; plagiarism; deadline for handing in; to back up with evidence; to call into question; to summarise; coherent
+w test series; control group/control groups; researcher/researchers; breakthrough/breakthroughs; respondent/respondents; questionnaire/questionnaires; average value/average values; funding; to look into; to find out; to evaluate data; groundbreaking
+g Questions inside a sentence | A question inside another sentence has the word order of a statement: when the lecture begins, without do or does. A yes or no question takes whether or if. After a past verb such as asked, will becomes would.
+s begins | begin, beginning | No do or does here, so the verb takes s: when the lecture begins.
+s whether | that, what | A yes or no question inside a sentence: whether.
+s who | whom, which | The person who does it: who.
+s why | because, how | It asks for the reason: why.
+s on | from, of | To depend takes on.
+s which | what, whose | One out of a known number: which form.
+s would | will, does | After asked, will becomes would.
+s where | from, there | The question word stays in front, and from goes to the end: where you come from.
+g Words that point back | The former is the first of two, the latter the second. One and ones replace a noun, that of means the one belonging to. Such takes a plural or a and a singular. For this reason opens the result, nevertheless a contrast.
+s one | ones, once | It stands for experiment, just one of them: the second one.
+s latter | last, later | The second of two: the latter.
+s reason | result, cause | The fixed phrase is for this reason.
+s that | what, there | It picks up the whole sentence before: and that is the problem.
+s Such | So, Each | Before a plural noun: such mistakes.
+s that | those, what | It stands for draft: that of my colleague.
+s it | them, her | Research is one thing in English: from it.
+s Nevertheless | Therefore, Although | In spite of that, at the start of a new sentence: nevertheless.
+
+u letters
+w letterhead/letterheads; subject line/subject lines; form of address/forms of address; closing phrase/closing phrases; postscript/postscripts; recipient/recipients; sender/senders; copy/copies; to address a letter to; to enclose; to confirm in writing; courteous
+w human resources; job description/job descriptions; probation period/probation periods; temporary contract/temporary contracts; notice of leaving; reference from an employer/references from an employer; annual leave; pay rise/pay rises; to dismiss; to retrain; to delegate; overworked
+w dissatisfaction; late delivery/late deliveries; replacement/replacements; compensation; faulty goods; mix-up/mix-ups; right of return; goodwill; to hold responsible; to reimburse; to apologise for; unacceptable
+g The set phrases of a formal letter | Formal letters are built from fixed phrases: I am writing regarding, I would be grateful if you could, please find enclosed, we regret to inform you, do not hesitate to. Short forms such as I'm are avoided. Look forward to takes a noun or the ing form.
+s regarding | regards, regarded | With regard to, in one word: regarding.
+s could | can, will | After I would be grateful if you: could.
+s enclosed | enclosing, enclose | The fixed phrase is please find enclosed.
+s regret | hope, forget | Bad news in a formal letter: we regret to inform you.
+s hesitate | wait, delay | The fixed phrase is do not hesitate to.
+s to | for, at | To look forward always takes to.
+s reference | regard, respect | With reference to means about what was said before.
+s for | about, to | To apologise for something, to somebody.
+g Without, instead of, no longer | Without and instead of take the ing form: without saying, instead of complaining. No longer goes before the main verb, not yet around it: have not yet received. But after nobody means except. Not everyone takes a singular verb.
+s saying | say, said | After without, the ing form.
+s Instead | Except, Without | One thing in place of another: instead of.
+s reading | read, reads | Without anyone doing it: the ing form.
+s Apart | Except, Without | Followed by from: apart from.
+s yet | already, still | Not until now: have not yet received.
+s agrees | agree, agreeing | Everyone takes a singular verb: agrees.
+s longer | more, long | Not any more: no longer.
+s but | without, than | After nobody it means except: but.
+
+u sport
+w referee/referees; grandstand/grandstands; rival/rivals; championship/championships; record/records; draw/draws; stadium/stadiums; coach/coaches; to score a goal; to lose a match; to compete; unbeaten
+w endurance; sense of balance; warm-up/warm-ups; stretching; sports injury/sports injuries; push-up/push-ups; personal best/personal bests; discipline; to sweat; to overdo it; to keep fit; out of breath
+w climbing; rowing; diving; hiking trail/hiking trails; rope/ropes; summit/summits; paddle/paddles; life jacket/life jackets; to slip; to dare; to turn back; steep
+g Verbs of change and of staying the same | Become goes with a noun or a describing word. Get, go, turn and fall go with certain words: get harder, go silent, turn pale, fall ill. Come true is for dreams, grow into for people. Remain means to stay as before.
+s became | got, went | With a noun such as a coach, only become fits.
+s turned | fell, came | With pale and with colours: turn.
+s getting | going, falling | With a comparing form: getting harder and harder.
+s fell | went, came | The fixed phrase is to fall ill.
+s went | came, got | The fixed phrase is to go silent.
+s come | gone, become | Dreams come true.
+s remained | became, turned | Nothing changed: remain.
+s into | to, in | He has become it by growing: grown into.
+g Letting, making and having something done | Make and let take the verb without to: made us run, let me go. Allow and force take to: allow them to leave, forced us to turn back. Help takes both. Have something done means that somebody else does it.
+s run | ran, running | After made us, the verb without to.
+s go | going, gone | After let me, the verb without to.
+s examined | examine, examining | Somebody else did it: had her knee examined.
+s allow | let, make | With to before the next verb: allow.
+s keep | keeps, kept | After help, the plain form of the verb.
+s repaired | repair, repairing | He did not do it himself: had it repaired.
+s forced | made, let | With to before the next verb: forced.
+s let | allow, leave | Without to: let yourself be put.
+
+u stage
+w dress rehearsal/dress rehearsals; curtain/curtains; auditorium/auditoriums; leading role/leading roles; make-up; premiere/premieres; encore/encores; intermission/intermissions; to go on stage; to direct; to boo; moving
+w orchestra/orchestras; conductor/conductors; soloist/soloists; composer/composers; melody/melodies; volume; string instrument/string instruments; concert hall/concert halls; to compose; to sing along; to tune an instrument; out of tune
+w twist in the story/twists in the story; scene/scenes; screenplay/screenplays; main character/main characters; close-up/close-ups; soundtrack/soundtracks; short story/short stories; publishing house/publishing houses; to shoot a film; to translate; to dub a film; gripping
+g Like, as if, it seems | Like stands before a noun and compares: like a dream. As before a job says what someone really is. As if and as though stand before a clause, often with were or a past form. Seem takes to or a describing word.
+s like | as, than | A comparison before a noun: like.
+s were | be, been | After as if, something that is not true: were.
+s seems | sees, seeming | It gives that impression: seems to be bored.
+s though | through, although | As though means the same as as if.
+s as | like, for | Her real job: as.
+s looks | watches, look | Before a describing word: looks older.
+s empty | emptily, emptiness | After seem, a describing word: empty.
+s if | when, like | Before a clause that may not be true: as if.
+g Wishes and missed chances | I wish and if only take a past form for now and had done for a missed chance. Would rather takes the plain verb. Should have and could have take the past form of the verb. It is high time takes a past form: we went.
+s could | can, will | I wish takes a past form: could.
+s bought | buy, buying | A missed chance: had bought.
+s came | come, coming | After it would be nice if, the past form.
+s rather | better, prefer | To prefer something: would rather.
+s learned | learn, learning | He did not do it: should have learned.
+s told | tell, telling | You did not do it: could have told.
+s been | be, being | A wish about the past: had been.
+s went | go, gone | After it is high time, the past form: went.

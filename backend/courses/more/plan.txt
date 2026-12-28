@@ -1099,3 +1099,155 @@ q What is suggested in the end? | Two lower buildings instead of a tower | A lar
 q What is surprising at the end? | The planner is against their own plan | The building has already been started, The meeting was a mistake
 t A piece of land in your neighbourhood is empty. Write a proposal of about 150 words to the city council: describe the situation, say what should be built or created there, who would benefit and how possible problems could be solved.
 x debate
+
+unit campus | University and research
+w Studying | lecture notes; seminar; lecturer; academic year; tuition fee; scholarship; bachelor's degree; canteen; to register for a course; to drop out; to supervise; optional
+w Writing a paper | term paper; literature list; footnote; outline; research question; draft; plagiarism; deadline for handing in; to back up with evidence; to call into question; to summarise; coherent
+w Research | test series; control group; researcher; breakthrough; respondent; questionnaire; average value; funding; to look into; to find out; to evaluate data; groundbreaking
+s Could you tell me when the lecture begins?
+s I would like to know whether there is a scholarship.
+s Do you know who supervises the thesis?
+s Nobody could explain to me why the seminar was cancelled.
+s It depends on how many people enrol.
+s I am not sure which form I need.
+s She asked how long the exam would take.
+s It does not matter where you come from.
+s The first experiment failed, but the second one succeeded.
+s Two students applied. The former was too late, the latter forgot the form.
+s The survey was too small. For this reason nobody trusts the result.
+s He quotes no sources, and that is precisely the problem.
+s Such mistakes happen to everyone.
+s My draft is longer than that of my colleague.
+s She spoke about her research and what she had learned from it.
+s The data are old. Nevertheless they are useful.
+r The most boring lecture in the world | Professor Lindqvist had taught statistics for thirty-one years, and for thirty-one years the back rows had been asleep. One Monday in November she decided to investigate this scientifically. She put a small, harmless mistake into every lecture and offered a cup of coffee to anyone who found it. In the first week two students came forward. In the second there were eleven. By Christmas the hall was full, and people were sitting on the stairs. They argued about footnotes, checked every figure and sent her emails at three in the morning. The mistakes, it turned out, were less important than the feeling of being allowed to correct a professor. At the end of the semester the results of the exam were better than ever before. A colleague asked whether it was not embarrassing to be wrong on purpose every week. On the contrary, she said. For thirty years she had been wrong without noticing it, and nobody had told her. In fact the students had found forty-three mistakes that semester. She had put in only fourteen. She has since rewritten her book, and on the first page she thanks the back rows, who are now wide awake.
+q What did the professor do with her lectures? | She hid small mistakes in them | She made them shorter, She recorded them
+q Why did the students take part? | They enjoyed correcting a professor | They wanted money, They had to do it for the exam
+q What happened in the exam? | The results were better than before | Many failed, It was cancelled
+q What is surprising about the number of mistakes? | There were more than she had planned | Nobody found any, There were exactly fourteen
+r Who is allowed to fail? | Research has a problem that is seldom talked about: nobody likes to publish a failure. If a team tests a new medicine and it does not work, the results usually disappear in a drawer. Journals prefer success stories, and so does whoever pays for the next project. The consequences are absurd. Somewhere in the world another team begins the same experiment, spends the same money and is disappointed in the same way. According to one estimate, about half of all medical studies are never published. A group of young researchers has now founded a journal in which only failed experiments appear. At first they were laughed at. In the meantime they receive more texts than they can print. The best thing about it, says the editor, Tomasz Zielinski, is the tone. Someone who has nothing to boast about writes honestly and clearly. Universities, however, remain sceptical, because careers there still depend on success. Zielinski himself was rejected for a post last year. The committee, he was told, had been impressed by his journal but had missed a great discovery. He has written an article about it. It appeared in the spring issue, between a glue that does not stick and a diet that makes people fat.
+q What usually happens to results that show no success? | They are not published | They are sold, They are repeated at once
+q Why is that a waste? | Others repeat the same mistakes | Journals become expensive, Patients have to pay
+q What is special about the new journal? | It prints only what went wrong | It is written by professors, It costs nothing
+q Why did Zielinski not get the post? | The committee wanted a great success | He was too young, He had copied texts
+h In the lecturer's office | Come in, Ms Okafor. It is about your thesis, isn't it? Yes. I wanted to ask whether I could have two more weeks. The deadline is on Friday. I know. Could you tell me how far you have got? The outline is finished. And the text? The outline is very detailed. Ms Okafor, how many pages have you written? It depends on whether you count the literature list. I do not. Then none. I see. And what is the reason for that? I read the first book, and there were three others in it that I had to read first. And in those? Eleven more. That happens to everybody. At some point you have to stop reading. How do I know when? When you can explain your question to someone who has no idea about it. My grandmother asked me yesterday what it was about. And? I talked for an hour. Did she understand it? She said I should leave out the middle part. Your grandmother is right. Write down what you told her, and leave out the middle part. And the two weeks? You will get one. Thank her for that.
+q What does the student ask for? | More time | A new topic, A better mark
+q What is the real problem? | She has only read and not written | She has lost her text, She dislikes the topic
+q When should one stop reading, according to the lecturer? | When one can explain the question simply | After eleven books, When the semester ends
+q What helped the student? | A conversation with her grandmother | A course in writing, A friend's notes
+t Your university wants to abolish lectures and offer videos instead. Write a statement of about 150 words: say what you think of it, give two reasons, mention an argument of the other side and make a suggestion.
+x seminar
+
+unit letters | Letters, applications and complaints
+w A formal letter | letterhead; subject line; form of address; closing phrase; postscript; recipient; sender; copy; to address a letter to; to enclose; to confirm in writing; courteous
+w At the office | human resources; job description; probation period; temporary contract; notice of leaving; reference from an employer; annual leave; pay rise; to dismiss; to retrain; to delegate; overworked
+w Complaints | dissatisfaction; late delivery; replacement; compensation; faulty goods; mix-up; right of return; goodwill; to hold responsible; to reimburse; to apologise for; unacceptable
+s I am writing to you regarding your advertisement.
+s I would be grateful if you could send me the documents.
+s Please find enclosed my certificates.
+s We regret to inform you that the post has already been filled.
+s Please do not hesitate to contact me.
+s I look forward to your reply.
+s With reference to our telephone call, I confirm the appointment.
+s We apologise for the delay.
+s He left the office without saying goodbye.
+s Instead of complaining, she wrote a friendly letter.
+s The contract was signed without anyone reading it.
+s Apart from the date, everything is correct.
+s I have not yet received an answer.
+s Not everyone agrees with this.
+s There is no longer any reason to wait.
+s Nobody but the boss knows about it.
+r Dear Mr Unknown | For six years, letters have been arriving at the flat of Karim Belhaj that are meant for someone else. A Dr E. Vogt is reminded of a dentist's appointment, invited to a class reunion and politely asked to return a library book. At first Karim sent everything back. Then he began to answer. To the dentist he wrote that Dr Vogt's teeth were, as far as he knew, in excellent condition. To the library he sent the book, which he had found in the cellar, with his apologies for a delay of nine years. The library thanked Dr Vogt for his honesty and did without the fine. The letters became friendlier. An insurance company congratulated him on his birthday. Finally there was an envelope written by hand. An old school friend regretted having quarrelled with Vogt in 1988 and asked whether it was too late. Here the joke ended. Karim spent three weekends searching until he found her: Elisabeth Vogt, retired, two towns further on. She read the letter standing at the door, and then she read it again. The two friends have since been going on holiday together. Karim still receives her post. She has never changed the address. It is in good hands, she says.
+q What did Karim do with the letters after a while? | He replied to them | He burned them, He took them to the police
+q How did the library react? | It did not ask for money | It demanded the book again, It called Dr Vogt
+q Why did the last letter change everything? | It was personal and serious | It contained money, It was written by a lawyer
+q Why does Elisabeth Vogt not change the address? | She trusts Karim with her post | She has forgotten it, She is moving soon
+r The art of saying no | Every year companies send out millions of rejections, and nearly all of them sound the same: after careful consideration we have decided in favour of another applicant and wish you all the best. Hardly anyone believes the careful consideration. Quite a few applicants never receive an answer at all, which many find worse than a no. A furniture company in Tampere has therefore tried something new. Anyone who is rejected there gets a telephone call and is told one thing they did well and one thing they could improve. The managers were afraid of quarrels and lawyers. Neither came. Instead, thank-you letters arrived, and a good third of those rejected applied again later. One of them is now the head of the department. The calls cost time, admits the head of personnel, Aino Lahti, about nine minutes each. But a bad reputation costs more. What surprised her most was how difficult it is to say something honest without hurting the other person. She now practises it with new colleagues. The hardest exercise is the shortest: say no, give one true reason, and then be silent. Most people, she says, cannot bear the silence and promise something that they cannot keep.
+q What annoys many applicants most? | Getting no reply at all | A letter that is too long, A phone call
+q What is new at the company in Tampere? | Rejected people are called personally | Everyone is invited, Nobody is rejected
+q What were the managers afraid of? | Arguments and legal trouble | High phone bills, Too many applicants
+q What do most people find hard? | Staying silent after the no | Finding the number, Saying thank you
+h A call to customer service | Good afternoon, what can I do for you? I am calling about my letter of the third of March. Do you have a customer number? Seven, seven, four, one. Thank you. According to our records, your complaint has been settled. Settled? You sent me a second sofa. Exactly, the replacement. But I had complained that the first one was too big. I see. And the second? Is the same size. I now have two sofas that are too big. I am sorry about the misunderstanding. Would you like us to send you a smaller one? Under no circumstances. My flat is full. Then we will collect both and reimburse you. When? In four to six weeks. Until then I have to climb over a sofa to get to the kitchen. I could offer you a voucher as a sign of goodwill. What for? For furniture. Is there anyone there who reads letters before they answer them? I read yours. To be honest, I hung it up in the kitchen. Why? Because of the last sentence. Which one? If you ring, please ring for a long time, the way to the door is no longer a short one.
+q What was wrong with the first delivery? | It was too large | It was damaged, It came too late
+q How did the company react to the complaint? | It sent the same thing again | It sent the money, It did not react
+q What does the customer refuse? | A third sofa | The refund, The apology
+q What did the employee like? | The humour in the letter | The colour of the sofa, The customer's kitchen
+t A company has delivered the wrong goods, and nobody answers your emails. Write a formal letter of complaint of about 150 words: say what you ordered, describe the problem, say what you expect and by when, and stay polite.
+x complain
+
+unit sport | Sport and performance
+w In the stadium | referee; grandstand; rival; championship; record; draw; stadium; coach; to score a goal; to lose a match; to compete; unbeaten
+w Training | endurance; sense of balance; warm-up; stretching; sports injury; push-up; personal best; discipline; to sweat; to overdo it; to keep fit; out of breath
+w Outdoors | climbing; rowing; diving; hiking trail; rope; summit; paddle; life jacket; to slip; to dare; to turn back; steep
+s He became a coach at thirty.
+s After the race she turned pale.
+s The training is getting harder and harder.
+s The player fell ill shortly before the final.
+s The crowd went silent.
+s His dream has come true.
+s In spite of the defeat he remained calm.
+s The boy has grown into a strong swimmer.
+s The coach made us run ten laps.
+s My parents let me go climbing.
+s She had her knee examined.
+s The referee did not allow the players to leave the pitch.
+s Music helps me keep going.
+s He had his bicycle repaired before the tour.
+s The rain forced us to turn back.
+s You should not let yourself be put under pressure.
+r Last place | At the city marathon, two people always get the loudest applause: the one who comes first and the one who comes last. For eleven years the second of them has been Rosa Quintero, seventy-four, a retired bus driver. She needs a little more than seven hours. By then the barriers have been taken away, the traffic is flowing again and the clock has been switched off. In the first year she arrived at an empty square and was handed her medal by a man with a broom. The man told his choir about it. The following year forty people were waiting and sang. Now the square fills up a second time towards evening. Bands play, bakers bring cake, and some runners who finished hours ago come back freshly showered. The organisers, who had once wanted to limit the time to six hours, gave up the plan. Has she never wanted to be faster? Once, says Rosa, she trained hard and was forty minutes quicker. It was a disaster. The choir was not there yet, the cake was still in the oven, and behind her ran a man who came last instead of her and did not enjoy it at all.
+q When does Rosa reach the finish? | After more than seven hours | In first place, Before noon
+q Who first celebrated with her? | A choir | Her old colleagues, The organisers
+q What did the organisers give up? | A limit of six hours | The medals, The music
+q Why was her faster run a disaster? | She arrived before the celebration | She got injured, She lost her way
+r Second wind | Why do people run up mountains, swim in icy lakes and pay for it as well? Researchers who study endurance have found something strange. When we believe that we cannot go on, our muscles usually still have a third of their strength left. It is the brain that stops us, as a precaution, like a careful accountant. It can be persuaded. In one study cyclists were shown a clock that secretly ran too slowly, and they kept going noticeably longer. In another they rode against a figure on a screen that they took to be their own best time. In reality it was two per cent faster. Most of them won. Does that mean that everything is only a question of the will? By no means, warns the sports doctor Henrik Dahl. Pain is a message, and anyone who ignores every message will sooner or later become a patient. The art lies in distinguishing fear from danger. He himself gives his patients simple advice: anyone who can still complain can still run; anyone who has gone silent should stop. On his own first marathon, he says, he complained without a break for four hours. His running partner has since trained alone.
+q What stops us before our strength is used up? | The brain | The heart, The weather
+q What did the cyclists not know? | They had been deceived with false times | They were being filmed, Others had given up
+q What does the doctor warn against? | Ignoring every pain | Training in the cold, Drinking too little
+q When should one stop, in his view? | When one no longer says anything | After four hours, When one starts to complain
+h At the climbing wall | So, is the rope tight? It is so tight that I cannot breathe. That is the belt. You can loosen it a bit. And you are really holding me? I weigh thirty kilos more than you. If you fall, you will simply hang there. That does not calm me down. Just start. Right foot on the green hold. Which green one? There are nine. The one next to your knee. All right. Do not look down. Why did you say that? Now I have looked down. How high am I? A metre and a half. It feels like ten. Everyone feels like that the first time. Keep going, you are doing fine. My arms are shaking. You are pulling too much with your arms. Push with your legs, as on a ladder. Oh, that is easier. You see? Another two metres and you will be at the top. I have done it! I have done it! Bravo! Now let go and lean back. Let go? With both hands. Never. The rope is holding you. I like it up here. Paula, the hall closes at ten. Then bring me a blanket.
+q What worries Paula at the beginning? | Whether she is held safely | The price of the course, The colour of the wall
+q What mistake does she make while climbing? | She uses her arms too much | She climbs too fast, She forgets the rope
+q What helps her? | Pushing with her legs | Looking down, Closing her eyes
+q What is the problem at the end? | She does not dare to let go | The rope is torn, The hall is already closed
+t A sports club in your town is to lose its hall because the city wants to save money. Write a letter to the newspaper of about 150 words: describe the situation, explain why the club matters, answer one argument of the city and make a suggestion.
+x council
+
+unit stage | Theatre, music and film
+w On the stage | dress rehearsal; curtain; auditorium; leading role; make-up; premiere; encore; intermission; to go on stage; to direct; to boo; moving
+w Music | orchestra; conductor; soloist; composer; melody; volume; string instrument; concert hall; to compose; to sing along; to tune an instrument; out of tune
+w Film and books | twist in the story; scene; screenplay; main character; close-up; soundtrack; short story; publishing house; to shoot a film; to translate; to dub a film; gripping
+s The film is like a dream.
+s He behaves as if he were a star.
+s The audience seems to be bored.
+s It sounds as though the piano were out of tune.
+s She works as a costume designer.
+s The actor looks older than he is.
+s The hall seems empty, but it is sold out.
+s It smells as if something were burning.
+s I wish I could play the violin.
+s If only I had bought tickets earlier.
+s It would be nice if you came along.
+s I would rather stay at home.
+s He should have learned his lines.
+s You could have told me that.
+s I wish the play had been shorter.
+s It is high time we went.
+r The prompter | Nobody in the audience knows Ilse Brandt, although she has not missed a performance for forty years. She sits in a small box under the stage with a lamp, a thermos flask and the text. When an actor gets stuck, she whispers the next word. Not the whole sentence, she insists, that would be an insult. One word is like a hand on your back. She knows who breathes in before a mistake and who looks at the ceiling. She once saved an entire last act because the king had taken the wrong tablets and thought he was in a different play. Without anyone noticing, she led him from sentence to sentence until he was dead, as intended. Now the theatre has bought a system with a screen that shows the text. It is cheaper and never has a cold. At the first rehearsal the leading actor lost his thread, looked at the screen and read out in a loud voice: battery low. The audience of the premiere would have loved it, says Ilse. She was given her box back and a new lamp. Since then the screen has been hanging in the canteen. It shows what there is for lunch.
+q What is Ilse Brandt's job? | She helps actors who forget their words | She sells tickets, She writes plays
+q Why does she whisper only one word? | More would hurt the actor's pride | She speaks too softly, The rest is not in her text
+q What went wrong at the rehearsal? | The actor read out a technical message | The lamp went out, Ilse fell asleep
+q What happened to the screen? | It is now used for the menu | It was sold, It hangs above the stage
+r Why sad songs make us happy | It is a riddle that already occupied the ancient Greeks: why do we pay to be made sad? In a survey of nearly eight hundred people, most said that they listened to melancholy music when they were lonely or tired, and that they felt better afterwards. One explanation sounds almost too simple. A sad song behaves like a good friend. It does not say that everything will be fine; it says that it knows the feeling. A second explanation concerns the body. The brain seems to prepare for a real loss and releases comforting substances. Then the loss does not come, and the comfort is left over. It works only if we feel safe, however. Anyone who is seriously ill with sadness often sinks deeper into it, so doctors advise caution. And taste plays a part too. What makes one person cry sounds to another like a cat on a staircase. The composer Mira Solberg, whose film music has made millions weep, has her own theory. People, she says, do not cry because a melody is sad. They cry because at last nobody is asking them what is wrong. She herself listens only to dance music at home. Somebody in the family has to be cheerful, she says.
+q How did most people feel after sad music? | Better than before | Lonelier, Tired
+q What does the song do, like a good friend? | It shows that it understands | It gives advice, It tells jokes
+q When can sad music be harmful? | When someone is seriously depressed | When it is too loud, When one listens in company
+q What is surprising about Mira Solberg? | In private she likes cheerful music | She cannot read music, She never cries at films
+h After the film | Well, how did you like it? It was long. It was a masterpiece! A man looks out of a window for three hours. He is waiting for his brother. I wish the brother had come sooner. But that is the point: he never comes. I noticed that, after the second hour. And the colours? It looked as if it had been filmed through a glass of tea. That stands for memory. I would rather have remembered something with a plot. You laughed once. That was when the man in front of us began to snore. He really did seem to fit in with the music. And did you understand the scene with the horse? Of course. The horse is freedom. I thought the horse was the brother. Oh. That would actually be quite good. Then the brother did come, after all. And he looked in through the window. My goodness. We have to see it again. No! I mean, when? Tomorrow at eight. And if the horse was only a horse? Then I will pay for dinner. In that case I hope with all my heart for an ordinary horse.
+q What is the film about? | A man who waits | A race with horses, A trip to the sea
+q What does one of them criticise? | Hardly anything happens | The tickets were expensive, The film was too loud
+q What new idea do the two of them have? | The horse could be the brother | The film was shown backwards, The man was asleep
+q What does the friend hope for at the end? | That they will win the meal | That the film will be cancelled, That the brother will come
+t You have seen a film or play that disappointed you although everybody praises it. Write a review of about 150 words: summarise the plot briefly, say what you liked and disliked, compare it with your expectations and give a recommendation.
+x review
