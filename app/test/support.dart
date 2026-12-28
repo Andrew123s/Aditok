@@ -33,7 +33,12 @@ class FakeSounds implements Sounds {
   int played = 0;
 
   @override
-  Future<void> play(Uint8List wav) async => played++;
+  Future<void> play(List<Future<Uint8List> Function()> sounds) async {
+    for (final make in sounds) {
+      await make();
+    }
+    played++;
+  }
 
   @override
   Future<void> stop() async {}

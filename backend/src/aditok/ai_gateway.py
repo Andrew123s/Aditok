@@ -6,6 +6,7 @@ cost. Prompts and replies are never written to the database or the logs.
 
 import json
 import time
+from concurrent.futures import FIRST_COMPLETED, Future, ThreadPoolExecutor, wait
 from dataclasses import dataclass
 from typing import Any
 
@@ -61,6 +62,7 @@ class Gateway:
         self.providers, self.pool, self.http = providers, pool, http
         self.listeners = listeners or []
         self.budget = monthly_budget_usd
+        self.askers = ThreadPoolExecutor(16, "ai")
         self.health = {p.name: Health() for p in [*providers, *self.listeners]}
 
     def replace(self, providers: list[ProviderConfig], listeners: list[ProviderConfig]) -> None:
@@ -79,11 +81,14 @@ class Gateway:
         picture: bool = False,
         careful: bool = False,
         patience: float = 0,
+        hurry: float | None = None,
     ) -> Reply:
         """Asks the first provider that can answer.
 
         `only` names one, `picture` needs eyes and `careful` a model whose advice is good enough.
-        `patience` is how many seconds to wait for one at its limit when no other can answer."""
+        `patience` is how many seconds to wait for one at its limit when no other can answer.
+        After `hurry` seconds without an answer the next one is asked as well, and the first good
+        answer counts."""
         able = [
             p
             for p in self.providers
@@ -94,7 +99,7 @@ class Gateway:
         until = time.monotonic() + patience
         while True:
             try:
-                return self._first(able, task, prompt_version, messages, schema, max_tokens)
+                return self._first(able, task, prompt_version, messages, schema, max_tokens, hurry)
             except BudgetReached:
                 raise
             except AiUnavailable:
@@ -111,19 +116,35 @@ class Gateway:
         messages: list[dict[str, Any]],
         schema: dict[str, Any] | None,
         max_tokens: int,
+        hurry: float | None = None,
     ) -> Reply:
         ready = [p for p in able if self.health[p.name].resting_until <= time.monotonic()]
         over_budget = False
+        running: set[Future[Reply | None]] = set()
         for provider in ready:
             if not self._affordable(provider, messages, max_tokens):
                 over_budget = True
                 continue
-            reply = self._try(provider, task, prompt_version, messages, schema, max_tokens)
-            if reply:
+            running.add(
+                self.askers.submit(
+                    self._try, provider, task, prompt_version, messages, schema, max_tokens
+                )
+            )
+            if reply := self._next_answer(running, hurry):
+                return reply
+        while running:
+            if reply := self._next_answer(running, None):
                 return reply
         if over_budget:
             raise BudgetReached(task)
         raise AiUnavailable(task)
+
+    @staticmethod
+    def _next_answer(running: set[Future[Reply | None]], hurry: float | None) -> Reply | None:
+        """A good answer, or None when one failed or `hurry` seconds have passed."""
+        done, _ = wait(running, timeout=hurry, return_when=FIRST_COMPLETED)
+        running -= done
+        return next((reply for f in done if (reply := f.result())), None)
 
     def transcribe(self, sound: bytes, *, second: bool = False) -> str:
         """What was said. The second opinion comes from a different, more careful model."""

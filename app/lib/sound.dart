@@ -14,8 +14,9 @@ class Recording {
 
 /// The loudspeaker and the microphone.
 abstract interface class Sounds {
-  /// Finishes when the sound has ended or was stopped.
-  Future<void> play(Uint8List wav);
+  /// Plays sounds one after another, and makes each while the one before it plays. Finishes when
+  /// the last has ended or something stopped them.
+  Future<void> play(List<Future<Uint8List> Function()> sounds);
 
   Future<void> stop();
 
@@ -33,9 +34,25 @@ class DeviceSounds implements Sounds {
   Completer<void>? _playing;
   String? _file;
 
+  // Grows with every start and stop, so that a sound made too late is not played any more.
+  int _turn = 0;
+
   @override
-  Future<void> play(Uint8List wav) async {
+  Future<void> play(List<Future<Uint8List> Function()> sounds) async {
     await stop();
+    final turn = _turn;
+    Future<Uint8List> make(int n) => sounds[n]()..ignore();
+    Future<Uint8List>? next = sounds.isEmpty ? null : make(0);
+    for (var n = 0; n < sounds.length; n++) {
+      final wav = await next!;
+      if (turn != _turn) return;
+      if (n + 1 < sounds.length) next = make(n + 1);
+      await _playOne(wav);
+      if (turn != _turn) return;
+    }
+  }
+
+  Future<void> _playOne(Uint8List wav) async {
     final player = _player ??= AudioPlayer()..onPlayerComplete.listen((_) => _ended());
     final done = _playing = Completer<void>();
     await player.play(BytesSource(wav, mimeType: 'audio/wav'));
@@ -56,6 +73,7 @@ class DeviceSounds implements Sounds {
 
   @override
   Future<void> stop() async {
+    _turn++;
     _ended();
     await _player?.stop();
   }

@@ -10,18 +10,34 @@ import java.io.IOException
 import kotlin.concurrent.thread
 
 class MainActivity : FlutterActivity() {
+    private val started = lazy { SystemVoice(applicationContext) }
+    private val speech by started
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "aditok/files")
             .setMethodCallHandler { call, result ->
-                if (call.method != "voice") return@setMethodCallHandler result.notImplemented()
+                val work: () -> Any? = when (call.method) {
+                    "voice" -> ::voice
+                    "say" -> {
+                        val text = call.argument<String>("text").orEmpty()
+                        val slow = call.argument<Boolean>("slow") == true
+                        ({ speech.say(text, slow) })
+                    }
+                    else -> return@setMethodCallHandler result.notImplemented()
+                }
                 thread {
-                    val found = runCatching { voice() }
+                    val found = runCatching(work)
                     Handler(Looper.getMainLooper()).post {
-                        found.fold(result::success) { result.error("voice", it.message, null) }
+                        found.fold(result::success) { result.error(call.method, it.message, null) }
                     }
                 }
             }
+    }
+
+    override fun onDestroy() {
+        if (started.isInitialized()) speech.close()
+        super.onDestroy()
     }
 
     /** The speech models can only be read as files, so they are copied out of the app once. */

@@ -44,6 +44,10 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+        <!-- To speak with the voice of the phone. -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
         <!-- To open the pages where the learner makes a key. -->
         <intent>
             <action android:name="android.intent.action.VIEW"/>

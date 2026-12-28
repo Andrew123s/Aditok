@@ -52,6 +52,8 @@ class KeysScreen extends StatefulWidget {
 class _KeysScreenState extends State<KeysScreen> {
   late Future<Map<String, bool>> _keys = widget.session.keys();
 
+  static String _seconds(Duration time) => '${(time.inMilliseconds / 1000).toStringAsFixed(1)} s';
+
   @override
   Widget build(BuildContext context) => TaskPage(
     children: [
@@ -80,12 +82,23 @@ class _KeysScreenState extends State<KeysScreen> {
               service: 'google',
               title: 'Google, if you like',
               about:
-                  'Used when Groq reaches its limit. Make the key without billing. Google may '
+                  'Used when Groq is slow or reaches its limit. With this key alone Mara talks, '
+                  'but does not correct you. Make the key without billing. Google may '
                   'read and learn from what is sent on its free plan, so do not say anything '
                   'private.',
               page: 'https://aistudio.google.com/apikey',
               present: keys['google'] ?? false,
             ),
+            if (widget.session.answerTook case final took?) ...[
+              const SizedBox(height: 16),
+              Text(
+                'Mara needed ${_seconds(took)} for her last answer'
+                '${switch (widget.session.voiceTook) {
+                  final voice? => ' and ${_seconds(voice)} to start speaking',
+                  null => '',
+                }}.',
+              ),
+            ],
           ],
         ),
       ),

@@ -82,11 +82,23 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
       course: Course.read(await rootBundle.loadString('assets/course/de-a1.json')),
       http: _internet,
       keys: SecureKeys(),
-      voice: DeviceVoice.from(models),
+      voice: _voice(DeviceVoice.from(models)),
       ears: DeviceEars.from(models),
     );
     await engine.open();
     return engine;
+  }
+
+  static Voice? _voice(DeviceVoice? own) =>
+      own != null && Platform.isAndroid ? QuickVoice(own, own.pace, _systemVoice) : own;
+
+  static Future<Uint8List?> _systemVoice(String text, {required bool slow}) async {
+    try {
+      return await _files.invokeMethod<Uint8List>('say', {'text': text, 'slow': slow});
+    } on PlatformException catch (error) {
+      debugPrint('$error');
+      return null;
+    }
   }
 
   /// Where the voice is after unpacking it, which happens once. Null in a build without it.

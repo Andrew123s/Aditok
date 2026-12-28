@@ -11,8 +11,8 @@ def names(**keys):
 def test_google_takes_over_right_after_groq():
     assert names() == []
     assert names(groq_key="a") == ["groq-120b", "groq-20b", "groq-qwen"]
-    assert names(groq_key="a", google_key="b")[:2] == ["groq-120b", "google-helium"]
-    assert names(google_key="b") == ["google-helium"]
+    assert names(groq_key="a", google_key="b")[:2] == ["groq-120b", "google-lite"]
+    assert names(google_key="b") == ["google-lite", "google-helium"]
 
 
 def test_the_free_google_key_is_for_testing_only():

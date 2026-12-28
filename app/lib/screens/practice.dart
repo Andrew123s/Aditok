@@ -330,7 +330,7 @@ class _PronunciationScreenState extends State<PronunciationScreen> {
 
   Future<void> _compare(String sentence) => _try(() async {
     await widget.session.say(sentence);
-    await widget.session.sounds.play(_mine!.wav);
+    await widget.session.sounds.play([() async => _mine!.wav]);
   });
 
   @override

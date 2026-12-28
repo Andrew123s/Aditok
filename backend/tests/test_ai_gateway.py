@@ -1,4 +1,5 @@
 import json
+import time
 
 import httpx
 import psycopg
@@ -132,3 +133,22 @@ def test_without_providers_callers_are_told(make):
     gateway, _ = make({})
     with pytest.raises(AiUnavailable):
         gateway.chat("tutor", "v1", ASK)
+
+
+def test_a_slow_model_gets_company(database):
+    def handle(request):
+        if request.url.host.startswith("slow"):
+            time.sleep(1.5)
+            return answer("late")
+        return answer("quick")
+
+    pool = open_pool(database)
+    http = httpx.Client(transport=httpx.MockTransport(handle))
+    gateway = Gateway([provider("slow"), provider("fast")], pool, http)
+    started = time.monotonic()
+    assert gateway.chat("talk", "v1", ASK, hurry=0.2).provider == "fast"
+    assert time.monotonic() - started < 1
+    # Without a hurry the first one is still given its time.
+    assert gateway.chat("talk", "v1", ASK).provider == "slow"
+    gateway.askers.shutdown()
+    pool.close()

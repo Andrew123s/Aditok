@@ -70,19 +70,26 @@ def groq_listeners(key: SecretStr) -> list[ProviderConfig]:
     ]
 
 
-def google(key: SecretStr) -> ProviderConfig:
-    """Gemini's free tier, for a key without billing."""
+def google_models(key: SecretStr) -> list[ProviderConfig]:
+    """Gemini's free tier, for a key without billing. The quick one comes first, for talking."""
+    return [
+        google(key, "lite", "gemini-3.5-flash-lite"),
+        google(key, "helium", "gemini-helium", careful=True),
+    ]
+
+
+def google(key: SecretStr, name: str, model: str, careful: bool = False) -> ProviderConfig:
     return ProviderConfig(
-        name="google-helium",
+        name=f"google-{name}",
         base_url="https://generativelanguage.googleapis.com/v1beta/openai",
         api_key=key,
-        model="gemini-helium",
+        model=model,
         price_in=0,
         price_out=0,
         options={"reasoning_effort": "minimal"},
         learns_from_content=True,
         sees=True,
-        careful=True,
+        careful=careful,
     )
 
 
@@ -129,7 +136,7 @@ class Settings(BaseSettings):
             if self.google_key:
                 self.ai_providers = [
                     *self.ai_providers[:1],
-                    google(self.google_key),
+                    *google_models(self.google_key),
                     *self.ai_providers[1:],
                 ]
         if self.environment != "local" and any(p.learns_from_content for p in self.ai_providers):

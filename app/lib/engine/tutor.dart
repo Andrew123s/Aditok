@@ -19,6 +19,12 @@ const _learnerNote =
 /// Writing can take a little longer than talking, so it waits for a model at its limit.
 const _patience = Duration(seconds: 25);
 
+/// While talking, somebody is waiting. A slow model gets company after this time.
+const _hurry = Duration(seconds: 2);
+
+/// How long the ears on this device may hold up the rest.
+const _earshot = Duration(milliseconds: 400);
+
 const _text = {'type': 'string'}, _yes = {'type': 'boolean'};
 
 Row _fields(Row kinds) => {
@@ -76,6 +82,7 @@ class Tutor {
     Row schema,
     int most, {
     bool picture = false,
+    Duration? hurry,
   }) async {
     try {
       final reply = await _gateway.chat(
@@ -87,6 +94,7 @@ class Tutor {
         schema: schema,
         most: most,
         picture: picture,
+        hurry: hurry,
       );
       return reply.data;
     } on AiUnavailable {
@@ -126,7 +134,8 @@ class Tutor {
     bool helped = false,
   }) async {
     String? literal;
-    if (sound != null) (text, literal) = await _listen(sound);
+    Future<String?>? later;
+    if (sound != null) (text, literal, later) = await _listen(sound);
     final said = _cut((text ?? '').trim(), 1000);
     if (corrections.words(said).isEmpty) return {'unclear': true};
     final scene = _course.scene(_open(talk)['scene_key'])!;
@@ -143,6 +152,7 @@ class Tutor {
       ],
       _reply,
       700,
+      hurry: _hurry,
     );
     final turn = _store.change(() {
       _open(talk);
@@ -160,15 +170,15 @@ class Tutor {
       }
       return id;
     });
-    if (sound != null && literal == null) unawaited(_hearAgain(turn, sound));
+    if (sound != null && literal == null) unawaited(_hearAgain(turn, sound, later));
     return {'unclear': false, 'turn_id': turn, 'heard': said, ...reply};
   }
 
   /// A second recogniser listens too, because the first can quietly repair grammar.
-  Future<void> _hearAgain(String turn, Uint8List sound) async {
+  Future<void> _hearAgain(String turn, Uint8List sound, Future<String?>? later) async {
     var text = '';
     try {
-      text = await _gateway.transcribe(sound, second: true);
+      text = await later ?? await _gateway.transcribe(sound, second: true);
     } on AiUnavailable {
       // Then no mistake in this turn can be confirmed.
     }
@@ -224,7 +234,8 @@ class Tutor {
   Future<Row> again(String turn, int number, Uint8List sound) async {
     final List shown = _store.row('select found from turn where id = ?', [turn])?['found'] ?? [];
     if (number < 0 || number >= shown.length) throw const Refusal(404, 'turn_not_found');
-    final (heard, literal) = await _listen(sound);
+    var (heard, literal, later) = await _listen(sound);
+    literal ??= await later;
     final better = [for (final p in shown[number]['parts']) p['text']].join();
     List<String> plain(String text) => [for (final w in corrections.words(text)) w.toLowerCase()];
     final right =
@@ -238,13 +249,23 @@ class Tutor {
   }
 
   /// What was said, and the same as heard by the literal ears if they are here.
-  Future<(String, String?)> _listen(Uint8List sound) async {
-    final literal = await _ears?.hear(sound);
-    if (literal == '') return ('', ''); // Whisper invents a polite sentence for silence
+  ///
+  /// Ears that need longer do not hold up the answer. What they hear then comes in the future.
+  Future<(String, String?, Future<String?>?)> _listen(Uint8List sound) async {
+    var ready = false;
+    String? literal;
+    final hearing = _ears?.hear(sound).then((text) {
+      ready = true;
+      return literal = text;
+    });
+    await hearing?.timeout(_earshot, onTimeout: () => null);
+    if (literal == '') return ('', '', null); // Whisper invents a polite sentence for silence
     try {
-      return (await _gateway.transcribe(sound), literal);
+      final text = await _gateway.transcribe(sound);
+      return (text, literal, ready ? null : hearing);
     } on AiUnavailable {
-      if (literal != null) return (literal, literal);
+      final text = await hearing;
+      if (text != null) return (text, text, null);
       throw const Refusal(503, 'cannot_hear');
     }
   }
@@ -308,6 +329,7 @@ class Tutor {
       _said(_script(past.skip(max(0, past.length - 6)))),
       _help,
       400,
+      hurry: _hurry,
     );
   }
 

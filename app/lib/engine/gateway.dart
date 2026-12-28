@@ -50,11 +50,21 @@ const googleAddress = 'https://generativelanguage.googleapis.com/v1beta/openai';
         options: {...?how?.cast()},
       );
   final hasGroq = groq != null && groq.isNotEmpty;
+  final hasGoogle = google != null && google.isNotEmpty;
   const low = {'reasoning_effort': 'low'}, german = {'language': 'de'};
   return (
     talkers: [
       if (hasGroq) at('120b', 'openai/gpt-oss-120b', careful: true, how: low),
-      if (google != null && google.isNotEmpty)
+      if (hasGoogle) ...[
+        // Answers in a fraction of the other's time, which counts most while talking.
+        Provider(
+          'google-lite',
+          googleAddress,
+          google,
+          'gemini-3.5-flash-lite',
+          sees: true,
+          options: const {'reasoning_effort': 'minimal'},
+        ),
         Provider(
           'google-helium',
           googleAddress,
@@ -64,6 +74,7 @@ const googleAddress = 'https://generativelanguage.googleapis.com/v1beta/openai';
           careful: true,
           options: const {'reasoning_effort': 'minimal'},
         ),
+      ],
       if (hasGroq) ...[
         at('20b', 'openai/gpt-oss-20b', how: low),
         at('qwen', 'qwen/qwen3.8-27b', sees: true, how: const {'reasoning_effort': 'none'}),
@@ -118,7 +129,8 @@ class Gateway {
   /// Asks the first service that can answer, and returns its name and an answer that fits [schema].
   ///
   /// [only] names one, [picture] needs eyes and [careful] a model whose advice is good enough.
-  /// [patience] is how long to wait for one at its limit when no other can answer.
+  /// [patience] is how long to wait for one at its limit when no other can answer. After
+  /// [hurry] without an answer the next one is asked as well, and the first good answer counts.
   Future<({String provider, Row data})> chat(
     String task,
     List<Row> messages, {
@@ -128,6 +140,7 @@ class Gateway {
     bool picture = false,
     bool careful = false,
     Duration patience = Duration.zero,
+    Duration? hurry,
   }) async {
     final able = [
       for (final p in talkers)
@@ -135,10 +148,8 @@ class Gateway {
     ];
     final until = DateTime.now().add(patience);
     while (true) {
-      for (final p in able.where((p) => _health[p.name]!.ready)) {
-        final data = await _chat(p, task, messages, schema, most);
-        if (data != null) return (provider: p.name, data: data);
-      }
+      final found = await _first(able, (p) => _chat(p, task, messages, schema, most), hurry);
+      if (found != null) return found;
       if (able.isEmpty) throw const AiUnavailable();
       final free = able
           .map((p) => _health[p.name]!.restingUntil)
@@ -147,6 +158,40 @@ class Gateway {
       if (wait <= Duration.zero || free.isAfter(until)) throw const AiUnavailable();
       await Future<void>.delayed(wait);
     }
+  }
+
+  /// The first good answer, or null when none of them gives one.
+  Future<({String provider, Row data})?> _first(
+    List<Provider> able,
+    Future<Row?> Function(Provider) ask,
+    Duration? hurry,
+  ) {
+    final found = Completer<({String provider, Row data})?>();
+    final left = able.iterator;
+    var waiting = 0;
+    Timer? late;
+    void next() {
+      late?.cancel();
+      if (found.isCompleted) return;
+      while (left.moveNext()) {
+        final p = left.current;
+        if (!_health[p.name]!.ready) continue;
+        waiting++;
+        if (hurry != null) late = Timer(hurry, next);
+        ask(p).then((data) {
+          waiting--;
+          if (found.isCompleted) return;
+          if (data == null) return next();
+          late?.cancel();
+          found.complete((provider: p.name, data: data));
+        });
+        return;
+      }
+      if (waiting == 0) found.complete(null);
+    }
+
+    next();
+    return found.future;
   }
 
   Future<Row?> _chat(Provider p, String task, List<Row> messages, Row schema, int most) {

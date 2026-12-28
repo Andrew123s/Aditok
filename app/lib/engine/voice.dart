@@ -35,6 +35,37 @@ const _earFiles = ['model.int8.onnx', 'tokens.txt'];
 bool _all(String folder, List<String> names) =>
     names.every((name) => File('$folder/$name').existsSync());
 
+/// Mara's own voice where the device is quick enough for it, and otherwise the voice that the
+/// device came with. It sounds plainer, but it answers at once.
+class QuickVoice implements Voice {
+  QuickVoice(this._own, this._pace, this._system) {
+    _choice.ignore(); // Starts it, so that the answer is there before the first sentence.
+  }
+
+  /// Above this, a sentence takes longer than a pause in a conversation may.
+  static const _slowest = 0.6;
+  static const _wait = Duration(milliseconds: 1500);
+
+  final Voice _own;
+
+  /// Seconds of work for one second of speech.
+  final Future<double> _pace;
+
+  /// Null when the device has no German voice.
+  final Future<Uint8List?> Function(String text, {required bool slow}) _system;
+  bool? _quick;
+  late final Future<bool> _choice = _pace.then(
+    (pace) => _quick = pace <= _slowest,
+    onError: (_) => _quick = false,
+  );
+
+  @override
+  Future<Uint8List> say(String text, {bool slow = false}) async {
+    final quick = _quick ?? await _choice.timeout(_wait, onTimeout: () => false);
+    return (quick ? null : await _system(text, slow: slow)) ?? await _own.say(text, slow: slow);
+  }
+}
+
 /// Supertonic 3 on this device. The same speaker and pace as on the server.
 class DeviceVoice implements Voice {
   DeviceVoice._(String folder) : _worker = _Worker(_speaker, folder)..warm();
@@ -44,6 +75,18 @@ class DeviceVoice implements Voice {
       folder != null && _all(folder, _voiceFiles) ? DeviceVoice._(folder) : null;
 
   static const _kept = 40;
+
+  /// Seconds of work for one second of speech, once the voice is loaded.
+  late final Future<double> pace = _measure();
+
+  Future<double> _measure() async {
+    await _worker.ask(null);
+    final clock = Stopwatch()..start();
+    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', false)) as Uint8List;
+    final seconds = clock.elapsedMilliseconds / 1000;
+    final rate = ByteData.sublistView(sound).getUint32(28, Endian.little);
+    return seconds / ((sound.length - 44) / rate);
+  }
 
   final _Worker _worker;
   final _said = <(String, bool), Future<Uint8List>>{};
@@ -82,7 +125,7 @@ class DeviceVoice implements Voice {
         text: text,
         config: so.OfflineTtsGenerationConfig(
           sid: 1,
-          numSteps: 6,
+          numSteps: 5,
           speed: slow ? 0.7 : 0.95,
           extra: const {'lang': 'de'},
         ),
@@ -139,7 +182,22 @@ class DeviceEars implements Ears {
   }
 }
 
-final _threads = min(4, max(1, Platform.numberOfProcessors ~/ 2));
+final _threads = _fastCores();
+
+/// Phones mix fast and slow cores, and one slow core holds up all the others.
+int _fastCores() {
+  final speeds = <int>[];
+  try {
+    for (var n = 0; n < Platform.numberOfProcessors; n++) {
+      final file = File('/sys/devices/system/cpu/cpu$n/cpufreq/cpuinfo_max_freq');
+      speeds.add(int.parse(file.readAsStringSync().trim()));
+    }
+  } on Exception {
+    speeds.clear(); // Not every system tells.
+  }
+  final fast = speeds.isEmpty ? 0 : speeds.where((s) => s > speeds.reduce(min)).length;
+  return min(4, max(2, fast == 0 ? Platform.numberOfProcessors ~/ 2 : fast));
+}
 
 /// Runs a model beside the screens, so that they never stand still. It can be loaded before
 /// the first request.

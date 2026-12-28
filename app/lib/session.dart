@@ -190,16 +190,29 @@ class Session extends ChangeNotifier {
   Future<void> say(String text, {bool slow = false}) async {
     if (!can.speaks || text.isEmpty) return;
     final pace = slow || preferences.slow;
-    final sound = await api.bytes('/speech?text=${Uri.encodeQueryComponent(text)}&slow=$pace');
-    await sounds.play(sound);
+    final clock = Stopwatch()..start();
+    // Sentence by sentence, so that the first can be heard while the others are still being made.
+    await sounds.play([
+      for (final sentence in inSentences(text))
+        () async {
+          final wav = await api.bytes(
+            '/speech?text=${Uri.encodeQueryComponent(sentence)}&slow=$pace',
+          );
+          if (clock.isRunning) voiceTook = (clock..stop()).elapsed;
+          return wav;
+        },
+    ]);
   }
 
   Future<void> sayExercise(Exercise exercise, {bool slow = false}) async {
     final pace = slow || preferences.slow;
-    await sounds.play(await api.bytes('/exercises/${exercise.versionId}/sound?slow=$pace'));
+    await sounds.play([() => api.bytes('/exercises/${exercise.versionId}/sound?slow=$pace')]);
   }
 
   // Mara
+
+  /// How long the last answer and the last first sentence of speech took to make.
+  Duration? answerTook, voiceTook;
 
   Future<List<Scene>> scenes() async => [
     for (final x in await api.call('GET', '/scenes?course_id=$courseId')) Scene(x),
@@ -210,19 +223,21 @@ class Session extends ChangeNotifier {
     return (id: j['id'] as String, goal: j['scene']['goal'] as String, opening: Line(j));
   }
 
-  Future<Turn> answer(String talk, {String? text, Recording? spoken, bool helped = false}) async =>
-      Turn(
-        await api.upload(
-          '/conversations/$talk/turns',
-          fields: {
-            'text': ?text,
-            if (spoken != null) 'spoken_ms': '${spoken.length.inMilliseconds}',
-            'help_used': '$helped',
-          },
-          name: 'sound',
-          file: spoken?.wav,
-        ),
-      );
+  Future<Turn> answer(String talk, {String? text, Recording? spoken, bool helped = false}) async {
+    final clock = Stopwatch()..start();
+    final reply = await api.upload(
+      '/conversations/$talk/turns',
+      fields: {
+        'text': ?text,
+        if (spoken != null) 'spoken_ms': '${spoken.length.inMilliseconds}',
+        'help_used': '$helped',
+      },
+      name: 'sound',
+      file: spoken?.wav,
+    );
+    answerTook = clock.elapsed;
+    return Turn(reply);
+  }
 
   /// Null when too few AI models could answer, so nothing is known about the sentence.
   Future<List<Correction>?> check(String turn) async {
@@ -331,4 +346,18 @@ class Session extends ChangeNotifier {
     can = Abilities(await api.call('GET', '/abilities'));
     notifyListeners();
   }
+}
+
+/// A text in sentences. Very short ones stay with the next, because they sound better together.
+List<String> inSentences(String text) {
+  final out = <String>[];
+  var held = '';
+  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…])\s+'))) {
+    held = held.isEmpty ? piece : '$held $piece';
+    if (held.length < 12) continue;
+    out.add(held);
+    held = '';
+  }
+  if (held.isNotEmpty) out.isEmpty ? out.add(held) : out.last += ' $held';
+  return out;
 }
