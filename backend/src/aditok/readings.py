@@ -49,6 +49,30 @@ _HINDI = {
         )
     ),
 }
+_KANA = dict(
+    zip(
+        "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン"
+        "ガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポヴ",
+        "a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho"
+        " ma mi mu me mo ya yu yo ra ri ru re ro wa o ñ ga gi gu ge go za ji zu ze zo da ji zu"
+        " de do ba bi bu be bo pa pi pu pe po vu".split(),
+        strict=True,
+    )
+)
+_SMALL = dict(zip("ァィゥェォャュョ", "a i u e o ya yu yo".split(), strict=True))
+_LONG = dict(zip("aiueo", "āīūēō", strict=True))
+# Where the dictionary picks a stiff or a wrong reading.
+_SAID = {
+    "私": "わたし",
+    "明日": "あした",
+    "お父さん": "おとうさん",
+    "七時": "しちじ",
+    "何時": "なんじ",
+} | {
+    **{"曜日": "ようび", "何も": "なにも", "何か": "なにか", "何 を": "なに を", "何を": "なにを"},
+    **{"他 に": "ほか に", "正義": "せいぎ", "節": "せつ", "書き留め": "かきとめ"},
+}
+_STOPS = {"、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "「": "", "」": "", "・": " "}
 _SIGNS = dict(zip("ािीुूृेैोौ", "ā i ī u ū ri e ai o au".split(), strict=True)) | {"ॉ": "o"}
 
 
@@ -139,21 +163,58 @@ def hindi(text: str) -> str:
 
 
 @cache
-def _kana() -> Any:
-    import pykakasi  # type: ignore[import-not-found, unused-ignore]
+def _words() -> Any:
+    import fugashi  # type: ignore[import-not-found, import-untyped, unused-ignore]
 
-    return pykakasi.kakasi()  # type: ignore[no-untyped-call, unused-ignore]
+    return fugashi.Tagger()
+
+
+def romaji(kana: str) -> str:
+    """Katakana as a dictionary writes the sound: トーキョー is tōkyō."""
+    out = ""
+    for sign in kana:
+        if sign == "ー":
+            out = out[:-1] + _LONG.get(out[-1:], out[-1:])
+        elif sign in _SMALL and out:
+            stem, vowel = out[:-1], _SMALL[sign]
+            if stem.endswith(("sh", "ch", "j")):
+                vowel = vowel.removeprefix("y")
+            out = stem + vowel
+        else:
+            sound = _KANA.get(sign, sign)
+            out += "'" + sound if out.endswith("ñ") and sound[0] in "aiueoy" else sound
+    out = re.sub("ッ(ch)", r"t\1", out)
+    out = re.sub("ッ(.)", r"\1\1", out)
+    return out.replace("ッ", "").replace("ñ", "n")
+
+
+def japanese(text: str) -> str:
+    if text == "何":
+        return "nani"
+    for written, said in _SAID.items():
+        text = text.replace(written, said)
+    kana = ""
+    for word in _words()(text):
+        if word.white_space and kana:
+            kana += " "
+        if word.surface in _STOPS:
+            kana = kana.rstrip() + _STOPS[word.surface]
+            continue
+        spoken = word.feature.pron or word.surface
+        written = word.feature.kana or spoken
+        if len(written) == len(spoken):  # a long e or i is spelled out: sensei, chiisai
+            spoken = "".join(
+                "イ" if (long, sign) == ("ー", "イ") else long
+                for long, sign in zip(spoken, written, strict=True)
+            )
+        kana += spoken
+    return re.sub(r"([,.?!:]) *(?=\w)", r"\1 ", romaji(kana)).strip()
 
 
 def latin(text: str, code: str) -> str:
     """The word or sentence in Latin letters. Empty for languages that use them already."""
     if code == "ja":
-        little = {"は": "wa", "へ": "e", "を": "o"}  # as small words they sound different
-        said = " ".join(
-            little.get(word) or "".join(x["hepburn"] for x in _kana().convert(word))
-            for word in text.split()
-        )
-        return re.sub(r"\s+([.,?!。、？！])", r"\1", said)
+        return japanese(text)
     if code == "zh":
         from pypinyin import Style, lazy_pinyin
         from pypinyin.contrib.tone_convert import to_tone
