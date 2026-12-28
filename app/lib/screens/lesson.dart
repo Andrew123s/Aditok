@@ -453,6 +453,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               ..._question(p),
               const SizedBox(height: 18),
               _answer(p),
+              if (_long) ...[const SizedBox(height: 18), ..._text],
               if (_right && _exercise.meaning.isNotEmpty) ...[
                 const SizedBox(height: 18),
                 Panel(color: p.mint, child: Text(_exercise.meaning)),
@@ -541,20 +542,12 @@ class _ExerciseViewState extends State<ExerciseView> {
     );
   }
 
-  List<Widget> _question(Palette p) {
+  /// Under a long text nobody would find the question, so there the text comes last.
+  bool get _long => _exercise.text.length > 600;
+
+  List<Widget> get _text {
     final e = _exercise;
-    // The picture replaces the meaning, or there would be nothing to think about.
-    final prompt = widget.timed && e.picture.isNotEmpty
-        ? 'What is this in ${Speaking.of(context).name}?'
-        : e.prompt;
     return [
-      if (e.title.isNotEmpty)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 10),
-          child: Text(e.title, style: Theme.of(context).textTheme.titleMedium),
-        ),
-      if (e.task.isNotEmpty)
-        Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(e.task)),
       if (e.text.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 16),
@@ -578,6 +571,24 @@ class _ExerciseViewState extends State<ExerciseView> {
                   ),
           ),
         ),
+    ];
+  }
+
+  List<Widget> _question(Palette p) {
+    final e = _exercise;
+    // The picture replaces the meaning, or there would be nothing to think about.
+    final prompt = widget.timed && e.picture.isNotEmpty
+        ? 'What is this in ${Speaking.of(context).name}?'
+        : e.prompt;
+    return [
+      if (e.title.isNotEmpty)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Text(e.title, style: Theme.of(context).textTheme.titleMedium),
+        ),
+      if (e.task.isNotEmpty)
+        Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(e.task)),
+      if (!_long) ..._text,
       if (e.sound)
         Padding(
           padding: const EdgeInsets.only(bottom: 16),

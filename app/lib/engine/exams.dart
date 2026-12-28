@@ -56,8 +56,8 @@ ExamStyle examFor(String language, String level) {
     'zh' => ExamStyle(
       const ['HSK 1 and 2', 'HSK 3', 'HSK 4', 'HSK 5 and 6', 'HSK 7', 'HSK 8 and 9'][n - 1],
       writes: n >= 2,
-      speaks: n >= 5,
-      note: n >= 5 ? '' : 'Speaking is a separate test, the HSKK.',
+      speaks: n >= 2,
+      note: n >= 2 ? '' : 'The new HSK tests speaking from HSK 3 on.',
     ),
     _ => _own,
   };

@@ -327,6 +327,8 @@ def deepen(units: list[Part], items: list[Part], code: str) -> None:
         lessons, teaches = more_lessons(part, how, new=key not in by_key)
         items += teaches
         if key in by_key:
+            if by_key[key]["cefr"] != plan["level"]:
+                raise ValueError(f"more/plan.txt: there is a unit {key!r} at another level")
             by_key[key]["lessons"] += lessons
             continue
         unit = {
@@ -361,6 +363,7 @@ def read_mocks(code: str, units: list[Part]) -> list[Part]:
                 mocks[-1]["parts"].append(part)
             elif kind in ("r", "h"):
                 title, task, text = f
+                text = text.replace(" // ", "\n\n")
             elif kind == "q":
                 asked, options, right = f
                 number_of = len(part["activities"])

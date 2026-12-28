@@ -353,7 +353,7 @@ q What does the last sentence show? | He knows a custom for guests | He is not c
 t Write to a friend about a festival that is important to you, in about 80 words: when it is, what people do and what you like or do not like about it.
 x invite
 
-unit city | Getting around the city
+unit streets | Getting around the city
 w Places | town hall; pedestrian zone; crossing; traffic light; bridge; underground car park; suburb; district; to cross; to turn off; central; quiet
 w Transport | public transport; tram; ticket; monthly pass; inspector; cycle path; driving licence; accident; to park; to brake; to overtake; careful
 w City life | noise; inhabitant; building site; rent; green space; cultural offer; to grow; to build; to renovate; to complain about; crowded; affordable
@@ -431,7 +431,7 @@ q What does Paula need now? | People to help | More jackets, A bigger room
 t You want to start a project in your neighbourhood. Write an email of about 80 words to the others in the building: what you are planning, why, and how they can help.
 x debate
 
-unit arts | Art, music and free time
+unit leisure | Art, music and free time
 w Culture | exhibition; painting; stage; audience; performance; director; admission; box office; to perform; to applaud; famous; sold out
 w Books and films | novel; author; chapter; character; plot; ending; review; subtitles; to act; to be set in; exciting; boring
 w My free time | hobby; choir; instrument; sports club; hike; training session; to rehearse; to collect stamps; to relax; to spend time; to train; creative
