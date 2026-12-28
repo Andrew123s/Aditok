@@ -352,3 +352,81 @@ s Within | While, Between | Not longer than a year: within.
 s for | since, at | A length of time: for the whole night.
 s During | While, Since | Before a noun: during the day.
 s At | In, To | The fixed phrase is at the weekend.
+
+u process
+w raw material/raw materials; factory/factories; machine/machines; production; assembly line/assembly lines; product/products; quality/qualities; prototype/prototypes; to manufacture; to pack; to assemble; durable
+w experiment/experiments; hypothesis/hypotheses; sample/samples; laboratory/laboratories; scientist/scientists; discovery/discoveries; method/methods; chart/charts; to observe; to analyse; to confirm; precise
+g Can be done, must be done, easy to do | After can, could and must, the passive takes be and the third form: it can be opened, it must be checked. After easy or hard, use to with the plain verb and nothing after it: the device is easy to repair. Many verbs make a word in able: drinkable, repairable.
+s opened | open, opening | After can be, use the third form: opened.
+s be | is, been | After must, the passive takes be: must be filled in.
+s explained | explain, explaining | After could not be, use the third form: explained.
+s drinkable | drinking, drunk | What is safe to drink is drinkable.
+s repair | repaired, repairing | After easy to, use the plain verb: repair.
+s checked | check, checking | After must be, use the third form: checked.
+s are | is, be | Parts are several: are delivered.
+s planned | plan, planning | After can be, use the third form: planned.
+
+u regret
+w decision/decisions; turning point/turning points; detour/detours; conscience/consciences; remorse; excuse/excuses; to regret; to hesitate; to make up for; to admit; to take back; too late
+w bad luck; stroke of luck/strokes of luck; obstacle/obstacles; rescue/rescues; loss/losses; mercy; to risk; to escape; to happen by chance; to go wrong; fortunately; unfortunately
+g If only: what did not happen | For the past, if takes had with the third form, and the result takes would have. If the result is about now, use would with the plain verb: I would not be so tired now. Never put would after if. Should not have looks back at a mistake. As if takes a past form: as if he knew.
+s had | have, would | After if, for what did not happen: had slept.
+s caught | catch, catched | After would have, use the third form: caught.
+s missed | miss, missing | It nearly happened in the past: almost missed.
+s have | has, had | After should not, always have: should not have said.
+s listened | listen, listening | A wish about the past: had with the third form.
+s called | call, calling | After would have, use the third form: called.
+s would | will, had | The unreal result takes would: would have got lost.
+s knew | knows, known | After as if, for something not true, use the past form: knew.
+
+u argue
+w advantage/advantages; disadvantage/disadvantages; aspect/aspects; cause/causes; effect/effects; comparison/comparisons; conclusion/conclusions; statistics; to justify; to prove; to convince; decisive
+w debate/debates; speaker/speakers; opponent/opponents; supporter/supporters; statement/statements; misconception/misconceptions; applause; to interrupt; to object; to agree; to exaggerate; objective
+g Although, despite, however | Although stands before a whole sentence, despite before a noun or an ing form: despite the rain, despite being tired. Never add but after although. However with a describing word means no matter how: however well you prepare. Instead of takes the ing form: instead of complaining.
+s Although | Despite, However | Before a whole sentence: although.
+s Despite | Although, Even | Before a noun: despite.
+s but | so, because | A plain contrast is but.
+s other | another, others | The pair is on the one hand ... on the other hand.
+s complaining | complain, complained | After instead of, use the ing form.
+s that | because, what | After the reason is, use that.
+s far | long, much | The fixed phrase is as far as I know.
+s However | Whatever, Although | No matter how well: however well.
+
+u negotiate
+w agenda/agendas; minutes; branch/branches; head office/head offices; supplier/suppliers; customer order/customer orders; invoice/invoices; turnover; to sign; to chair; to report back; profitable
+w offer/offers; counter-offer/counter-offers; condition/conditions; concession/concessions; penalty/penalties; business partner/business partners; interest/interests; signature/signatures; to insist on; to give way; to come to an agreement; binding
+g What others said, and the shift into the past | After says, the times stay as they are. After said, asked or told, they move back: will becomes would, is becomes was, have sent becomes had sent. Tell needs a person: they told us; say does not. A request takes to: she asked us to be patient. Yes or no questions take whether.
+s has | have, is | With he, have becomes has.
+s says | tells, say | Without a person after it, use say: she says that.
+s whether | that, what | A yes or no question is reported with whether.
+s lower | lowers, low | After cannot, use the plain verb: lower.
+s pay | pays, paid | After will, use the plain verb: pay.
+s to | that, for | To ask someone to do something: asked us to be.
+s would | will, are | Seen from the past, will becomes would.
+s told | said, spoke | With a person right after it, use told.
+
+u society
+w poverty; prosperity; unemployment; pension/pensions; housing shortage/housing shortages; population/populations; crime/crimes; justice; to exclude; to reduce; to increase; social
+w immigrant/immigrants; residence permit/residence permits; mother tongue/mother tongues; interpreter/interpreters; integration course/integration courses; authority/authorities; citizenship; prospects; to emigrate; to flee; to settle in; multilingual
+g The growing city, the flats built last year | An ing form describes what is going on: the growing city. The third form describes what has been done: the promised help. One word goes before the noun, a longer description after it: the flats built last year, people living alone. For someone who has already done it, use who: the families who arrived.
+s growing | grown, grow | It is still going on: growing.
+s built | building, build | Someone built them: the flats built last year.
+s living | lived, live | People who live alone: people living alone.
+s promised | promising, promise | It had been promised: the promised help.
+s following | followed, follow | The one that comes next: the following example.
+s who | which, whose | For people who do something: who.
+s is | are, be | The number is one thing: is rising.
+s lack | lacking, less | The noun is lack: a lack of.
+
+u technology
+w software; network/networks; robot/robots; sensor/sensors; algorithm/algorithms; user/users; update/updates; breakdown of a system/breakdowns of a system; to programme; to monitor; to connect; automatic
+w risk/risks; benefit/benefits; forecast/forecasts; self-driving car/self-driving cars; satellite/satellites; energy source/energy sources; standard of living/standards of living; vision/visions; to develop; to predict; to warn; sustainable
+g By doing, so that, as soon as | By with the ing form says how something is done: by choosing. To gives a purpose for the same person, so that for someone else: so that nobody is hurt. After as soon as, when and if, use the simple verb even for later: if nothing changes. The more ... the more needs the twice.
+s choosing | choose, chosen | After by, use the ing form: choosing.
+s that | what, for | A purpose with a new subject: so that.
+s help | helping, helped | After to for a purpose, use the plain verb: help.
+s more | most, much | The pair is the more ... the more.
+s comparing | compare, compared | After by, use the ing form: comparing.
+s soon | long, fast | As soon as means right after it happens.
+s what | that, how | A question inside the sentence: what consequences.
+s changes | change, changed | After if, for something real, the simple verb: nothing changes.
