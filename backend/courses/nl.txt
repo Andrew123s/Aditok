@@ -1,0 +1,531 @@
+# Dutch. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Hallo and hoi both mean hello; hoi is a little more relaxed. Alsjeblieft is please with friends, alstublieft with strangers. You also say it when you hand something over.
+w hallo; dag; dank je; alsjeblieft; ja; nee; goedemorgen; welterusten
+s Goedemorgen, Anna! | Goedemorgen | Welterusten, Goedenavond | In the morning, the greeting is goedemorgen.
+s Ja, graag. | Ja | Nee, Je | Yes is ja.
+s Nee, dank je. | Nee | Niet, Geen | No is nee.
+s Dag, tot morgen! | morgen | vandaag, gisteren | Tomorrow is morgen.
+c At a Dutch birthday you congratulate everyone in the room, not only the person whose birthday it is: gefeliciteerd!
+
+u iam | Ik ben, jij bent | To be: ik ben (I am), jij bent (you are), dit is (this is). In a question the verb comes first: ben jij Paul?
+w ik; jij; de vrouw/de vrouwen; de man/de mannen; het kind/de kinderen; de vriend/de vrienden; de naam/de namen; wat
+s Ik ben Anna. | ben | bent, is | I am is ik ben.
+s Ben jij Paul? | Ben | Bent, Is | In a question, you are is ben jij.
+s Dit is mijn vriend. | is | ben, bent | This is, is dit is.
+s Hoe heet je? | Hoe | Wat, Wie | Dutch asks how you are called: hoe.
+
+u count | Numbers and prices | Most words add en for more than one: boek, boeken. Some have their own form: kind, kinderen. Drinks and euro stay the same after a number or add an s: drie koffie, vijf euro.
+w één; twee; drie; vier; vijf; zes; zeven; acht; negen; tien
+s Ik heb twee kinderen. | kinderen | kind, kinds | After twee, kind becomes kinderen.
+s Drie koffie, alsjeblieft. | Drie | Derde, Dertig | Three is drie.
+s Hoeveel kost het? | Hoeveel | Hoe, Wat | How much is hoeveel.
+s Het kost vijf euro. | kost | kosten, koste | It costs is het kost.
+
+u things | De and het | Every noun takes de or het: de auto, het huis. Learn the word together with it. All plurals take de. After is, the adjective has no ending: de auto is rood.
+w het water; de koffie; het brood/de broden; het huis/de huizen; de auto/de auto's; het boek/de boeken; rood; blauw; groot; klein
+s Dit is een boek. | een | de, één | A is een.
+s Het huis is groot. | Het | De, Een | Huis is a het word.
+s De auto is rood. | De | Het, Die | Auto is a de word.
+s Ik wil graag water, alsjeblieft. | graag | goed, veel | Wil graag is a polite would like.
+
+u introduce | Verbs with ik, jij and hij | For ik use the short form, for jij and hij add t: ik woon, jij woont, hij woont. When jij comes after the verb, the t goes: waar woon jij?
+w het land/de landen; de stad/de steden; de taal/de talen; spreken; wonen; het jaar/de jaren; de telefoon/de telefoons; het adres/de adressen; oud; jong; hier; een beetje
+s Ik woon in Berlijn. | woon | woont, wonen | For ik, use the short form.
+s Jij spreekt heel goed. | spreekt | spreek, spreken | For jij, add t.
+s Hij komt uit Spanje. | komt | kom, komen | For hij, add t.
+s Waar woon je? | woon | woont, wonen | When je comes after the verb, there is no t.
+s Wij komen uit Engeland. | komen | komt, kom | For wij, the verb ends in en.
+s Ik ben dertig jaar oud. | ben | heb, is | I am is ik ben.
+r Hallo! Ik heet Lena en ik kom uit Polen. Ik woon nu hier. Ik spreek Pools, Engels en een beetje Nederlands. Mijn vriend heet Paul. Hij is twintig jaar oud.
+h Goedemorgen! Ik ben Tom. Hoe heet je? Ik heet Sara. Waar kom je vandaan, Sara? Ik kom uit Italië, maar ik woon in Berlijn.
+o Hoi! Ik ben Mara. Hoe heet jij?
+
+u family | Hebben and geen | To have: ik heb, jij hebt, zij heeft, wij hebben. Not a is geen: hij heeft geen hond. My is mijn, his is zijn, her is haar.
+w de familie/de families; de broer/de broers; de zus/de zussen; de moeder/de moeders; de vader/de vaders; de opa/de opa's; de oma/de oma's; de zoon/de zonen; de dochter/de dochters; de hond/de honden; de kat/de katten; getrouwd
+s Ik heb een broer en een zus. | heb | hebt, heeft | For ik, it is heb.
+s Zij heeft een dochter. | heeft | heb, hebben | For zij, meaning she, it is heeft.
+s Mijn vader is heel aardig. | Mijn | Mij, Ik | My is mijn.
+s Hij heeft geen hond. | geen | niet, nee | Not a, with a thing, is geen.
+s Heb je een kat? | Heb | Hebt, Heeft | Before je, the t goes: heb je.
+s Mijn ouders wonen in Rome. | wonen | woont, woon | Parents are more than one, so it is wonen.
+r Ik heet Jonas. Mijn familie is groot. Ik heb twee broers en een zus. Mijn zus heet Mia en ze is getrouwd. Zij heeft een zoon. Mijn ouders hebben een hond, maar ze hebben geen kat.
+h Dit is mijn moeder. Zij heet Karin. En dit is mijn broer Felix. Hij is twintig jaar oud. Ik heb geen zus, maar ik heb een kat.
+o Heb je broers of zussen?
+
+u home | Where things are | There is, is er is, there are is er zijn. Lamps and books stand or lie: de lamp staat op tafel, het boek ligt op tafel. Before a noun, most adjectives add e: een grote keuken.
+w de flat/de flats; de kamer/de kamers; de keuken/de keukens; de badkamer/de badkamers; het bed/de bedden; de stoel/de stoelen; de tafel/de tafels; de lamp/de lampen; het raam/de ramen; de tuin/de tuinen; nieuw; duur
+s De tafel is nieuw. | nieuw | nieuwe, nieuws | After is, the adjective has no ending.
+s De keuken is klein. | De | Het, Een | Keuken is a de word.
+s De kamer heeft twee ramen. | ramen | raam, raams | After twee, raam becomes ramen.
+s Waar is de badkamer? | Waar | Wat, Wie | Where is waar.
+s De lamp staat op de tafel. | op | in, uit | On is op.
+s Onze flat heeft geen tuin. | geen | niet, nee | Not a, with a thing, is geen.
+r De flat heeft twee kamers, een keuken en een badkamer. De badkamer is klein, maar de keuken is groot en nieuw. Er is een tuin. De flat is niet duur.
+h Mijn kamer is klein maar mooi. Ik heb een bed, een tafel en twee stoelen. De lamp is nieuw. Het raam is heel groot.
+o Goedemorgen! Dit is de flat. Wat wilt u weten?
+
+u food | Eten, drinken and graag | Ik wil graag is a polite I would like. Ik eet graag appels means I like eating apples. One thing kost, more than one kosten.
+w de kaas/de kazen; de appel/de appels; het ei/de eieren; de melk; de thee; de soep/de soepen; de taart/de taarten; het vlees; de rekening/de rekeningen; eten; drinken; lekker
+s Ik wil graag een koffie, alsjeblieft. | wil | wilt, willen | For ik, it is wil.
+s Ik eet geen vlees. | geen | niet, nee | No, with a thing, is geen.
+s Drink je thee? | Drink | Drinkt, Drinken | Before je, there is no t.
+s De appels kosten twee euro. | kosten | kost, koste | More than one apple, so it is kosten.
+s De soep is heel lekker. | lekker | goede, lekkere | After is, the adjective has no ending.
+s De rekening, alstublieft! | De | Het, Een | Rekening is a de word.
+r Ben maakt vandaag soep. Hij heeft melk en kaas nodig. Hij heeft nog brood thuis, maar hij heeft geen eieren. In de supermarkt kost de kaas drie euro. Ben koopt ook een taart.
+h Goedemorgen, wat wilt u hebben? Ik wil graag een thee en een taartje, alstublieft. Met melk? Nee, dank u. Dat is vijf euro.
+o Goedemorgen! Wat wilt u hebben?
+
+u time | The verb is second | At seven is om zeven uur, on Monday op maandag. When the sentence starts with a time, the verb still comes second: vandaag werk ik niet. Some verbs split: opstaan, ik sta op.
+w de klok/de klokken; de dag/de dagen; de avond/de avonden; de week/de weken; het weekend/de weekenden; het ontbijt; vandaag; morgen; slapen; opstaan; werken; laat
+s Ik sta om zeven uur op. | op | uit, aan | Opstaan splits: ik sta op.
+s Hoe laat is het? | laat | uur, tijd | Dutch asks how late it is: hoe laat.
+s Ik werk op maandag. | op | om, in | With a day, use op.
+s 's Avonds lees ik een boek. | lees | leest, lezen | For ik, use the short form.
+s Zij slaapt tot tien uur. | slaapt | slaap, slapen | For zij, meaning she, add t.
+s Vandaag werk ik niet. | niet | geen, nee | Not, with a verb, is niet.
+r Op maandag staat Nina om zes uur op. Zij drinkt koffie, maar ze ontbijt niet. Zij werkt tot vijf uur. 's Avonds kookt ze en leest ze een boek. Om elf uur slaapt ze.
+h Heb je tijd op zaterdag? Nee, op zaterdag werk ik. En op zondag? Ja, op zondag heb ik tijd. Goed, om drie uur in het café.
+o Heb je tijd in het weekend?
+
+u freetime | Kunnen, willen and graag | After kan (can) and wil (want), the second verb goes to the end: ik kan goed zwemmen. To say you like doing something, add graag: ik voetbal graag.
+w het voetbal; de muziek; de film/de films; de gitaar/de gitaren; zwemmen; dansen; koken; lezen; spelen; de fiets/de fietsen; saai; geweldig
+s Ik kan goed zwemmen. | zwemmen | zwem, zwemt | After kan, the second verb keeps its basic form.
+s Kun je gitaar spelen? | Kun | Kunnen, Kunt | Before je, it is kun.
+s Hij wil naar de bioscoop gaan. | wil | willen, wilt | For hij, it is wil.
+s Ik speel graag voetbal. | graag | goed, lekker | To like doing something is graag.
+s 's Avonds luisteren wij naar muziek. | naar | aan, op | To listen to is luisteren naar.
+s De film is niet saai. | niet | geen, nee | Not, with an adjective, is niet.
+r Op zaterdag speelt Tim voetbal. 's Avonds wil hij dansen, maar hij kan niet goed dansen. Op zondag leest hij een boek of kookt hij met vrienden. Hij houdt niet van musea. Die zijn saai.
+h Wil je vandaag naar de bioscoop? Nee, ik wil zwemmen. Ik kan niet zwemmen. Dan kunnen we samen koken!
+o Wat doe je graag?
+
+u city | Asking the way | Ask with waar is. A command is the short form: ga rechtdoor. For there is, use er is. Ver van is far from; hiervandaan is from here.
+w het station/de stations; de bank/de banken; het ziekenhuis/de ziekenhuizen; het park/de parken; de apotheek/de apotheken; de school/de scholen; het hotel/de hotels; de brug/de bruggen; links; rechts; rechtdoor; ver
+s Waar is het station? | het | de, een | Station is a het word.
+s Gaat u rechtdoor, alstublieft. | rechtdoor | rechts, links | Straight on is rechtdoor.
+s De bank is links. | links | rechts, linkse | Left is links.
+s Er is hier een park. | Er | Het, Dat | There is, is er is.
+s Is het hotel ver hiervandaan? | ver | veel, vaak | Far is ver.
+s Sorry, ik begrijp het niet. | begrijp | begrijpt, begrijpen | For ik, use the short form.
+r In onze straat zijn een school, een bank en een park. De apotheek is links, het hotel is rechts. Het station is niet ver: ga tien minuten rechtdoor. Er is hier geen ziekenhuis.
+h Pardon, waar is de bank? Gaat u rechtdoor en dan naar links. Is het ver? Nee, maar vijf minuten. Dank u wel!
+o Goedemorgen! Kan ik u helpen?
+
+u travel | Going places | To go: ik ga, jij gaat, wij gaan. By train is met de trein. To a place is naar: naar Rome. In winter is in de winter.
+w de trein/de treinen; de bus/de bussen; het vliegtuig/de vliegtuigen; het kaartje/de kaartjes; de koffer/de koffers; het paspoort/de paspoorten; de vakantie/de vakanties; de zee/de zeeën; de berg/de bergen; de regen; snel; koud
+s Ik ga met de trein naar mijn werk. | met | bij, van | By train is met de trein.
+s Morgen vliegen wij naar Rome. | naar | in, aan | To a place is naar.
+s Wanneer vertrekt de bus? | vertrekt | vertrek, vertrekken | One bus leaves: vertrekt.
+s Een kaartje naar Berlijn, alstublieft. | kaartje | kaart, kaartjes | One ticket is een kaartje.
+s Mijn koffer is te groot. | te | heel, veel | Too is te.
+s In de winter is het koud. | koud | koude, kou | After is, the adjective has no ending.
+r Lieve oma, we zijn in Italië aan zee. Het water is warm, maar vandaag is het koud en het regent. Morgen gaan we met de bus naar Rome. Vrijdag vliegen we naar huis. Emma
+h Wanneer vertrekt de trein naar Berlijn? Om tien uur. Hoeveel kost een kaartje? Dertig euro. Is de trein snel? Ja, maar twee uur.
+o Goedemorgen! Waar wilt u naartoe?
+
+u health | Pijn and moeten | Mijn hoofd doet pijn means my head hurts; with more than one part, doen pijn. Moeten is must: jij moet, hij moet, and the second verb goes to the end.
+w het hoofd/de hoofden; het been/de benen; de arm/de armen; de hand/de handen; het oog/de ogen; de tand/de tanden; de dokter/de dokters; de koorts; het medicijn/de medicijnen; de afspraak/de afspraken; ziek; moe
+s Ik heb koorts. | heb | ben, heeft | You have a fever: heb.
+s Mijn hoofd doet pijn. | doet | doe, doen | One head hurts: doet pijn.
+s Je moet naar de dokter gaan. | gaan | gaat, ga | After moet, the second verb keeps its basic form.
+s Hij moet in bed blijven. | moet | moeten, mogen | For hij, it is moet.
+s Mag ik hier zitten? | Mag | Moet, Mogen | May I is mag ik.
+s Ik heb een afspraak nodig. | nodig | moet, graag | To need is nodig hebben.
+r Goedemorgen, mevrouw Weber. Ik ben ziek. Ik heb koorts en mijn hoofd doet pijn. Ik heb om elf uur een afspraak bij de dokter. Ik kan vandaag niet werken. Ali
+h Wat is er aan de hand? Mijn arm doet pijn. Sinds wanneer? Sinds drie dagen. Hebt u koorts? Nee. Goed. Neem dit medicijn twee keer per dag.
+o Goedemorgen! Wat zijn uw klachten?
+
+u work | Omdat sends the verb to the end | After omdat (because) the verb goes to the end: omdat ik hier wil werken. A job needs no article: hij is leraar. For tomorrow, the present is enough: ik bel je morgen.
+w het werk; het kantoor/de kantoren; de leraar/de leraren; de universiteit/de universiteiten; de student/de studenten; de computer/de computers; de collega/de collega's; het geld; het examen/de examens; leren; bellen; de pauze/de pauzes
+s Ik leer omdat ik hier wil werken. | omdat | maar, want | Because, with the verb at the end, is omdat.
+s Zij werkt op een kantoor. | werkt | werk, werken | For zij, meaning she, add t.
+s Wat voor werk doet u? | doet | doe, doen | For u, add t.
+s Hij is leraar. | is | heeft, ben | A job takes is.
+s Ik bel je morgen. | bel | belt, bellen | For ik, use the short form.
+s Mijn computer doet het niet. | niet | geen, nee | Not, with a verb, is niet.
+r Samira is student. In het weekend werkt ze in een café omdat ze geld nodig heeft. Het werk is niet saai, want haar collega's zijn aardig. Op donderdag heeft ze een examen.
+h Goedemorgen, ik ben de nieuwe collega. Welkom! Dit is uw kantoor en dit is uw computer. Wanneer hebben we pauze? Om twaalf uur.
+o Hoi! Jij bent nieuw hier, hè?
+
+u past | The perfect | To say what you did, use heb and a form with ge: ik heb gekocht. Verbs of going use ben or zijn: ik ben gegaan. The ge form goes to the end.
+w gisteren; vorige week; het cadeau/de cadeaus; de pizza/de pizza's; de sneeuw; de foto/de foto's; kopen; zien; gaan; ontmoeten; het museum/de musea; de nacht/de nachten
+s Ik heb gisteren pizza gegeten. | gegeten | eten, eet | The past form of eten is gegeten.
+s Wij zijn naar huis gegaan. | zijn | hebben, is | Gaan uses zijn.
+s Heb je de film gezien? | gezien | zien, ziet | The past form of zien is gezien.
+s Zij heeft een cadeau gekocht. | gekocht | kopen, gekoopt | The past form of kopen is gekocht.
+s Wat heb je in het weekend gedaan? | gedaan | doen, gedoen | The past form of doen is gedaan.
+s Vorige week heb ik niet gewerkt. | gewerkt | werken, gewerken | The past form of werken is gewerkt.
+r Gisteren is Oskar om tien uur opgestaan. Hij heeft brood gegeten en koffie gedronken. Daarna is hij naar de stad gegaan en heeft hij een cadeau gekocht. 's Avonds heeft hij met vrienden een film gekeken.
+h Wat heb je zaterdag gedaan? Ik ben naar Rome gegaan. Leuk! En wat heb je daar gedaan? Ik ben naar een museum gegaan en ik heb veel foto's gemaakt.
+o Wat heb je in het weekend gedaan?
+
+u compare | Goedkoper dan, even ... als | To compare, add er: goedkoop, goedkoper. Than is dan. As ... as is even ... als. The most adds st: snelst. Good is special: goed, beter, best.
+w goedkoop; zwaar; licht; rustig; lawaaiig; comfortabel; de prijs/de prijzen; de maat/de maten; de kwaliteit/de kwaliteiten; kiezen
+s Deze flat is goedkoper dan de oude. | dan | als, of | Than is dan.
+s De trein is sneller dan de bus. | sneller | snel, snelst | Faster ends in er.
+s Dit is het beste restaurant van de stad. | beste | betere, goede | The best is het beste.
+s De rode tas is even zwaar als de blauwe. | als | dan, of | As ... as is even ... als.
+s Welke vind je beter? | Welke | Wat, Wie | Which one is welke.
+s Het nieuwe kantoor is rustiger maar kleiner. | kleiner | klein, kleinst | Smaller ends in er.
+r We hebben vandaag twee flats bekeken. De eerste is goedkoper en dichter bij het station, maar de straat is heel lawaaiig. De tweede is groter en rustiger, maar kost honderd euro meer. Mijn vrouw vindt de tweede mooier. Ik vind rust belangrijker dan geld, dus we nemen hem.
+h Hebt u deze jas in een grotere maat? Ja, maar alleen in het zwart. Is hij even warm als de rode? Hij is nog warmer, en vandaag is hij goedkoper. Dan neem ik hem.
+
+u childhood | How it was: the simple past | For habits and stories, use the simple past: ik woonde, wij speelden. Some verbs change: was, had, ging, gaf, wilde. Als means every time or if; toen means when, for one time in the past.
+w de kindertijd; het dorp/de dorpen; de buurman/de buurmannen; het speelgoed; de vakantie/de vakanties; de herinnering/de herinneringen; zich herinneren; altijd; vaak; nooit
+s Toen ik een kind was, woonde ik in een dorp. | Toen | Als, Wanneer | When, for a time in the past, is toen.
+s Wij speelden vaak in de tuin. | speelden | speelde, spelen | For wij, the past ends in den.
+s Mijn oma vertelde ons altijd verhalen. | vertelde | vertelden, vertelt | One grandmother told: vertelde.
+s Ik wilde nooit naar bed gaan. | nooit | niets, altijd | Never is nooit.
+s Op een dag zijn we onze hond kwijtgeraakt. | onze | ons, wij | Hond is a de word, so our is onze.
+s Herinner je je onze oude buurman nog? | Herinner | Herinnert, Herinneren | Before je, there is no t.
+r Toen ik acht was, waren we elke zomer bij mijn grootouders in een klein dorp. We zwommen in de rivier en speelden buiten tot het donker was. Op een dag liep onze hond weg. We zochten hem de hele nacht. 's Ochtends zat hij voor de deur en had hij honger.
+h Wie is dit op de foto? Dat ben ik toen ik vijf was. We hadden toen een groot huis. En wie is die man? Dat was onze buurman. Hij gaf ons altijd appels.
+
+u plans | Gaan and zullen | For plans, use gaan and a verb: ik ga leren. For an offer or a guess, use zal: het zal regenen. When and if are both followed by the verb at the end: als ik tijd heb.
+w het plan/de plannen; het idee/de ideeën; het feest/de feesten; de uitnodiging/de uitnodigingen; uitnodigen; meebrengen; vergeten; misschien; binnenkort; volgend jaar
+s Volgend jaar ga ik leren autorijden. | ga | gaat, gaan | For ik, it is ga.
+s Ik denk dat het morgen gaat regenen. | dat | die, wat | That, joining two parts, is dat.
+s Ik heb nog niet besloten. | nog | al, meer | Not yet is nog niet.
+s Ik breng iets te drinken mee. | mee | met, bij | Meebrengen splits: ik breng mee.
+s Als ik tijd heb, kom ik bij je langs. | heb | hebt, had | After als, the verb is at the end: ik tijd heb.
+s Heb je zin om naar mijn feest te komen? | zin | graag, wil | To feel like is zin hebben.
+r Hoi Maria, zaterdag vier ik mijn verjaardag en ik wil je graag uitnodigen. We beginnen om zeven uur bij mij thuis. Leo kookt en Nina zorgt voor muziek. Je hoeft geen cadeau mee te brengen, maar misschien kun je een salade maken. Als het mooi weer is, eten we in de tuin. Schrijf je me voor donderdag? Jan
+h Hoi, met Jan. Kom je zaterdag? Heel graag, maar ik moet tot acht uur werken. Geen probleem, kom dan later. Mag ik mijn zus meebrengen? Natuurlijk!
+o Hoi! Je kijkt zo blij. Wat ben je van plan?
+
+u advice | Zou moeten, niet hoeven | You should is je zou moeten. You must not is je mag niet. You do not have to is je hoeft niet te, always with te. A command is the short form: probeer, neem.
+w de regel/de regels; het probleem/de problemen; het advies/de adviezen; de gezondheid; de stress; de sport/de sporten; de groente/de groenten; roken; proberen; gevaarlijk
+s Je zou meer water moeten drinken. | zou | zal, zouden | You should is je zou moeten.
+s Je mag hier niet roken. | mag | moet, mogen | You are not allowed: je mag niet.
+s Je hoeft niet te wachten. | hoeft | moet, hoef | You do not have to is je hoeft niet te.
+s Probeer acht uur te slapen. | te | om, voor | After proberen comes te and a verb.
+s Als je moe bent, neem dan een pauze. | bent | ben, is | Here je comes before the verb, so it is bent.
+s Het is belangrijk om groente te eten. | om | voor, dat | Het is belangrijk om, then te and a verb.
+r Ik heb een nieuwe baan en ik ben altijd moe. 's Avonds kijk ik urenlang op mijn telefoon en daarna kan ik niet slapen. Wat moet ik doen? Dokter Lind antwoordt: U zou de telefoon een uur voor het slapengaan in een andere kamer moeten leggen. Probeer elke dag op dezelfde tijd op te staan. En ga tussen de middag wandelen: licht en beweging helpen meer dan koffie.
+h Pardon, u mag hier niet eten. O, sorry. Waar mag ik eten? Bij de ingang is een café. Moet ik een badmuts dragen? Nee, dat hoeft niet, maar u moet eerst douchen.
+o Ik ben zo moe. Ik heb weer slecht geslapen. Wat moet ik doen?
+
+u complaint | Al and polite requests | For something still going on, use the present and al: al drie dagen. Zou u ... kunnen is a polite could you. Of course, the second verb goes to the end.
+w de fout/de fouten; de bestelling/de bestellingen; de vertraging/de vertragingen; de bon/de bonnen; de klant/de klanten; repareren; ruilen; klagen; kapot; verkeerd
+s De verwarming is al drie dagen kapot. | al | voor, nog | For, up to now, is al.
+s Ik heb soep besteld, geen salade. | besteld | bestel, gebesteld | Bestellen takes no ge: besteld.
+s Zou u het vandaag kunnen repareren? | kunnen | kan, kunt | After zou, the verb keeps its basic form.
+s Ik wil dit overhemd graag ruilen. | dit | deze, die | Overhemd is a het word, so this is dit.
+s Helaas ben ik de bon verloren. | verloren | verlies, verliezen | The past form of verliezen is verloren.
+s De trein had twee uur vertraging. | had | was, hadden | A train has a delay: had.
+r Geachte heer of mevrouw, vorig weekend heb ik in uw hotel gelogeerd. Helaas was ik niet tevreden. De douche was kapot en er was geen warm water. Ik heb het twee keer aan de receptie gemeld, maar er kwam niemand. Het ontbijt was goed en het personeel was vriendelijk. Toch wil ik graag een deel van mijn geld terug. Met vriendelijke groet, Eva Novak
+h Pardon, dit heb ik niet besteld. O, wat had u besteld? De vis met rijst. Het spijt me zeer, ik breng het meteen. De drankjes zijn natuurlijk gratis.
+o Goedemorgen. Waarmee kan ik u helpen?
+
+u people | Die and dat | Die joins a person or a de word to more information, dat a het word: de vrouw die, het kind dat. The verb goes to the end. To look like is lijken op.
+w het karakter/de karakters; het haar/de haren; de bril/de brillen; vriendelijk; verlegen; grappig; eerlijk; geduldig; lachen; leren kennen
+s Mijn beste vriendin is de vrouw met de bril. | de | het, een | Bril is a de word.
+s Hij lijkt op zijn vader. | op | aan, als | To look like is lijken op.
+s Zij is degene die mij heeft geholpen. | die | dat, wie | For a person, who is die.
+s Ik ken hem al tien jaar. | ken | weet, kent | To know a person is kennen.
+s We hebben elkaar op de universiteit leren kennen. | elkaar | ons, zich | Each other is elkaar.
+s Hij is verlegen, maar heel grappig. | verlegen | verlegene, verlegens | After is, the adjective has no ending.
+r Ik ken Lucia al tien jaar. We hebben elkaar op de universiteit leren kennen, bij een vak dat we allebei verschrikkelijk vonden. Ze heeft kort, donker haar en lacht heel hard. Ze is eerlijk: als ik een fout maak, zegt ze het. Ze is niet erg geduldig en ze komt altijd te laat. Maar toen ik vorig jaar ziek was, was zij degene die elke dag langskwam.
+h Hoe herken ik je broer? Hij is lang en heeft een baard. Hij draagt altijd een groene hoed. En hoe is hij? Een beetje verlegen, maar heel vriendelijk. Vraag hem naar voetbal en hij praat urenlang.
+o Ik haal morgen je vriend op. Hoe herken ik hem?
+
+u experience | Before something else: was vertrokken | For what had happened before something else, use had or was and the ge form: ik was al weg. After doing something: nadat ik klaar was. While is terwijl, with the verb at the end.
+w de ervaring/de ervaringen; het avontuur/de avonturen; in het buitenland; de beslissing/de beslissingen; de angst/de angsten; de moed; reizen; missen; opgeven; plotseling
+s Heb je ooit in het buitenland gewoond? | ooit | nooit, altijd | Ever is ooit.
+s Ik was al vertrokken toen je belde. | was | ben, had | It happened before, and vertrekken uses zijn: was.
+s Ik leer al twee jaar. | al | nog, sinds dat | For, up to now, is al.
+s Ik heb nog nooit zoiets lekkers gegeten. | nooit | niet, ooit | Never, up to now, is nog nooit.
+s Terwijl ik wachtte, begon het te regenen. | Terwijl | Omdat, Dat | While is terwijl.
+s Nadat ik mijn school had afgemaakt, heb ik een jaar gereisd. | Nadat | Na, Voordat | After, before a whole sentence, is nadat.
+r Nadat ik mijn school had afgemaakt, wist ik niet wat ik wilde doen. Mijn ouders wilden dat ik ging studeren, maar ik ging naar Portugal en werkte op een boerderij. De eerste maand was zwaar: ik verstond niemand en ik miste mijn vrienden. Maar ik gaf niet op. In het voorjaar droomde ik in het Portugees. Ik was van plan geweest zes maanden te blijven. Uiteindelijk ben ik twee jaar gebleven.
+h Ben je ooit echt bang geweest? Ja, een keer in de bergen. We waren het pad kwijtgeraakt en het werd al donker. Wat hebben jullie gedaan? We bleven waar we waren en wachtten op de ochtend. Dat was de juiste beslissing.
+o Ben je ooit echt bang geweest?
+
+u opinion | Hoewel, daarom, dat | After hoewel (although) and dat (that), the verb goes to the end. After daarom (therefore), the verb comes straight away: daarom zijn de straten leger. To agree is het eens zijn met.
+w de mening/de meningen; de reden/de redenen; het voordeel/de voordelen; het nadeel/de nadelen; de maatschappij; het eens zijn; overtuigen; hoewel; daarom; aan de andere kant
+s Naar mijn mening is de stad te duur. | mening | meningen, menen | In my opinion is naar mijn mening.
+s Hoewel het regende, gingen we wandelen. | Hoewel | Daarom, Omdat | Although is hoewel.
+s Ik ben het met je eens, maar er is nog een reden. | eens | een, ooit | To agree is het eens zijn.
+s Ik denk niet dat dat waar is. | niet | geen, nee | Not, with a verb, is niet.
+s Veel mensen werken thuis; daarom zijn de straten leger. | daarom | omdat, waarom | Therefore is daarom.
+s Aan de ene kant is het praktisch, aan de andere kant is het duur. | andere | ander, anders | Kant is a de word: de andere kant.
+r De stad wil het centrum voor auto's afsluiten. Ik vind dat terecht. De lucht wordt beter en kinderen kunnen buiten spelen. Natuurlijk zijn er nadelen: ouderen die niet ver kunnen lopen, hebben een andere oplossing nodig, en sommige winkels zijn bang klanten te verliezen. In andere steden verdienden de winkels echter meer nadat de auto's weg waren. Daarom moeten we het een jaar proberen en dan beslissen.
+h Ik werk graag thuis, omdat ik twee uur per dag bespaar. Echt? Ik mis mijn collega's, hoewel sommigen behoorlijk luidruchtig zijn. Klopt, je praat minder met mensen. Voor mij zouden twee dagen thuis ideaal zijn.
+o Ze willen het centrum voor auto's afsluiten. Wat vind jij?
+
+u conditions | Als ik ... had, zou ik | For something unreal, use als with a past form, then zou: als ik meer tijd had, zou ik leren schilderen. For something possible, use the present: als het regent, blijven we thuis.
+w de voorwaarde/de voorwaarden; de kans/de kansen; de mogelijkheid/de mogelijkheden; het risico/de risico's; de verzekering/de verzekeringen; het geluk; afhangen van; gebeuren; anders; waarschijnlijk
+s Als ik meer tijd had, zou ik leren schilderen. | had | heb, zou | For something unreal, use the past form: had.
+s Wat zou jij in mijn plaats doen? | zou | zal, zouden | Would is zou.
+s Als het regent, blijven we thuis. | regent | regende, regenen | A real possibility takes the present.
+s Je kunt je beter haasten, anders mis je de trein. | anders | ander, dus | Otherwise is anders.
+s Het hangt ervan af hoeveel het kost. | af | op, uit | Afhangen splits: het hangt af.
+s Ik zou blij zijn als je kwam. | kwam | komt, kom | For something wished, use the past form: kwam.
+r We vroegen het aan mensen op straat. Teresa, 45, zou meteen stoppen met werken en een huisje aan zee kopen. Amir, 23, zou de helft aan zijn ouders geven, omdat hij zonder hen nooit had kunnen studeren. Alleen de oude meneer Holm was niet enthousiast: Als ik een miljoen had, zou ik waarschijnlijk slecht slapen, zei hij. Ik heb een tuin, een hond en goede buren. Waar zou ik het voor nodig hebben?
+h Als ik jou was, zou ik de auto verkopen. Maar als ik hem nodig heb voor mijn werk? Neem dan de trein. En als de trein niet rijdt? Dan zou je één keer per jaar te laat komen. Dat is goedkoper dan de verzekering.
+o Stel je voor dat je een miljoen hebt gewonnen. Wat zou je als eerste doen?
+
+u media | What others said | When you report the past, the verb moves back: Ik heb geen tijd becomes ze zei dat ze geen tijd had. A yes or no question is reported with of. Was published is is gepubliceerd.
+w het nieuws; het artikel/de artikelen; de bron/de bronnen; de krantenkop/de krantenkoppen; de reclame/de reclames; het gerucht/de geruchten; publiceren; beweren; controleren; betrouwbaar
+s Zij zei dat ze geen tijd had. | had | heb, hebben | In reported speech, heb becomes had.
+s Hij vroeg me of ik het artikel had gelezen. | of | dat, als | A yes or no question is reported with of.
+s Het rapport is gisteren gepubliceerd. | is | heeft, was geweest | Was published is is gepubliceerd.
+s Iemand vertelde me dat de winkel ging sluiten. | Iemand | Iets, Niemand | Someone is iemand.
+s Ik weet niet wie dit heeft geschreven. | wie | die, wat | Who, in a question, is wie.
+s De foto die je me hebt gestuurd is oud. | die | dat, wie | Foto is a de word, so that is die.
+r Op maandag schreef iemand op internet dat de enige bioscoop in onze stad ging sluiten. Dinsdag hadden driehonderd mensen het bericht gedeeld en had een krant het gepubliceerd. Niemand had het aan de eigenares gevraagd. Toen een journaliste haar eindelijk belde, moest ze lachen. Ze zei dat ze alleen het dak repareerde en dat de bioscoop over twee weken weer open zou gaan. Het bericht staat nog steeds online. De rectificatie werd elf keer gedeeld.
+h Heb je het gehoord? Ze zeggen dat het museum vanaf mei gratis is. Wie zegt dat? Een collega heeft het me verteld. Ik heb gelezen dat het alleen op zondag gratis is. Waar heb je dat gelezen? Op de website van het museum zelf.
+o Je kijkt verrast. Heb je nieuws gehoord?
+
+u career | Verbs with their small words | Many verbs need a fixed small word: solliciteren naar, verantwoordelijk voor, geïnteresseerd in, gewend aan. Before a verb it becomes er plus the word: ik ben eraan gewend om te werken.
+w de sollicitatie/de sollicitaties; het sollicitatiegesprek/de sollicitatiegesprekken; het salaris/de salarissen; de opleiding/de opleidingen; de vaardigheid/de vaardigheden; de verantwoordelijkheid/de verantwoordelijkheden; het team/de teams; solliciteren; verdienen; succesvol
+s Ik solliciteer naar de baan waarvoor u adverteerde. | naar | voor, op aan | To apply for a job is solliciteren naar.
+s Ik wil graag met kinderen werken. | werken | werk, werkt | After wil, the second verb keeps its basic form.
+s Zij is verantwoordelijk voor vijf medewerkers. | voor | van, aan | Responsible for is verantwoordelijk voor.
+s Ik wil graag weten hoeveel ik zou verdienen. | zou | zal, zouden | Would is zou.
+s Ik ben gewend om in een team te werken. | gewend | gewoon aan, gewennen | Used to is gewend.
+s Ik ben weggegaan bij mijn laatste baan omdat ik meer wilde leren. | wilde | wil, willen | A reason in the past takes wilde.
+r Geachte mevrouw Berg, ik heb uw advertentie gelezen en wil graag solliciteren naar de baan in uw boekhandel. De afgelopen drie jaar heb ik in een bibliotheek gewerkt, waar ik verantwoordelijk was voor de kinderboeken. Ik ben gewend om met publiek te werken en ik spreek drie talen. Ik zoek een nieuwe baan omdat de bibliotheek in het najaar sluit. Ik vertel u graag meer in een gesprek. Met vriendelijke groet, Milan Horak
+h Waarom wilt u bij ons werken? Omdat ik graag meer verantwoordelijkheid wil. Waar bent u minder goed in? Ik vind het soms moeilijk om nee te zeggen. Dat is eerlijk. Wanneer zou u kunnen beginnen? In de eerste week van maart.
+o Goedemorgen! Vertelt u eens iets over uzelf.
+
+u nature | Hoe meer, hoe meer; om te | The more, the more is hoe meer ... hoe meer, with the verb at the end. In order to is om ... te. Instead of is in plaats van. Must be protected is moet worden beschermd.
+w het milieu; het klimaat; het bos/de bossen; het afval; de energie; beschermen; verspillen; verminderen; schadelijk; duurzaam
+s Hoe meer we kopen, hoe meer we weggooien. | Hoe | Wat, Als | The more is hoe meer.
+s Het bos moet worden beschermd. | worden | wordt, zijn geweest | After moet, use worden.
+s In plaats van te rijden, neem ik de fiets. | plaats | plek, plaatsen | Instead of is in plaats van.
+s We gebruiken minder water om geld te besparen. | om | voor, zodat | In order to is om ... te.
+s De rivier is schoner dan vroeger. | dan | als, van | Than is dan.
+s Zonder bomen zou de stad veel warmer zijn. | zou | zal, zouden | Would is zou.
+r Elke eerste zaterdag van de maand komen tien vrijwilligers bij elkaar in een oude school. Ze repareren dingen die anderen zouden weggooien: lampen, broodroosters, broeken. Je betaalt niets, maar je moet blijven en helpen. Zo leren mensen hoe het moet, zegt Olga, die het café is begonnen. Vorig jaar werden er vierhonderd dingen gerepareerd. Het moeilijkste was een klok die sinds 1962 niet meer had gelopen. Nu loopt hij maar vijf minuten achter.
+h Onze waterrekening was twee keer zo hoog als vorig jaar. Hebben jullie de oorzaak gevonden? Ja, het toilet was al maanden kapot. Dus het was niet de tuin? Nee. We hebben het zelf gerepareerd en nu gebruiken we een derde minder.
+o We gooien in dit huis te veel weg. Heb jij ideeën?
+
+u process | The passive | Something is being done: wordt and the ge form. It has been done: is and the ge form. Had to be done: moest worden. Men or er wordt speaks about people in general.
+w het proces/de processen; de maatregel/de maatregelen; het onderzoek/de onderzoeken; de ontwikkeling/de ontwikkelingen; het resultaat/de resultaten; de invloed/de invloeden; produceren; testen; verbeteren; geleidelijk
+s De brug wordt herbouwd. | wordt | is, word | Going on now, the passive takes wordt.
+s De resultaten zijn nog niet gepubliceerd. | zijn | worden, is | Have been published is zijn gepubliceerd.
+s Het medicijn moest eerst worden getest. | worden | wordt, werd | After moest, use worden.
+s Men neemt aan dat de prijzen zullen stijgen. | aan | op, af | To assume is aannemen, and it splits.
+s Deze wijn wordt met de hand gemaakt. | gemaakt | maken, gemaken | The ge form of maken is gemaakt.
+s Er kon niets aan worden gedaan. | niets | iets, niemand | Nothing is niets.
+r Voordat koffie wordt gedronken, heeft ze een lange reis gemaakt. De vruchten worden met de hand geplukt, omdat ze niet allemaal tegelijk rijp zijn. Daarna worden de bonen gewassen, tot twee weken in de zon gedroogd en gesorteerd. Pas na het transport worden ze gebrand, omdat gebrande koffie binnen enkele weken haar aroma verliest. Naar schatting zijn er voor één kopje meer dan honderd bonen nodig. De boeren die ze verbouwen, krijgen maar een klein deel van wat ervoor wordt betaald.
+h Het theater is nu al een jaar gesloten. Ik hoorde dat het zou worden gesloopt. Nee, het wordt verbouwd. Het had in het voorjaar klaar moeten zijn, maar er is asbest in de muren gevonden. Dus er kan niets gebeuren totdat het is verwijderd.
+o Legt u de groep eens uit hoe uw proces werkt.
+
+u regret | If I had known | For an unreal past, use als ik had and the ge form, then zou zijn or was: als ik dat had geweten, was ik gekomen. I should have asked is ik had moeten vragen. As if is alsof.
+w de spijt; het gevolg/de gevolgen; de gelegenheid/de gelegenheden; het verwijt/de verwijten; de schuld; vermijden; beseffen; zich verontschuldigen; vergeven; achteraf
+s Als ik dat had geweten, was ik eerder gekomen. | had | heb, zou | After als, use had for the unreal past.
+s Ik had het je eerst moeten vragen. | moeten | gemoeten, moest | I should have is ik had moeten.
+s Je had het me kunnen vertellen. | kunnen | gekund, kon | You could have is je had kunnen.
+s Hij doet alsof er niets is gebeurd. | alsof | als, of dat | As if is alsof.
+s Ik wou dat ik meer geduld had. | had | heb, zou | After ik wou dat, use had.
+s Zonder jouw hulp was het me niet gelukt. | gelukt | lukken, geluk | The ge form of lukken is gelukt.
+r Twintig jaar lang droeg Henrik een brief bij zich die hij nooit had verstuurd. Daarin bood hij zijn broer zijn excuses aan. Als ze geen ruzie hadden gemaakt over het huis van hun vader, dacht hij vaak, hadden ze hun kinderen samen zien opgroeien. Toen hij eindelijk aanbelde, deed een jonge vrouw open. Ze keek hem aan alsof ze hem had verwacht. U moet mijn oom zijn, zei ze. Hij zei altijd dat u zou komen.
+h We hadden nu al op het strand kunnen zitten. Ik weet het, ik had twee wekkers moeten zetten. Het is niet alleen jouw schuld. Ik had de tickets kunnen controleren. Tja, als we die vlucht hadden gehaald, hadden we die twee muzikanten nooit ontmoet.
+o Is er een beslissing die je nu anders zou nemen?
+
+u argue | Concede and doubt | Even if is zelfs als with a past form: zelfs als dat waar was. Not only is niet alleen, and the verb follows at once: niet alleen is het goedkoper. Provided that is mits, with the verb at the end.
+w het argument/de argumenten; de bewering/de beweringen; het bewijs/de bewijzen; het bezwaar/de bezwaren; de tegenspraak/de tegenspraken; het compromis/de compromissen; benadrukken; betwijfelen; toch; mits
+s Zelfs als dat waar was, zou het niets veranderen. | was | is, wordt | For something unreal, use the past form: was.
+s Ik betwijfel of dit het probleem oplost. | of | dat, als | After betwijfelen, whether is of.
+s Het is niet alleen goedkoper, het is ook veiliger. | alleen | enige, slechts | Not only is niet alleen.
+s Er is geen bewijs dat het werkt. | geen | niet, nee | No, with a noun, is geen.
+s We zouden het eens kunnen worden, mits iedereen hetzelfde betaalt. | mits | tenzij, omdat | Provided that is mits; tenzij is unless.
+s Het onderzoek is nieuw; toch wordt het al bekritiseerd. | toch | dus, want | Nevertheless is toch.
+r Voorstanders van de vierdaagse werkweek beweren dat uitgeruste mensen beter werken, en verschillende proeven lijken hen gelijk te geven: de productie bleef gelijk, terwijl het aantal ziektedagen met een derde daalde. Critici werpen tegen dat zulke proeven vooral op kantoren worden gedaan. Een verpleegkundige kan patiënten niet sneller verzorgen omdat ze vrijdag vrij heeft. Dat klopt, maar het is een argument om meer verpleegkundigen aan te nemen, niet tegen kortere weken. Toch vertelt wie belooft dat de verandering niets zal kosten, niet de hele waarheid.
+h U zegt dat het toerisme de oude stad kapotmaakt. Ik zeg: ongecontroleerd toerisme. Maar zonder bezoekers zou de helft van de restaurants sluiten. Dat ontken ik niet. Wat ik betwijfel, is of we tienduizend bezoekers per dag nodig hebben. Wat stelt u dan voor? Een limiet, mits eerst de bewoners worden gevraagd.
+o Ik vind het leven in een dorp beter dan in de stad. Wat vind jij?
+
+u negotiate | Formal proposals | Ik stel voor and dat with the verb at the end: dat we de vergadering uitstellen. As soon as is zodra. Given is gezien. It would be helpful is het zou helpen, then als and a past form.
+w de vergadering/de vergaderingen; het voorstel/de voorstellen; de deadline/de deadlines; het contract/de contracten; het budget/de budgetten; de overeenkomst/de overeenkomsten; onderhandelen; uitstellen; voorstellen; zodra
+s Ik stel voor dat we de vergadering uitstellen. | uitstellen | stellen uit, uitstelt | At the end of the sentence, uitstellen stays together.
+s Zodra het contract is getekend, kunnen we beginnen. | Zodra | Zoals, Zover | As soon as is zodra.
+s Onder deze voorwaarden kunnen we die prijs niet accepteren. | Onder | Met, Bij | Under these conditions is onder deze voorwaarden.
+s Zouden we op het eerste punt kunnen terugkomen? | Zouden | Zou, Zullen | For we, it is zouden.
+s Het zou helpen als u ons de cijfers kon sturen. | kon | kan, kunt | After zou ... als, use the past form: kon.
+s Gezien de korte deadline hebben we meer mensen nodig. | Gezien | Zien, Ziend | Given is gezien.
+r Aanwezig: mevrouw Okafor, meneer Lind, mevrouw Sato. Meneer Lind meldde dat de leverancier de afgesproken deadline niet kon halen en om vier extra weken had gevraagd. Mevrouw Sato wees erop dat de klant dan recht zou hebben op een vergoeding. Er werd afgesproken dat mevrouw Okafor voor de tiende over een gedeeltelijke levering zou onderhandelen. Mocht de leverancier weigeren, dan wordt een tweede bedrijf benaderd. De kwestie van het budget werd uitgesteld tot de volgende vergadering.
+h Uw aanbod is interessant, maar de prijs ligt boven ons budget. Hoeveel zou u kunnen besteden? Tien procent minder. Dat zou mogelijk zijn als u voor twee jaar in plaats van een jaar bestelde. Dat zou ik met mijn baas moeten bespreken. U hoort het voor vrijdag van me.
+o Hebt u ons aanbod kunnen bekijken?
+
+u society | Van wie, wie | Whose is van wie: mensen van wie de ouders. Whoever is wie, with the verb at the end. Not this but that is niet ... maar. More and more is steeds meer.
+w de generatie/de generaties; de traditie/de tradities; het vooroordeel/de vooroordelen; de gelijkheid; de vrijwilliger/de vrijwilligers; de minderheid/de minderheden; horen bij; integreren; respecteren; steeds meer
+s Steeds meer mensen wonen alleen. | wonen | woont, woon | Mensen is more than one: wonen.
+s Mensen van wie de ouders zijn gemigreerd, spreken vaak twee talen. | wie | die, wat | Whose, for people, is van wie.
+s Niet het geld maar de tijd ontbreekt. | maar | en, of | But is maar.
+s Wie hier komt wonen, moet de taal leren. | Wie | Die, Wat | Whoever is wie.
+s Hoe ouder ik word, hoe minder me dat stoort. | minder | weinig, minst | The less is hoe minder.
+s Ongeacht de leeftijd kan iedereen meedoen. | iedereen | iemand, alles | Everyone is iedereen.
+r In het gebouw aan het einde van de straat wonen twaalf gepensioneerden naast dertig studenten. De huur is laag, op één voorwaarde: elke student brengt dertig uur per maand door met de oudere bewoners. Sommigen koken, anderen leggen smartphones uit, een van hen speelt gewoon schaak. Wat bedoeld was als oplossing voor de woningnood, is iets anders geworden. Ik dacht dat ik hen hielp, zegt Yusuf, van wie de grootouders vierduizend kilometer verderop wonen. Het duurde een jaar voordat ik merkte dat het andersom was.
+h Thuis spreken we twee talen, welke er maar het eerst komt. Is dat niet verwarrend voor de kinderen? Vroeger dacht men dat, maar onderzoek heeft het tegendeel aangetoond. Mijn ouders zijn gestopt de hunne met mij te spreken, omdat een lerares dat had aangeraden. Wat jammer. Ja, nu leer ik die taal op een avondcursus.
+o Soms denk ik dat jong en oud in verschillende werelden leven. Ben je het daarmee eens?
+
+u technology | Zonder dat and zullen zijn | Without someone doing it is zonder dat: zonder dat iemand het merkt. What will be finished by a date takes zal and zijn: zal vervangen zijn. Hardly ... when is nauwelijks ... of.
+w het apparaat/de apparaten; de gegevens; de privacy; de kunstmatige intelligentie; de uitvinding/de uitvindingen; de vooruitgang; vervangen; vertrouwen op; opslaan; zogenaamd
+s Tegen 2050 zullen de meeste auto's vervangen zijn. | zullen | zal, zouden | Auto's is more than one: zullen.
+s De gegevens worden opgeslagen zonder dat iemand het merkt. | zonder | behalve, terwijl | Without is zonder.
+s Het is de moeite waard om de kleine lettertjes te lezen. | waard | waarde, wel | It is worth it is het is de moeite waard.
+s Ik had de telefoon nauwelijks gekocht of er kwam een nieuwe uit. | of | toen, dat | After nauwelijks, when is of.
+s We vertrouwen op machines die we niet begrijpen. | op | in, aan | To rely on is vertrouwen op.
+s De vraag is niet of het gebeurt, maar wanneer. | of | als, dat | Whether is of.
+r Het programma had twee miljoen röntgenfoto's bekeken, meer dan een arts ooit in zijn leven zal zien. In de test vond het meer tumoren dan de deskundigen. En toch besloot het ziekenhuis het alleen als tweede mening te gebruiken. De reden was een pijnlijke ontdekking: in sommige gevallen had het programma niet de ziekte herkend, maar het type apparaat, dat toevallig voor ernstige gevallen werd gebruikt. Het had gelijk om de verkeerde reden. Een arts kun je vragen waarom. De machine kon geen antwoord geven.
+h Mijn koelkast heeft me net verteld dat ik te veel melk drink. Je maakt een grapje. Nee, hij slaat alles op wat ik koop en stuurt de gegevens naar de fabrikant. Heb je daarmee ingestemd? Blijkbaar, op pagina eenenveertig van de voorwaarden. Ik zou de stekker eruit trekken. Dan wordt de melk zuur.
+o Ik zeg: laat de machine beslissen die minder fouten maakt. Ben je het daar niet mee eens?
+
+u nuance | Careful statements | Zou marks news you do not vouch for: hij zou het land hebben verlaten, he is said to have left. Schijnt te and lijkt te soften a statement. Allerminst means by no means.
+w de aanname/de aannames; de tendens/de tendensen; ongeveer; naar verluidt; impliceren; doorschemeren; aanzienlijk; dubbelzinnig; tot op zekere hoogte; voor zover ik weet
+s Hij zou het land hebben verlaten. | zou | zal, had | Zou marks an unconfirmed report.
+s Dat kan best zo zijn, maar het bewijst weinig. | best | beter, goed | That may well be is dat kan best.
+s Men zou de indruk kunnen krijgen dat niemand iets is gevraagd. | niemand | iemand, niets | Nobody is niemand.
+s De cijfers moeten met voorzichtigheid worden bekeken. | worden | wordt, zijn | After moeten, use worden.
+s Ze lijkt iets over het hoofd te hebben gezien. | hebben | heeft, zijn | After te, the verb keeps its basic form.
+s Het is allerminst zeker dat hij zal instemmen. | zal | zullen, zou zijn | For hij, it is zal.
+r De minister liet weten dat er geen besluit was genomen. Wie de taal van ministeries kent, spitste de oren. Er was geen besluit genomen betekende niet dat er geen plan was; het betekende dat er nog niet over mocht worden gesproken. De oppositie zou weken geleden al een exemplaar hebben gekregen. Een woordvoerder wilde geen commentaar geven, wat, zoals bekend, ook een commentaar is.
+h Dus het project was een mislukking? Zo zou ik het niet zeggen. Hoe zou u het dan zeggen? Laten we zeggen dat het niet helemaal aan de verwachtingen voldeed. Hoe ver zat het ernaast? Aanzienlijk. Dus het was een mislukking. Onder ons gezegd, ja.
+o Men zegt dat uw project is mislukt. Klopt dat?
+
+u academic | Impersonal academic style | Scholarly Dutch avoids ik: er wordt onderzocht, hieruit kan worden afgeleid. Neither ... nor is noch ... noch. With regard to is met betrekking tot or wat ... betreft.
+w de hypothese/de hypothesen; de stelling/de stellingen; de methode/de methoden; de steekproef/de steekproeven; de correlatie/de correlaties; de oorzaak/de oorzaken; onderzoeken; weerleggen; significant; met betrekking tot
+s Deze studie onderzoekt hoe slaap het geheugen beïnvloedt. | onderzoekt | onderzoek, onderzoeken | One study examines: onderzoekt.
+s Hieruit kan niet worden afgeleid dat het ene het andere veroorzaakt. | worden | wordt, zijn | After kan, use worden.
+s Met betrekking tot de methode zijn er twee bezwaren. | tot | van, op | With regard to is met betrekking tot.
+s De hypothese werd noch bevestigd noch weerlegd. | noch | nog, of | Neither ... nor is noch ... noch.
+s Zoals al is vermeld, was de steekproef klein. | Zoals | Als, Zodat | As, for what was said, is zoals.
+s De resultaten komen overeen met eerdere bevindingen. | met | van, aan | To agree with is overeenkomen met.
+r In gebieden met veel ooievaars worden meer kinderen geboren. Het verband is statistisch significant, zoals een veel geciteerd artikel met een knipoog aantoonde. Natuurlijk brengen ooievaars geen baby's. Grote, landelijke gebieden hebben eenvoudigweg meer van beide: meer nesten en meer mensen. Wat het voorbeeld zo nuttig maakt, is dat het zo duidelijk is. Zodra het over voeding, onderwijs of schermen gaat, wordt dezelfde fout gemakkelijk over het hoofd gezien, zeker als het resultaat bevestigt wat we toch al geloofden.
+h Uw steekproef bestond uit vierentwintig studenten. Is dat niet wat weinig? Zeker, en dat zeg ik ook in de discussie. Waarom trekt u dan in de titel zulke algemene conclusies? De titel was een idee van het tijdschrift. Die van mij had een vraagteken.
+o Uw steekproef is nogal klein. Hoe rechtvaardigt u uw conclusie?
+
+u politics | Demands and unreal pasts | In formal Dutch als can be left out: was de wet aangenomen, dan ... However you look at it is hoe je het ook bekijkt. To demand that is eisen dat, with the verb at the end.
+w de verkiezing/de verkiezingen; de regering/de regeringen; de wet/de wetten; de belasting/de belastingen; de meerderheid/de meerderheden; de oppositie; stemmen; afschaffen; eisen; vóór
+s Was de wet aangenomen, dan hadden duizenden hun huis verloren. | Was | Is, Had | Aannemen in the passive takes was.
+s De regering wordt ervan beschuldigd de waarschuwingen te hebben genegeerd. | hebben | heeft, zijn | After te, the verb keeps its basic form.
+s Hoe je het ook bekijkt, iemand moet betalen. | ook | wel, maar | However you look at it is hoe je het ook bekijkt.
+s Zij eisten dat de belasting werd afgeschaft. | werd | wordt gemaakt, werden | One tax was abolished: werd.
+s De partij won, niet in de laatste plaats dankzij de jonge kiezers. | dankzij | ondanks, dankbaar | Thanks to is dankzij.
+s Het valt nog te bezien of de belofte wordt nagekomen. | of | dat, als | Whether is of.
+r De raad vergadert op dinsdag om drie uur, wanneer de meeste mensen voor wie hij beslist aan het werk zijn. Jarenlang stond er een lege stoel in de zaal, bedoeld als grap van een vroegere burgemeester: een plaats voor de burger. Afgelopen voorjaar ging een bakker erop zitten en vroeg zij het woord. Omdat geen enkele regel het verbood, mocht ze spreken. Sindsdien is de stoel elke dinsdag bezet, duren de vergaderingen een uur langer en zijn er twee besluiten teruggedraaid. Een motie om de stoel weg te halen werd met één stem verworpen.
+h De opkomst was de laagste in dertig jaar. Wie vanavond wint, is door nauwelijks een kwart van de bevolking gekozen. Dat is geen reden om aan de uitslag te twijfelen. Aan de uitslag niet. Aan het enthousiasme wel.
+o Als iedereen mag spreken, zijn we nooit klaar. Overtuig me maar.
+
+u idioms | Fixed expressions | Idioms are learned whole. Het beu zijn is to be fed up, er omheen draaien (to turn around it) is to beat about the bush, ermee wegkomen is to get away with it.
+w het gezegde/de gezegden; de straattaal; de grap/de grappen; het misverstand/de misverstanden; letterlijk; figuurlijk; plagen; overdrijven; het ijs breken; het is aan jou
+s Vroeg of laat komt het aan het licht. | licht | lucht, daglicht op | To come to light is aan het licht komen.
+s Ik ben het wachten beu. | beu | boos, bij | Fed up with is beu.
+s Draai er niet omheen, vertel me de waarheid. | omheen | overheen, doorheen | Dutch turns around it: eromheen draaien.
+s Hij kwam er weer eens mee weg. | weg | uit, door | To get away with it is ermee wegkomen.
+s Het is niet de moeite waard om er drukte over te maken. | drukte | druk, dracht | To make a fuss is drukte maken.
+s Als je het over de duivel hebt, dan trap je op zijn staart! | duivel | wolf, kat | Dutch steps on the devil's tail.
+r Toen ik hierheen verhuisde, had ik elk examen gehaald dat er was. In mijn eerste week zei een collega dat het pijpenstelen regende, en ik keek uit het raam naar de pijpen. Leerboeken leren je de taal die mensen schrijven. Niemand vertelt je dat hoe gaat het geen vraag is, of dat interessant ook verschrikkelijk kan betekenen. Ik hield een lijst bij van zinnen die niet betekenden wat ze zeiden. Na een jaar stonden er driehonderd op. Na twee jaar vielen ze me niet meer op, en dat, denk ik, was het echte examen.
+h Hoe was het feest? Laten we zeggen dat het ijs snel was gebroken: Marek liet de taart vallen. Nee! Op wie? Op de baas. En? Hij lachte tot hij moest huilen. Daarna pakte hij het grootste stuk van de vloer.
+o Kent u hier iemand, of verstopt u zich ook bij het buffet?
+
+u formal | Official letters | Official letters open with Geachte heer of mevrouw and use fixed phrases: hierbij bevestig ik, tot onze spijt, bij voorbaat dank. The close is hoogachtend or met vriendelijke groet. Mocht u opens a polite if.
+w het verzoek/de verzoeken; de klacht/de klachten; de bijlage/de bijlagen; de verplichting/de verplichtingen; de verordening/de verordeningen; de aanvrager/de aanvragers; informeren; bevestigen; afwijzen; overeenkomstig
+s Hierbij bevestig ik de ontvangst van uw brief. | Hierbij | Daarbij, Hiervan | Hereby is hierbij.
+s Tot onze spijt moeten wij u meedelen dat uw aanvraag is afgewezen. | afgewezen | afwijzen, gewezen af | The ge form of afwijzen is afgewezen.
+s Aarzel niet om contact met mij op te nemen. | op | aan, uit | Contact opnemen splits: op te nemen.
+s Ik zou u dankbaar zijn voor een spoedig antwoord. | dankbaar | dank, bedankt | Grateful is dankbaar.
+s De documenten moeten uiterlijk op 1 maart worden ingediend. | uiterlijk | eindelijk, laatste | At the latest is uiterlijk.
+s Mocht u vragen hebben, bel ons dan. | Mocht | Mag, Moet | Should you have is mocht u hebben.
+r Geachte heer of mevrouw, hierbij maak ik bezwaar tegen uw besluit van 4 mei, waarin mijn aanvraag voor een parkeervergunning is afgewezen. Als reden werd opgegeven dat mijn adres buiten de zone ligt. Volgens de kaart op uw eigen website horen de huisnummers 1 tot en met 30 echter bij de zone; ik woon op nummer 28. Als bijlage stuur ik een kopie van de kaart en van mijn huurcontract mee. Ik verzoek u het besluit te herzien en de ontvangst van deze brief schriftelijk te bevestigen. Hoogachtend, Clara Moreau
+h Uw aanvraag is onvolledig. Wat ontbreekt er? Formulier 12b. Niemand heeft het over dat formulier gehad. Het staat in de brief van de derde. Die brief heb ik nooit gekregen. Daarom hebben we u nog een brief gestuurd. Wanneer? Overmorgen.
+o Uw aanvraag is afgewezen. Waar gaat het over?
+
+u arts | Judge a work | Wat puts a point first: wat opvalt aan de film, is de stilte. Verre van means far from. To succeed in is erin slagen om te. Nauwelijks means hardly.
+w de tentoonstelling/de tentoonstellingen; de roman/de romans; de plot/de plots; de schrijver/de schrijvers; het publiek; het toneel/de tonelen; interpreteren; ontroeren; opmerkelijk; oppervlakkig
+s Nauwelijks een andere roman heeft mij zo beïnvloed. | andere | ander, anders | Roman is a de word, so it is andere.
+s Wat opvalt aan de film, is zijn stilte. | Wat | Dat, Die | What, for an idea, is wat.
+s Het stuk speelt zich af in een hotel aan de rand van een oorlog. | zich | hem, hij | To be set is zich afspelen.
+s De tweede helft is verre van saai: hij is briljant. | verre | ver, verder | Far from being is verre van.
+s De schrijver slaagt erin ons om onszelf te laten lachen. | erin | in, eraan | To succeed in is erin slagen.
+s Het stuk laat het publiek beslissen wie schuldig is. | wie | die, wat | Who, in a question, is wie.
+r Negentig minuten lang gebeurt er in deze film bijna niets: een ouder echtpaar ruimt een huis leeg. Elk voorwerp dat ze oppakken krijgt een paar seconden, een kopje, een schoolrapport, een sleutel die op geen enkel slot meer past. De regisseur vertrouwt erop dat wij uit wat de twee niet zeggen het verhaal van een verloren kind samenstellen. Sommigen zullen zich vervelen. Wie bereid is te kijken, verlaat de bioscoop en belt iemand die hij lang niet heeft gesproken. Eén gebrek mag niet worden verzwegen: de muziek legt uit wat de beelden ons allang hebben verteld.
+h Ik begreep het einde niet. Dat vond ik juist zo goed. Maar wie was die man bij het raam dan? Misschien niemand. Misschien waren wij het, die keken. Dat is een beetje vergezocht. Waarom ging dan op dat moment het licht boven onze stoelen aan?
+o Ik ben er nog stil van. Wat vond jij van het einde?
+
+u register | Tone between the lines | Met alle respect announces a disagreement. Om het zacht uit te drukken warns that it was worse. Dat is allemaal goed en wel, maar dismisses an idea. Small words such as wel, toch and maar change the tone.
+w de ironie; het sarcasme; het understatement/de understatements; het eufemisme/de eufemismen; de connotatie/de connotaties; neerbuigend; bot; insinueren; een blad voor de mond nemen; met een knipoog
+s Met alle respect, dat is onzin. | alle | al, allen | Respect, here, takes alle.
+s Daar kan ik onmogelijk commentaar op geven. | onmogelijk | mogelijk, onmogelijke | Not possibly is onmogelijk.
+s Hij was, om het zacht uit te drukken, niet blij. | uit | op, in | To put it is uitdrukken, and te goes in the middle.
+s Dat is allemaal goed en wel, maar wie gaat het betalen? | wel | beter, veel | The fixed phrase is goed en wel.
+s Deze keer heb je jezelf echt overtroffen. | jezelf | je, zich | Yourself, stressed, is jezelf.
+s Het is niet aan mij om te klagen, maar het dak ontbreekt. | mij | ik, mijn | After aan, me is mij.
+r In ons bedrijf wordt niemand ooit bekritiseerd. Een medewerker die niets presteert, heeft altijd zijn best gedaan. Wie drinkt, was geliefd om zijn gezelligheid, en wie tegenspreekt, wist zijn mening te uiten. De taal van getuigschriften is zo beleefd dat ze een geheime code is geworden, en zoals elke geheime code is die allang gekraakt. Eerlijke lof is daardoor onmogelijk geworden. Toen ik onlangs over een collega schreef dat ze gewoon goed was, belde personeelszaken om te vragen wat ze verkeerd had gedaan.
+h Wat een gewaagde hoed. Gewaagd? De meeste mensen zouden het eerst aan iemand hebben gevraagd. Ik heb het aan iemand gevraagd. En die heeft je zo laten gaan? Dat was jij, vorige week. Dan moet ik heel beleefd zijn geweest.
+o Wat een gewaagde hoed. Heb je die zelf uitgekozen?
+
+u rhetoric | Figures that persuade | A question can make a point: wat heb je aan vrijheid? Contrast works in pairs: niet omdat het makkelijk is, maar omdat het juist is. Wie opens a general truth: wie dat zegt, moet ook ...
+w de retorica; de metafoor/de metaforen; de premisse/de premissen; de drogreden/de drogredenen; de geloofwaardigheid; overreden; een beroep doen op; toegeven; overtuigend; als het ware
+s Wat heeft iemand die niets te eten heeft aan vrijheid? | aan | op, met | To be of use is hebben aan.
+s Niet omdat het makkelijk is, maar omdat het juist is. | omdat | want, daarom | Because, with the verb at the end, is omdat.
+s Toegegeven, het plan heeft zwakke punten; niets doen heeft er meer. | er | die, het | Of them, with a number or amount, is er.
+s Het argument staat of valt met zijn premisse. | valt | val, vallen | One argument falls: valt.
+s Wie dat zegt, moet ook zeggen wat eruit volgt. | eruit | uit, eraan | From it is eruit.
+s Nooit eerder bezaten zo weinig mensen zo veel. | Nooit | Niet, Niets | Never is nooit.
+r Niets overtuigt zoals een voorbeeld, en niets bedriegt zoals een voorbeeld. Wie wil laten zien dat roken onschadelijk is, hoeft ons alleen maar aan zijn opa voor te stellen, vierennegentig jaar, twee pakjes per dag. Die opa bestaat echt; zijn hoest is charmant; en tegenover hem staan alleen cijfers, die nooit iemand een stoel aanbieden. Een goede spreker weet dat en geeft de cijfers een gezicht. Een eerlijke spreker voegt eraan toe hoeveel gezichten er aan de andere kant staan. Jammer dat de tweede zo zelden wordt uitgenodigd.
+h U begint met bedankt dat u er bent. Dat doet iedereen. Precies. Begin met de zin die ze morgen nog moeten weten. En het bedanken? Aan het einde, als ze blij zijn dat u klaar bent. En als ik mijn tekst vergeet? Pauzeer. Het publiek zal het voor diepgang houden.
+o Begint u maar. U hebt dertig seconden om mij te overtuigen.
+
+u law | The language of law | Legal Dutch uses fixed forms: ieder wordt geacht de wet te kennen, tot het tegendeel is bewezen. Unless is tenzij, with the verb at the end. Had he, without als, is had hij.
+w de rechtvaardigheid; het vonnis/de vonnissen; het bewijsstuk/de bewijsstukken; het geweten/de gewetens; het dilemma/de dilemma's; het precedent/de precedenten; aanklagen; rechtvaardigen; aansprakelijk zijn voor; niettegenstaande
+s Onbekendheid met de wet is geen excuus. | geen | niet, nee | No, with a noun, is geen.
+s De verdachte is onschuldig tot het tegendeel is bewezen. | bewezen | bewijzen, bewijst | The past form of bewijzen is bewezen.
+s Had hij gezwegen, dan was hij vrijgesproken. | gezwegen | zwijgen, gezwijgd | The ge form of zwijgen is gezwegen.
+s Het doel heiligt de middelen niet. | heiligt | heilig, heiligen | One aim: heiligt.
+s De verhuurder is aansprakelijk voor schade, tenzij hij het tegendeel kan bewijzen. | tenzij | mits, omdat | Unless is tenzij; mits is provided that.
+s Wat legaal is, is niet per se rechtvaardig. | Wat | Dat, Die | What, for an idea, is wat.
+r Een veerman weigert een passagier over te zetten omdat hij hem herkent: jaren geleden heeft die man zijn vader verraden. De dichtstbijzijnde brug is twee uur verderop; aan de overkant ligt de vrouw van de passagier te bevallen. De wet verplicht de veerman iedereen te vervoeren die betaalt. Op het examen beslissen bijna alle studenten in het voordeel van de passagier, en terecht. Dan stelt de hoogleraar de tweede vraag: en wat zou u doen als u in de boot zat? In dertig jaar, zegt ze, heeft nog nooit iemand daar snel op geantwoord.
+h U zegt dat u de verdachte duidelijk hebt gezien. Ja. 's Nachts, van veertig meter afstand? Er was een straatlantaarn. Die lantaarn is al sinds augustus kapot. Dan was er maanlicht. Volgens de kalender was het nieuwe maan. Dan moet ik een heel goed geheugen hebben.
+o Mag je een wet overtreden om iemand te helpen?
+
+u literature | Literary Dutch | Written stories use the simple past throughout and place words with care. No sooner ... than is nauwelijks ... of. Nothing but is niets dan. Zonder te means without doing.
+w de verteller/de vertellers; de strofe/de strofen; het ritme/de ritmes; de toespeling/de toespelingen; de weemoed; de schemering/de schemeringen; oproepen; vervagen; vluchtig; als het ware
+s Het huis had gewacht, zo leek het hem. | had | heeft, was | It had been waiting is had gewacht.
+s Nauwelijks was de sneeuw gevallen of hij was al verdwenen. | of | toen, dat | After nauwelijks, than is of.
+s Ze sprak over de oorlog zoals anderen over het weer spreken. | zoals | dan, alsof | As, in a comparison, is zoals.
+s Er was niets over dan de geur van regen. | dan | als, maar | Nothing but is niets dan.
+s Hij wist, zonder te weten hoe, dat het voorbij was. | te | om, het | After zonder comes te and a verb.
+s De tijd gaat niet voorbij; wij gaan voorbij. | wij | ons, wie | We, stressed, is wij.
+r 's Avonds, als de straat leegliep, wond de klokkenmaker zijn klokken op, eenenveertig in totaal, en er waren er geen twee die dezelfde tijd aangaven. Vreemden vonden hem slordig. In werkelijkheid was elke klok bij hem achtergelaten door iemand die er niet voor was teruggekomen, en hij had hem stilgezet, of vertraagd, of vooruit laten lopen, precies zoals hij hen zich herinnerde: de ongeduldige weduwe, de jongen die altijd te laat kwam. Slechts één klok liep gelijk. Hij hing met zijn gezicht naar de muur, en als men ernaar vroeg, zei hij dat die van een klant was die nog moest komen.
+h Hoelang hebt u aan de eerste zin gewerkt? Vier jaar. En aan de rest van het boek? Eén zomer. Wat was er mis met de eerste zin? Niets. Er zat alleen nog geen boek achter.
+o U hebt mijn verhaal gelezen. Van wie is de klok die met zijn gezicht naar de muur hangt?
+
+u science | Precision and doubt | Blijken means to turn out: het bleek onjuist. Hoe ... hoe builds pairs. Juist stresses exactly this: juist de uitzonderingen. Als het anders was opens an unreal case.
+w de onzekerheid/de onzekerheden; het verschijnsel/de verschijnselen; de theorie/de theorieën; het experiment/de experimenten; de foutmarge/de foutmarges; de consensus; verifiëren; tegenspreken; contra-intuïtief; in zoverre
+s De afwezigheid van bewijs is geen bewijs van afwezigheid. | geen | niet, nee | Not a, with a noun, is geen.
+s De theorie is even elegant als moeilijk te controleren. | als | dan, of | As ... as is even ... als.
+s Was het anders, dan zouden de planeten niet in hun baan blijven. | zouden | zou, zullen | Planeten is more than one: zouden.
+s Hoe nauwkeuriger men meet, hoe meer men twijfelt. | nauwkeuriger | nauwkeurig, nauwkeurigst | The more precisely is hoe nauwkeuriger.
+s Wat lang als zeker gold, bleek onjuist. | bleek | bleken, blijkt te | It turned out is bleek.
+s Juist de uitzonderingen interesseren ons. | interesseren | interesseert, interesse | Exceptions are more than one: interesseren.
+r Een museum van mislukte experimenten zou het grootste gebouw ter wereld moeten zijn. In de hal zou een waarschuwing hangen: hier was niets voor niets. Want wie alleen successen zou publiceren, zou de rest van ons veroordelen om alle mislukkingen te herhalen. Toch is dat precies wat er gebeurt, want bijna geen tijdschrift drukt een resultaat af dat luidt: het werkte niet. Zo wordt dezelfde doodlopende weg in tien laboratoria tegelijk bewandeld, en elk denkt dat het alleen is. Twijfel heeft een goede naam in de wetenschap. Wat haar ontbreekt, is een adres.
+h Wanneer wist u dat u gelijk had? Dat weet ik nog steeds niet. Maar u hebt de prijs. De prijs is voor de vraag. En als iemand u morgen weerlegt? Dan hoop ik dat ze me voor het feest uitnodigen.
+o Ik heb al veel theorieën gehoord. Waarom is die van u beter?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: wie het kleine niet eert, is het grote niet weerd. Hoe vreemd het ook klinkt means strange as it may sound. Wie opens a general truth.
+w het spreekwoord/de spreekwoorden; de wijsheid/de wijsheden; het gebruik/de gebruiken; het erfgoed; de identiteit/de identiteiten; het vaderland/de vaderlanden; doorgeven; bewaren; wortel schieten; sinds mensenheugenis
+s Elke taal ziet de wereld een beetje anders. | Elke | Elk, Alle | Taal is a de word, so it is elke.
+s Hoe vreemd het ook klinkt, ik droom in beide talen. | klinkt | klinken, klank | It sounds is het klinkt.
+s Je kunt een dorp verlaten, maar het dorp verlaat jou niet. | jou | jij, jouw | The one who is left, stressed, is jou.
+s Wat niet wordt opgeschreven, gaat gemakkelijk verloren. | verloren | verliezen, verlies | To get lost is verloren gaan.
+s Wie mee kan lachen, is nooit een vreemde. | Wie | Die, Wat | Whoever is wie.
+s De reis eindigt hier niet; ze wordt alleen stiller. | stiller | stil, stilst | Quieter ends in er.
+r Er zijn woorden die slecht reizen. Eén noemt het licht dat door bladeren valt, een ander het verlangen naar een plek waar je nooit bent geweest. Verzamelaars noemen ze graag als bewijs dat elk volk anders voelt. Ik geloof het tegendeel. Wie het woord uitgelegd krijgt, knikt; hij kende het gevoel allang en miste alleen het handvat om het op te pakken. Een taal leren is dus niet verhuizen naar een andere wereld. Het is in je eigen huis een kamer vinden waarvan je de deur altijd voor een muur had aangezien.
+h Mijn oma was de laatste in het dal die het sprak. Heb je haar opgenomen? Drie zomers lang. Wat zei ze? Vooral recepten, en scheldwoorden. En wat heb je ervan geleerd? Dat je alleen echt goed kunt vloeken in de taal waarin je klein was.
+o Is er in jouw taal een woord dat je in alle andere mist?
+
+m desk | Goedemorgen! Hoe heet u?
+m clothes | Goedemorgen! Zoekt u iets?
+m hotel | Goedenavond! Hebt u gereserveerd?
+m emergency | Alarmcentrale, 112. Wat is er gebeurd?
+m office | Goedemorgen! Hebt u een afspraak?
+m class | Welkom bij de cursus! Wat studeert u?
+m story | Het is nacht. Je bent alleen in de stad. Je ziet een open deur. Wat doe je?
+m free | Hoi! Hoe gaat het vandaag met je?
+m phone | Klantenservice, goedemorgen. Wat kan ik voor u doen?
+m meeting | We zijn er allemaal. Begint u?
