@@ -18,7 +18,7 @@ from aditok.config import ROOT, get_settings
 from aditok.course import extend
 
 FOLDER = ROOT / "content"
-ENDINGS = (".", "?", "!")
+ENDINGS = (".", "?", "!", "。", "？", "！", "؟", "।")
 
 
 def courses() -> list[dict[str, Any]]:
@@ -81,7 +81,7 @@ def check_answer(kind: str, body: dict[str, Any]) -> list[str]:
         end = str(body.get("end", ""))
         if end not in ENDINGS:
             problems.append("the sentence needs an end mark")
-        whole = " ".join(answer) + end
+        whole = body.get("join", " ").join(answer) + end
     elif kind in ("type", "dictate"):
         whole = answer[0]
         if whole[-1:] not in ENDINGS:
@@ -234,6 +234,12 @@ def bundle() -> dict[str, Any]:
     problems = check(course)
     if problems:
         raise ValueError("Course not written:\n" + "\n".join(problems))
+    text = (FOLDER / "scenes.json").read_text(encoding="utf-8")
+    return packed(course, json.loads(text)["scenes"])
+
+
+def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, Any]:
+    """A course as the app reads it."""
 
     def activity(lesson_id: UUID, a: dict[str, Any]) -> dict[str, Any]:
         activity_id = stable_id(str(lesson_id), a["key"])
@@ -265,6 +271,7 @@ def bundle() -> dict[str, Any]:
                 "id": str(stable_id(course["language"], "item", item["key"])),
                 "kind": item["kind"],
                 "name": item["name"],
+                **({"cefr": item["cefr"]} if item["cefr"] != "A1" else {}),
                 "detail": item.get("detail") or {},
             }
             for item in course["items"]
@@ -278,10 +285,11 @@ def bundle() -> dict[str, Any]:
                 "writing_task": unit.get("writing_task"),
                 "scene_key": unit.get("scene"),
                 "lessons": [lesson(unit, x) for x in unit["lessons"]],
+                **({"culture": unit["culture"]} if unit.get("culture") else {}),
             }
             for unit in course["units"]
         ],
-        "scenes": json.loads((FOLDER / "scenes.json").read_text(encoding="utf-8"))["scenes"],
+        "scenes": scenes,
     }
 
 

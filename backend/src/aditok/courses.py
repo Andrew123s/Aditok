@@ -1,0 +1,333 @@
+"""Joins the shared plan with each language's own text and builds the courses for the app.
+
+    aditok-courses OUT       writes one file per course and the list of them
+    aditok-courses --check   only says what is wrong
+
+`courses/plan.txt` says in English what every course teaches. `courses/xx.txt` says the same in one
+language, in the same order. English has no other language to be taught in, so it is taught once in
+each of the others: there the meaning comes from that language's file.
+"""
+
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+from aditok.config import ROOT
+from aditok.content import check, courses, packed
+from aditok.course import Part, Tongue, build_unit, items_of, split
+from aditok.readings import readings
+
+FOLDER = ROOT / "courses"
+LEVELS = ("Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2")
+LANGUAGES: dict[str, tuple[str, str]] = {  # name in English, name of its own
+    "en": ("English", "English"),
+    "de": ("German", "Deutsch"),
+    "fr": ("French", "Français"),
+    "es": ("Spanish", "Español"),
+    "cs": ("Czech", "Čeština"),
+    "it": ("Italian", "Italiano"),
+    "pt": ("Portuguese", "Português"),
+    "nl": ("Dutch", "Nederlands"),
+    "ja": ("Japanese", "日本語"),
+    "ko": ("Korean", "한국어"),
+    "zh": ("Mandarin Chinese", "中文"),
+    "ar": ("Arabic", "العربية"),
+    "ru": ("Russian", "Русский"),
+    "tr": ("Turkish", "Türkçe"),
+    "hi": ("Hindi", "हिन्दी"),
+    "sw": ("Swahili", "Kiswahili"),
+}
+ARTICLES: dict[str, tuple[str, ...]] = {
+    "de": ("der", "die", "das"),
+    "fr": ("le", "la"),
+    "es": ("el", "la"),
+    "pt": ("o", "a"),
+    "it": ("il", "la", "lo"),
+    "nl": ("de", "het"),
+}
+WITHOUT_SPACES = {"ja", "zh"}
+
+
+def tongue(code: str) -> Tongue:
+    return Tongue(
+        LANGUAGES[code][0],
+        ARTICLES.get(code, ()),
+        "" if code in WITHOUT_SPACES else " ",
+        readings(code),
+    )
+
+
+def lines(path: Path) -> list[tuple[int, str, str]]:
+    found = []
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if line.strip() and not line.startswith("#"):
+            kind, _, rest = line.partition(" ")
+            found.append((number, kind, rest.strip()))
+    return found
+
+
+def read_plan() -> list[Part]:
+    units: list[Part] = []
+    level = ""
+    questions: list[Part] = []
+    for number, kind, rest in lines(FOLDER / "plan.txt"):
+        f = split(rest)
+        try:
+            if kind == "level":
+                level = f[0]
+            elif kind == "unit":
+                units.append(
+                    {"level": level, "key": f[0], "title": f[1], "words": [], "says": []}
+                    | {"read": None, "hear": None}
+                )
+            elif kind == "w":
+                for word in split(rest, ";"):
+                    picture, _, english = word.partition(" ")
+                    if picture.isascii():
+                        picture, english = "", word
+                    units[-1]["words"].append((picture, english))
+            elif kind == "s":
+                units[-1]["says"].append(rest)
+            elif kind in ("r", "h"):
+                questions = []
+                units[-1]["read" if kind == "r" else "hear"] = {
+                    "title": f[0],
+                    "text": f[1],
+                    "questions": questions,
+                }
+            elif kind == "q":
+                questions.append({"ask": f[0], "right": f[1], "wrong": split(f[2], ",")})
+            elif kind == "t":
+                units[-1]["write"] = rest
+            elif kind == "x":
+                units[-1]["scene"] = rest
+            else:
+                raise ValueError(f"unknown line kind {kind!r}")
+        except (ValueError, IndexError) as error:
+            raise ValueError(f"plan.txt, line {number}: {error}") from error
+    return units
+
+
+def read_language(code: str) -> dict[str, Part]:
+    units: dict[str, Part] = {}
+    unit: Part = {}
+    for number, kind, rest in lines(FOLDER / f"{code}.txt"):
+        f = split(rest)
+        try:
+            if kind == "u":
+                unit = units[f[0]] = {"title": f[1], "text": f[2], "words": [], "says": []}
+            elif kind == "w":
+                for word in split(rest, ";"):
+                    one, _, plural = word.partition("/")
+                    unit["words"].append((one.strip(), plural.strip()))
+            elif kind == "s":
+                wrong = split(f[2].replace("、", ","), ",")
+                unit["says"].append((f[0], f[1], wrong, f[3]))
+            elif kind == "m":
+                units.setdefault("", {})[f[0]] = f[1]
+            elif kind in ("r", "h", "o", "c"):
+                unit[kind] = rest
+            elif kind == "letters":
+                signs = [split(x, "=") for x in split(f[2], ";")]
+                unit.setdefault("letters", []).append((f[0], f[1], signs))
+            else:
+                raise ValueError(f"unknown line kind {kind!r}")
+        except (ValueError, IndexError) as error:
+            raise ValueError(f"{code}.txt, line {number}: {error}") from error
+    return units
+
+
+def joined(plan: Part, own: Part, code: str, base: Part | None) -> Part:
+    """One unit in the form that aditok.course builds from. `base` gives the meanings."""
+    how, key = tongue(code), plan["key"]
+    counts = {"words": len(plan["words"]), "says": len(plan["says"])}
+    for part, count in counts.items():
+        for name, unit in ((code, own), ("the base", base)):
+            if unit and len(unit[part]) != count:
+                raise ValueError(f"{code}/{key}: {name} has {len(unit[part])} {part}, not {count}")
+    name = LANGUAGES[code][0]
+    say_in = (lambda n: whole_of(base["says"][n][0])) if base else (lambda n: plan["says"][n])
+
+    def text(kind: str, line: str) -> Part | None:
+        if not plan[kind] or line not in own:
+            return None
+        fill = json.loads(json.dumps(plan[kind]).replace("{L}", name))
+        return {**fill, "english": fill["text"], "text": own[line]}
+
+    return {
+        "level": plan["level"],
+        "key": key,
+        "title": plan["title"],
+        "example": how.gap.join(own["says"][0][0].split()),
+        "grammar": {"key": f"grammar-{key}", "title": own["title"], "text": own["text"]},
+        "words": [
+            {"key": f"{key}-{n}", "picture": picture, "german": word, "plural": plural}
+            | {"english": base["words"][n][0] if base else english}
+            | how.readings(word)
+            for n, ((picture, english), (word, plural)) in enumerate(
+                zip(plan["words"], own["words"], strict=True)
+            )
+        ],
+        "says": [
+            {"key": f"{key}-{n}", "german": said, "english": say_in(n), "focus": focus}
+            | {"wrong": wrong, "hint": hint}
+            for n, (said, focus, wrong, hint) in enumerate(own["says"])
+        ],
+        "read": text("read", "r"),
+        "hear": text("hear", "h"),
+        "write": plan.get("write"),
+        "scene": plan.get("scene"),
+    }
+
+
+def whole_of(sentence: str) -> str:
+    """Japanese and Chinese sentences are written with spaces in the files."""
+    return re.sub(r"(?<=[^\x00-\u2e7f]) (?=[^\x00-\u2e7f])", "", sentence)
+
+
+def letters(unit_key: str, own: Part) -> tuple[list[Part], list[Part]]:
+    """Lessons for a script the learner cannot read yet, and what they teach."""
+    lessons, items = [], []
+    for n, (title, text, signs) in enumerate(own.get("letters", [])):
+        item = f"letters-{unit_key}-{n}"
+        items.append({"key": item, "kind": "letters", "name": title, "cefr": "Pre-A1"})
+        activities = []
+        for i, (sign, sound) in enumerate(signs):
+            others = [signs[(i + step) % len(signs)] for step in (2, 5, 7)]
+            for kind, asked, right, wrong in (
+                ("sound", sign, sound, [x[1] for x in others]),
+                ("sign", sound, sign, [x[0] for x in others]),
+            ):
+                options = list(dict.fromkeys([right, *wrong]))[:4]
+                by = (i * 3 + len(kind)) % len(options)
+                activities.append(
+                    {
+                        "key": f"{kind}-{n}-{i}",
+                        "kind": "read" if kind == "sound" else "sign",
+                        "skill": "reading",
+                        "items": [item],
+                        "body": {
+                            "prompt": "How does this sound?"
+                            if kind == "sound"
+                            else f"Which one sounds like: {asked}?",
+                            "options": options[by:] + options[:by],
+                            "answer": [right],
+                            "hint": "Not that one. Look at the list once more: "
+                            + ", ".join(f"{a} {b}" for a, b in signs[max(0, i - 1) : i + 2]),
+                            "praise": f"Right. {sign} is {sound}.",
+                        }
+                        | ({"text": sign} if kind == "sound" else {}),
+                    }
+                )
+        activities.sort(key=lambda a: a["kind"] == "sign")
+        lessons.append(
+            {"key": f"letters-{n}", "title": title, "minutes": max(3, len(signs) // 2)}
+            | {"intro": {"title": title, "text": text, "signs": signs}, "activities": activities}
+        )
+    return lessons, items
+
+
+def build(code: str, base: str | None = None) -> Part:
+    """A whole course: every level in order."""
+    own = read_language(code)
+    own.pop("", None)
+    meanings = read_language(base) if base else {}
+    how = tongue(code)
+    units, items = [], []
+    planned = [p for p in read_plan() if p["key"] in own]
+    unknown = own.keys() - {p["key"] for p in planned}
+    if unknown:
+        raise ValueError(f"{code}.txt: not in the plan: {', '.join(sorted(unknown))}")
+    parts = [
+        joined(p, own[p["key"]], code, meanings.get(p["key"]))
+        for p in planned
+        if not base or p["key"] in meanings
+    ]
+    pictures = Counter(w["picture"] for part in parts for w in part["words"])
+    for part in parts:
+        built = build_unit(part, pictures, how)
+        extra, teaches = letters(part["key"], own[part["key"]])
+        built["lessons"] = extra + built["lessons"]
+        built["culture"] = own[part["key"]].get("c")
+        units.append(built)
+        items += teaches + items_of(part)
+    taught_in = base or "en"
+    return {
+        "key": f"{code}-from-{taught_in}",
+        "language": code,
+        "language_name": LANGUAGES[code][0],
+        "name": LANGUAGES[code][0],
+        "items": items,
+        "units": units,
+    }
+
+
+def german() -> Part:
+    """The hand-made A1 course keeps its lessons and their ids. The other levels go around it."""
+    a1, rest = courses()[0], build("de")
+    by_level = sorted([*a1["units"], *rest["units"]], key=lambda u: LEVELS.index(u["cefr"]))
+    return {**a1, "items": a1["items"] + rest["items"], "units": by_level}
+
+
+def openings(code: str) -> dict[str, str]:
+    own = read_language(code)
+    return own.get("", {}) | {
+        p["scene"]: own[p["key"]]["o"]
+        for p in read_plan()
+        if p.get("scene") and "o" in own.get(p["key"], {})
+    }
+
+
+def scenes(code: str) -> list[dict[str, str]]:
+    """Every scene, with Mara's first words where the language file has them."""
+    listed = json.loads((ROOT / "content" / "scenes.json").read_text(encoding="utf-8"))["scenes"]
+    said = openings(code)
+    if code != "de":
+        listed = [{**s, "opening": ""} for s in listed]
+    more = json.loads((FOLDER / "scenes.json").read_text(encoding="utf-8"))["scenes"]
+    own = {s["key"] for s in listed}
+    listed = listed + [{**s, "opening": ""} for s in more if s["key"] not in own]
+    return [{**s, "opening": s["opening"] or said.get(s["key"], "")} for s in listed]
+
+
+def every() -> list[tuple[str, str | None]]:
+    present = [code for code in LANGUAGES if (FOLDER / f"{code}.txt").exists()]
+    bases = [(code, None) for code in present if code != "en"]
+    return bases + [("en", code) for code, _ in bases if "en" in present]
+
+
+def main() -> None:
+    problems: list[str] = []
+    out = None if sys.argv[1:] == ["--check"] else Path(sys.argv[1])
+    listed = []
+    for code, base in every():
+        try:
+            course = german() if code == "de" else build(code, base)
+        except ValueError as error:
+            problems.append(str(error))
+            continue
+        problems += [f"{course['key']}: {p}" for p in check(course)]
+        written: dict[str, Any] = packed(course, scenes(code))
+        levels = [x for x in LEVELS if any(u["cefr"] == x for u in course["units"])]
+        listed.append(
+            {"id": written["id"], "language_code": code, "name": course["name"]}
+            | {"own_name": LANGUAGES[code][1], "taught_in": base or "en"}
+            | {"taught_in_name": LANGUAGES[base or "en"][1], "levels": levels}
+            | {"units": len(course["units"]), "file": f"{course['key']}.json"}
+        )
+        if out:
+            text = json.dumps(written, ensure_ascii=False, separators=(",", ":"))
+            (out / f"{course['key']}.json").write_text(text + "\n", encoding="utf-8")
+        print(f"{course['key']}: {len(course['units'])} units, {', '.join(levels)}")
+    if out:
+        text = json.dumps(listed, ensure_ascii=False, indent=1)
+        (out / "courses.json").write_text(text + "\n", encoding="utf-8")
+    if problems:
+        sys.exit("\n".join(problems))
+
+
+if __name__ == "__main__":
+    main()

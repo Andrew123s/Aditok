@@ -1,0 +1,531 @@
+# Spanish. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Hola works with everyone. Buenos días is for the morning, buenas tardes for the afternoon, buenas noches for the evening and night. Questions and calls also start with an upside-down mark: ¿ and ¡.
+w hola; adiós; gracias; por favor; sí; no; buenos días; buenas noches
+s ¡Buenos días, Anna! | Buenos | Buenas, Bueno | In the morning it is buenos días.
+s Sí, por favor. | Sí | No, Si | Yes is sí, with an accent.
+s No, gracias. | gracias | gracia, favor | Thank you is gracias.
+s ¡Adiós, hasta mañana! | hasta | para, en | See you, or until, is hasta.
+c In Spain and Latin America people often greet with one or two kisses on the cheek, or a hug among friends.
+
+u iam | Soy, eres, es | To be: soy (I am), eres (you are), es (he, she or this is). The verb already tells who it is, so yo and tú are often left out.
+w yo; tú; la mujer/las mujeres; el hombre/los hombres; el niño/los niños; el amigo/los amigos; el nombre/los nombres; qué
+s Soy Anna. | Soy | Eres, Es | I am is soy.
+s ¿Eres Paul? | Eres | Soy, Es | You are is eres.
+s Este es mi amigo. | es | eres, soy | This is: este es.
+s ¿Cómo te llamas? | te | me, se | With tú, the small word is te.
+
+u count | Numbers and prices | After a number, the noun gets an s: dos hijos. A noun that ends in a consonant gets es. For a price ask cuánto cuesta.
+w uno; dos; tres; cuatro; cinco; seis; siete; ocho; nueve; diez
+s Tengo dos hijos. | hijos | hijo, hija | After dos, the noun gets an s.
+s Tres cafés, por favor. | cafés | café, cafeses | After tres, the noun gets an s.
+s ¿Cuánto cuesta? | Cuánto | Cómo, Qué | How much is cuánto.
+s Cuesta cinco euros. | euros | euro, euras | Five euros: more than one gets an s.
+
+u things | El and la | Every noun is an el word or a la word: el libro, la casa. The adjective follows and matches: el libro rojo, la casa roja. Grande and azul stay the same.
+w el agua; el café/los cafés; el pan/los panes; la casa/las casas; el coche/los coches; el libro/los libros; rojo; azul; grande; pequeño
+s Este es un libro. | un | una, unos | Libro is an el word, so it is un.
+s La casa es grande. | La | El, Las | Casa is a la word.
+s El coche es rojo. | rojo | roja, rojos | Coche is an el word, so it is rojo.
+s Quisiera agua, por favor. | Quisiera | Quiere, Quieres | I would like is quisiera.
+
+u introduce | Verbs in -ar | Verbs such as hablar end in o for yo, as for tú and a for él or ella: hablo, hablas, habla. Vivir ends in o, es, e: vivo, vives, vive. In Spanish you have years: tengo treinta años.
+w el país/los países; la ciudad/las ciudades; el idioma/los idiomas; hablar; vivir; el año/los años; el teléfono/los teléfonos; la dirección/las direcciones; viejo; joven; aquí; un poco
+s Vivo en Berlín. | Vivo | Vives, Vive | For I, this verb ends in o.
+s Hablas muy bien. | Hablas | Hablo, Habla | For you, this verb ends in as.
+s Es de España. | Es | Soy, Eres | Where someone comes from: es de.
+s ¿Dónde vives? | vives | vivo, vive | For you, this verb ends in es.
+s Somos de Inglaterra. | Somos | Son, Soy | We are is somos.
+s Tengo treinta años. | Tengo | Soy, Tiene | In Spanish you have years: tengo.
+r ¡Hola! Me llamo Lena y soy de Polonia. Ahora vivo aquí. Hablo polaco, inglés y un poco de español. Mi amigo se llama Paul. Tiene veinte años.
+h ¡Buenos días! Soy Tom. ¿Cómo te llamas? Me llamo Sara. ¿De dónde eres, Sara? Soy de Italia, pero vivo en Berlín.
+o ¡Hola! Soy Mara. ¿Cómo te llamas?
+
+u family | Tener and mi, mis | To have: tengo, tienes, tiene, tenemos, tienen. My is mi for one and mis for more than one: mi hermano, mis padres. Not is no before the verb, and un is often left out: no tiene perro.
+w la familia/las familias; el hermano/los hermanos; la hermana/las hermanas; la madre/las madres; el padre/los padres; el abuelo/los abuelos; la abuela/las abuelas; el hijo/los hijos; la hija/las hijas; el perro/los perros; el gato/los gatos; casado
+s Tengo un hermano y una hermana. | una | un, unas | Hermana is a la word, so it is una.
+s Ella tiene una hija. | tiene | tengo, tienes | She has is ella tiene.
+s Mi padre es muy simpático. | Mi | Mis, Me | One father: mi.
+s Él no tiene perro. | no | nada, sin | Not is no, before the verb.
+s ¿Tienes un gato? | Tienes | Tiene, Tengo | You have is tienes.
+s Mis padres viven en Roma. | viven | vive, vivimos | Parents are more than one, so it is viven.
+r Me llamo Jonas. Mi familia es grande. Tengo dos hermanos y una hermana. Mi hermana se llama Mia y está casada. Tiene un hijo. Mis padres tienen un perro, pero no tienen gato.
+h Esta es mi madre. Se llama Karin. Y este es mi hermano Felix. Tiene veinte años. No tengo hermanas, pero tengo un gato.
+o ¿Tienes hermanos?
+
+u home | Ser, estar, hay | Spanish has two words for to be. Ser says what something is like: la cocina es pequeña. Estar says where it is: ¿dónde está el baño? There is and there are are both hay.
+w el piso/los pisos; la habitación/las habitaciones; la cocina/las cocinas; el baño/los baños; la cama/las camas; la silla/las sillas; la mesa/las mesas; la lámpara/las lámparas; la ventana/las ventanas; el jardín/los jardines; nuevo; caro
+s La mesa es nueva. | nueva | nuevo, nuevas | Mesa is a la word, so it is nueva.
+s La cocina es pequeña. | es | está, son | What something is like takes es.
+s La habitación tiene dos ventanas. | ventanas | ventana, ventanos | After dos, the noun gets an s.
+s ¿Dónde está el baño? | está | es, hay | Where something is takes está.
+s La lámpara está en la mesa. | está | es, son | Where something is takes está.
+s Nuestro piso no tiene jardín. | Nuestro | Nuestra, Nuestros | Piso is an el word, so it is nuestro.
+r El piso tiene dos habitaciones, una cocina y un baño. El baño es pequeño, pero la cocina es grande y nueva. Hay un jardín. El piso no es caro.
+h Mi habitación es pequeña pero bonita. Tengo una cama, una mesa y dos sillas. La lámpara es nueva. La ventana es muy grande.
+o ¡Buenos días! Este es el piso. ¿Qué quiere saber?
+
+u food | Verbs for eating and prices | Comer and beber end in o, es, e: como, comes, come. Cuesta is for one thing, cuestan for more than one. Quisiera is the polite way to order.
+w el queso/los quesos; la manzana/las manzanas; el huevo/los huevos; la leche; el té/los tés; la sopa/las sopas; la tarta/las tartas; la carne; la cuenta/las cuentas; comer; beber; rico
+s Quisiera un café, por favor. | un | una, unos | Café is an el word, so it is un.
+s No como carne. | como | come, comes | For I, this verb ends in o.
+s ¿Bebes té? | Bebes | Bebo, Bebe | For you, this verb ends in es.
+s Las manzanas cuestan dos euros. | cuestan | cuesta, cuesto | More than one apple, so it is cuestan.
+s La sopa está muy rica. | está | es, estás | How food tastes takes está.
+s ¡La cuenta, por favor! | La | El, Las | Cuenta is a la word.
+r Hoy Ben hace una sopa. Necesita leche y queso. Todavía tiene pan en casa, pero no tiene huevos. En el supermercado, el queso cuesta tres euros. Ben también compra una tarta.
+h Buenos días, ¿qué desea? Quisiera un té y una tarta, por favor. ¿Con leche? No, gracias. Son cinco euros.
+o ¡Buenos días! ¿Qué desea?
+
+u time | Levantarse and clock times | Me levanto means I get up: me for yo, te for tú, se for él or ella. For clock times use a las: a las siete. For days use el: el lunes.
+w el reloj/los relojes; el día/los días; la tarde/las tardes; la semana/las semanas; el fin de semana/los fines de semana; el desayuno/los desayunos; hoy; mañana; dormir; levantarse; trabajar; tarde
+s Me levanto a las siete. | Me | Te, Se | For I, the small word is me.
+s ¿Qué hora es? | hora | horas, tiempo | What time is qué hora.
+s Trabajo el lunes. | el | en, a | On Monday is el lunes.
+s Por la noche leo un libro. | leo | lee, lees | For I, this verb ends in o.
+s Ella duerme hasta las diez. | duerme | dorme, duermo | In dormir, o becomes ue: duerme.
+s Hoy no trabajo. | trabajo | trabaja, trabajas | For I, this verb ends in o.
+r El lunes Nina se levanta a las seis. Bebe café, pero no desayuna. Trabaja hasta las cinco. Por la noche cocina y lee un libro. Se duerme a las once.
+h ¿Tienes tiempo el sábado? No, el sábado trabajo. ¿Y el domingo? Sí, el domingo tengo tiempo. Bien, a las tres en el café.
+o ¿Tienes tiempo este fin de semana?
+
+u freetime | Saber, querer, gustar | After sé (I can, I know how to) and quiero (I want), the second verb keeps its basic form: sé nadar. I like is me gusta: it pleases me. With things in the plural it is me gustan.
+w el fútbol; la música; la película/las películas; la guitarra/las guitarras; nadar; bailar; cocinar; leer; jugar; la bicicleta/las bicicletas; aburrido; genial
+s Sé nadar bien. | nadar | nado, nada | After sé, the second verb keeps its basic form.
+s ¿Sabes tocar la guitarra? | Sabes | Sabe, Sé | You know how to is sabes.
+s Él quiere ir al cine. | quiere | quiero, quieres | He wants is quiere.
+s Me gusta jugar al fútbol. | gusta | gusto, gustan | It pleases me: me gusta.
+s Por la noche escuchamos música. | escuchamos | escuchan, escucho | For we, this verb ends in amos.
+s La película no es aburrida. | aburrida | aburrido, aburridas | Película is a la word, so it is aburrida.
+r El sábado Tim juega al fútbol. Por la noche quiere bailar, pero no sabe bailar bien. El domingo lee un libro o cocina con amigos. No le gustan los museos. Son aburridos.
+h ¿Quieres ir al cine hoy? No, quiero nadar. Yo no sé nadar. ¡Entonces podemos cocinar juntos!
+o ¿Qué te gusta hacer?
+
+u city | Asking the way | Ask with dónde está. A polite command changes the ending: siga (go on), gire (turn). There is is hay, but for one particular place use está. A and el join to al, de and el join to del.
+w la estación/las estaciones; el banco/los bancos; el hospital/los hospitales; el parque/los parques; la farmacia/las farmacias; la escuela/las escuelas; el hotel/los hoteles; el puente/los puentes; a la izquierda; a la derecha; todo recto; lejos
+s ¿Dónde está la estación? | la | el, las | Estación is a la word.
+s Siga todo recto, por favor. | Siga | Sigue, Sigo | The polite command is siga.
+s El banco está a la izquierda. | está | es, hay | Where something is takes está.
+s Aquí hay un parque. | hay | es, está | There is is hay.
+s ¿El hotel está lejos de aquí? | lejos | largo, cerca | Far is lejos.
+s Lo siento, no entiendo. | entiendo | entendo, entiende | In entender, e becomes ie: entiendo.
+r En nuestra calle hay una escuela, un banco y un parque. La farmacia está a la izquierda, el hotel está a la derecha. La estación no está lejos: siga todo recto diez minutos. Aquí no hay hospital.
+h Perdone, ¿dónde está el banco? Siga todo recto y luego a la izquierda. ¿Está lejos? No, solo cinco minutos. ¡Muchas gracias!
+o ¡Hola! ¿Puedo ayudarle?
+
+u travel | Ir en, ir a | To go: voy, vas, va, vamos, van. By train is en tren, to a place is a: vamos a Roma. For the weather use hace: hace frío.
+w el tren/los trenes; el autobús/los autobuses; el avión/los aviones; el billete/los billetes; la maleta/las maletas; el pasaporte/los pasaportes; las vacaciones; el mar/los mares; la montaña/las montañas; la lluvia; rápido; frío
+s Voy al trabajo en tren. | en | con, por | By train is en tren.
+s Mañana volamos a Roma. | a | en, para | To a city is a.
+s ¿Cuándo sale el autobús? | sale | salgo, salen | One bus leaves: sale.
+s Un billete a Berlín, por favor. | billete | billeta, billetes | One ticket is un billete.
+s Mi maleta es demasiado grande. | es | está, son | What something is like takes es.
+s En invierno hace frío. | hace | es, está | For the weather, Spanish says hace.
+r Querida abuela: estamos en Italia, en la playa. El agua está caliente, pero hoy hace frío y llueve. Mañana vamos a Roma en autobús. El viernes volamos a casa. Emma
+h ¿Cuándo sale el tren a Berlín? A las diez. ¿Cuánto cuesta un billete? Treinta euros. ¿El tren es rápido? Sí, solo dos horas.
+o ¡Buenos días! ¿Adónde quiere ir?
+
+u health | Me duele and tener que | My head hurts is me duele la cabeza: the head hurts me. To have to is tener que and a basic verb: tengo que ir. Deber means must or should.
+w la cabeza/las cabezas; la pierna/las piernas; el brazo/los brazos; la mano/las manos; el ojo/los ojos; el diente/los dientes; el médico/los médicos; la fiebre; el medicamento/los medicamentos; la cita/las citas; enfermo; cansado
+s Tengo fiebre. | Tengo | Estoy, Soy | You have a fever: tengo.
+s Me duele la cabeza. | duele | duelo, duelen | One head hurts: duele.
+s Tienes que ir al médico. | que | de, a | To have to is tener que.
+s Él tiene que quedarse en la cama. | quedarse | queda, quedo | After tiene que, the verb keeps its basic form.
+s ¿Puedo sentarme aquí? | Puedo | Podo, Puede | May I is puedo.
+s Necesito una cita. | Necesito | Necesita, Necesitas | For I, this verb ends in o.
+r Buenos días, señora Weber. Estoy enfermo. Tengo fiebre y me duele la cabeza. Tengo una cita con el médico a las once. Hoy no puedo trabajar. Ali
+h ¿Qué le pasa? Me duele el brazo. ¿Desde cuándo? Desde hace tres días. ¿Tiene fiebre? No. Bien. Tome este medicamento dos veces al día.
+o ¡Buenos días! ¿Qué le pasa?
+
+u work | Jobs, porque, plans | For a job, Spanish uses no article: es profesor. Because is porque, in one word; why is por qué. For plans, use voy a and a basic verb: te voy a llamar.
+w el trabajo/los trabajos; la oficina/las oficinas; el profesor/los profesores; la universidad/las universidades; el estudiante/los estudiantes; el ordenador/los ordenadores; el compañero/los compañeros; el dinero; el examen/los exámenes; aprender; llamar; la pausa/las pausas
+s Aprendo porque quiero trabajar aquí. | porque | pero, para | Because is porque.
+s Ella trabaja en una oficina. | trabaja | trabajo, trabajan | For she, this verb ends in a.
+s ¿Cuál es su trabajo? | su | sus, tu | Your, for a stranger, is su.
+s Él es profesor. | es | está, hay | A job takes es, without an article.
+s Mañana te voy a llamar. | voy | va, ir | I am going to is voy a.
+s Mi ordenador no funciona. | funciona | funcionan, funciono | One computer works: funciona.
+r Samira es estudiante. El fin de semana trabaja en un café porque necesita dinero. El trabajo no es aburrido porque sus compañeros son simpáticos. El jueves tiene un examen.
+h Buenos días, soy la nueva compañera. ¡Bienvenida! Esta es su oficina y este es su ordenador. ¿Cuándo hacemos una pausa? A las doce.
+o ¡Hola! Eres nuevo aquí, ¿no?
+
+u past | The past: comí, fui | For what you did, verbs in ar end in é, aste, ó, amos: compré, compraste, compró, compramos. Verbs in er and ir end in í, iste, ió, imos: comí. Ir is irregular: fui, fuiste, fue, fuimos.
+w ayer; la semana pasada; el regalo/los regalos; la pizza/las pizzas; la nieve; la foto/las fotos; comprar; ver; ir; encontrarse; el museo/los museos; la noche/las noches
+s Ayer comí una pizza. | comí | como, comió | I ate is comí.
+s Fuimos a casa. | Fuimos | Vamos, Fueron | We went is fuimos.
+s ¿Viste la película? | Viste | Vi, Ves | You saw is viste.
+s Ella compró un regalo. | compró | compra, compré | She bought is compró, with an accent.
+s ¿Qué hiciste el fin de semana? | hiciste | haces, hizo | You did is hiciste.
+s La semana pasada no trabajé. | trabajé | trabajo, trabajó | I worked is trabajé.
+r Ayer Oskar se levantó a las diez. Comió pan y bebió café. Luego fue a la ciudad y compró un regalo. Por la noche vio una película con amigos.
+h ¿Qué hiciste el sábado? Fui a Roma. ¡Qué bien! ¿Y qué hiciste allí? Fui a un museo e hice muchas fotos.
+o ¿Qué hiciste el fin de semana?
+
+u compare | Más, menos, tan ... como | Compare with más ... que and menos ... que. As ... as is tan ... como. The most is el más or la más. Good and bad are special: mejor, peor.
+w barato; pesado; ligero; tranquilo; ruidoso; cómodo; el precio/los precios; el tamaño/los tamaños; la calidad/las calidades; elegir
+s Este piso es más barato que el antiguo. | que | de, como | Than is que.
+s El tren es más rápido que el autobús. | más | muy, tan | Faster is más rápido.
+s Este es el mejor restaurante de la ciudad. | mejor | bueno, bien | The best is el mejor.
+s La bolsa roja es tan pesada como la azul. | como | que, de | As heavy as is tan pesada como.
+s ¿Cuál te gusta más? | Cuál | Qué, Cuáles | Which one is cuál.
+s La nueva oficina es más tranquila pero más pequeña. | tranquila | tranquilo, tranquilas | Oficina is a la word, so it is tranquila.
+r Hoy hemos visto dos pisos. El primero es más barato y está más cerca de la estación, pero la calle es muy ruidosa. El segundo es más grande y más tranquilo, pero cuesta cien euros más. A mi mujer le gusta más el segundo. Creo que la tranquilidad es más importante que el dinero, así que nos lo quedamos.
+h ¿Tiene esta chaqueta en una talla más grande? Sí, pero solo en negro. ¿Es tan caliente como la roja? Es aún más caliente, y hoy es más barata. Entonces me la llevo.
+
+u childhood | How it was: the imperfecto | For habits and descriptions in the past, verbs in ar end in aba, verbs in er and ir in ía: jugaba, vivía. Era means was. For one event, use the other past: un día perdimos al perro.
+w la infancia; el pueblo/los pueblos; el vecino/los vecinos; el juguete/los juguetes; las vacaciones; el recuerdo/los recuerdos; acordarse; siempre; a menudo; nunca
+s Cuando era niño, vivía en un pueblo. | era | fui, es | Describing how it was takes era.
+s A menudo jugábamos en el jardín. | jugábamos | jugamos, jugaron | A habit in the past takes jugábamos.
+s Mi abuela siempre nos contaba historias. | contaba | contó, cuenta | A habit in the past takes contaba.
+s Yo nunca quería ir a la cama. | nunca | nada, nadie | Never is nunca.
+s Un día perdimos a nuestro perro. | perdimos | perdíamos, perdemos | One event takes perdimos.
+s ¿Te acuerdas de nuestro antiguo vecino? | de | a, en | To remember someone is acordarse de.
+r Cuando tenía ocho años, pasábamos todos los veranos con mis abuelos en un pueblo pequeño. Nadábamos en el río y jugábamos fuera hasta que se hacía de noche. Un día nuestro perro se escapó. Lo buscamos toda la noche. Por la mañana estaba sentado delante de la puerta y tenía hambre.
+h ¿Quién es este de la foto? Soy yo con cinco años. Entonces teníamos una casa grande. ¿Y quién es el hombre? Era nuestro vecino. Siempre nos daba manzanas.
+
+u plans | The future | For plans use ir a and a verb: voy a aprender. The future adds an ending to the whole verb: lloverá, traeré, comeremos. After cuando, for something still to come, use the subjunctive: cuando tenga tiempo.
+w el plan/los planes; la idea/las ideas; la fiesta/las fiestas; la invitación/las invitaciones; invitar; traer; olvidar; quizás; pronto; el año que viene
+s El año que viene voy a aprender a conducir. | aprender | aprendo, aprendido | After voy a, the verb keeps its basic form.
+s Creo que mañana lloverá. | lloverá | llovió, llueva | It will rain is lloverá.
+s Todavía no he decidido. | Todavía | Ya, Nunca | Not yet is todavía no.
+s Traeré algo de beber. | Traeré | Traigo, Traerá | I will bring is traeré.
+s Cuando tenga tiempo, te visitaré. | tenga | tengo, tendré | After cuando, for the future, use the subjunctive.
+s ¿Te gustaría venir a mi fiesta? | gustaría | gusta, gustará | Would you like is te gustaría.
+r Hola, Maria: el sábado voy a celebrar mi cumpleaños y me gustaría invitarte. Empezaremos a las siete en mi casa. Leo cocinará y Nina traerá música. No tienes que traer ningún regalo, pero quizás puedes hacer una ensalada. Si hace buen tiempo, comeremos en el jardín. Escríbeme antes del jueves, por favor. Jan
+h Hola, soy Jan. ¿Vienes el sábado? Me encantaría, pero tengo que trabajar hasta las ocho. No pasa nada, ven más tarde. ¿Puedo llevar a mi hermana? ¡Claro!
+o ¡Hola! Pareces contento. ¿Qué estás planeando?
+
+u advice | Advice and commands | You should is deberías. Friendly commands drop the s of the tú form: bebe, come, descansa. No smoking is no se puede fumar. You do not have to is no hace falta que or no tiene que.
+w la regla/las reglas; el problema/los problemas; el consejo/los consejos; la salud; el estrés; el deporte/los deportes; la verdura/las verduras; fumar; intentar; peligroso
+s Deberías beber más agua. | Deberías | Debes de, Debías | You should is deberías.
+s Aquí no se puede fumar. | se | te, me | One cannot is no se puede.
+s No tiene que esperar. | que | de, a | Not have to is no tener que.
+s Intenta dormir ocho horas. | Intenta | Intentas, Intentar | The friendly command is intenta.
+s Si estás cansado, descansa un poco. | estás | eres, estés | Being tired takes estar.
+s Es importante comer verduras. | comer | como, comes | After es importante, the verb keeps its basic form.
+r Tengo un trabajo nuevo y siempre estoy cansado. Por la noche miro el móvil durante horas y luego no puedo dormir. ¿Qué debo hacer? El doctor Lind responde: Debería dejar el móvil en otra habitación una hora antes de ir a la cama. Intente levantarse todos los días a la misma hora. Y dé un paseo al mediodía: la luz y el movimiento ayudan más que el café.
+h Perdone, aquí no se puede comer. Ah, lo siento. ¿Dónde puedo comer? Hay un café en la entrada. ¿Tengo que llevar gorro? No, no hace falta, pero antes tiene que ducharse.
+o Estoy tan cansada. He vuelto a dormir mal. ¿Qué debo hacer?
+
+u complaint | He pedido, desde hace | For something recent, use he, has, ha and a form in ado or ido: he pedido, he perdido. For something that still goes on, use the present and desde hace: desde hace tres días. ¿Podría ...? is a polite request.
+w el error/los errores; el pedido/los pedidos; el retraso/los retrasos; el recibo/los recibos; el cliente/los clientes; reparar; cambiar; quejarse; roto; equivocado
+s La calefacción no funciona desde hace tres días. | hace | hay, hasta | For three days, still going on, is desde hace.
+s He pedido sopa, no ensalada. | pedido | pedir, pido | After he, the form ends in ido.
+s ¿Podría repararla hoy? | Podría | Puede, Podré | The very polite form is podría.
+s Me gustaría cambiar esta camisa. | esta | este, esto | Camisa is a la word, so it is esta.
+s Por desgracia, he perdido el recibo. | perdido | perder, perdí | After he, the form ends in ido.
+s El tren llegó con dos horas de retraso. | llegó | llega, llegué | It arrived is llegó.
+r Estimados señores: el fin de semana pasado me alojé en su hotel. Por desgracia, no quedé satisfecha. La ducha estaba rota y no había agua caliente. Lo dije dos veces en recepción, pero no vino nadie. El desayuno era bueno y el personal era amable. Aun así, me gustaría recuperar una parte del dinero. Un cordial saludo, Eva Novak
+h Perdone, esto no es lo que he pedido. Ay, ¿qué ha pedido? El pescado con arroz. Lo siento mucho, se lo traigo enseguida. Las bebidas son gratis, por supuesto.
+o Buenos días. ¿En qué puedo ayudarle?
+
+u people | Describing people, que | Ser says what someone is like, llevar what they wear. Que joins a person to more information: la persona que me ayudó. To know a person is conocer a, to know a fact is saber.
+w el carácter/los caracteres; el pelo; las gafas; amable; tímido; gracioso; sincero; paciente; reír; conocer
+s Mi mejor amiga es la mujer de las gafas. | de | en, por | The woman with the glasses is la mujer de las gafas.
+s Se parece a su padre. | a | de, como | To look like is parecerse a.
+s Es la persona que me ayudó. | que | quien, cual | Who, right after the person, is que.
+s Lo conozco desde hace diez años. | conozco | sé, conoce | You know a person with conocer.
+s Nos conocimos en la universidad. | conocimos | conocemos, conocieron | We met is nos conocimos.
+s Es tímido, pero muy gracioso. | tímido | tímida, tímidos | One man: tímido.
+r Conozco a Lucia desde hace diez años. Nos conocimos en la universidad, en un curso que a las dos nos parecía horrible. Tiene el pelo corto y oscuro y se ríe muy fuerte. Es sincera: cuando cometo un error, me lo dice. No es muy paciente y siempre llega tarde. Pero cuando estuve enferma el año pasado, ella fue la que vino todos los días.
+h ¿Cómo voy a reconocer a tu hermano? Es alto y tiene barba. Siempre lleva un sombrero verde. ¿Y cómo es? Un poco tímido, pero muy simpático. Pregúntale por el fútbol y hablará durante horas.
+o Mañana recojo a tu amigo. ¿Cómo lo voy a reconocer?
+
+u experience | He vivido, había vivido | For experiences up to now use he, has, ha: ¿has vivido? For what had happened before something else, use había: ya me había ido. Llevar and the form in ando or iendo says how long: llevo dos años aprendiendo.
+w la experiencia/las experiencias; la aventura/las aventuras; en el extranjero; la decisión/las decisiones; el miedo/los miedos; el valor; viajar; echar de menos; rendirse; de repente
+s ¿Has vivido alguna vez en el extranjero? | vivido | vivir, viviste | After has, the form ends in ido.
+s Ya me había ido cuando llamaste. | había | he, hube | It happened before, so it is había.
+s Llevo dos años aprendiendo. | aprendiendo | aprender, aprendido | After llevo, use the form in iendo.
+s Nunca he comido algo tan bueno. | he | soy, había | I have eaten is he comido.
+s Mientras esperaba, empezó a llover. | esperaba | esperé, espero | What was going on takes esperaba.
+s Después de terminar la escuela, viajé un año. | terminar | terminé, terminado | After después de, the verb keeps its basic form.
+r Después de terminar la escuela, no sabía qué quería hacer. Mis padres querían que estudiara, pero me fui a Portugal y trabajé en una granja. El primer mes fue duro: no entendía a nadie y echaba de menos a mis amigos. Pero no me rendí. En primavera ya soñaba en portugués. Había planeado quedarme seis meses. Al final me quedé dos años.
+h ¿Alguna vez has tenido miedo de verdad? Sí, una vez en la montaña. Habíamos perdido el camino y ya estaba oscureciendo. ¿Qué hicisteis? Nos quedamos donde estábamos y esperamos a que amaneciera. Fue la decisión correcta.
+o ¿Alguna vez has tenido miedo de verdad?
+
+u opinion | Opinions and the subjunctive | After creo que use the normal form, but after no creo que use the subjunctive: no creo que sea verdad. Aunque with a fact takes the normal form. Therefore is por eso.
+w la opinión/las opiniones; la razón/las razones; la ventaja/las ventajas; la desventaja/las desventajas; la sociedad/las sociedades; estar de acuerdo; convencer; aunque; por eso; por otro lado
+s En mi opinión, la ciudad es demasiado cara. | En | Por, A | In my opinion is en mi opinión.
+s Aunque llovía, fuimos a pasear. | Aunque | Porque, Cuando | Although is aunque.
+s Estoy de acuerdo contigo, pero hay otra razón. | contigo | con ti, tú | With you is contigo.
+s No creo que sea verdad. | sea | es, será | After no creo que, use the subjunctive.
+s Mucha gente trabaja en casa; por eso las calles están más vacías. | eso | que, esto | Therefore is por eso.
+s Por un lado es práctico, por otro lado es caro. | otro | otra, un otro | On the other hand is por otro lado, never un otro.
+r La ciudad quiere cerrar el centro a los coches. Me parece bien. El aire será mejor y los niños podrán jugar fuera. Por supuesto, hay desventajas: las personas mayores que no pueden caminar mucho necesitan otra solución, y algunas tiendas tienen miedo de perder clientes. Sin embargo, en otras ciudades las tiendas ganaron más cuando los coches se fueron. Por eso deberíamos probarlo un año y decidir después.
+h Me gusta trabajar en casa porque ahorro dos horas al día. ¿De verdad? Yo echo de menos a mis compañeros, aunque algunos son bastante ruidosos. Es verdad que se habla menos con la gente. Para mí, dos días en casa serían ideales.
+o Quieren cerrar el centro a los coches. ¿Qué opinas?
+
+u conditions | Si tuviera, compraría | For something unreal, use si and the past subjunctive, then the conditional: si tuviera tiempo, aprendería. For something possible, use si and the present: si llueve, nos quedamos. Never si tendría.
+w la condición/las condiciones; la oportunidad/las oportunidades; la posibilidad/las posibilidades; el riesgo/los riesgos; el seguro/los seguros; la suerte; depender de; pasar; si no; probablemente
+s Si tuviera más tiempo, aprendería a pintar. | tuviera | tendría, tengo | After si, never the conditional: si tuviera.
+s ¿Qué harías en mi lugar? | harías | haces, harás | Would do is harías.
+s Si llueve, nos quedaremos en casa. | llueve | lloverá, llueva | After si, for a real possibility, use the present.
+s Date prisa; si no, perderás el tren. | perderás | perdieras, pierdas | The result is in the future: perderás.
+s Depende de cuánto cueste. | cueste | cuesta, costaría | After depende de cuánto, use the subjunctive.
+s Estaría contento si vinieras. | vinieras | vendrías, vienes | After si, use the past subjunctive.
+r Hemos preguntado a la gente en la calle. Teresa, de 45 años, dejaría de trabajar enseguida y se compraría una casita junto al mar. Amir, de 23, daría la mitad a sus padres, porque sin ellos nunca habría podido estudiar. Solo el viejo señor Holm no estaba entusiasmado: Si tuviera un millón, probablemente dormiría mal, dijo. Tengo un jardín, un perro y buenos vecinos. ¿Para qué lo querría?
+h Yo en tu lugar vendería el coche. ¿Y si lo necesito para el trabajo? Entonces ve en tren. ¿Y si el tren no circula? Entonces llegarías tarde una vez al año. Es más barato que el seguro.
+o Imagina que has ganado un millón. ¿Qué harías primero?
+
+u media | What others said | When you report the past, the verb moves back: No tengo tiempo becomes dijo que no tenía tiempo. A yes or no question is reported with si. Se publicó means it was published.
+w las noticias; el artículo/los artículos; la fuente/las fuentes; el titular/los titulares; la publicidad; el rumor/los rumores; publicar; afirmar; comprobar; fiable
+s Dijo que no tenía tiempo. | tenía | tiene, tendría | In reported speech, tengo becomes tenía.
+s Me preguntó si había leído el artículo. | si | que, sí | A yes or no question is reported with si.
+s El informe se publicó ayer. | se | le, lo | Was published is se publicó.
+s Alguien me dijo que la tienda cerraba. | Alguien | Algo, Alguno | Someone is alguien.
+s No sé quién escribió esto. | quién | que, cuál | Who, in a question, is quién with an accent.
+s La foto que me mandaste es vieja. | que | quien, la | The photo that is la foto que.
+r El lunes alguien escribió en internet que el único cine de nuestra ciudad iba a cerrar. El martes, trescientas personas habían compartido el mensaje y un periódico lo había publicado. Nadie había preguntado a la dueña. Cuando por fin la llamó una periodista, se rio. Dijo que solo estaba arreglando el techo y que el cine volvería a abrir en dos semanas. El mensaje sigue en internet. La corrección se compartió once veces.
+h ¿Te has enterado? Dicen que el museo será gratis a partir de mayo. ¿Quién lo ha dicho? Me lo contó un compañero. Yo leí que solo es gratis los domingos. ¿Dónde lo leíste? En la página del propio museo.
+o Pareces sorprendido. ¿Te has enterado de algo?
+
+u career | Verbs with their small words | Some verbs need a fixed word: interesarse por, encargarse de, estar acostumbrado a, solicitar without one. After a preposition the verb keeps its basic form: a trabajar.
+w la solicitud/las solicitudes; la entrevista/las entrevistas; el sueldo/los sueldos; la formación/las formaciones; la capacidad/las capacidades; la responsabilidad/las responsabilidades; el equipo/los equipos; solicitar; ganar; exitoso
+s Solicito el puesto que ustedes han anunciado. | que | cual, lo que | The job that is el puesto que.
+s Me interesa trabajar con niños. | trabajar | trabajo, trabajando | After me interesa, the verb keeps its basic form.
+s Es responsable de cinco empleados. | de | por, para | Responsible for is responsable de.
+s Me gustaría saber cuánto ganaría. | ganaría | ganaba, gano | Would earn is ganaría.
+s Estoy acostumbrado a trabajar en equipo. | a | de, con | Used to is acostumbrado a.
+s Dejé mi último trabajo porque quería aprender más. | quería | quise, querría | A reason in the past takes quería.
+r Estimada señora Berg: he leído su anuncio y me gustaría solicitar el puesto en su librería. Durante los últimos tres años he trabajado en una biblioteca, donde era responsable de los libros infantiles. Estoy acostumbrado a tratar con el público y hablo tres idiomas. Busco un nuevo trabajo porque la biblioteca cierra en otoño. Con mucho gusto le contaré más en una entrevista. Atentamente, Milan Horak
+h ¿Por qué quiere trabajar con nosotros? Porque me gustaría asumir más responsabilidad. ¿Qué se le da peor? A veces me cuesta decir que no. Eso es sincero. ¿Cuándo podría empezar? La primera semana de marzo.
+o ¡Buenos días! Hábleme un poco de usted, por favor.
+
+u nature | Cuanto más, para, en vez de | The more, the more is cuanto más ..., más. In order to is para with a basic verb. Instead of is en vez de. Used to is antes and the imperfecto, or solía.
+w el medio ambiente; el clima/los climas; el bosque/los bosques; la basura; la energía/las energías; proteger; desperdiciar; reducir; dañino; sostenible
+s Cuanto más compramos, más tiramos. | Cuanto | Cuánto, Tanto | The more is cuanto más, without an accent.
+s Hay que proteger el bosque. | proteger | protege, protegido | After hay que, the verb keeps its basic form.
+s En vez de conducir, voy en bicicleta. | vez | lugar, caso | Instead of is en vez de.
+s Usamos menos agua para ahorrar dinero. | para | por, a | In order to is para.
+s El río está más limpio que antes. | que | de, como | Than is que.
+s Sin árboles, en la ciudad haría mucho más calor. | haría | hará, hacía | Would be, for the weather, is haría.
+r Cada primer sábado del mes, diez voluntarios se reúnen en una antigua escuela. Reparan cosas que otros tirarían: lámparas, tostadoras, pantalones. No se paga nada, pero hay que quedarse y ayudar. Así la gente aprende cómo se hace, dice Olga, que fundó el café. El año pasado se repararon cuatrocientas cosas. La más difícil fue un reloj que no funcionaba desde 1962. Ahora solo va cinco minutos atrasado.
+h Nuestra factura del agua era el doble que el año pasado. ¿Habéis encontrado la causa? Sí, el váter llevaba meses estropeado. ¿Entonces no era el jardín? No. Lo arreglamos nosotros mismos y ahora usamos un tercio menos.
+o En este edificio tiramos demasiado. ¿Tiene alguna idea?
+
+u process | Se and the passive | Spanish often says se for things that are done: se hace a mano, se supone. The full passive is ser and a form that agrees: fue probado. For work in progress, use están and the ing form: están reconstruyendo el puente.
+w el proceso/los procesos; la medida/las medidas; la investigación/las investigaciones; el desarrollo/los desarrollos; el resultado/los resultados; la influencia/las influencias; producir; probar; mejorar; poco a poco
+s Se está reconstruyendo el puente. | reconstruyendo | reconstruido, reconstruir | For work in progress, use the form in endo.
+s Los resultados aún no se han publicado. | han | ha, son | Results are more than one, so it is han.
+s El medicamento tuvo que ser probado antes. | ser | estar, sido | To be tested is ser probado.
+s Se supone que los precios subirán. | supone | suponen, supongo | It is assumed is se supone.
+s Este vino se hace a mano. | hace | hacen, hecho | One wine is made: se hace.
+s No se pudo hacer nada. | nada | algo, nadie | Nothing, after no, is nada.
+r Antes de que lo bebamos, el café ha hecho un largo viaje. Los frutos se recogen a mano, porque no todos maduran al mismo tiempo. Después, los granos se lavan, se secan al sol hasta dos semanas y se clasifican. Solo después del transporte se tuestan, ya que el café tostado pierde su aroma en pocas semanas. Se calcula que hacen falta más de cien granos para una sola taza. Los campesinos que los cultivan reciben solo una pequeña parte de lo que se paga.
+h El teatro lleva ya un año cerrado. He oído que lo iban a derribar. No, lo están renovando. Tendría que haberse terminado en primavera, pero encontraron amianto en las paredes. Así que no se puede hacer nada hasta que lo retiren.
+o Explique al grupo cómo funciona su proceso, por favor.
+
+u regret | If I had known | For an unreal past, use si and hubiera, then habría: si lo hubiera sabido, habría venido. I should have is debería haber, you could have is podrías haber. As if is como si with the past subjunctive.
+w el arrepentimiento; la consecuencia/las consecuencias; la ocasión/las ocasiones; el reproche/los reproches; la culpa/las culpas; evitar; darse cuenta; disculparse; perdonar; visto ahora
+s Si lo hubiera sabido, habría venido antes. | hubiera | habría, había | After si, use hubiera.
+s Debería haberte preguntado antes. | haberte | haberme, has | I should have asked you: debería haberte preguntado.
+s Podrías habérmelo dicho. | Podrías | Puedes, Podías | You could have is podrías haber.
+s Se comporta como si no hubiera pasado nada. | hubiera | ha, habría | After como si, use the past subjunctive.
+s Ojalá tuviera más paciencia. | tuviera | tengo, tendría | After ojalá, for an unreal wish, use tuviera.
+s Sin tu ayuda no lo habría conseguido. | habría | había, hubiese sido | Would have is habría.
+r Durante veinte años, Henrik llevó consigo una carta que nunca había enviado. En ella pedía perdón a su hermano. Si no se hubieran peleado por la casa de su padre, pensaba a menudo, habrían visto crecer juntos a sus hijos. Cuando por fin llamó al timbre, una mujer joven abrió la puerta. Lo miró como si lo hubiera estado esperando. Usted debe de ser mi tío, dijo. Él siempre decía que vendría.
+h Ya podríamos estar en la playa. Lo sé, debería haber puesto dos despertadores. No es solo culpa tuya. Yo podría haber mirado los billetes. Bueno, si hubiéramos cogido ese vuelo, nunca habríamos conocido a aquellos dos músicos.
+o ¿Hay alguna decisión que hoy tomarías de otra manera?
+
+u argue | Concede and doubt | Even if is aunque or incluso si with the subjunctive. Dudo que takes the subjunctive too. Provided that is siempre que or con tal de que. Not only ... but also is no solo ... sino que también.
+w el argumento/los argumentos; la afirmación/las afirmaciones; la prueba/las pruebas; la objeción/las objeciones; la contradicción/las contradicciones; el compromiso/los compromisos; subrayar; dudar; no obstante; siempre que
+s Aunque fuera verdad, no cambiaría nada. | fuera | es, sería | For something you doubt, aunque takes the subjunctive.
+s Dudo que esto resuelva el problema. | resuelva | resuelve, resolverá | After dudo que, use the subjunctive.
+s No solo es más barato, sino que también es más seguro. | sino | pero, si no | But, after not only, is sino.
+s No hay pruebas de que funcione. | funcione | funciona, funcionará | After no hay pruebas de que, use the subjunctive.
+s Podríamos aceptar, siempre que todos paguen lo mismo. | paguen | pagan, pagarán | After siempre que, for a condition, use the subjunctive.
+s El estudio es nuevo; no obstante, ya se critica. | obstante | embargo, tanto | Nevertheless is no obstante.
+r Los partidarios de la semana de cuatro días afirman que la gente descansada trabaja mejor, y varios ensayos parecen darles la razón: la producción se mantuvo igual, mientras que las bajas por enfermedad cayeron un tercio. Los críticos objetan que esos ensayos se hacen sobre todo en oficinas. Una enfermera no puede cuidar más rápido a los pacientes porque tenga libre el viernes. Es cierto, pero es un argumento para contratar a más enfermeras, no contra las semanas más cortas. Aun así, quien prometa que el cambio no costará nada no dice toda la verdad.
+h Usted dice que el turismo destruye el casco antiguo. Yo digo que lo destruye el turismo sin control. Pero sin visitantes cerraría la mitad de los restaurantes. No lo niego. Lo que dudo es que necesitemos diez mil visitantes al día. Entonces, ¿qué propone? Un límite, siempre que antes se pregunte a los vecinos.
+o Yo creo que la vida en el pueblo es mejor que en la ciudad. ¿Qué opinas tú?
+
+u negotiate | Formal proposals | After propongo que and sería útil que, use the subjunctive: que aplacemos, que nos enviaran. As soon as is en cuanto, with the subjunctive for the future: en cuanto se firme.
+w la reunión/las reuniones; la propuesta/las propuestas; el plazo/los plazos; el contrato/los contratos; el presupuesto/los presupuestos; el acuerdo/los acuerdos; negociar; aplazar; proponer; en cuanto
+s Propongo que aplacemos la reunión. | aplacemos | aplazamos, aplazaremos | After propongo que, use the subjunctive.
+s En cuanto se firme el contrato, podemos empezar. | firme | firma, firmará | After en cuanto, for the future, use the subjunctive.
+s No podemos aceptar ese precio en estas condiciones. | en | bajo de, con | Under these conditions is en estas condiciones.
+s ¿Podríamos volver al primer punto? | primer | primero, primera | Before an el word, primero becomes primer.
+s Sería útil que nos enviaran las cifras. | enviaran | envían, enviarán | After sería útil que, use the past subjunctive.
+s Dado el poco plazo, necesitamos más gente. | Dado | Dada, Dando | Plazo is an el word, so it is dado.
+r Presentes: Sra. Okafor, Sr. Lind, Sra. Sato. El Sr. Lind informó de que el proveedor no podía cumplir el plazo acordado y había pedido cuatro semanas más. La Sra. Sato señaló que en ese caso el cliente tendría derecho a un reembolso. Se acordó que la Sra. Okafor negociaría una entrega parcial antes del día diez. Si el proveedor se niega, se contactará con otra empresa. La cuestión del presupuesto se aplazó hasta la próxima reunión.
+h Su oferta es interesante, pero el precio supera nuestro presupuesto. ¿Cuánto podrían gastar? Un diez por ciento menos. Sería posible si hicieran el pedido para dos años en vez de uno. Tendría que hablarlo con mi jefe. Le daré una respuesta antes del viernes.
+o ¿Ha podido ver nuestra oferta?
+
+u society | Cuyo, quien, lo que | Whose is cuyo, and it agrees with what is owned: gente cuyos padres. Whoever is quien. To correct a statement, use no es ... sino: no es el dinero, sino el tiempo. More and more is cada vez más.
+w la generación/las generaciones; la tradición/las tradiciones; el prejuicio/los prejuicios; la igualdad; el voluntario/los voluntarios; la minoría/las minorías; pertenecer; integrarse; respetar; cada vez más
+s Cada vez más gente vive sola. | vive | viven, vivimos | Gente is one word in the singular: vive.
+s Las personas cuyos padres emigraron suelen hablar dos idiomas. | cuyos | cuyas, que | Whose agrees with padres: cuyos.
+s Lo que falta no es el dinero, sino el tiempo. | sino | pero, si no | But, when you correct something, is sino.
+s Quien venga a vivir aquí debería aprender el idioma. | venga | viene, vendrá | After quien, for anyone at all, use the subjunctive.
+s Cuanto mayor me hago, menos me molesta. | menos | más, poco | The less is menos.
+s Independientemente de la edad, todos pueden participar. | Independientemente | Independiente, Independencia | Regardless of is independientemente de.
+r En el edificio al final de la calle, doce jubilados viven al lado de treinta estudiantes. El alquiler es bajo, con una condición: cada estudiante pasa treinta horas al mes con los mayores. Unos cocinan, otros explican los móviles, uno simplemente juega al ajedrez. Lo que se pensó como solución a la falta de vivienda se ha convertido en otra cosa. Creía que yo los ayudaba, dice Yusuf, cuyos abuelos viven a cuatro mil kilómetros. Tardé un año en darme cuenta de que era al revés.
+h En casa hablamos dos idiomas, el que salga primero. ¿No confunde eso a los niños? Antes se creía, pero la investigación ha demostrado lo contrario. Mis padres dejaron de hablarme en el suyo porque una maestra se lo aconsejó. Qué lástima. Sí, hoy lo aprendo en un curso por la tarde.
+o A veces pienso que los jóvenes y los mayores viven en mundos distintos. ¿Estás de acuerdo?
+
+u technology | Sin que and habrán sido | Without someone doing it is sin que with the subjunctive: sin que nadie lo note. What will be finished by a date takes habrá: habrán sido sustituidos. Hardly ... when is apenas ... cuando.
+w el aparato/los aparatos; los datos; la privacidad; la inteligencia artificial; el invento/los inventos; el progreso/los progresos; sustituir; depender de; almacenar; supuesto
+s En 2050 la mayoría de los coches habrán sido sustituidos. | sido | estado, ser | Been, in the passive, is sido.
+s Los datos se guardan sin que nadie lo note. | note | nota, notará | After sin que, use the subjunctive.
+s Merece la pena leer la letra pequeña. | leer | leyendo, leído | After merece la pena, the verb keeps its basic form.
+s Apenas había comprado el móvil cuando salió uno nuevo. | Apenas | Casi, Nunca | Hardly is apenas.
+s Dependemos de máquinas que no entendemos. | de | en, a | To depend on is depender de.
+s La cuestión no es si ocurrirá, sino cuándo. | cuándo | cuando, que | When, in a question, has an accent.
+r El programa había visto dos millones de radiografías, más de las que verá ningún médico en su vida. En la prueba encontró más tumores que los expertos. Y, sin embargo, el hospital decidió que solo diera una segunda opinión. La razón fue un descubrimiento incómodo: en algunos casos, el programa no había reconocido la enfermedad, sino el tipo de aparato, que se usaba precisamente para los casos graves. Tenía razón por un motivo equivocado. A un médico se le puede preguntar por qué. La máquina no sabía responder.
+h Mi nevera acaba de decirme que bebo demasiada leche. Estás de broma. No, guarda todo lo que compro y envía los datos al fabricante. ¿Y tú aceptaste eso? Al parecer, en la página cuarenta y una de las condiciones. Yo la desenchufaría. Entonces se estropea la leche.
+o Yo digo que debe decidir la máquina que cometa menos errores. ¿Tienes alguna objeción?
+
+u nuance | Careful statements | Puede que takes the subjunctive: puede que sea así. He is said to is se dice que or al parecer. Haber que and deber in the conditional soften a judgement: habría que, debería.
+w la suposición/las suposiciones; la tendencia/las tendencias; aproximadamente; presuntamente; insinuar; dar a entender; considerable; ambiguo; hasta cierto punto; que yo sepa
+s Se dice que ha abandonado el país. | dice | dicen, diga | It is said is se dice.
+s Puede que sea así, pero demuestra poco. | sea | es, será | After puede que, use the subjunctive.
+s Podría dar la impresión de que no se preguntó a nadie. | nadie | alguien, nada | Nobody, after no, is nadie.
+s Las cifras deben tomarse con cautela. | tomarse | toman, tomado | After deben, the verb keeps its basic form.
+s Parece haber pasado algo por alto. | haber | ha, había | After parece, use the basic form haber.
+s No es en absoluto seguro que acepte. | acepte | acepta, aceptará | After no es seguro que, use the subjunctive.
+r El ministro hizo saber que no se había tomado ninguna decisión. Quien conoce el lenguaje de los ministerios aguzó el oído. No se había tomado ninguna decisión no significaba que no hubiera un plan; significaba que aún no se debía hablar de él. Al parecer, la oposición recibió una copia hace semanas. Un portavoz no quiso hacer comentarios, lo cual, como es sabido, también es un comentario.
+h Entonces, ¿el proyecto fue un fracaso? Yo no lo diría así. ¿Cómo lo diría usted? Digamos que no cumplió del todo las expectativas. ¿Por cuánto? Considerablemente. O sea, un fracaso. Entre nosotros, sí.
+o Se dice que su proyecto ha fracasado. ¿Es cierto?
+
+u academic | Impersonal academic style | Scholarly Spanish avoids yo: se analiza, cabe señalar, de ello no se deduce. Neither ... nor is ni ... ni. With regard to is en cuanto a or con respecto a.
+w la hipótesis/las hipótesis; la tesis/las tesis; el método/los métodos; la muestra/las muestras; la correlación/las correlaciones; la causa/las causas; examinar; refutar; significativo; en cuanto a
+s El presente estudio examina cómo afecta el sueño a la memoria. | presente | presenta, presentado | The present study is el presente estudio.
+s De ello no se puede deducir que lo uno cause lo otro. | cause | causa, causará | After a denied conclusion, use the subjunctive.
+s En cuanto al método, hay que plantear dos objeciones. | cuanto | cuánto, tanto | With regard to is en cuanto a, without an accent.
+s La hipótesis no se confirmó ni se refutó. | ni | o, no | Neither nor is no ... ni.
+s Como ya se ha mencionado, la muestra era pequeña. | mencionado | mencionada, mencionar | After se ha, the form ends in ado and does not change.
+s Los resultados coinciden con hallazgos anteriores. | con | a, de | To agree with is coincidir con.
+r En las regiones con muchas cigüeñas nacen más niños. La correlación es estadísticamente significativa, como demostró, con un guiño, un artículo muy citado. Por supuesto, las cigüeñas no traen a los bebés. Las regiones grandes y rurales simplemente tienen más de ambas cosas: más nidos y más habitantes. Lo que hace tan útil el ejemplo es su evidencia. En cuanto se trata de alimentación, educación o pantallas, el mismo error pasa fácilmente inadvertido, sobre todo si el resultado confirma lo que ya creíamos.
+h Su muestra constaba de veinticuatro estudiantes. ¿No son muy pocos? Sí, y lo digo en la discusión. Entonces, ¿por qué saca conclusiones tan generales en el título? El título fue idea de la revista. El mío llevaba un signo de interrogación.
+o Su muestra es más bien pequeña. ¿Cómo justifica su conclusión?
+
+u politics | Demands and unreal pasts | After exigir que in the past, use the past subjunctive: exigieron que se suprimiera. De haber and a past form can replace si: de haberse aprobado la ley. Whatever one says is se mire como se mire.
+w las elecciones; el gobierno/los gobiernos; la ley/las leyes; el impuesto/los impuestos; la mayoría/las mayorías; la oposición; votar; abolir; exigir; a favor de
+s De haberse aprobado la ley, miles de personas habrían perdido su casa. | habrían | habían, han | The result that did not happen takes habrían.
+s Se acusa al gobierno de haber ignorado las advertencias. | haber | ha, había | After de, use the basic form haber.
+s Se mire como se mire, alguien tiene que pagar. | mire | mira, miraría | The fixed phrase is se mire como se mire.
+s Exigieron que se suprimiera el impuesto. | suprimiera | suprimió, suprime | After exigieron que, use the past subjunctive.
+s El partido ganó, sobre todo gracias a los votantes jóvenes. | gracias | causa, pese | Thanks to is gracias a.
+s Queda por ver si se cumplirá la promesa. | si | que, sí | Whether is si, without an accent.
+r El consejo se reúne los martes a las tres, cuando la mayoría de aquellos por quienes decide está trabajando. Durante años hubo una silla vacía en la sala, broma de un antiguo alcalde: el asiento del ciudadano. La primavera pasada, una panadera se sentó en ella y pidió la palabra. Como ninguna norma lo prohibía, la dejaron hablar. Desde entonces la silla está ocupada cada martes, las sesiones duran una hora más y dos decisiones han sido revocadas. Una moción para retirar la silla fracasó por un voto.
+h La participación ha sido la más baja en treinta años. A quien gane esta noche lo habrá elegido apenas un cuarto de la población. Eso no es motivo para dudar del resultado. Del resultado, no. Del entusiasmo, sí.
+o Si todo el mundo puede hablar, no acabaremos nunca. Convénzame.
+
+u idioms | Fixed expressions | Idioms are learned whole. Estar harto de is to be fed up with, andarse por las ramas (to walk through the branches) is to beat about the bush, salirse con la suya is to get one's own way.
+w el dicho/los dichos; la jerga/las jergas; el chiste/los chistes; el malentendido/los malentendidos; literalmente; en sentido figurado; tomar el pelo; exagerar; romper el hielo; depende de ti
+s Tarde o temprano saldrá a la luz. | temprano | pronto, antes | Sooner or later is tarde o temprano.
+s Estoy harto de esperar. | harto | lleno, cansada | Fed up with is harto de.
+s No te andes por las ramas, dime la verdad. | ramas | hojas, calles | Spanish walks through the branches.
+s Otra vez se ha salido con la suya. | suya | suyo, su | The fixed phrase is con la suya.
+s No vale la pena armar un escándalo por eso. | pena | penas, lástima | It is worth it is vale la pena.
+s Hablando del rey de Roma, ¡por la puerta asoma! | rey | diablo, papa | Spanish speaks of the king of Rome.
+r Cuando me mudé aquí, había aprobado todos los exámenes que existían. En la primera semana, un compañero dijo algo de un tiempo de perros, y yo miré por la ventana buscando los perros. Los libros te enseñan el idioma que se escribe. Nadie te dice que qué tal no es una pregunta, ni que interesante puede significar horrible. Yo llevaba una lista de frases que no querían decir lo que decían. Al cabo de un año tenía trescientas entradas. Al cabo de dos años ya no las notaba, y ese, supongo, fue el verdadero examen.
+h ¿Qué tal la fiesta? Digamos que el hielo se rompió rápido: a Marek se le cayó la tarta. ¡No! ¿Encima de quién? Del jefe. ¿Y? Se rio hasta llorar. Luego cogió el trozo más grande del suelo.
+o ¿Conoce a alguien aquí, o también se esconde junto al bufé?
+
+u formal | Official letters | Official letters use fixed phrases: por la presente, lamentamos comunicarle, le agradecería que. After le agradecería que, use the past subjunctive: que me respondiera. No dude en means do not hesitate to.
+w la solicitud/las solicitudes; la reclamación/las reclamaciones; el documento adjunto/los documentos adjuntos; la obligación/las obligaciones; el reglamento/los reglamentos; el solicitante/los solicitantes; informar; confirmar; rechazar; conforme a
+s Por la presente confirmo la recepción de su carta. | presente | presenta, carta | Hereby is por la presente.
+s Lamentamos comunicarle que su solicitud ha sido rechazada. | rechazada | rechazado, rechazar | Solicitud is a la word, so it is rechazada.
+s No dude en ponerse en contacto conmigo. | dude | duda, dudar | The polite command is no dude.
+s Le agradecería que me respondiera pronto. | respondiera | responde, responderá | After le agradecería que, use the past subjunctive.
+s Los documentos deben entregarse a más tardar el 1 de marzo. | tardar | tarde, tardío | At the latest is a más tardar.
+s Si tiene alguna pregunta, llámenos. | llámenos | llámanos, llamarnos | The polite command is llámenos.
+r Estimados señores: por la presente recurro su decisión del 4 de mayo, por la que se rechazó mi solicitud de tarjeta de aparcamiento. Como motivo se indicó que mi dirección está fuera de la zona. Sin embargo, según el plano de su propia página web, los números 1 a 30 pertenecen a la zona; yo vivo en el número 28. Adjunto una copia del plano y de mi contrato de alquiler. Solicito que revisen la decisión y que me confirmen por escrito la recepción de esta carta. Atentamente, Clara Moreau
+h Su solicitud está incompleta. ¿Qué falta? El formulario 12b. Nadie mencionó ese formulario. Consta en la carta del día tres. Nunca recibí esa carta. Por eso le enviamos otra. ¿Cuándo? Pasado mañana.
+o Su solicitud fue rechazada. ¿De qué se trata?
+
+u arts | Judge a work | Lo with an adjective names a quality: lo notable de la película es su silencio. Lejos de and a basic verb means far from. Lograr que takes the subjunctive: logra que nos riamos.
+w la exposición/las exposiciones; la novela/las novelas; la trama/las tramas; el autor/los autores; el público; el escenario/los escenarios; interpretar; conmover; notable; superficial
+s Casi ninguna otra novela me ha influido tanto. | ninguna | ninguno, nadie | Novela is a la word, so it is ninguna.
+s Lo notable de la película es su silencio. | Lo | El, La | The remarkable thing is lo notable.
+s La obra transcurre en un hotel al borde de una guerra. | transcurre | transcurren, transcurrido | One play is set: transcurre.
+s Lejos de ser aburrida, la segunda parte es brillante. | ser | es, siendo | After lejos de, the verb keeps its basic form.
+s El autor logra que nos riamos de nosotros mismos. | riamos | reímos, reiremos | After logra que, use the subjunctive.
+s Deja que el público decida quién es culpable. | decida | decide, decidirá | After deja que, use the subjunctive.
+r Durante noventa minutos no pasa casi nada en esta película: una pareja mayor vacía una casa. A cada objeto que toman en las manos se le conceden unos segundos, una taza, un boletín escolar, una llave que ya no entra en ninguna cerradura. La directora confía en que, a partir de lo que los dos callan, compongamos la historia de un hijo perdido. A algunos les aburrirá. Quien esté dispuesto a mirar saldrá del cine y llamará a alguien con quien hace tiempo que no habla. No debe ocultarse un defecto: la música explica lo que las imágenes ya nos han dicho.
+h No he entendido el final. Eso es justo lo que me ha gustado. ¿Entonces quién era el hombre de la ventana? Quizá nadie. Quizá éramos nosotros, mirando. Eso está un poco traído por los pelos. ¿Entonces por qué se encendió en ese momento la luz sobre nuestros asientos?
+o Todavía no tengo palabras. ¿Qué te ha parecido el final?
+
+u register | Tone between the lines | Con todos los respetos announces a disagreement. Por decirlo suavemente warns that it was worse. Diminutives and praise can both be ironic: te has lucido may mean you made a mess of it.
+w la ironía/las ironías; el sarcasmo/los sarcasmos; la atenuación/las atenuaciones; el eufemismo/los eufemismos; la connotación/las connotaciones; condescendiente; directo; insinuar; tener pelos en la lengua; medio en broma
+s Con todos los respetos, eso es una tontería. | respetos | respeto, respetar | The fixed phrase is con todos los respetos.
+s No me corresponde a mí comentarlo. | corresponde | correspondo, corresponden | It is not for me to is no me corresponde.
+s No estaba, por decirlo suavemente, muy contento. | suavemente | suave, fuerte | Mildly is suavemente.
+s Todo eso está muy bien, pero ¿quién lo va a pagar? | bien | bueno, mejor | That is all very well is está muy bien.
+s Esta vez te has lucido de verdad. | lucido | lucir, luciste | After te has, the form ends in ido.
+s Lejos de mí criticar, pero falta el tejado. | Lejos | Cerca, Fuera | Far be it from me is lejos de mí.
+r En nuestra empresa nunca se critica a nadie. Un empleado que no consigue nada siempre se ha esforzado. El que bebe era apreciado por su carácter sociable, y el que lleva la contraria sabía expresar su opinión. El lenguaje de los certificados es tan cortés que se ha convertido en un código secreto y, como todo código secreto, hace tiempo que fue descifrado. El elogio sincero se ha vuelto así imposible. Cuando hace poco escribí de una compañera que era sencillamente buena, llamaron de personal para preguntar qué había hecho mal.
+h Qué sombrero tan valiente. ¿Valiente? La mayoría le habría preguntado antes a alguien. Le pregunté a alguien. ¿Y te dejó salir así? Fuiste tú, la semana pasada. Entonces debí de ser muy educado.
+o Qué sombrero tan valiente. ¿Lo has elegido tú?
+
+u rhetoric | Figures that persuade | A question can make a point: ¿de qué sirve la libertad? Contrast works in pairs: no porque sea fácil, sino porque es justo. After no porque, use the subjunctive; after sino porque, the normal form.
+w la retórica; la metáfora/las metáforas; la premisa/las premisas; la falacia/las falacias; la credibilidad; persuadir; apelar a; conceder; convincente; por así decirlo
+s ¿De qué le sirve la libertad a quien no tiene qué comer? | sirve | sirven, sirvo | Freedom is one thing: sirve.
+s No porque sea fácil, sino porque es justo. | sea | es, será | After no porque, use the subjunctive.
+s Es cierto que el plan tiene puntos débiles; no hacer nada tiene más. | cierto | cierta, seguro | Granted is es cierto que.
+s El argumento se sostiene o cae con su premisa. | sostiene | sostienen, sostengo | One argument stands: se sostiene.
+s Quien dice eso debe decir también qué se deriva de ello. | ello | él, eso que | From it, without a noun, is de ello.
+s Nunca tan pocos habían poseído tanto. | tan | tanto, tantos | So few is tan pocos.
+r Nada convence como un ejemplo, y nada engaña igual. Quien quiera demostrar que fumar es inofensivo solo tiene que presentarnos a su abuelo, noventa y cuatro años, dos paquetes al día. El abuelo es real; su tos es encantadora; y contra él solo hay cifras, que nunca ofrecen una silla a nadie. Un buen orador lo sabe y les pone rostro a las cifras. Uno honrado añade cuántos rostros hay al otro lado. Lástima que al segundo se le invite tan pocas veces.
+h Empieza usted con gracias por venir. Eso lo hace todo el mundo. Precisamente. Empiece con la frase que deben recordar mañana. ¿Y las gracias? Al final, cuando se alegren de que haya terminado. ¿Y si se me olvida el texto? Haga una pausa. El público la tomará por profundidad.
+o Empiece. Tiene treinta segundos para convencerme.
+
+u law | The language of law | Legal Spanish uses fixed forms: no exime de su cumplimiento, salvo prueba en contrario. A no ser que and salvo que mean unless and take the subjunctive. Lo with an adjective names an idea: lo legal, lo justo.
+w la justicia; el veredicto/los veredictos; la prueba judicial/las pruebas judiciales; la conciencia/las conciencias; el dilema/los dilemas; el precedente/los precedentes; demandar; justificar; responder de; no obstante lo dispuesto
+s El desconocimiento de la ley no exime de su cumplimiento. | exime | eximen, eximir | One thing does not excuse: exime.
+s El acusado se presume inocente hasta que se demuestre lo contrario. | demuestre | demuestra, demostró | After hasta que, for the future, use the subjunctive.
+s Si hubiera callado, habría sido absuelto. | absuelto | absolvido, absolver | The past form of absolver is absuelto.
+s El fin no justifica los medios. | fin | final, fine | The end, as an aim, is el fin.
+s El propietario responde de los daños, salvo que demuestre lo contrario. | salvo | sino, si | Unless is salvo que.
+s Lo legal no es necesariamente justo. | Lo | El, La | What is legal is lo legal.
+r Un barquero se niega a cruzar a un pasajero porque lo reconoce: hace años, aquel hombre denunció a su padre. El próximo puente está a dos horas; al otro lado, la mujer del pasajero está dando a luz. La ley obliga al barquero a llevar a cualquiera que pague. En el examen, casi todos los estudiantes deciden a favor del pasajero, y con razón. Entonces la profesora hace la segunda pregunta: ¿y qué haría usted si estuviera en la barca? En treinta años, dice, nadie la ha contestado deprisa.
+h Dice usted que vio claramente al acusado. Sí. ¿De noche, a cuarenta metros? Había una farola. La farola está averiada desde agosto. Entonces había luna. Según el calendario, había luna nueva. Entonces debo de tener muy buena memoria.
+o ¿Se puede violar una ley para ayudar a alguien?
+
+u literature | Literary Spanish | Literary Spanish places words freely and likes al and a verb: al caer la tarde, as evening fell. No sooner had is no bien or apenas hubo. Era como si takes the past subjunctive.
+w el narrador/los narradores; la estrofa/las estrofas; el ritmo/los ritmos; la alusión/las alusiones; la melancolía; el crepúsculo/los crepúsculos; evocar; desvanecerse; fugaz; como si dijéramos
+s La casa había estado esperando, o eso le parecía. | había | ha, hubiera | It had been waiting is había estado esperando.
+s Apenas cayó la nieve, ya había desaparecido. | Apenas | Aunque, Mientras | No sooner is apenas.
+s Hablaba de la guerra como otros hablan del tiempo. | como | que, cual si | As, in a comparison, is como.
+s No quedaba más que el olor de la lluvia. | más | menos, solo | Nothing but is no ... más que.
+s Sabía, sin saber cómo, que todo había terminado. | saber | sabiendo, sabido | After sin, the verb keeps its basic form.
+s El tiempo no pasa; somos nosotros los que pasamos. | pasamos | pasan, pasa | After nosotros los que, the verb follows nosotros.
+r Al caer la tarde, cuando la calle se vaciaba, el relojero daba cuerda a sus relojes, cuarenta y uno en total, y no había dos que marcaran la misma hora. Los forasteros lo tomaban por descuidado. En realidad, cada reloj se lo había dejado alguien que no volvió a buscarlo, y él lo había parado, o retrasado, o dejado correr, tal como los recordaba: la viuda impaciente, el muchacho que siempre llegaba tarde. Solo uno era exacto. Colgaba de cara a la pared y, cuando le preguntaban, decía que pertenecía a un cliente que aún estaba por venir.
+h ¿Cuánto tiempo trabajó en la primera frase? Cuatro años. ¿Y en el resto del libro? Un verano. ¿Qué le pasaba a la primera frase? Nada. Simplemente, todavía no había un libro detrás.
+o Ha leído mi cuento. ¿De quién es el reloj que mira a la pared?
+
+u science | Precision and doubt | Resultar means to turn out: resultó ser falso. De ser así and si fuera de otro modo open unreal cases. The more ..., the more is cuanto más ..., más.
+w la incertidumbre/las incertidumbres; el fenómeno/los fenómenos; la teoría/las teorías; el experimento/los experimentos; el margen de error/los márgenes de error; el consenso; verificar; contradecir; contraintuitivo; en la medida en que
+s La ausencia de pruebas no es prueba de ausencia. | ausencia | ausente, ausencias | Absence is ausencia.
+s La teoría es tan elegante como difícil de verificar. | tan | tanto, más | As elegant as is tan elegante como.
+s Si fuera de otro modo, los planetas no seguirían en sus órbitas. | fuera | sería, es | After si, use the past subjunctive.
+s Cuanto más exactamente se mide, más se duda. | mide | mida, miden | One measures is se mide.
+s Lo que durante mucho tiempo se consideró seguro resultó ser falso. | resultó | resultaba, resultado | It turned out is resultó.
+s Son precisamente las excepciones las que nos interesan. | las | los, lo | Excepciones is a la word in the plural: las que.
+r Un museo de los experimentos fallidos tendría que ser el edificio más grande del mundo. En la entrada habría una advertencia: aquí nada fue en vano. Pues quien solo publicara éxitos condenaría a los demás a repetir todos los fracasos. Eso es precisamente lo que ocurre, ya que casi ninguna revista imprime un resultado que diga: no funcionó. Así, el mismo callejón sin salida se recorre en diez laboratorios a la vez, y cada uno se cree solo. La duda tiene buena fama en la ciencia. Lo que le falta es una dirección.
+h ¿Cuándo supo que tenía razón? Todavía no lo sé. Pero tiene el premio. El premio es por la pregunta. ¿Y si alguien lo refuta mañana? Entonces espero que me inviten a la fiesta.
+o He oído muchas teorías. ¿Qué hace mejor a la suya?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: quien mucho abarca, poco aprieta. Por raro que parezca means strange as it may seem. Se loses the doer: lo que no se escribe se pierde.
+w el refrán/los refranes; la sabiduría; la costumbre/las costumbres; el patrimonio/los patrimonios; la identidad/las identidades; la patria/las patrias; transmitir; conservar; echar raíces; desde tiempos inmemoriales
+s Cada lengua ve el mundo de forma algo distinta. | Cada | Todo, Cualquier | Every single one is cada.
+s Por raro que parezca, sueño en los dos idiomas. | parezca | parece, parecerá | After por raro que, use the subjunctive.
+s Puedes dejar el pueblo, pero el pueblo no te deja a ti. | ti | tú, te | After a, you is ti.
+s Lo que no se escribe se pierde fácilmente. | pierde | pierda, perdido | Is lost is se pierde.
+s Nadie es extranjero si sabe reír con los demás. | demás | otros, más | The others is los demás.
+s El viaje no termina aquí; solo se vuelve más silencioso. | vuelve | vuelva, volver | It becomes is se vuelve.
+r Hay palabras que viajan mal. Una nombra la luz que cae entre las hojas; otra, la nostalgia de un lugar en el que nunca se ha estado. A los coleccionistas les gusta citarlas como prueba de que cada pueblo siente de otra manera. Yo creo lo contrario. Aquel a quien se le explica la palabra asiente; conoce el sentimiento desde hace mucho y solo le faltaba el asa para cogerlo. Aprender una lengua no es, pues, mudarse a otro mundo. Es encontrar en la propia casa una habitación cuya puerta siempre se había tomado por una pared.
+h Mi abuela era la última del valle que lo hablaba. ¿La grabaste? Durante tres veranos. ¿Qué decía? Recetas, sobre todo, e insultos. ¿Y qué aprendiste de eso? Que solo se puede maldecir bien en la lengua en la que uno fue niño.
+o ¿Hay en tu lengua una palabra que echas de menos en todas las demás?
+
+m desk | ¡Buenos días! ¿Cómo se llama?
+m clothes | ¡Buenos días! ¿Qué busca?
+m hotel | ¡Buenas noches! ¿Tiene una reserva?
+m emergency | Emergencias, 112. ¿Qué ha pasado?
+m office | ¡Buenos días! ¿Tiene cita?
+m class | ¡Bienvenidos al curso! ¿Qué estudia usted?
+m story | Es de noche. Estás solo en la ciudad. Ves una puerta abierta. ¿Qué haces?
+m free | ¡Hola! ¿Cómo estás hoy?
+m phone | Atención al cliente, buenos días. ¿En qué puedo ayudarle?
+m meeting | Ya estamos todos. ¿Empieza usted?

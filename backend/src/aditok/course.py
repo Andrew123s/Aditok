@@ -5,17 +5,72 @@ sentence once and it is practised by choosing, building, typing and listening.
 """
 
 import re
+import unicodedata
 from collections import Counter
+from collections.abc import Callable
+from dataclasses import dataclass, field
 from typing import Any
 
-ARTICLES = {"der": "der", "die": "die", "das": "das"}
 Part = dict[str, Any]
+Readings = Callable[[str], Part]
+
+
+@dataclass(frozen=True)
+class Tongue:
+    """What differs between languages when exercises are built."""
+
+    name: str = "German"
+    articles: tuple[str, ...] = ("der", "die", "das")
+    # Between the words of a sentence. Japanese and Chinese have nothing there.
+    gap: str = " "
+    # How a word or sentence is spoken, in letters a beginner can read.
+    readings: Readings = field(default=lambda text: {})
+
+
+GERMAN = Tongue()
+
+
+def bare(word: str) -> str:
+    """The word without punctuation around it."""
+    marks = [n for n, c in enumerate(word) if unicodedata.category(c)[0] not in "PS"]
+    return word[marks[0] : marks[-1] + 1] if marks else ""
+
+
+def place(words: list[str], focus: str) -> int:
+    """Which word holds the focus: the word itself, or a part of it as in j'habite."""
+    for n, word in enumerate(words):
+        if bare(word) == focus:
+            return n
+    for n, word in enumerate(words):
+        if focus in re.split(r"[-'’]", bare(word)) or bare(word).startswith(focus + "'"):
+            return n
+    raise ValueError(f"{focus!r} is not in {' '.join(words)!r}")
+
+
+def holes(say: Part, how: Tongue) -> tuple[str, str]:
+    """The sentence before and after its focus."""
+    words = say["german"].split()
+    n = place(words, say["focus"])
+    before, after = words[n].split(say["focus"], 1)
+    return (
+        how.gap.join([*words[:n], ""]) + before,
+        after + how.gap.join(["", *words[n + 1 :]]),
+    )
+
+
+def whole(sentence: str, how: Tongue) -> str:
+    return how.gap.join(sentence.split())
 
 
 def slug(text: str) -> str:
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
         text = text.lower().replace(a, b)
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+
+def key_of(thing: Part) -> str:
+    """Its own key, or one made from the German words."""
+    return str(thing.get("key") or slug(thing["german"]))
 
 
 def split(text: str, mark: str = "|") -> list[str]:
@@ -74,20 +129,20 @@ def turned(options: list[str], by: int) -> list[str]:
     return options[by:] + options[:by]
 
 
-def gap(sentence: str, focus: str, wrong: str) -> dict[str, str]:
+def gap(say: Part, how: Tongue) -> dict[str, str]:
     """Leaves open the part of the word that the wrong form got wrong."""
-    start = re.search(rf"\b{re.escape(focus)}\b", sentence)
-    if not start:
-        raise ValueError(f"{focus!r} is not in {sentence!r}")
+    before, after = holes(say, how)
+    focus, wrong = say["focus"], say["wrong"][0]
     same = 0
     while same < min(len(focus), len(wrong)) and focus[same] == wrong[same]:
         same += 1
-    if same < 2 or same == len(focus):
+    # Letters that belong together, such as a consonant with its vowel sign, are not split.
+    if same < 2 or same == len(focus) or unicodedata.category(focus[same])[0] == "M":
         same = 0
     return {
-        "before": sentence[: start.start() + same],
+        "before": before + focus[:same],
         "missing": focus[same:],
-        "after": sentence[start.end() :],
+        "after": after,
     }
 
 
@@ -98,10 +153,10 @@ def tiles(answer: list[str], extra: str) -> list[str]:
     return mixed
 
 
-def choose(say: Part, items: list[str], n: int) -> Part:
-    hole = re.split(rf"\b{re.escape(say['focus'])}\b", say["german"], maxsplit=1)
+def choose(say: Part, items: list[str], n: int, how: Tongue) -> Part:
+    hole = holes(say, how)
     return {
-        "key": f"choose-{slug(say['german'])}",
+        "key": f"choose-{key_of(say)}",
         "kind": "choose",
         "skill": "grammar",
         "items": items,
@@ -113,32 +168,34 @@ def choose(say: Part, items: list[str], n: int) -> Part:
             "answer": [say["focus"]],
             "hint": say["hint"],
             "praise": "Right.",
-            "gap": gap(say["german"], say["focus"], say["wrong"][0]),
+            "gap": gap(say, how),
         },
     }
 
 
-def produce(kind: str, say: Part, items: list[str]) -> Part:
+def produce(kind: str, say: Part, items: list[str], how: Tongue) -> Part:
     """Building a sentence from words, or typing it."""
     end = say["german"][-1]
     answer = say["german"][:-1].split()
-    plain = [re.sub(r"\W", "", word) for word in answer]
+    n = place(answer, say["focus"])
     body: Part = {
         "prompt": say["english"],
-        "answer": answer if kind == "build" else [say["german"]],
-        "focus": plain.index(say["focus"]),
+        "answer": answer if kind == "build" else [whole(say["german"], how)],
+        "focus": n,
         "hint": say["hint"],
         "praise": "Right.",
-        "gap": gap(say["german"], say["focus"], say["wrong"][0]),
+        "gap": gap(say, how),
     }
     if kind == "build":
         body |= {
-            "tiles": tiles(answer, say["wrong"][0]),
+            "tiles": tiles(answer, bare(answer[n]).replace(say["focus"], say["wrong"][0], 1)),
             "end": end,
             "order_hint": f"Not quite. The sentence starts with {answer[0]}.",
         }
+        if not how.gap:
+            body["join"] = ""
     return {
-        "key": f"{kind}-{slug(say['german'])}",
+        "key": f"{kind}-{key_of(say)}",
         "kind": kind,
         "skill": "writing",
         "items": items,
@@ -146,23 +203,23 @@ def produce(kind: str, say: Part, items: list[str]) -> Part:
     }
 
 
-def dictate(say: Part, items: list[str]) -> Part:
+def dictate(say: Part, items: list[str], how: Tongue) -> Part:
     return {
-        "key": f"dictate-{slug(say['german'])}",
+        "key": f"dictate-{key_of(say)}",
         "kind": "dictate",
         "skill": "listening",
         "items": items,
         "body": {
             "prompt": "Write what you hear.",
-            "speech": say["german"],
-            "answer": [say["german"]],
+            "speech": whole(say["german"], how),
+            "answer": [whole(say["german"], how)],
             "hint": "Listen once more, slowly if you like.",
             "praise": f"Right. It means: {say['english']}",
         },
     }
 
 
-def ask(kind: str, text: Part, question: Part, item: str, n: int) -> Part:
+def ask(kind: str, text: Part, question: Part, item: str, n: int, how: Tongue) -> Part:
     read = kind == "read"
     return {
         "key": f"{kind}-{slug(question['ask'])}",
@@ -173,6 +230,7 @@ def ask(kind: str, text: Part, question: Part, item: str, n: int) -> Part:
             "prompt": question["ask"],
             "title": text["title"],
             ("text" if read else "speech"): text["text"],
+            **({"meaning": text["english"]} if text.get("english") else {}),
             "options": turned([question["right"], *question["wrong"]], n),
             "answer": [question["right"]],
             "hint": "Not that one. Look at the text again."
@@ -183,17 +241,18 @@ def ask(kind: str, text: Part, question: Part, item: str, n: int) -> Part:
     }
 
 
-def word_exercises(words: list[Part], n: int, unique: set[str]) -> list[Part]:
+def word_exercises(words: list[Part], n: int, unique: set[str], how: Tongue) -> list[Part]:
     """A few ways to meet one word. Which ones depends on the word."""
     word = words[n]
-    others = [words[(n + step) % len(words)] for step in (4, 9)]
-    item = [f"word-{slug(word['german'])}"]
+    steps = (4, 9) if len(words) not in (8, 9, 10) else (3, 5)
+    others = [words[(n + step) % len(words)] for step in steps]
+    item = [f"word-{key_of(word)}"]
     found = []
     base: Part = {"skill": "vocabulary", "items": item}
     if word["picture"] in unique and n % 3 != 1:
         found.append(
             {
-                "key": f"picture-{slug(word['german'])}",
+                "key": f"picture-{key_of(word)}",
                 "kind": "picture",
                 "body": {
                     "prompt": f"Which one is it: {word['english']}?",
@@ -209,7 +268,7 @@ def word_exercises(words: list[Part], n: int, unique: set[str]) -> list[Part]:
     else:
         found.append(
             {
-                "key": f"hear-{slug(word['german'])}",
+                "key": f"hear-{key_of(word)}",
                 "kind": "hear",
                 "body": {
                     "prompt": "What does the word you hear mean?",
@@ -223,16 +282,16 @@ def word_exercises(words: list[Part], n: int, unique: set[str]) -> list[Part]:
             | base
         )
     article, _, noun = word["german"].partition(" ")
-    if article in ARTICLES and noun and n % 2 == 0 and word["english"] != "parents":
+    if article in how.articles and noun and n % 2 == 0 and word["english"] != "parents":
         found.append(
             {
-                "key": f"article-{slug(noun)}",
+                "key": f"article-{word.get('key') or slug(noun)}",
                 "kind": "choose",
                 "body": {
                     "prompt": f"the {word['english']}",
                     "before": "",
                     "after": f" {noun}",
-                    "options": ["der", "die", "das"],
+                    "options": list(how.articles),
                     "answer": [article],
                     "hint": f"{noun} takes another word for the. Learn it together with the noun.",
                     "praise": f"Right: {word['german']}.",
@@ -243,60 +302,67 @@ def word_exercises(words: list[Part], n: int, unique: set[str]) -> list[Part]:
     return found
 
 
-def build_unit(unit: Part, pictures: Counter[str]) -> Part:
+def build_unit(unit: Part, pictures: Counter[str], how: Tongue = GERMAN) -> Part:
     says, grammar = unit["says"], unit["grammar"]
     point = [grammar["key"]]
-    unique = {p for p, count in pictures.items() if count == 1}
+    unique = {p for p, count in pictures.items() if p and count == 1}
     words = unit["words"]
     first, last = says[:4], says[4:]
-    meet = [x for n in range(len(words)) for x in word_exercises(words, n, unique)]
+    meet = [x for n in range(len(words)) for x in word_exercises(words, n, unique, how)]
     half = len(meet) // 2
     shown = len(words) // 2 + 1
     listening, reading = f"{unit['key']}-listening", f"{unit['key']}-reading"
-    lessons = [
+    lessons: list[tuple[str, str, Part, list[Part]]] = [
         ("words-1", "New words", {"words": words[:shown]}, meet[:half]),
         ("words-2", "More new words", {"words": words[shown:]}, meet[half:]),
         (
             "grammar",
             grammar["title"],
             {"title": grammar["title"], "text": grammar["text"]},
-            [choose(s, point, n) for n, s in enumerate(says)]
-            + [produce("build", s, point) for s in first],
+            [choose(s, point, n, how) for n, s in enumerate(says)]
+            + [produce("build", s, point, how) for s in first],
         ),
         (
             "say",
             "Say it yourself",
             {},
-            [produce("build", s, point) for s in last] + [produce("type", s, point) for s in first],
-        ),
-        (
-            "listen",
-            f"Listen: {unit['hear']['title']}",
-            {},
-            [
-                ask("listen", unit["hear"], q, listening, n)
-                for n, q in enumerate(unit["hear"]["questions"])
-            ]
-            + [dictate(s, [listening]) for s in says[::2]],
-        ),
-        (
-            "read",
-            f"Read: {unit['read']['title']}",
-            {},
-            [
-                ask("read", unit["read"], q, reading, n + 1)
-                for n, q in enumerate(unit["read"]["questions"])
-            ]
-            + [produce("type", s, point) for s in last],
+            [produce("build", s, point, how) for s in last]
+            + [produce("type", s, point, how) for s in first],
         ),
     ]
+    if unit["hear"]:
+        lessons.append(
+            (
+                "listen",
+                f"Listen: {unit['hear']['title']}",
+                {},
+                [
+                    ask("listen", unit["hear"], q, listening, n, how)
+                    for n, q in enumerate(unit["hear"]["questions"])
+                ]
+                + [dictate(s, [listening], how) for s in says[::2]],
+            )
+        )
+    if unit["read"]:
+        lessons.append(
+            (
+                "read",
+                f"Read: {unit['read']['title']}",
+                {},
+                [
+                    ask("read", unit["read"], q, reading, n + 1, how)
+                    for n, q in enumerate(unit["read"]["questions"])
+                ]
+                + [produce("type", s, point, how) for s in last],
+            )
+        )
     return {
         "key": unit["key"],
-        "cefr": "A1",
+        "cefr": unit.get("level", "A1"),
         "title": unit["title"],
         "example": unit["example"],
-        "writing_task": unit["write"],
-        "scene": unit["scene"],
+        "writing_task": unit.get("write"),
+        "scene": unit.get("scene"),
         "lessons": [
             {
                 "key": key,
@@ -310,6 +376,23 @@ def build_unit(unit: Part, pictures: Counter[str]) -> Part:
     }
 
 
+def items_of(unit: Part) -> list[Part]:
+    """What the unit teaches: a grammar point, words, and two skills."""
+    new: list[tuple[str, str, str, Part]] = [
+        (unit["grammar"]["key"], "grammar", unit["grammar"]["title"], {})
+    ]
+    new += [(f"word-{key_of(w)}", "word", w["german"], w) for w in unit["words"]]
+    new += [
+        (f"{unit['key']}-{skill}", "can_do", f"{skill.capitalize()}: {unit['title']}", {})
+        for skill in ("listening", "reading")
+    ]
+    return [
+        {"key": key, "kind": kind, "name": name, "cefr": unit.get("level", "A1")}
+        | {"detail": detail and {**detail, "unit": unit["title"]}}
+        for key, kind, name, detail in new
+    ]
+
+
 def extend(course: Part, source: str) -> Part:
     """Adds the text file's lessons to the hand-written course. Shared units are joined."""
     parsed = parse(source)
@@ -321,16 +404,5 @@ def extend(course: Part, source: str) -> Part:
         built = build_unit(unit, pictures)
         built["lessons"] = written.get(unit["key"], {"lessons": []})["lessons"] + built["lessons"]
         units.append(built)
-        new: list[tuple[str, str, str, Part]] = [
-            (unit["grammar"]["key"], "grammar", unit["grammar"]["title"], {})
-        ]
-        new += [(f"word-{slug(w['german'])}", "word", w["german"], w) for w in unit["words"]]
-        new += [
-            (f"{unit['key']}-{skill}", "can_do", f"{skill.capitalize()}: {unit['title']}", {})
-            for skill in ("listening", "reading")
-        ]
-        for key, kind, name, detail in new:
-            items[key] = {"key": key, "kind": kind, "name": name, "cefr": "A1"} | {
-                "detail": detail and {**detail, "unit": unit["title"]}
-            }
+        items |= {item["key"]: item for item in items_of(unit)}
     return {**course, "items": list(items.values()), "units": units}

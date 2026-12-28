@@ -1,0 +1,531 @@
+# Italian. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Ciao means both hello and bye, but only with friends. Buongiorno is polite and works until the afternoon, then buonasera. Prego answers a thank you.
+w ciao; arrivederci; grazie; per favore; sì; no; buongiorno; buonanotte
+s Buongiorno, Anna! | Buongiorno | Buonanotte, Buonasera | In the daytime, the greeting is buongiorno.
+s Sì, per favore. | Sì | No, Si | Yes is sì, with an accent.
+s No, grazie. | grazie | grazia, prego | Thank you is grazie.
+s Arrivederci, a domani! | domani | oggi, ieri | Tomorrow is domani.
+c A cappuccino is a morning drink in Italy. After lunch, people order un caffè, which is an espresso.
+
+u iam | Sono, sei, è | To be: sono (I am), sei (you are), è (he, she or this is). The verb already tells who it is, so io and tu are often left out.
+w io; tu; la donna/le donne; l'uomo/gli uomini; il bambino/i bambini; l'amico/gli amici; il nome/i nomi; che cosa
+s Sono Anna. | Sono | Sei, È | I am is sono.
+s Sei Paul? | Sei | Sono, È | You are is sei.
+s Questo è il mio amico. | è | e, sei | Is has an accent: è.
+s Come ti chiami? | ti | mi, si | With tu, the small word is ti.
+
+u count | Numbers and prices | For more than one, Italian changes the last letter: figlio, figli; casa, case. Words with an accent at the end and euro stay the same: due caffè, cinque euro.
+w uno; due; tre; quattro; cinque; sei; sette; otto; nove; dieci
+s Ho due figli. | figli | figlio, figlia | After due, figlio becomes figli.
+s Tre caffè, per favore. | Tre | Uno, Terzo | Three is tre.
+s Quanto costa? | Quanto | Come, Che | How much is quanto.
+s Costa cinque euro. | euro | euri, euros | Euro stays the same after a number.
+
+u things | Il and la | Every noun is an il word or a la word: il libro, la casa. Before a vowel both become l'. The adjective matches: il libro rosso, la macchina rossa. Grande and blu work for both.
+w l'acqua; il caffè/i caffè; il pane; la casa/le case; la macchina/le macchine; il libro/i libri; rosso; blu; grande; piccolo
+s Questo è un libro. | un | una, uno | Libro is an il word, so it is un.
+s La casa è grande. | La | Il, Le | Casa is a la word.
+s La macchina è rossa. | rossa | rosso, rosse | Macchina is a la word, so it is rossa.
+s Vorrei dell'acqua, per favore. | Vorrei | Vuole, Vuoi | I would like is vorrei.
+
+u introduce | Verbs in -are | Verbs such as parlare end in o for io, i for tu and a for lui or lei: parlo, parli, parla. In Italian you have years: ho trenta anni. To a city you live in is a: a Berlino.
+w il paese/i paesi; la città/le città; la lingua/le lingue; parlare; abitare; l'anno/gli anni; il telefono/i telefoni; l'indirizzo/gli indirizzi; vecchio; giovane; qui; un po'
+s Abito a Berlino. | Abito | Abiti, Abita | For I, this verb ends in o.
+s Parli molto bene. | Parli | Parlo, Parla | For you, this verb ends in i.
+s Lui viene dalla Spagna. | viene | vengo, vieni | He comes is lui viene.
+s Dove abiti? | abiti | abito, abita | For you, this verb ends in i.
+s Siamo inglesi. | Siamo | Sono, Siete | We are is siamo.
+s Ho trent'anni. | Ho | Sono, Ha | In Italian you have years: ho.
+r Ciao! Mi chiamo Lena e vengo dalla Polonia. Adesso abito qui. Parlo polacco, inglese e un po' di italiano. Il mio amico si chiama Paul. Ha vent'anni.
+h Buongiorno! Sono Tom. Come ti chiami? Mi chiamo Sara. Di dove sei, Sara? Sono italiana, vengo dall'Italia, ma abito a Berlino.
+o Ciao! Sono Mara. Come ti chiami?
+
+u family | Avere and mio, mia | To have: ho, hai, ha, abbiamo, hanno. My is mio for an il word and mia for a la word. One relative takes no article: mio padre, but i miei genitori.
+w la famiglia/le famiglie; il fratello/i fratelli; la sorella/le sorelle; la madre/le madri; il padre/i padri; il nonno/i nonni; la nonna/le nonne; il figlio/i figli; la figlia/le figlie; il cane/i cani; il gatto/i gatti; sposato
+s Ho un fratello e una sorella. | una | un, uno | Sorella is a la word, so it is una.
+s Lei ha una figlia. | ha | ho, hai | She has is lei ha.
+s Mio padre è molto gentile. | Mio | Mia, Miei | Padre is an il word, so it is mio.
+s Lui non ha un cane. | non | no, niente | Not is non, before the verb.
+s Hai un gatto? | Hai | Ho, Ha | You have is hai.
+s I miei genitori abitano a Roma. | abitano | abita, abitiamo | Parents are more than one, so it is abitano.
+r Mi chiamo Jonas. La mia famiglia è grande. Ho due fratelli e una sorella. Mia sorella si chiama Mia ed è sposata. Ha un figlio. I miei genitori hanno un cane, ma non hanno un gatto.
+h Questa è mia madre. Si chiama Karin. E questo è mio fratello Felix. Ha vent'anni. Non ho una sorella, ma ho un gatto.
+o Hai fratelli o sorelle?
+
+u home | C'è, ci sono, joined words | There is is c'è, there are is ci sono. Small words join with the article: su and il make sul, su and la make sulla, in and la make nella.
+w l'appartamento/gli appartamenti; la stanza/le stanze; la cucina/le cucine; il bagno/i bagni; il letto/i letti; la sedia/le sedie; il tavolo/i tavoli; la lampada/le lampade; la finestra/le finestre; il giardino/i giardini; nuovo; caro
+s Il tavolo è nuovo. | nuovo | nuova, nuovi | Tavolo is an il word, so it is nuovo.
+s La cucina è piccola. | piccola | piccolo, piccole | Cucina is a la word, so it is piccola.
+s La stanza ha due finestre. | finestre | finestra, finestri | After due, finestra becomes finestre.
+s Dov'è il bagno? | il | la, lo | Bagno is an il word.
+s La lampada è sul tavolo. | sul | sulla, nel | Su and il join to sul.
+s Il nostro appartamento non ha un giardino. | nostro | nostra, nostri | Appartamento takes nostro.
+r L'appartamento ha due stanze, una cucina e un bagno. Il bagno è piccolo, ma la cucina è grande e nuova. C'è un giardino. L'appartamento non è caro.
+h La mia stanza è piccola ma bella. Ho un letto, un tavolo e due sedie. La lampada è nuova. La finestra è molto grande.
+o Buongiorno! Questo è l'appartamento. Che cosa vuole sapere?
+
+u food | Mangiare, bere, costare | Bere is irregular: bevo, bevi, beve. One thing costa, more than one costano. Vorrei is the polite way to order.
+w il formaggio/i formaggi; la mela/le mele; l'uovo/le uova; il latte; il tè/i tè; la zuppa/le zuppe; la torta/le torte; la carne/le carni; il conto/i conti; mangiare; bere; buono
+s Vorrei un caffè, per favore. | un | una, uno | Caffè is an il word, so it is un.
+s Non mangio carne. | mangio | mangia, mangi | For I, this verb ends in o.
+s Bevi il tè? | Bevi | Bevo, Beve | For you, this verb ends in i.
+s Le mele costano due euro. | costano | costa, costi | More than one apple, so it is costano.
+s La zuppa è molto buona. | buona | buono, buone | Zuppa is a la word, so it is buona.
+s Il conto, per favore! | Il | La, Lo | Conto is an il word.
+r Oggi Ben cucina una zuppa. Ha bisogno di latte e formaggio. A casa ha ancora del pane, ma non ha uova. Al supermercato il formaggio costa tre euro. Ben compra anche una torta.
+h Buongiorno, che cosa desidera? Vorrei un tè e una torta, per favore. Con latte? No, grazie. Sono cinque euro.
+o Buongiorno! Che cosa desidera?
+
+u time | Alzarsi and clock times | Mi alzo means I get up: mi for io, ti for tu, si for lui or lei. For clock times use alle: alle sette. For days use no small word: lunedì lavoro.
+w l'orologio/gli orologi; il giorno/i giorni; la sera/le sere; la settimana/le settimane; il fine settimana/i fine settimana; la colazione/le colazioni; oggi; domani; dormire; alzarsi; lavorare; tardi
+s Mi alzo alle sette. | Mi | Ti, Si | For I, the small word is mi.
+s Che ora è? | ora | ore, tempo | What time is che ora.
+s Lunedì lavoro. | lavoro | lavora, lavori | For I, this verb ends in o.
+s La sera leggo un libro. | leggo | legge, leggi | For I, this verb ends in o.
+s Lei dorme fino alle dieci. | dorme | dormo, dormi | For she, this verb ends in e.
+s Oggi non lavoro. | non | no, niente | Not is non, before the verb.
+r Lunedì Nina si alza alle sei. Beve un caffè, ma non fa colazione. Lavora fino alle cinque. La sera cucina e legge un libro. Va a dormire alle undici.
+h Hai tempo sabato? No, sabato lavoro. E domenica? Sì, domenica ho tempo. Bene, alle tre al bar.
+o Hai tempo questo fine settimana?
+
+u freetime | Sapere, volere, piacere | After so (I can, I know how to) and voglio (I want), the second verb keeps its basic form: so nuotare. I like is mi piace: it pleases me. With more than one thing it is mi piacciono.
+w il calcio; la musica; il film/i film; la chitarra/le chitarre; nuotare; ballare; cucinare; leggere; giocare; la bicicletta/le biciclette; noioso; fantastico
+s So nuotare bene. | nuotare | nuoto, nuota | After so, the second verb keeps its basic form.
+s Sai suonare la chitarra? | Sai | Sa, So | You know how to is sai.
+s Lui vuole andare al cinema. | vuole | voglio, vuoi | He wants is lui vuole.
+s Mi piace giocare a calcio. | piace | piaccio, piacciono | It pleases me: mi piace.
+s La sera ascoltiamo musica. | ascoltiamo | ascoltano, ascolto | For we, the verb ends in iamo.
+s Il film non è noioso. | noioso | noiosa, noiosi | Film is an il word, so it is noioso.
+r Sabato Tim gioca a calcio. La sera vuole ballare, ma non sa ballare bene. Domenica legge un libro o cucina con gli amici. Non gli piacciono i musei. Sono noiosi.
+h Vuoi andare al cinema oggi? No, voglio nuotare. Io non so nuotare. Allora possiamo cucinare insieme!
+o Che cosa ti piace fare?
+
+u city | Asking the way | Ask with dov'è. The polite command ends in a for andare: vada dritto. Turn is giri. For one place use è, for there is use c'è: c'è un parco.
+w la stazione/le stazioni; la banca/le banche; l'ospedale/gli ospedali; il parco/i parchi; la farmacia/le farmacie; la scuola/le scuole; l'albergo/gli alberghi; il ponte/i ponti; a sinistra; a destra; dritto; lontano
+s Dov'è la stazione? | la | il, le | Stazione is a la word.
+s Vada dritto, per favore. | Vada | Vai, Vado | The polite command is vada.
+s La banca è a sinistra. | sinistra | destra, sinistro | Left is a sinistra.
+s Qui c'è un parco. | è | sono, ha | There is is c'è.
+s L'albergo è lontano da qui? | lontano | lungo, vicino | Far is lontano.
+s Mi dispiace, non capisco. | capisco | capo, capisce | I understand is capisco.
+r Nella nostra strada ci sono una scuola, una banca e un parco. La farmacia è a sinistra, l'albergo è a destra. La stazione non è lontana: vada dritto per dieci minuti. Qui non c'è un ospedale.
+h Scusi, dov'è la banca? Vada dritto e poi a sinistra. È lontano? No, solo cinque minuti. Grazie mille!
+o Buongiorno! Posso aiutarla?
+
+u travel | Andare in, andare a | To go: vado, vai, va, andiamo, vanno. By train is in treno. To a city is a, to a country in: a Roma, in Italia. For the weather use fa: fa freddo.
+w il treno/i treni; l'autobus/gli autobus; l'aereo/gli aerei; il biglietto/i biglietti; la valigia/le valigie; il passaporto/i passaporti; la vacanza/le vacanze; il mare/i mari; la montagna/le montagne; la pioggia/le piogge; veloce; freddo
+s Vado al lavoro in treno. | in | con, a | By train is in treno.
+s Domani voliamo a Roma. | a | in, per | To a city is a.
+s Quando parte l'autobus? | parte | parto, partono | One bus leaves: parte.
+s Un biglietto per Berlino, per favore. | biglietto | biglietta, biglietti | One ticket is un biglietto.
+s La mia valigia è troppo grande. | mia | mio, mie | Valigia is a la word, so it is mia.
+s D'inverno fa freddo. | fa | è, sta | For the weather, Italian says fa.
+r Cara nonna, siamo in Italia, al mare. L'acqua è calda, ma oggi fa freddo e piove. Domani andiamo a Roma in autobus. Venerdì torniamo a casa in aereo. Emma
+h Quando parte il treno per Berlino? Alle dieci. Quanto costa un biglietto? Trenta euro. Il treno è veloce? Sì, solo due ore.
+o Buongiorno! Dove vuole andare?
+
+u health | Fa male and dovere | My head hurts is mi fa male la testa, and with more than one part mi fanno male. Must is dovere: devo, devi, deve, then a verb in its basic form.
+w la testa/le teste; la gamba/le gambe; il braccio/le braccia; la mano/le mani; l'occhio/gli occhi; il dente/i denti; il medico/i medici; la febbre; la medicina/le medicine; l'appuntamento/gli appuntamenti; malato; stanco
+s Ho la febbre. | Ho | Sono, Ha | You have a fever: ho.
+s Mi fa male la testa. | fa | fanno, faccio | One head hurts: fa male.
+s Devi andare dal medico. | Devi | Deve, Devo | You must is devi.
+s Lui deve restare a letto. | restare | resta, resto | After deve, the second verb keeps its basic form.
+s Posso sedermi qui? | Posso | Può, Puoi | May I is posso.
+s Ho bisogno di un appuntamento. | bisogno | voglia, fame | I need is ho bisogno di.
+r Buongiorno, signora Weber. Sono malato. Ho la febbre e mi fa male la testa. Ho un appuntamento dal medico alle undici. Oggi non posso lavorare. Ali
+h Che cosa c'è che non va? Mi fa male il braccio. Da quando? Da tre giorni. Ha la febbre? No. Bene. Prenda questa medicina due volte al giorno.
+o Buongiorno! Che cosa si sente?
+
+u work | Jobs, perché, tomorrow | A job can follow è without an article: è insegnante. Perché means both why and because. For tomorrow, Italian often uses the present: domani ti chiamo.
+w il lavoro/i lavori; l'ufficio/gli uffici; l'insegnante/gli insegnanti; l'università/le università; lo studente/gli studenti; il computer/i computer; il collega/i colleghi; i soldi; l'esame/gli esami; imparare; chiamare; la pausa/le pause
+s Studio perché voglio lavorare qui. | perché | ma, quando | Because is perché.
+s Lei lavora in un ufficio. | lavora | lavoro, lavorano | For she, this verb ends in a.
+s Che lavoro fa? | fa | fai, faccio | With a stranger, you do is fa.
+s Lui è insegnante. | è | ha, sei | A job takes è.
+s Domani ti chiamo. | ti | mi, si | You, as the one who is called, is ti.
+s Il mio computer non funziona. | funziona | funzionano, funziono | One computer works: funziona.
+r Samira è una studentessa. Nel fine settimana lavora in un bar perché ha bisogno di soldi. Il lavoro non è noioso perché i suoi colleghi sono gentili. Giovedì ha un esame.
+h Buongiorno, sono la nuova collega. Benvenuta! Questo è il suo ufficio e questo è il suo computer. Quando facciamo una pausa? A mezzogiorno.
+o Ciao! Sei nuovo qui, vero?
+
+u past | The passato prossimo | To say what you did, use avere and a form in ato, uto or ito: ho mangiato. Verbs of going use essere, and the form matches the person: è andato, è andata, siamo andati.
+w ieri; la settimana scorsa; il regalo/i regali; la pizza/le pizze; la neve; la foto/le foto; comprare; vedere; andare; incontrare; il museo/i musei; la notte/le notti
+s Ieri ho mangiato una pizza. | mangiato | mangiare, mangio | The past form of mangiare is mangiato.
+s Siamo andati a casa. | Siamo | Abbiamo, Sono | Andare uses essere.
+s Hai visto il film? | visto | veduto a, vedi | The past form of vedere is visto.
+s Lei ha comprato un regalo. | ha | è, ho | Comprare uses avere: lei ha.
+s Che cosa hai fatto nel fine settimana? | fatto | fare, facuto | The past form of fare is fatto.
+s La settimana scorsa non ho lavorato. | lavorato | lavorare, lavoro | The past form of lavorare is lavorato.
+r Ieri Oskar si è alzato alle dieci. Ha mangiato del pane e ha bevuto un caffè. Poi è andato in città e ha comprato un regalo. La sera ha visto un film con gli amici.
+h Che cosa hai fatto sabato? Sono andato a Roma. Che bello! E che cosa hai fatto lì? Sono andato in un museo e ho fatto molte foto.
+o Che cosa hai fatto nel fine settimana?
+
+u compare | Più, meno, come | Compare with più ... di and meno ... di: più veloce del treno. As ... as is come. The most is il più or la più. Good is special: buono, migliore; for a verb, better is meglio.
+w economico; pesante; leggero; tranquillo; rumoroso; comodo; il prezzo/i prezzi; la misura/le misure; la qualità/le qualità; scegliere
+s Questo appartamento è più economico di quello vecchio. | di | che, come | Than, before a noun or quello, is di.
+s Il treno è più veloce dell'autobus. | più | molto, tanto | Faster is più veloce.
+s Questo è il miglior ristorante della città. | miglior | meglio, buono | The best, before a noun, is il miglior.
+s La borsa rossa è pesante come quella blu. | come | che, di | As heavy as is pesante come.
+s Quale ti piace di più? | Quale | Che, Quali | Which one is quale.
+s Il nuovo ufficio è più tranquillo ma più piccolo. | tranquillo | tranquilla, tranquilli | Ufficio takes tranquillo.
+r Oggi abbiamo visto due appartamenti. Il primo è più economico e più vicino alla stazione, ma la strada è molto rumorosa. Il secondo è più grande e più tranquillo, ma costa cento euro in più. A mia moglie piace di più il secondo. Secondo me la tranquillità è più importante dei soldi, quindi lo prendiamo.
+h Avete questa giacca in una taglia più grande? Sì, ma solo in nero. È calda come quella rossa? È ancora più calda, e oggi costa meno. Allora la prendo.
+
+u childhood | How it was: the imperfetto | For habits and descriptions in the past, use the imperfetto: giocavo, giocavi, giocava, giocavamo. Era means was. For one event, use the passato prossimo: un giorno abbiamo perso il cane.
+w l'infanzia; il villaggio/i villaggi; il vicino/i vicini; il giocattolo/i giocattoli; le vacanze; il ricordo/i ricordi; ricordarsi; sempre; spesso; mai
+s Quando ero bambino, abitavo in un villaggio. | ero | sono stato, sono | Describing how it was takes ero.
+s Giocavamo spesso in giardino. | Giocavamo | Giochiamo, Abbiamo giocato | A habit in the past takes giocavamo.
+s Mia nonna ci raccontava sempre delle storie. | raccontava | racconta, raccontato | A habit in the past takes raccontava.
+s Non volevo mai andare a letto. | mai | niente, sempre | Never is non ... mai.
+s Un giorno abbiamo perso il nostro cane. | perso | perdere, perdevamo | One event takes abbiamo perso.
+s Ti ricordi del nostro vecchio vicino? | Ti | Mi, Si | For tu, the small word is ti.
+r Quando avevo otto anni, passavamo ogni estate dai miei nonni in un piccolo villaggio. Nuotavamo nel fiume e giocavamo fuori fino a quando faceva buio. Un giorno il nostro cane è scappato. L'abbiamo cercato tutta la notte. La mattina era seduto davanti alla porta e aveva fame.
+h Chi è questo nella foto? Sono io a cinque anni. Allora avevamo una casa grande. E chi è l'uomo? Era il nostro vicino. Ci dava sempre delle mele.
+
+u plans | The future | The future adds an ending to the verb: porterò, porterai, porterà, porteremo. After quando, for something still to come, Italian uses the future too: quando avrò tempo. Would you like is ti piacerebbe.
+w il piano/i piani; l'idea/le idee; la festa/le feste; l'invito/gli inviti; invitare; portare; dimenticare; forse; presto; l'anno prossimo
+s L'anno prossimo imparerò a guidare. | imparerò | imparo, imparerà | I will learn is imparerò.
+s Penso che domani pioverà. | pioverà | piove, piovuto | It will rain is pioverà.
+s Non ho ancora deciso. | ancora | sempre, mai | Not yet is non ... ancora.
+s Porterò qualcosa da bere. | da | di, per | Something to drink is qualcosa da bere.
+s Quando avrò tempo, ti verrò a trovare. | avrò | ho avuto, avrei | After quando, for the future, use avrò.
+s Ti piacerebbe venire alla mia festa? | piacerebbe | piace, piacerà | Would you like is ti piacerebbe.
+r Ciao Maria, sabato festeggerò il mio compleanno e vorrei invitarti. Cominceremo alle sette da me. Leo cucinerà e Nina porterà la musica. Non devi portare un regalo, ma forse puoi fare un'insalata. Se il tempo sarà bello, mangeremo in giardino. Scrivimi entro giovedì, per favore. Jan
+h Ciao, sono Jan. Vieni sabato? Mi piacerebbe molto, ma devo lavorare fino alle otto. Nessun problema, vieni più tardi. Posso portare mia sorella? Certo!
+o Ciao! Sembri contento. Che cosa stai organizzando?
+
+u advice | Advice and commands | You should is dovresti. Friendly commands: bevi, prova, fa'. One must not is non si può or è vietato. You do not have to is non deve or non è necessario.
+w la regola/le regole; il problema/i problemi; il consiglio/i consigli; la salute; lo stress; lo sport/gli sport; la verdura/le verdure; fumare; provare; pericoloso
+s Dovresti bere più acqua. | Dovresti | Devi avere, Dovrai | You should is dovresti.
+s Qui non si può fumare. | può | puoi, possono | One cannot is non si può.
+s Non è necessario aspettare. | aspettare | aspetta, aspettato | After è necessario, the verb keeps its basic form.
+s Prova a dormire otto ore. | a | di, per | To try to is provare a.
+s Se sei stanco, fai una pausa. | Se | Si, Quando | If is se.
+s È importante mangiare verdura. | mangiare | mangia, mangiando | After è importante, the verb keeps its basic form.
+r Ho un nuovo lavoro e sono sempre stanco. La sera guardo il telefono per ore e poi non riesco a dormire. Che cosa devo fare? Il dottor Lind risponde: Dovrebbe mettere il telefono in un'altra stanza un'ora prima di andare a letto. Provi ad alzarsi ogni giorno alla stessa ora. E a pranzo faccia una passeggiata: la luce e il movimento aiutano più del caffè.
+h Scusi, qui non si può mangiare. Oh, mi dispiace. Dove posso mangiare? C'è un bar all'ingresso. Devo portare la cuffia? No, non è necessario, ma prima deve fare la doccia.
+o Sono così stanca. Ho dormito di nuovo male. Che cosa devo fare?
+
+u complaint | Da and polite requests | For something still going on, use the present and da: da tre giorni. For something finished, use ho and the past form: ho ordinato. Potrebbe is a polite could you.
+w l'errore/gli errori; l'ordine/gli ordini; il ritardo/i ritardi; lo scontrino/gli scontrini; il cliente/i clienti; riparare; cambiare; lamentarsi; rotto; sbagliato
+s Il riscaldamento non funziona da tre giorni. | da | per, di | It is still broken, so it is da.
+s Ho ordinato una zuppa, non un'insalata. | ordinato | ordinare, ordino | The past form of ordinare is ordinato.
+s Potrebbe ripararlo oggi, per favore? | Potrebbe | Può essere, Potrà | The very polite form is potrebbe.
+s Vorrei cambiare questa camicia. | questa | questo, queste | Camicia is a la word, so it is questa.
+s Purtroppo ho perso lo scontrino. | perso | perdere, perdo | The past form of perdere is perso.
+s Il treno aveva due ore di ritardo. | aveva | era, faceva | A train has a delay: aveva.
+r Gentili signori, lo scorso fine settimana ho soggiornato nel vostro albergo. Purtroppo non sono rimasta soddisfatta. La doccia era rotta e non c'era acqua calda. L'ho detto due volte alla reception, ma non è venuto nessuno. La colazione era buona e il personale era gentile. Vorrei comunque riavere una parte dei miei soldi. Cordiali saluti, Eva Novak
+h Scusi, questo non è quello che ho ordinato. Oh, che cosa ha ordinato? Il pesce con il riso. Mi dispiace molto, glielo porto subito. Le bevande sono gratis, naturalmente.
+o Buongiorno. Come posso aiutarla?
+
+u people | Describing people, che | Essere says what someone is like, portare what they wear. Che joins a person to more information: la persona che mi ha aiutato. To know a person is conoscere, to know a fact is sapere.
+w il carattere/i caratteri; i capelli; gli occhiali; gentile; timido; divertente; onesto; paziente; ridere; conoscere
+s La mia migliore amica è la donna con gli occhiali. | gli | i, le | Occhiali starts with a vowel, so it is gli.
+s Assomiglia a suo padre. | a | di, come | To look like is assomigliare a.
+s È la persona che mi ha aiutato. | che | chi, cui | Who, right after the person, is che.
+s Lo conosco da dieci anni. | conosco | so, conosce | You know a person with conoscere.
+s Ci siamo conosciuti all'università. | siamo | abbiamo, siete | Conoscersi uses essere.
+s È timido, ma molto divertente. | timido | timida, timidi | One man: timido.
+r Conosco Lucia da dieci anni. Ci siamo conosciute all'università, in un corso che tutte e due trovavamo terribile. Ha i capelli corti e scuri e ride molto forte. È onesta: quando faccio un errore, me lo dice. Non è molto paziente ed è sempre in ritardo. Ma quando l'anno scorso ero malata, è stata lei a venire ogni giorno.
+h Come riconosco tuo fratello? È alto e ha la barba. Porta sempre un cappello verde. E com'è? Un po' timido, ma molto simpatico. Chiedigli del calcio e parlerà per ore.
+o Domani vado a prendere il tuo amico. Come lo riconosco?
+
+u experience | Before something else: ero partito | For what had happened before something else, use avevo or ero and the past form: ero già andato via. After having done is dopo aver finito. While is mentre with the imperfetto.
+w l'esperienza/le esperienze; l'avventura/le avventure; all'estero; la decisione/le decisioni; la paura/le paure; il coraggio; viaggiare; mancare; arrendersi; all'improvviso
+s Hai mai vissuto all'estero? | vissuto | vivere, vivuto | The past form of vivere is vissuto.
+s Ero già andato via quando hai chiamato. | Ero | Sono, Avevo | It happened before, and andare uses essere: ero.
+s Studio da due anni. | da | per, fa | It is still going on, so it is da.
+s Non ho mai mangiato niente di così buono. | mai | sempre, già | Never is non ... mai.
+s Mentre aspettavo, ha cominciato a piovere. | aspettavo | aspetto, aspettato | What was going on takes aspettavo.
+s Dopo aver finito la scuola, ho viaggiato per un anno. | aver | avere fatto, ho | After dopo, use aver and the past form.
+r Dopo aver finito la scuola, non sapevo che cosa volessi fare. I miei genitori volevano che studiassi, ma io sono andata in Portogallo e ho lavorato in una fattoria. Il primo mese è stato duro: non capivo nessuno e mi mancavano i miei amici. Ma non mi sono arresa. In primavera sognavo in portoghese. Avevo previsto di restare sei mesi. Alla fine sono rimasta due anni.
+h Hai mai avuto davvero paura? Sì, una volta in montagna. Avevamo perso il sentiero e stava già facendo buio. Che cosa avete fatto? Siamo rimasti dove eravamo e abbiamo aspettato la mattina. È stata la decisione giusta.
+o Hai mai avuto davvero paura?
+
+u opinion | Opinions and the congiuntivo | After penso che, credo che and non credo che, careful Italian uses the congiuntivo: non credo che sia vero. Anche se takes the normal form, benché the congiuntivo. Therefore is quindi or perciò.
+w l'opinione/le opinioni; il motivo/i motivi; il vantaggio/i vantaggi; lo svantaggio/gli svantaggi; la società/le società; essere d'accordo; convincere; anche se; perciò; d'altra parte
+s Secondo me, la città è troppo cara. | Secondo | Per, A | In my opinion is secondo me.
+s Anche se pioveva, siamo andati a passeggio. | se | che, si | Although is anche se.
+s Sono d'accordo con te, ma c'è un altro motivo. | te | tu, ti | After con, you is te.
+s Non credo che sia vero. | sia | è, sarà | After non credo che, use the congiuntivo.
+s Molte persone lavorano a casa, perciò le strade sono più vuote. | perciò | perché, però | Therefore is perciò.
+s Da una parte è pratico, dall'altra è caro. | altra | altro, altre | Parte is a la word: dall'altra.
+r La città vuole chiudere il centro alle auto. Penso che sia giusto. L'aria sarà migliore e i bambini potranno giocare fuori. Certo, ci sono degli svantaggi: le persone anziane che non possono camminare a lungo hanno bisogno di un'altra soluzione, e alcuni negozi hanno paura di perdere clienti. Tuttavia, in altre città i negozi hanno guadagnato di più dopo che le auto erano sparite. Perciò dovremmo provare per un anno e poi decidere.
+h Mi piace lavorare da casa perché risparmio due ore al giorno. Davvero? A me mancano i colleghi, anche se alcuni sono piuttosto rumorosi. È vero, si parla meno con le persone. Per me due giorni a casa sarebbero l'ideale.
+o Vogliono chiudere il centro alle auto. Che cosa ne pensi?
+
+u conditions | Se avessi, farei | For something unreal, use se and the congiuntivo imperfetto, then the conditional: se avessi tempo, imparerei. For something possible, use se and the present or future: se piove, restiamo. Never se avrei.
+w la condizione/le condizioni; l'occasione/le occasioni; la possibilità/le possibilità; il rischio/i rischi; l'assicurazione/le assicurazioni; la fortuna/le fortune; dipendere da; succedere; altrimenti; probabilmente
+s Se avessi più tempo, imparerei a dipingere. | avessi | avrei, ho | After se, never the conditional: se avessi.
+s Che cosa faresti al mio posto? | faresti | farai, facevi | Would do is faresti.
+s Se piove, restiamo a casa. | piove | pioverebbe, piovesse | A real possibility takes the present: se piove.
+s Sbrigati, altrimenti perdi il treno. | altrimenti | quindi, se | Otherwise is altrimenti.
+s Dipende da quanto costa. | da | di, a | It depends on is dipende da.
+s Sarei contento se tu venissi. | venissi | verresti, vieni | After se, use the congiuntivo imperfetto.
+r Abbiamo chiesto alla gente per strada. Teresa, 45 anni, smetterebbe subito di lavorare e comprerebbe una casetta al mare. Amir, 23 anni, ne darebbe metà ai suoi genitori, perché senza di loro non avrebbe mai potuto studiare. Solo il vecchio signor Holm non era entusiasta: Se avessi un milione, probabilmente dormirei male, ha detto. Ho un giardino, un cane e dei buoni vicini. A che cosa mi servirebbe?
+h Al posto tuo venderei la macchina. E se mi serve per il lavoro? Allora prendi il treno. E se il treno non passa? Allora arriveresti in ritardo una volta all'anno. Costa meno dell'assicurazione.
+o Immagina di aver vinto un milione. Che cosa faresti per prima cosa?
+
+u media | What others said | When you report the past, the verb moves back: Non ho tempo becomes ha detto che non aveva tempo. A yes or no question is reported with se. Was published is è stato pubblicato.
+w le notizie; l'articolo/gli articoli; la fonte/le fonti; il titolo/i titoli; la pubblicità/le pubblicità; la voce/le voci; pubblicare; affermare; verificare; affidabile
+s Ha detto che non aveva tempo. | aveva | ha, avrebbe | In reported speech, ho becomes aveva.
+s Mi ha chiesto se avevo letto l'articolo. | se | che, si | A yes or no question is reported with se.
+s Il rapporto è stato pubblicato ieri. | stato | stata, essere | Rapporto is an il word, so it is stato.
+s Qualcuno mi ha detto che il negozio chiudeva. | Qualcuno | Qualcosa, Nessuno | Someone is qualcuno.
+s Non so chi ha scritto questo. | chi | che, cui | Who, in a question, is chi.
+s La foto che mi hai mandato è vecchia. | che | chi, quale | The photo that is la foto che.
+r Lunedì qualcuno ha scritto su internet che l'unico cinema della nostra città avrebbe chiuso. Martedì trecento persone avevano condiviso il messaggio e un giornale l'aveva pubblicato. Nessuno aveva chiesto alla proprietaria. Quando finalmente una giornalista l'ha chiamata, si è messa a ridere. Ha detto che stava solo riparando il tetto e che il cinema avrebbe riaperto dopo due settimane. Il messaggio è ancora in rete. La correzione è stata condivisa undici volte.
+h Hai sentito? Dicono che il museo sarà gratuito da maggio. Chi l'ha detto? Me l'ha raccontato un collega. Io ho letto che è gratuito solo la domenica. Dove l'hai letto? Sul sito del museo stesso.
+o Sembri sorpreso. Hai sentito qualche notizia?
+
+u career | Verbs with their small words | Some expressions need a fixed word: interessarsi di, responsabile di, abituato a, candidarsi per. After a small word the verb keeps its basic form: a lavorare.
+w la candidatura/le candidature; il colloquio/i colloqui; lo stipendio/gli stipendi; la formazione; la competenza/le competenze; la responsabilità/le responsabilità; la squadra/le squadre; candidarsi; guadagnare; di successo
+s Mi candido per il posto che avete pubblicato. | per | da, di | To apply for is candidarsi per.
+s Mi interessa lavorare con i bambini. | lavorare | lavoro, lavorando | After mi interessa, the verb keeps its basic form.
+s È responsabile di cinque dipendenti. | di | per, da | Responsible for is responsabile di.
+s Vorrei sapere quanto guadagnerei. | guadagnerei | guadagnavo, guadagno | Would earn is guadagnerei.
+s Sono abituato a lavorare in squadra. | a | di, per | Used to is abituato a.
+s Ho lasciato il mio ultimo lavoro perché volevo imparare di più. | volevo | vorrei, voluto | A reason in the past takes volevo.
+r Gentile signora Berg, ho letto il suo annuncio e vorrei candidarmi per il posto nella sua libreria. Negli ultimi tre anni ho lavorato in una biblioteca, dove ero responsabile dei libri per bambini. Sono abituato al contatto con il pubblico e parlo tre lingue. Cerco un nuovo lavoro perché la biblioteca chiuderà in autunno. Sarei felice di raccontarle di più in un colloquio. Cordiali saluti, Milan Horak
+h Perché vuole lavorare da noi? Perché vorrei assumermi più responsabilità. In che cosa è meno bravo? A volte faccio fatica a dire di no. È onesto. Quando potrebbe cominciare? Nella prima settimana di marzo.
+o Buongiorno! Mi racconti qualcosa di lei, per favore.
+
+u nature | Più ... più, per, invece di | The more, the more is più ... più. In order to is per with a basic verb. Instead of is invece di. Must be done is va or deve essere with the past form: il bosco va protetto.
+w l'ambiente/gli ambienti; il clima/i climi; il bosco/i boschi; i rifiuti; l'energia/le energie; proteggere; sprecare; ridurre; dannoso; sostenibile
+s Più compriamo, più buttiamo via. | Più | Il più, Tanto | The more is più, without il.
+s Il bosco deve essere protetto. | protetto | protetta, proteggere | Bosco is an il word, so it is protetto.
+s Invece di guidare, prendo la bicicletta. | Invece | Oltre, Posto | Instead of is invece di.
+s Usiamo meno acqua per risparmiare soldi. | per | da, a | In order to is per.
+s Il fiume è più pulito di prima. | di | che, da | Than before is di prima.
+s Senza alberi in città farebbe molto più caldo. | farebbe | farà, faceva | Would be, for the weather, is farebbe.
+r Ogni primo sabato del mese dieci volontari si incontrano in una vecchia scuola. Riparano cose che altri butterebbero: lampade, tostapane, pantaloni. Non si paga niente, ma bisogna restare e aiutare. Così la gente impara come si fa, dice Olga, che ha fondato il bar. L'anno scorso sono state riparate quattrocento cose. La più difficile era un orologio che non funzionava dal 1962. Adesso è solo cinque minuti indietro.
+h La nostra bolletta dell'acqua era il doppio dell'anno scorso. Avete trovato il motivo? Sì, il gabinetto era rotto da mesi. Quindi non era il giardino? No. L'abbiamo riparato da soli e adesso usiamo un terzo in meno.
+o In questo palazzo buttiamo via troppo. Ha qualche idea?
+
+u process | Passive and si | The passive is essere or venire and a form that agrees: viene fatto a mano. Italian often says si for people in general: si suppone, si sa. Work in progress is in fase di or stanno and the ing form.
+w il processo/i processi; la misura/le misure; la ricerca/le ricerche; lo sviluppo/gli sviluppi; il risultato/i risultati; l'influenza/le influenze; produrre; testare; migliorare; a poco a poco
+s Stanno ricostruendo il ponte. | ricostruendo | ricostruito, ricostruire | For work in progress, use the form in endo.
+s I risultati non sono ancora stati pubblicati. | stati | stato, state | Risultati is a plural of an il word, so it is stati.
+s Il farmaco doveva prima essere testato. | essere | avere, stato | To be tested is essere testato.
+s Si suppone che i prezzi aumenteranno. | suppone | suppongono, suppongo | It is assumed is si suppone.
+s Questo vino viene fatto a mano. | viene | vengono, venuto | One wine is made: viene fatto.
+s Non si è potuto fare niente. | niente | qualcosa, nessuno | Nothing, after non, is niente.
+r Prima di essere bevuto, il caffè ha fatto un lungo viaggio. I frutti vengono raccolti a mano, perché non maturano tutti nello stesso momento. Poi i chicchi vengono lavati, asciugati al sole per un massimo di due settimane e selezionati. Solo dopo il trasporto vengono tostati, perché il caffè tostato perde il suo aroma in poche settimane. Si calcola che per una sola tazza servano più di cento chicchi. I contadini che li coltivano ricevono solo una piccola parte di quello che si paga.
+h Il teatro è chiuso ormai da un anno. Ho sentito che lo avrebbero demolito. No, lo stanno ristrutturando. Doveva essere finito in primavera, ma nei muri hanno trovato dell'amianto. Quindi non si può fare niente finché non viene tolto.
+o Spieghi al gruppo come funziona il suo processo, per favore.
+
+u regret | If I had known | For an unreal past, use se and avessi or fossi with the past form, then avrei or sarei: se lo avessi saputo, sarei venuto. I should have is avrei dovuto. As if is come se with the congiuntivo.
+w il rimpianto/i rimpianti; la conseguenza/le conseguenze; l'opportunità/le opportunità; il rimprovero/i rimproveri; la colpa/le colpe; evitare; rendersi conto; scusarsi; perdonare; col senno di poi
+s Se lo avessi saputo, sarei venuto prima. | avessi | avrei, avevo | After se, use avessi.
+s Avrei dovuto chiedertelo prima. | Avrei | Avevo, Sarei | I should have is avrei dovuto.
+s Avresti potuto dirmelo. | potuto | potere, dovere | The past form of potere is potuto.
+s Si comporta come se non fosse successo niente. | fosse | è, sarebbe | After come se, use fosse.
+s Vorrei avere più pazienza. | avere | ho, avessi | After vorrei, the verb keeps its basic form.
+s Senza il tuo aiuto non ce l'avrei fatta. | avrei | avevo, sarei | Would have is avrei.
+r Per vent'anni Henrik portò con sé una lettera che non aveva mai spedito. In quella lettera chiedeva scusa a suo fratello. Se non avessero litigato per la casa del padre, pensava spesso, avrebbero visto crescere insieme i loro figli. Quando finalmente suonò il campanello, una giovane donna aprì la porta. Lo guardò come se lo stesse aspettando. Lei deve essere mio zio, disse. Lui diceva sempre che sarebbe venuto.
+h A quest'ora potremmo già essere in spiaggia. Lo so, avrei dovuto mettere due sveglie. Non è solo colpa tua. Avrei potuto controllare i biglietti. Beh, se avessimo preso quel volo, non avremmo mai conosciuto quei due musicisti.
+o C'è una decisione che oggi prenderesti in modo diverso?
+
+u argue | Concede and doubt | Even if is anche se with the congiuntivo for something unreal: anche se fosse vero. Dubito che and a condizione che take the congiuntivo too. Not only ... but also is non solo ... ma anche.
+w l'argomento/gli argomenti; l'affermazione/le affermazioni; la prova/le prove; l'obiezione/le obiezioni; la contraddizione/le contraddizioni; il compromesso/i compromessi; sottolineare; dubitare; tuttavia; a condizione che
+s Anche se fosse vero, non cambierebbe niente. | fosse | sarebbe, è | For something unreal, use fosse after se.
+s Dubito che questo risolva il problema. | risolva | risolve, risolverà | After dubito che, use the congiuntivo.
+s Non solo costa meno, ma è anche più sicuro. | solo | sola, soltanto che | Not only is non solo.
+s Non ci sono prove che funzioni. | funzioni | funziona, funzionerà | After non ci sono prove che, use the congiuntivo.
+s Potremmo accettare, a condizione che tutti paghino lo stesso. | paghino | pagano, pagheranno | After a condizione che, use the congiuntivo.
+s Lo studio è recente; tuttavia viene già criticato. | tuttavia | quindi, infatti | Nevertheless is tuttavia.
+r I sostenitori della settimana di quattro giorni affermano che le persone riposate lavorano meglio, e diversi esperimenti sembrano dare loro ragione: la produzione è rimasta uguale, mentre i giorni di malattia sono diminuiti di un terzo. I critici obiettano che questi esperimenti si fanno soprattutto negli uffici. Un'infermiera non può curare più in fretta i pazienti perché ha il venerdì libero. È vero, ma è un argomento per assumere più infermiere, non contro settimane più corte. Detto questo, chi promette che il cambiamento non costerà nulla non dice tutta la verità.
+h Lei dice che il turismo distrugge il centro storico. Io dico il turismo senza controllo. Ma senza visitatori metà dei ristoranti chiuderebbe. Non lo nego. Quello di cui dubito è che ci servano diecimila visitatori al giorno. Allora che cosa propone? Un limite, a condizione che prima si chieda ai residenti.
+o Io trovo che la vita in un villaggio sia migliore che in città. Tu che cosa ne pensi?
+
+u negotiate | Formal proposals | After propongo di the verb keeps its basic form, after propongo che it takes the congiuntivo: che rinviamo. As soon as is non appena, with the future. Given is dato, and it agrees: data la scadenza.
+w la riunione/le riunioni; la proposta/le proposte; la scadenza/le scadenze; il contratto/i contratti; il budget/i budget; l'accordo/gli accordi; negoziare; rinviare; proporre; non appena
+s Propongo di rinviare la riunione. | rinviare | rinviamo, rinviato | After di, the verb keeps its basic form.
+s Non appena il contratto sarà firmato, potremo cominciare. | sarà | è stato, sarebbe | After non appena, for the future, use sarà.
+s Non possiamo accettare quel prezzo a queste condizioni. | a | sotto di, con | Under these conditions is a queste condizioni.
+s Potremmo tornare al primo punto? | Potremmo | Possiamo a, Potremo | The polite could we is potremmo.
+s Sarebbe utile se ci mandaste le cifre. | mandaste | mandereste, mandate | After se, use the congiuntivo imperfetto.
+s Data la scadenza breve, ci servono più persone. | Data | Dato, Date | Scadenza is a la word, so it is data.
+r Presenti: signora Okafor, signor Lind, signora Sato. Il signor Lind ha riferito che il fornitore non poteva rispettare la scadenza concordata e aveva chiesto altre quattro settimane. La signora Sato ha fatto notare che in quel caso il cliente avrebbe avuto diritto a un rimborso. È stato concordato che la signora Okafor avrebbe negoziato una consegna parziale entro il dieci. Se il fornitore dovesse rifiutare, si contatterà una seconda azienda. La questione del budget è stata rinviata alla prossima riunione.
+h La vostra offerta è interessante, ma il prezzo supera il nostro budget. Quanto potreste spendere? Il dieci per cento in meno. Sarebbe possibile se ordinaste per due anni invece di uno. Dovrei parlarne con il mio capo. Le faccio sapere entro venerdì.
+o Ha potuto guardare la nostra offerta?
+
+u society | Cui, chi and emphasis | Whose is il cui, la cui, i cui, matching what is owned: persone i cui genitori. Whoever is chi, with a singular verb. To correct a statement: non è il denaro, ma il tempo. More and more is sempre più.
+w la generazione/le generazioni; la tradizione/le tradizioni; il pregiudizio/i pregiudizi; l'uguaglianza; il volontario/i volontari; la minoranza/le minoranze; appartenere; integrarsi; rispettare; sempre più
+s Sempre più persone vivono da sole. | vivono | vive, viviamo | Persone is more than one: vivono.
+s Le persone i cui genitori sono emigrati parlano spesso due lingue. | cui | quali, che | Whose is i cui.
+s Non è il denaro che manca, ma il tempo. | ma | e, se | But is ma.
+s Chi viene a vivere qui dovrebbe imparare la lingua. | Chi | Che, Quale | Whoever is chi.
+s Più invecchio, meno la cosa mi disturba. | meno | più, poco | The less is meno.
+s Indipendentemente dall'età, tutti possono partecipare. | tutti | tutto, ogni | Everyone, in the plural, is tutti.
+r Nel palazzo in fondo alla strada dodici pensionati vivono accanto a trenta studenti. L'affitto è basso, a una condizione: ogni studente passa trenta ore al mese con i più anziani. Alcuni cucinano, altri spiegano gli smartphone, uno gioca semplicemente a scacchi. Quello che era pensato come soluzione alla mancanza di alloggi è diventato qualcos'altro. Credevo di aiutare loro, dice Yusuf, i cui nonni vivono a quattromila chilometri di distanza. Mi ci è voluto un anno per accorgermi che era il contrario.
+h A casa parliamo due lingue, quella che viene prima. Non confonde i bambini? Una volta si credeva così, ma la ricerca ha dimostrato il contrario. I miei genitori hanno smesso di parlarmi nella loro perché una maestra glielo aveva consigliato. Che peccato. Sì, oggi la imparo in un corso serale.
+o A volte penso che giovani e anziani vivano in mondi diversi. Sei d'accordo?
+
+u technology | Senza che and saranno stati | Without someone doing it is senza che with the congiuntivo: senza che nessuno se ne accorga. What will be finished by a date takes saranno stati. Hardly ... when is appena ... che.
+w l'apparecchio/gli apparecchi; i dati; la privacy; l'intelligenza artificiale; l'invenzione/le invenzioni; il progresso/i progressi; sostituire; fare affidamento su; memorizzare; cosiddetto
+s Entro il 2050 la maggior parte delle auto sarà stata sostituita. | sarà | è, sarebbe | Finished by then: sarà stata sostituita.
+s I dati vengono salvati senza che nessuno se ne accorga. | accorga | accorge, accorgerà | After senza che, use the congiuntivo.
+s Vale la pena leggere le clausole in piccolo. | pena | peno, fatica | It is worth it is vale la pena.
+s Avevo appena comprato il telefono che ne è uscito uno nuovo. | appena | quasi, mai | Hardly, or just, is appena.
+s Facciamo affidamento su macchine che non capiamo. | che | chi, cui | We understand the machines: che.
+s La questione non è se succederà, ma quando. | se | che, si | Whether is se.
+r Il programma aveva guardato due milioni di radiografie, più di quante ne vedrà mai un medico in tutta la vita. Nel test ha trovato più tumori degli esperti. Eppure l'ospedale ha deciso di usarlo solo come secondo parere. Il motivo era una scoperta imbarazzante: in alcuni casi il programma non aveva riconosciuto la malattia, ma il tipo di apparecchio, che veniva usato proprio per i casi gravi. Aveva ragione per il motivo sbagliato. A un medico si può chiedere perché. La macchina non sapeva rispondere.
+h Il mio frigorifero mi ha appena detto che bevo troppo latte. Stai scherzando. No, memorizza tutto quello che compro e manda i dati al produttore. E tu hai accettato? A quanto pare sì, a pagina quarantuno delle condizioni. Io staccherei la spina. Allora il latte va a male.
+o Io dico che deve decidere la macchina che fa meno errori. Hai obiezioni?
+
+u nuance | Careful statements | The conditional marks news you do not vouch for: avrebbe lasciato il paese, he is said to have left. Può darsi che takes the congiuntivo. Sembra and a basic verb softens a statement.
+w la supposizione/le supposizioni; la tendenza/le tendenze; all'incirca; presumibilmente; sottintendere; accennare; considerevole; ambiguo; fino a un certo punto; per quanto ne so
+s Avrebbe lasciato il paese. | Avrebbe | Aveva, Ha | The conditional marks an unconfirmed report.
+s Può darsi che sia così, ma dimostra poco. | sia | è, sarà | After può darsi che, use the congiuntivo.
+s Si potrebbe avere l'impressione che nessuno sia stato consultato. | nessuno | qualcuno, niente | Nobody is nessuno.
+s Le cifre vanno prese con cautela. | vanno | va, sono da | Cifre is more than one: vanno prese.
+s Sembra aver trascurato qualcosa. | aver | ha, avere stato | After sembra, use aver and the past form.
+s Non è affatto certo che accetti. | accetti | accetta, accetterà | After non è certo che, use the congiuntivo.
+r Il ministro ha fatto sapere che non era stata presa alcuna decisione. Chi conosce il linguaggio dei ministeri ha drizzato le orecchie. Non è stata presa alcuna decisione non significava che non ci fosse un piano; significava che non se ne doveva ancora parlare. L'opposizione ne avrebbe ricevuto una copia settimane fa. Un portavoce non ha voluto commentare, il che, com'è noto, è anch'esso un commento.
+h Allora il progetto è stato un fallimento? Non la metterei così. E come la metterebbe? Diciamo che non ha soddisfatto del tutto le aspettative. Di quanto? Considerevolmente. Quindi un fallimento. Detto tra noi, sì.
+o Si dice che il suo progetto sia fallito. È vero?
+
+u academic | Impersonal academic style | Scholarly Italian avoids io: si esamina, va osservato, non se ne può dedurre. Neither ... nor is né ... né, with accents. With regard to is per quanto riguarda.
+w l'ipotesi/le ipotesi; la tesi/le tesi; il metodo/i metodi; il campione/i campioni; la correlazione/le correlazioni; la causa/le cause; esaminare; confutare; significativo; per quanto riguarda
+s Il presente studio esamina l'effetto del sonno sulla memoria. | presente | presenta, presentato | The present study is il presente studio.
+s Da ciò non si può dedurre che l'uno causi l'altro. | causi | causa, causerà | After a denied conclusion, use the congiuntivo.
+s Per quanto riguarda il metodo, vanno sollevate due obiezioni. | riguarda | riguardano, riguardo | With regard to is per quanto riguarda.
+s L'ipotesi non è stata né confermata né confutata. | né | ne, o | Nor is né, with an accent.
+s Come è già stato detto, il campione era piccolo. | stato | stata, essere | It has been said is è stato detto.
+s I risultati concordano con studi precedenti. | con | a, da | To agree with is concordare con.
+r Nelle regioni con molte cicogne nascono più bambini. La correlazione è statisticamente significativa, come ha mostrato, strizzando l'occhio, un articolo molto citato. Naturalmente le cicogne non portano i bambini. Le regioni grandi e rurali hanno semplicemente di più di entrambe le cose: più nidi e più abitanti. Ciò che rende l'esempio così utile è la sua evidenza. Non appena si parla di alimentazione, istruzione o schermi, lo stesso errore passa facilmente inosservato, soprattutto quando il risultato conferma quello che già credevamo.
+h Il suo campione era composto da ventiquattro studenti. Non sono piuttosto pochi? Sì, e lo dico nella discussione. Allora perché trae conclusioni così generali nel titolo? Il titolo è stato un'idea della rivista. Il mio aveva un punto interrogativo.
+o Il suo campione è piuttosto piccolo. Come giustifica la sua conclusione?
+
+u politics | Demands and unreal pasts | After hanno chiesto che, use the congiuntivo imperfetto: che la tassa fosse abolita. In formal Italian se can be left out: fosse passata la legge. However you look at it is comunque la si guardi.
+w le elezioni; il governo/i governi; la legge/le leggi; la tassa/le tasse; la maggioranza/le maggioranze; l'opposizione/le opposizioni; votare; abolire; pretendere; a favore di
+s Se la legge fosse passata, migliaia di persone avrebbero perso la casa. | fosse | sarebbe, era | After se, use fosse.
+s Il governo è accusato di aver ignorato gli avvertimenti. | aver | ha, avere stato | After di, use aver and the past form.
+s Comunque la si guardi, qualcuno deve pagare. | guardi | guarda, guarderà | After comunque, use the congiuntivo.
+s Hanno preteso che la tassa fosse abolita. | fosse | è, sarebbe | After hanno preteso che, use fosse.
+s Il partito ha vinto, non da ultimo grazie ai giovani elettori. | grazie | causa, malgrado | Thanks to is grazie a.
+s Resta da vedere se la promessa sarà mantenuta. | se | che, si | Whether is se.
+r Il consiglio si riunisce il martedì alle tre, quando la maggior parte di coloro per cui decide è al lavoro. Per anni nella sala c'è stata una sedia vuota, uno scherzo di un ex sindaco: il posto del cittadino. La primavera scorsa una fornaia ci si è seduta e ha chiesto la parola. Poiché nessuna regola lo vietava, l'hanno lasciata parlare. Da allora la sedia è occupata ogni martedì, le sedute durano un'ora in più e due decisioni sono state annullate. Una mozione per togliere la sedia è stata respinta per un solo voto.
+h L'affluenza è stata la più bassa degli ultimi trent'anni. Chi vincerà stasera sarà stato eletto da appena un quarto della popolazione. Non è un motivo per dubitare del risultato. Del risultato, no. Dell'entusiasmo, sì.
+o Se tutti possono parlare, non finiremo mai. Mi convinca.
+
+u idioms | Fixed expressions | Idioms are learned whole. Essere stufo di is to be fed up with, girare intorno (to go around) is to beat about the bush, farla franca is to get away with it.
+w il modo di dire/i modi di dire; il gergo/i gerghi; la barzelletta/le barzellette; il malinteso/i malintesi; letteralmente; in senso figurato; prendere in giro; esagerare; rompere il ghiaccio; sta a te
+s Prima o poi verrà a galla. | poi | dopo, tardi | Sooner or later is prima o poi.
+s Sono stufo di aspettare. | stufo | pieno, stufa di | Fed up with is stufo di.
+s Non girarci intorno, dimmi la verità. | intorno | dentro, sopra | Italian goes around it: girarci intorno.
+s L'ha fatta franca ancora una volta. | franca | franco, libera | The fixed phrase is farla franca.
+s Non vale la pena farne una tragedia. | tragedia | commedia, dramma | Italian makes a tragedy of it.
+s Parli del diavolo e spuntano le corna! | diavolo | lupo, cane | Italian speaks of the devil and his horns.
+r Quando mi sono trasferito qui, avevo superato tutti gli esami possibili. Nella prima settimana un collega disse qualcosa su un tempo da cani, e io guardai dalla finestra per cercare i cani. I libri ti insegnano la lingua che si scrive. Nessuno ti dice che come va non è una domanda, o che interessante può voler dire orribile. Tenevo una lista di frasi che non significavano quello che dicevano. Dopo un anno aveva trecento voci. Dopo due anni non ci facevo più caso, e quello, suppongo, era il vero esame.
+h Com'era la festa? Diciamo che il ghiaccio si è rotto in fretta: a Marek è caduta la torta. No! Addosso a chi? Al capo. E lui? Ha riso fino alle lacrime. Poi ha preso il pezzo più grande dal pavimento.
+o Conosce qualcuno qui, o anche lei si nasconde vicino al buffet?
+
+u formal | Official letters | Official letters open with Gentili signori and use fixed phrases: con la presente, siamo spiacenti di, le sarei grato. The polite you in letters is often written with a capital: Le, Sua. Qualora takes the congiuntivo.
+w la richiesta/le richieste; il reclamo/i reclami; l'allegato/gli allegati; l'obbligo/gli obblighi; il regolamento/i regolamenti; il richiedente/i richiedenti; informare; confermare; respingere; in conformità con
+s Con la presente confermo il ricevimento della Sua lettera. | presente | presenta, lettera | Hereby is con la presente.
+s Siamo spiacenti di informarLa che la Sua richiesta è stata respinta. | respinta | respinto, respingere | Richiesta is a la word, so it is respinta.
+s Non esiti a contattarmi. | esiti | esita, esitare | The polite command is non esiti.
+s Le sarei grato per una risposta rapida. | sarei | sono stato, ero | The polite form is Le sarei grato.
+s I documenti vanno consegnati al più tardi il 1° marzo. | tardi | tardo, presto | At the latest is al più tardi.
+s Qualora avesse domande, ci chiami. | avesse | ha, avrebbe | After qualora, use the congiuntivo.
+r Gentili signori, con la presente contesto la Vostra decisione del 4 maggio, con la quale la mia richiesta di un permesso di parcheggio è stata respinta. Come motivo è stato indicato che il mio indirizzo si trova fuori dalla zona. Secondo la mappa sul Vostro stesso sito, tuttavia, i numeri da 1 a 30 fanno parte della zona; io abito al numero 28. Allego una copia della mappa e del mio contratto d'affitto. Chiedo di riesaminare la decisione e di confermarmi per iscritto il ricevimento di questa lettera. Distinti saluti, Clara Moreau
+h La sua domanda è incompleta. Che cosa manca? Il modulo 12b. Nessuno mi ha parlato di questo modulo. È scritto nella lettera del tre. Non ho mai ricevuto quella lettera. Per questo gliene abbiamo mandata un'altra. Quando? Dopodomani.
+o La sua richiesta è stata respinta. Di che cosa si tratta?
+
+u arts | Judge a work | Ciò che or quello che puts a point first: ciò che colpisce è il silenzio. Tutt'altro che means anything but. Riuscire a is to succeed in. After nessun altro and superlatives the congiuntivo is common.
+w la mostra/le mostre; il romanzo/i romanzi; la trama/le trame; l'autore/gli autori; il pubblico; il palcoscenico/i palcoscenici; interpretare; commuovere; notevole; superficiale
+s Quasi nessun altro romanzo mi ha influenzato tanto. | nessun | nessuno, nessuna | Before altro, nessuno becomes nessun.
+s Ciò che colpisce del film è il suo silenzio. | che | chi, cui | What is ciò che.
+s L'opera è ambientata in un albergo ai margini di una guerra. | ambientata | ambientato, ambientare | Opera is a la word, so it is ambientata.
+s Tutt'altro che noiosa, la seconda parte è brillante. | noiosa | noioso, noiose | Parte is a la word, so it is noiosa.
+s L'autore riesce a farci ridere di noi stessi. | a | di, per | To succeed in is riuscire a.
+s Lascia che sia il pubblico a decidere chi è colpevole. | sia | è, sarà | After lascia che, use the congiuntivo.
+r Per novanta minuti in questo film non succede quasi niente: una coppia anziana svuota una casa. A ogni oggetto che prendono in mano vengono concessi alcuni secondi, una tazza, una pagella, una chiave che non apre più nessuna serratura. La regista si fida di noi: da ciò che i due tacciono dobbiamo ricomporre la storia di un figlio perduto. Alcuni si annoieranno. Chi è disposto a guardare uscirà dal cinema e telefonerà a qualcuno con cui non parla da tempo. Un difetto non va taciuto: la musica spiega quello che le immagini ci hanno già detto.
+h Non ho capito il finale. È proprio quello che mi è piaciuto. Allora chi era l'uomo alla finestra? Forse nessuno. Forse eravamo noi che guardavamo. È un po' tirato per i capelli. Allora perché in quel momento si è accesa la luce sopra i nostri posti?
+o Sono ancora senza parole. Che cosa ne pensi del finale?
+
+u register | Tone between the lines | Con tutto il rispetto announces a disagreement. Per usare un eufemismo warns that it was worse. Tutto molto bello, ma dismisses an idea. Italian irony often lives in exaggerated praise: ti sei superato.
+w l'ironia/le ironie; il sarcasmo/i sarcasmi; l'attenuazione/le attenuazioni; l'eufemismo/gli eufemismi; la connotazione/le connotazioni; condiscendente; schietto; insinuare; avere peli sulla lingua; tra il serio e il faceto
+s Con tutto il rispetto, è una sciocchezza. | tutto | tutta, tutti | Rispetto is an il word, so it is tutto.
+s Non spetta certo a me commentare. | spetta | spetto, spettano | It is not for me to is non spetta a me.
+s Non era, per usare un eufemismo, entusiasta. | usare | usa, usato | After per, the verb keeps its basic form.
+s Tutto molto bello, ma chi paga? | bello | bene, bella | The fixed phrase is tutto molto bello.
+s Questa volta ti sei davvero superato. | sei | hai, è | Superarsi uses essere.
+s Lungi da me criticare, ma manca il tetto. | Lungi | Lontano, Via | Far be it from me is lungi da me.
+r Nella nostra azienda nessuno viene mai criticato. Un dipendente che non combina niente si è sempre impegnato. Chi beve era apprezzato per la sua socievolezza, e chi contraddice sapeva esprimere la propria opinione. La lingua delle referenze è così cortese che è diventata un codice segreto e, come ogni codice segreto, è stata decifrata da tempo. La lode sincera è così diventata impossibile. Quando di recente ho scritto di una collega che era semplicemente brava, l'ufficio del personale ha telefonato per chiedere che cosa avesse combinato.
+h Che cappello coraggioso. Coraggioso? La maggior parte delle persone avrebbe prima chiesto a qualcuno. Ho chiesto a qualcuno. E ti ha lasciato uscire così? Eri tu, la settimana scorsa. Allora devo essere stato molto gentile.
+o Che cappello coraggioso. L'hai scelto tu?
+
+u rhetoric | Figures that persuade | A question can make a point: a che serve la libertà? Contrast works in pairs: non perché sia facile, ma perché è giusto. After non perché, use the congiuntivo; after ma perché, the normal form.
+w la retorica; la metafora/le metafore; la premessa/le premesse; la fallacia/le fallacie; la credibilità; persuadere; fare appello a; concedere; convincente; per così dire
+s A che serve la libertà a chi non ha da mangiare? | serve | servono, servo | Freedom is one thing: serve.
+s Non perché sia facile, ma perché è giusto. | sia | è, sarà | After non perché, use the congiuntivo.
+s Certo, il piano ha dei punti deboli; non fare niente ne ha di più. | ne | ci, li | Of them is ne.
+s L'argomento sta in piedi o cade con la sua premessa. | cade | cadono, cado | One argument falls: cade.
+s Chi dice questo deve anche dire che cosa ne consegue. | ne | ci, si | From it is ne.
+s Mai prima d'ora così pochi hanno posseduto così tanto. | pochi | poco, poche | People, as few: pochi.
+r Niente convince come un esempio, e niente inganna altrettanto. Chi vuole dimostrare che fumare è innocuo deve solo presentarci suo nonno, novantaquattro anni, due pacchetti al giorno. Il nonno è vero; la sua tosse è affascinante; e contro di lui ci sono solo numeri, che non offrono mai una sedia a nessuno. Un buon oratore lo sa e dà un volto ai numeri. Uno onesto aggiunge quanti volti ci sono dall'altra parte. Peccato che il secondo venga invitato così di rado.
+h Lei comincia con grazie di essere venuti. Lo fanno tutti. Appunto. Cominci con la frase che domani dovranno ricordare. E i ringraziamenti? Alla fine, quando saranno contenti che lei abbia finito. E se dimentico il testo? Faccia una pausa. Il pubblico la prenderà per profondità.
+o Cominci. Ha trenta secondi per convincermi.
+
+u law | The language of law | Legal Italian uses fixed forms: la legge non ammette ignoranza, fino a prova contraria. Unless is a meno che non with the congiuntivo. Ciò che names an idea: ciò che è legale.
+w la giustizia/le giustizie; il verdetto/i verdetti; la prova in tribunale/le prove in tribunale; la coscienza/le coscienze; il dilemma/i dilemmi; il precedente/i precedenti; fare causa; giustificare; rispondere di; nonostante
+s La legge non ammette ignoranza. | ammette | ammettono, ammetto | One law does not allow: ammette.
+s L'imputato è presunto innocente fino a prova contraria. | contraria | contrario, contrarie | Prova is a la word, so it is contraria.
+s Se avesse taciuto, sarebbe stato assolto. | taciuto | tacere, taciuta | The past form of tacere is taciuto.
+s Il fine non giustifica i mezzi. | Il | La, Lo | The end, as an aim, is il fine; la fine is the finish.
+s Il proprietario risponde dei danni, a meno che non dimostri il contrario. | dimostri | dimostra, dimostrerà | After a meno che non, use the congiuntivo.
+s Ciò che è legale non è necessariamente giusto. | Ciò | Quel, Chi | What, that which, is ciò che.
+r Un traghettatore si rifiuta di portare un passeggero sull'altra riva perché lo riconosce: anni fa quell'uomo denunciò suo padre. Il ponte più vicino è a due ore; dall'altra parte la moglie del passeggero sta partorendo. La legge obbliga il traghettatore a portare chiunque paghi. All'esame quasi tutti gli studenti decidono a favore del passeggero, e giustamente. Poi la professoressa fa la seconda domanda: e lei che cosa farebbe se fosse seduto nella barca? In trent'anni, dice, nessuno ha mai risposto in fretta.
+h Lei dice di aver visto chiaramente l'imputato. Sì. Di notte, da quaranta metri? C'era un lampione. Il lampione è guasto da agosto. Allora c'era la luna. Secondo il calendario era luna nuova. Allora devo avere un'ottima memoria.
+o Si può infrangere una legge per aiutare qualcuno?
+
+u literature | The passato remoto | Written stories use the passato remoto: fu, disse, vide, andò. In much of Italy you hear it rarely, but you need to recognise it. No sooner is non appena. Nothing but is non ... che.
+w il narratore/i narratori; la strofa/le strofe; il ritmo/i ritmi; l'allusione/le allusioni; la malinconia/le malinconie; il crepuscolo/i crepuscoli; evocare; svanire; fugace; per così dire
+s La casa aveva aspettato, o così gli sembrava. | aveva | ha, avrebbe | It had been waiting is aveva aspettato.
+s Non appena la neve fu caduta, era già scomparsa. | caduta | caduto, cadere | Neve is a la word, so it is caduta.
+s Parlava della guerra come altri parlano del tempo. | come | che, quanto | As, in a comparison, is come.
+s Non restava che l'odore della pioggia. | che | chi, più | Nothing but is non ... che.
+s Sapeva, senza sapere come, che era finita. | sapere | sapendo, saputo | After senza, the verb keeps its basic form.
+s Il tempo non passa; siamo noi che passiamo. | passiamo | passa, passano | After siamo noi che, the verb follows noi.
+r La sera, quando la strada si svuotava, l'orologiaio caricava i suoi orologi, quarantuno in tutto, e non ce n'erano due che segnassero la stessa ora. I forestieri lo credevano trascurato. In verità ogni orologio gli era stato lasciato da qualcuno che non era tornato a prenderlo, e lui l'aveva fermato, o rallentato, o lasciato correre avanti, così come li ricordava: la vedova impaziente, il ragazzo sempre in ritardo. Uno solo era esatto. Stava appeso con la faccia verso il muro e, quando glielo chiedevano, diceva che apparteneva a un cliente che doveva ancora venire.
+h Quanto tempo ha lavorato alla prima frase? Quattro anni. E al resto del libro? Un'estate. Che cosa non andava nella prima frase? Niente. Semplicemente, dietro non c'era ancora un libro.
+o Lei ha letto il mio racconto. Di chi è l'orologio rivolto verso il muro?
+
+u science | Precision and doubt | Rivelarsi means to turn out: si è rivelato falso. Tanto ... quanto builds exact comparisons. Se fosse altrimenti opens an unreal case. Sono proprio ... che stresses exactly this.
+w l'incertezza/le incertezze; il fenomeno/i fenomeni; la teoria/le teorie; l'esperimento/gli esperimenti; il margine di errore/i margini di errore; il consenso/i consensi; verificare; contraddire; controintuitivo; in quanto
+s L'assenza di prove non è prova di assenza. | assenza | assente, assenze | Absence is assenza.
+s La teoria è tanto elegante quanto difficile da verificare. | quanto | come che, tanta | As ... as is tanto ... quanto.
+s Se fosse altrimenti, i pianeti non resterebbero nelle loro orbite. | fosse | sarebbe, è | After se, use fosse.
+s Con quanta più precisione si misura, tanto più si dubita. | tanto | quanto, tanta | The more is tanto più.
+s Ciò che a lungo fu ritenuto certo si è rivelato falso. | rivelato | rivelata, rivelare | It turned out is si è rivelato.
+s Sono proprio le eccezioni che ci interessano. | interessano | interessa, interessiamo | Exceptions are more than one: interessano.
+r Un museo degli esperimenti falliti dovrebbe essere l'edificio più grande del mondo. All'ingresso ci sarebbe un avvertimento: qui nulla è stato invano. Perché chi pubblicasse solo successi condannerebbe gli altri a ripetere tutti i fallimenti. È proprio quello che succede, però, dato che quasi nessuna rivista stampa un risultato che dice: non ha funzionato. Così lo stesso vicolo cieco viene percorso in dieci laboratori contemporaneamente, e ognuno si crede solo. Il dubbio gode di buona fama nella scienza. Quello che gli manca è un indirizzo.
+h Quando ha capito di avere ragione? Non lo so ancora. Ma ha il premio. Il premio è per la domanda. E se domani qualcuno la smentisce? Allora spero che mi invitino alla festa.
+o Ho sentito molte teorie. Che cosa rende migliore la sua?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: chi va piano va sano e va lontano. Per quanto strano possa sembrare means strange as it may seem. Si loses the doer: ciò che non si scrive si perde.
+w il proverbio/i proverbi; la saggezza; l'usanza/le usanze; il patrimonio/i patrimoni; l'identità/le identità; la patria/le patrie; tramandare; conservare; mettere radici; da tempo immemorabile
+s Ogni lingua vede il mondo in modo un po' diverso. | Ogni | Tutti, Ognuno | Each, before a noun, is ogni.
+s Per quanto strano possa sembrare, sogno in entrambe le lingue. | possa | può, potrà | After per quanto, use the congiuntivo.
+s Si può lasciare un paese, ma il paese non lascia te. | te | ti, tu | Stressed after the verb, you is te.
+s Ciò che non viene scritto si perde facilmente. | perde | perdono, perso | One thing is lost: si perde.
+s Nessuno è straniero se sa ridere con gli altri. | sa | sappia, so | After se, use the normal form.
+s Il viaggio non finisce qui; diventa solo più silenzioso. | diventa | divento, diventare | It becomes is diventa.
+r Ci sono parole che viaggiano male. Una indica la luce che cade tra le foglie, un'altra la nostalgia di un luogo dove non si è mai stati. I collezionisti amano elencarle come prova che ogni popolo sente in modo diverso. Io credo il contrario. Chi si è fatto spiegare la parola annuisce; conosce quel sentimento da tempo e gli mancava soltanto la maniglia per afferrarlo. Imparare una lingua, dunque, non è trasferirsi in un altro mondo. È trovare nella propria casa una stanza la cui porta si era sempre scambiata per un muro.
+h Mia nonna era l'ultima nella valle a parlarla. L'hai registrata? Per tre estati. Che cosa diceva? Ricette, soprattutto, e insulti. E che cosa ne hai imparato? Che si sa imprecare bene solo nella lingua in cui si è stati piccoli.
+o C'è nella tua lingua una parola che ti manca in tutte le altre?
+
+m desk | Buongiorno! Come si chiama?
+m clothes | Buongiorno! Che cosa cerca?
+m hotel | Buonasera! Ha una prenotazione?
+m emergency | Emergenza, 112. Che cosa è successo?
+m office | Buongiorno! Ha un appuntamento?
+m class | Benvenuti al corso! Che cosa studia?
+m story | È notte. Sei da solo in città. Vedi una porta aperta. Che cosa fai?
+m free | Ciao! Come stai oggi?
+m phone | Servizio clienti, buongiorno. Che cosa posso fare per lei?
+m meeting | Ci siamo tutti. Comincia lei?
