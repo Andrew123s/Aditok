@@ -50,7 +50,12 @@ class Course {
       for (final mock in j['mocks'] ?? const []) ...mock['parts'],
     ];
     for (final lesson in lessons) {
+      if (j['language_code'] == 'ar') {
+        _apart(lesson, const ['title']);
+        _apart(lesson['intro'], const ['title', 'text']);
+      }
       for (final a in lesson['activities']) {
+        if (j['language_code'] == 'ar') _apart(a['body'], const ['hint', 'praise', 'order_hint']);
         if (a['id'] != null) continue;
         final id = _idOf('${lesson['id']}/${a['key']}');
         a['id'] = id;
@@ -60,6 +65,18 @@ class Course {
     }
     return j;
   }
+
+  /// Arabic words in an English line are each set apart with invisible marks. Without them a
+  /// screen reads "قام, نام" from the right as one piece, and the words change places.
+  static void _apart(Row row, List<String> names) {
+    for (final name in names) {
+      if (row[name] case final String text) {
+        row[name] = text.replaceAllMapped(_arabic, (m) => '\u2068${m[0]}\u2069');
+      }
+    }
+  }
+
+  static final _arabic = RegExp(r'[\u0621-\u06ff]+(?:[ .]+[\u0621-\u06ff]+)*');
 
   static String _idOf(String name) => const Uuid().v5(Namespace.url.value, 'aditok/$name');
 

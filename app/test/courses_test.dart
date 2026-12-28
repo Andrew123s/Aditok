@@ -127,6 +127,12 @@ void main() {
     });
   }
 
+  test('Arabic words in an English explanation keep their places', () async {
+    final arabic = Course.read(await readCourseFile(find('ar').file));
+    final lesson = arabic.lessons.firstWhere((x) => x.title == 'Verbs that change in the middle');
+    expect(lesson.intro['text'], contains('\u2068قام\u2069 becomes \u2068قمت\u2069, \u2068نام'));
+  });
+
   test('each language keeps its own progress, words and history', () async {
     final learner = Learner();
     await learner.join();
