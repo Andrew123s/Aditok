@@ -163,7 +163,7 @@ s served | serve, serving | What is done to it: is served.
 u gadgets
 w device/devices; screen/screens; keyboard/keyboards; battery/batteries; charger/chargers; headphones; printer/printers; cable/cables; to switch on; to switch off; to charge; to install
 w password/passwords; online account/online accounts; file/files; link/links; message/messages; browser/browsers; to log in; to delete; to save a file; to download; to click; secure
-w screen time; notification/notifications; distraction/distractions; data protection; to share a post; to scroll; to block; to manage without; to get used to; addicted; constantly; private
+w screen time; notification/notifications; distraction/distractions; data protection; to repost; to scroll; to block; to manage without; to get used to; addicted; constantly; private
 g Was done, has been done, can be done | The passive works in every time, only be changes: was repaired, has been sent, must be changed, could not be installed. The third form always stays the same. No longer stands after the first helping verb: can no longer be charged.
 s repaired | repair, repairing | What was done to it: was repaired.
 s was | were, has | One account, yesterday: was blocked.
@@ -430,3 +430,95 @@ s comparing | compare, compared | After by, use the ing form: comparing.
 s soon | long, fast | As soon as means right after it happens.
 s what | that, how | A question inside the sentence: what consequences.
 s changes | change, changed | After if, for something real, the simple verb: nothing changes.
+
+u mind
+w personality/personalities; self-confidence; patience; ambition/ambitions; sense of humour; shyness; impulsive; sensitive; open-minded; moody; to rely on oneself; to take after
+w mood/moods; curiosity; gratitude; jealousy; relief; longing for; loneliness; to be offended; to calm down; to worry about; to suppress; overwhelmed
+w imagination; attention; perception/perceptions; habit of thinking/habits of thinking; subconscious; behaviour; to get distracted; to daydream; to judge; to notice; unconsciously; rational
+g A small word and then ing | After of, for, about, on and in, the next verb takes ing: afraid of making mistakes. The same goes for to when it is a small word and not part of the verb: look forward to seeing, get used to getting up. For something already done, use having: proud of having finished.
+s having | have, had | After of, use the ing form: having finished.
+s of | from, for | Afraid takes of.
+s for | from, about | Apologise for what you did.
+s seeing | see, saw | Look forward to is followed by the ing form.
+s about | on, over | Complain takes about.
+s used | use, using | Something becomes normal: get used to.
+s for | to, about | Thank someone for something.
+s on | from, of | Depend takes on.
+g So, such, too, enough: how much and what follows | So goes before an adjective: so nervous that. Such goes before a noun, also with an adjective: such a long day that. Too comes before the adjective and means more than is good. Enough stands after an adjective or adverb: old enough, clearly enough.
+s so | such, too | Before an adjective with that after it: so.
+s too | so, very | More than is good, with to after it: too.
+s enough | so, too | Enough stands after the adjective.
+s such | so, too | Before a noun: such a long day.
+s much | many, such | Noise cannot be counted: so much noise.
+s too | so, enough | Too tired to do something.
+s enough | so, much | Enough stands after the adverb: clearly enough.
+s as | than, like | The pair is as ... as.
+
+u money
+w income/incomes; expense/expenses; piggy bank/piggy banks; mortgage/mortgages; interest rate/interest rates; tax return/tax returns; instalment/instalments; fee/fees; to invest; to borrow; to calculate; thrifty
+w stock exchange/stock exchanges; sector of industry/sectors of industry; competition; company/companies; consumer/consumers; shareholder/shareholders; inflation; crisis/crises; to export; to go bankrupt; to grow by; economic
+w bargain/bargains; brand/brands; advertising promise/advertising promises; voucher/vouchers; pocket money; standing order/standing orders; to be worth it; to treat oneself to; to haggle; to save up for; worthless; second-hand
+g Numbers, amounts and changes | By gives the size of a change, to gives the point it reaches: risen by five percent, fell to two hundred. Twice, three times and half stand before as ... as: twice as much as. One in three is every third, with a noun for one thing.
+s by | to, at | The size of the change takes by.
+s to | by, in | The point that is reached takes to.
+s twice | two, second | Two times as much is twice as much.
+s Half | Double, Halves | One of two equal parts: half of.
+s times | time, timing | More than one: three times.
+s third | three, thirds | One in three: every third.
+s most | more, much | With the and a long adjective: the most expensive.
+s less | fewer, little | Going down all the time: less and less.
+g Conditions without a plain if | Unless means if not, so the verb after it stays positive: unless you have. In case is for being careful before something happens. Provided that and as long as name the condition. Otherwise says what happens if not. Even if and whether ... or not say that the condition makes no difference.
+s unless | if, because | If you do not have it: unless you have it.
+s case | time, fact | To be careful: in case.
+s provided | unless, although | On that condition: provided that.
+s otherwise | unless, therefore | If you do not: otherwise.
+s Even | Only, Still | It makes no difference: even if.
+s long | far, soon | As long as names the condition.
+s Whether | If, Unless | At the start, with or not: whether.
+s Without | Unless, Except | Without and a noun can stand for a condition.
+
+u justice
+w court/courts; judge/judges; lawyer/lawyers; witness/witnesses; defendant/defendants; verdict/verdicts; trial/trials; clue/clues; to accuse; to acquit; to testify; guilty
+w burglary/burglaries; theft/thefts; fraud; thief/thieves; victim/victims; suspect/suspects; fine/fines; prison/prisons; to arrest; to investigate; to steal; suspicious
+w regulation/regulations; human rights; duty/duties; ban/bans; permission; freedom/freedoms; constitution/constitutions; to forbid; to break a rule; to be allowed to; to obey; legal
+g Duties, bans and rights | Do not have to means it is not necessary, must not means it is forbidden: these two are easy to mix up. Was supposed to says what was planned. Formal texts use be obliged to, be entitled to and is prohibited.
+s have | must, need | Not necessary: do not have to.
+s must | have, need | Forbidden: must not.
+s obliged | obliging, allowed | A duty: be obliged to.
+s supposed | suppose, supposing | What was planned: was supposed to.
+s allowed | allow, let | Passive: we were not allowed to.
+s prohibited | prohibit, prohibiting | The passive takes the third form: is prohibited.
+s permit | permission, permitted | A paper that can be counted: a permit.
+s entitled | titled, obliged | A right: be entitled to.
+g How sure are you? | For the past, use must have, cannot have or might have with the third form. Must have means nearly sure, cannot have means it is impossible, might have and could have mean maybe. Is said to and apparently pass on what you heard.
+s must | can, should | Nearly sure about the past: must have.
+s been | be, being | After have, use the third form: been.
+s might | must, should | Only maybe: might have.
+s probably | hopefully, finally | More likely than not: probably.
+s said | told, saying | People say it: is said to.
+s Apparently | Hopefully, Luckily | As it seems: apparently.
+s could | must, shall | One possibility: could have been.
+s must | can, might | A firm conclusion: there must be.
+
+u advertising
+w advertisement/advertisements; slogan/slogans; target group/target groups; campaign/campaigns; billboard/billboards; free sample/free samples; temptation/temptations; to advertise; to promise; to attract; to appeal to; catchy
+w front page/front pages; news agency/news agencies; press; editorial team/editorial teams; live report/live reports; editorial/editorials; hoax/hoaxes; censorship; to quote; to reveal; to conceal; credible
+w follower/followers; influencer/influencers; profile picture/profile pictures; subscription/subscriptions; search engine/search engines; hate speech; to upload; to repost; to moderate; to log off; viral; anonymous
+g Putting weight on one part | It was ... that lifts one part out: it was the picture that convinced me. What ... is puts the important part last. After only when and neither at the start, the verb comes before the subject in the main part: only then did I read it.
+s that | what, whose | It was ... that lifts out the picture.
+s What | That, Which | The thing that: what annoys me most.
+s only | even, just | The pair is not only ... but also.
+s Even | Also, Just | Something surprising: even my grandmother.
+s did | have, was | After only when at the start, the question order: did I read.
+s Neither | Either, Both | The pair is neither ... nor.
+s precisely | precise, precision | It describes how exact it is: precisely this.
+s What | That, Which | The thing that we need: what we need.
+g Comparing with precision | As ... as possible, less ... than, by far and not nearly as ... as make a comparison exact. One of the best is followed by a plural noun. The newer ... the louder needs the twice.
+s possible | possibly, able | The fixed phrase is as quickly as possible.
+s than | as, that | After less comes than.
+s far | long, much | A clear difference: by far the best.
+s nearly | near, almost | A big difference: not nearly as long.
+s louder | loud, loudest | Both parts compare: the newer, the louder.
+s journalists | journalist, journalism | After one of the best comes a plural.
+s more | most, many | Going up all the time: more and more.
+s well | good, better | With a verb, use well: just as well.

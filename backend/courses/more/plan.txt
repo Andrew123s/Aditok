@@ -795,3 +795,155 @@ q Why does the door stay closed? | It does not recognise the voice | The battery
 q How do they want to get in? | With the help of the vacuum cleaner | Through a window, With a second key
 q What went wrong during the holiday? | Too much milk was ordered | The heating was too warm, The fridge switched itself off
 q What does the friend think of it all? | Simple things work better | He wants the same, It is too expensive
+
+unit mind | Feelings and character
+w What people are like | personality; self-confidence; patience; ambition; sense of humour; shyness; impulsive; sensitive; open-minded; moody; to rely on oneself; to take after
+w What goes on inside | mood; curiosity; gratitude; jealousy; relief; longing for; loneliness; to be offended; to calm down; to worry about; to suppress; overwhelmed
+w How the mind works | imagination; attention; perception; habit of thinking; subconscious; behaviour; to get distracted; to daydream; to judge; to notice; unconsciously; rational
+s I am proud of having finished it.
+s She is afraid of making mistakes.
+s He apologised for being late.
+s We are looking forward to seeing you.
+s They complain about having too little time.
+s I cannot get used to getting up early.
+s She thanked me for helping her.
+s Everything depends on staying calm.
+s He was so nervous that he forgot his name.
+s The task is too difficult to do alone.
+s She is old enough to decide for herself.
+s It was such a long day that I fell asleep at once.
+s There was so much noise that nobody could concentrate.
+s I was too tired to cook.
+s He speaks clearly enough for everyone to understand.
+s It is not as bad as you think.
+r The spotlight effect | In an American experiment, students had to put on a T-shirt with an embarrassing picture on it and then enter a room full of other students. Afterwards they were asked how many of the others had noticed the shirt. Half of them, was the usual guess. In reality it was not even a quarter. Psychologists call this the spotlight effect: we feel as if a lamp were shining on us, while everyone else is busy with their own lamp. The effect explains why we are still ashamed at night of a sentence that nobody else remembers. It also works the other way round. When we have contributed something clever to a discussion, we overestimate how many people were impressed by it. What can be done about it? It helps to ask yourself what you still know about the embarrassing moments of others. What did your colleague say wrong last week? Which guest spilled the wine at the last party? Most people have to think for a long time, and that is the good news. In a second experiment, some students were allowed to get used to the shirt for a few minutes before they went in. Their guesses were far more realistic. Embarrassment, it seems, is like cold water: the first moment is the worst.
+q What did the students have to do? | Wear an embarrassing shirt | Give a talk, Draw a picture
+q What did they get wrong? | How many people had noticed | How long it lasted, Who was in the room
+q Which question does the writer recommend? | What you remember about others | What others think of you, Why you are ashamed
+q What changed in the second experiment? | They had time to get used to it | The room was empty, The shirt was plain
+r Advice column: My sister is always late | Dear Dr Lind, my younger sister and I are very different. I am punctual to the minute, she lives in her own time zone. Last Saturday I waited for her outside the theatre for fifty minutes in the rain. When she finally came, she was in a wonderful mood and had brought me a flower. I was so angry that I could not enjoy the play. If I say something, she calls me stubborn. If I say nothing, I am in a bad mood for days. What should I do? Jonas, 34. Dear Jonas, your anger is understandable, but you are drawing a conclusion that I would question. You take her lateness as a sign that you are not important to her. The flower suggests the opposite. Some people simply cannot judge how long things take. That is annoying, but it is not a lack of love. So do not talk about her character, talk about the consequences: I got wet, and I missed the beginning. Then agree on something that does not depend on her. Next time, leave her ticket at the box office and go in on time. You will be dry, she will see the second act, and both of you will have something to tell each other in the interval. By the way, my own brother is always too early. Believe me, that is not easier.
+q Why could Jonas not enjoy the play? | He was too angry | He had missed it, It was boring
+q What does Dr Lind doubt? | That the sister does not care | That she was late, That it was raining
+q What should Jonas talk about? | What her lateness leads to | What she is like, What their parents think
+q What is the practical suggestion? | Not to wait for her any longer | To invite her less often, To meet an hour earlier
+h Exam nerves | You look pale. Is everything all right? My oral exam is in an hour, and I have forgotten everything. Everything? What is your name? Very funny. My hands are shaking. Look. Then sit down for a moment. What is the worst thing that could happen? I say nothing for twenty minutes, and the professor looks out of the window. And what would you advise me if I told you that? I would say that it will never happen, because you always talk. You see? Did you sleep? Three hours. At four in the morning I cleaned the kitchen. The kitchen has never been cleaner before an exam, I know that from myself. How did you deal with it? I pictured the examiner in pyjamas. Did that help? No, I had to laugh in the middle of my first answer. But he laughed too, and after that it went well. I cannot tell my professor that I am picturing her in pyjamas. You could tell her that you are nervous, though. Most examiners give you a moment. Really? Really. And now eat this banana. Why a banana? Because someone who is chewing cannot panic. Is that scientifically proven? No, but you have stopped shaking.
+q What is happening in an hour? | An oral exam | A job interview, A performance
+q What did the speaker do at night? | Tidy up | Study, Watch films
+q What happened to the friend back then? | They had to laugh during the exam | They failed, They fell asleep
+q What does the friend advise? | To admit that you are nervous | To postpone the exam, To say as little as possible
+t A friend is very nervous before an important exam. Write to them in about 150 words: show that you understand, tell them about a similar situation of your own and give two pieces of advice with reasons.
+x doctor
+
+unit money | Money and the economy
+w Money of your own | income; expense; piggy bank; mortgage; interest rate; tax return; instalment; fee; to invest; to borrow; to calculate; thrifty
+w The economy | stock exchange; sector of industry; competition; company; consumer; shareholder; inflation; crisis; to export; to go bankrupt; to grow by; economic
+w Buying and giving | bargain; brand; advertising promise; voucher; pocket money; standing order; to be worth it; to treat oneself to; to haggle; to save up for; worthless; second-hand
+s Prices have risen by five percent.
+s The number of customers fell to two hundred.
+s He earns twice as much as his brother.
+s Half of the money has already been spent.
+s Rents are three times as high as they were twenty years ago.
+s Every third household has debts.
+s The most expensive phone is not always the best.
+s We spend less and less on clothes.
+s You will not get the loan unless you have a regular income.
+s Take some cash with you in case the card does not work.
+s I will lend you the money provided that you pay it back.
+s Pay the invoice today, otherwise it will become more expensive.
+s Even if I were rich, I would keep working.
+s As long as you save a little every month, you are on the right path.
+s Whether you buy it or not is your decision.
+s Without a contract you have no rights.
+r The island of the stone money | On the island of Yap in the Pacific, people used to pay with stones. The largest of them were wider than a car is long and weighed several tonnes. Naturally, nobody put them in their pocket. When a stone changed its owner, it simply stayed where it was, and everyone in the village knew whom it belonged to from now on. The best-known stone was not even on the island. Many years ago it had been lost in a storm during transport and had sunk to the bottom of the sea. Nobody alive had ever seen it. Nevertheless, everyone agreed that it was very big and beautiful, and the family it belonged to was considered rich. When economists hear this story, they like to laugh for a moment and then become thoughtful. For what is the difference between the stone at the bottom of the sea and the number on your bank statement? You have never seen that money either. In the end, money is a promise that works as long as everyone believes in it. On Yap people now pay for bread and petrol with dollars. For especially important things, however, for a marriage or an apology, for example, the stones still count. Some debts, people there say, cannot be paid with paper.
+q What happened when a stone changed its owner? | It stayed in the same place | It was carried away, It was broken up
+q What was special about the best-known stone? | It lay in the sea | It was the smallest, It was stolen
+q What does the writer compare it with? | Money in a bank account | A lottery ticket, An old car
+q What are the stones still used for? | For special occasions | For petrol, For daily shopping
+r Does money make you happy? | The answer that research gives is annoying: it depends. Those who do not know how they are to pay the rent become happier with every additional banknote, because worries disappear. But the more someone has, the less the next thousand changes. What matters more then is what the money is used for. In several studies, people were given a small sum in the morning. One half was to buy something for themselves, the other half something for somebody else. In the evening, those who had given the money away were in the better mood, no matter whether it had been five or twenty dollars. Experiences also do better than things. The new sofa is admired for three weeks, and after that it is a sofa. The rainy camping trip, on the other hand, gets better with every year in which it is told. A third way is to buy time: anyone who pays somebody to clean the windows and spends the free afternoon with friends has made a good deal. Only one thing makes almost everybody unhappy, whatever their income is: comparing it with the neighbour's. People asked in a survey said they would rather earn less, provided that the others earned even less than they did. We are strange creatures.
+q When does more money clearly help? | When there is not enough for basic things | When you are already rich, When you have few friends
+q Who was in the better mood in the evening? | The people who had given the money away | The people with twenty dollars, The people who had saved it
+q Why are experiences a good purchase? | The memory gains in value | They are always cheap, They never go wrong
+q What spoils happiness for most people? | Comparing themselves with others | Working too little, Buying a sofa
+h At the bank | Good afternoon, I would like to take out a loan. For what purpose, if I may ask? For a food truck. I want to sell soup. Only soup? Twelve kinds. My grandmother's recipes. How much do you need? Forty thousand. The vehicle costs twenty-eight, the kitchen nine, and the rest is for the first few months. Do you have savings of your own? Eleven thousand. And I have been working as a cook for eight years. That is good. What do you do in summer? Pardon? Nobody buys soup when it is thirty degrees. In summer there is cold soup. Cucumber, melon, tomato. I have brought you some to try. In here? I am not really allowed to accept presents. It is not a present, it is evidence. Hm. What is in it? Mint, lemon and a secret. The secret would have to be in the business plan. Then I will write it in very small letters. To be honest, I cannot decide this on my own. My colleague from the credit department has to look at the figures. Is your colleague hungry? It is half past one. She is always hungry. I have a second spoon.
+q What is the loan for? | A mobile kitchen | A restaurant, A cookery book
+q What worries the bank employee? | The warm months | The recipes, The competition
+q What does the customer mean by evidence? | A sample of the soup | A certificate, A letter from the grandmother
+q Who has to take part in the decision? | Another employee | The grandmother, The customer's boss
+t Many people pay only by card or phone. Should cash be abolished? Write a contribution of about 150 words to a discussion: give two arguments, reply to one counter-argument and state your own opinion.
+x debate
+
+unit justice | Rules, rights and crime
+w Before the court | court; judge; lawyer; witness; defendant; verdict; trial; clue; to accuse; to acquit; to testify; guilty
+w Crimes and the police | burglary; theft; fraud; thief; victim; suspect; fine; prison; to arrest; to investigate; to steal; suspicious
+w Rights and rules | regulation; human rights; duty; ban; permission; freedom; constitution; to forbid; to break a rule; to be allowed to; to obey; legal
+s You do not have to answer the question.
+s You must not touch anything here.
+s Witnesses are obliged to tell the truth.
+s The meeting was supposed to begin at nine.
+s We were not allowed to take photographs.
+s Smoking is prohibited in the whole building.
+s You need a permit for that.
+s The lawyer is entitled to see the documents.
+s He must have forgotten his key.
+s She cannot have been at home.
+s They might have missed the train.
+s The thief probably came in through the window.
+s The suspect is said to have fled abroad.
+s Apparently nobody noticed anything.
+s It could have been an accident.
+s There must be another explanation.
+r The case of the stolen garden gnomes | For months, garden gnomes disappeared in a quiet suburb. First it was one, then five, in the end forty-three. The police took the matter more seriously than one might think, because some of the figures were antique and quite valuable. No fence had been damaged, no dog had barked, and there was not a single trace. The residents began to suspect one another. Old friends stopped greeting each other. Then a boy found a postcard in his letter box. It showed his grandfather's gnome in front of the Eiffel Tower. Dear family, it said on the back, I needed a holiday. In the following weeks more cards arrived, from Venice, from Oslo, from a beach in Portugal. One morning in September all forty-three stood in a row on the football pitch, clean, freshly painted and each with a tiny suitcase. Who had been behind it could never be proved. A retired lorry driver who had travelled a lot that summer was questioned but had to be released for lack of evidence. During the questioning he is said to have smiled the whole time. The owners decided not to press charges. Only one of them complained: his gnome, he claimed, had come back with a sunburn.
+q Why did the police take the case seriously? | Some figures were valuable | Someone had been injured, Windows had been broken
+q What effect did the thefts have on the neighbours? | They distrusted each other | They bought dogs, They moved away
+q What turned up on the football pitch? | All the gnomes with luggage | A lorry, A pile of postcards
+q What happened to the lorry driver? | Nothing could be proved | He went to prison, He paid a fine
+r Comment: Better to make amends than to sit in prison? | A nineteen-year-old breaks into a bakery at night and steals three hundred euros and a tray of cakes. He is caught because he leaves a trail of crumbs. What should happen to him? Traditionally the answer is a fine or a few weeks in prison. The fine is paid by his parents, and in prison he meets people from whom he can learn how to do it without crumbs. In some places a third way is tried. If both sides agree, the offender meets the victim. In this case the baker told him what the broken window had meant to her: not the money, but the fact that she had been afraid of opening the shop alone ever since. He is said to have been silent for a long time. In the end he agreed to repair the window and to work there on Saturdays for three months. Critics say that this is too gentle and that an apology is easily spoken. That may be true. But anyone who thinks that looking a person in the eye is the easy way has probably never had to do it. Of course the model is not suitable for every crime, and nobody must be forced to meet an offender. By the way, he still works at the bakery. He now has a key.
+q How was the young man caught? | He had left traces | A dog had barked, The baker recognised him
+q What was worst for the baker? | Her fear since then | The lost money, The missing cakes
+q What do critics object? | The punishment is too mild | The process takes too long, It costs too much
+q What shows that it worked out in this case? | He has the baker's trust | He became a policeman, He paid the fine
+h A witness at the police station | You saw the accident yourself? Yes, from my balcony. I was watering the flowers. Tell me exactly what happened. A red car came round the corner, rather fast. Then a cyclist appeared from the left. Was the traffic light red for the cyclist? I cannot say for sure. I must have been looking at the car at that moment. And then? The car braked and hit a stall with melons. A stall with melons? They rolled everywhere. One is said to have got as far as the church. Was anybody hurt? No, luckily not. The cyclist fell into a pile of cardboard boxes. What did the driver look like? He had a beard. Or a scarf. It could have been a scarf. In July? You are right, then it must have been a beard. Do you remember the number plate? Only the letters, because they are my initials. That helps us a great deal. Can I go now? You only have to sign here. What does it say? That you have told the truth. All of it? As far as you remember. Then please write that I ate one of the melons. Pardon? It was lying in front of my door. I did not want to conceal anything.
+q Where was the witness? | On a balcony | In the car, At the stall
+q What did the car hit? | A fruit stall | The cyclist, A church
+q What does the witness remember about the car? | Part of the number plate | The brand, The driver's name
+q What does the witness confess at the end? | Having eaten a melon | Having lied, Having caused the accident
+t Your bicycle was stolen outside the library. Write a report of about 150 words for the police: describe when and where it happened, what the bicycle looks like, what you noticed and what you suspect.
+x complain
+
+unit advertising | Advertising and the media
+w How advertising works | advertisement; slogan; target group; campaign; billboard; free sample; temptation; to advertise; to promise; to attract; to appeal to; catchy
+w News and its sources | front page; news agency; press; editorial team; live report; editorial; hoax; censorship; to quote; to reveal; to conceal; credible
+w Online | follower; influencer; profile picture; subscription; search engine; hate speech; to upload; to repost; to moderate; to log off; viral; anonymous
+s It was the picture that convinced me.
+s What annoys me most is the noise.
+s Not only children believe in advertising, but adults too.
+s Even my grandmother has a channel of her own.
+s Only when I got home did I read the small print.
+s Neither the price nor the quality was right.
+s It is precisely this question that nobody asks.
+s What we need is time.
+s Reply as quickly as possible.
+s This source is less reliable than the other one.
+s It was by far the best film of the year.
+s The report is not nearly as long as I had feared.
+s The newer the product, the louder the advertising.
+s He is considered one of the best journalists in the country.
+s More and more people read the news on their phone.
+s She writes just as well as she speaks.
+r Why the shop smells of bread | Anyone who enters a supermarket thinks they are deciding for themselves. In fact, the decisions have been prepared carefully. Fruit and vegetables are at the entrance, because those who have put something healthy in their trolley buy sweets later with a clearer conscience. The milk is right at the back so that you have to walk past everything else. The most expensive products are at eye level, the cheap ones down by your feet. Slow music is played, since fast music makes customers walk faster and buy less. Even the smell is no coincidence: many shops bake on site not because it is cheaper, but because the scent of fresh bread makes people hungry, and hungry people shop generously. Is this forbidden? No. Is it dishonest? Opinions differ. Those who know the tricks can at least play along with open eyes. Write a list, eat something beforehand and bend down now and then. It is precisely down there that the bargains are. A last piece of advice comes from a former store manager: take a basket instead of a trolley. When trolleys were made twice as big in an experiment, customers bought up to forty percent more. It was not their hunger that had grown, but only the empty space.
+q Why are the vegetables at the entrance? | People feel better about buying sweets later | They spoil quickly, They are the most expensive
+q Where can cheap products be found? | Near the floor | At eye level, At the till
+q Why do shops play slow music? | So that customers stay longer | So that the staff can relax, Because it is cheaper
+q What did the experiment with the trolleys show? | More space leads to more shopping | Big trolleys are unpopular, Baskets are too heavy
+r The shark on the motorway | After every big storm a picture appears on the internet: a shark swimming along a flooded motorway, photographed from a car window. It has been seen in Texas, in Florida, in Puerto Rico and in Australia. It is always the same shark. The picture was put together on a computer years ago, and it has been exposed as a fake just as often. Yet it comes back with every storm. Why does it work so well? First, it surprises us, and what surprises us is passed on. Studies show that false news spreads faster than true news, and that it is not machines that are mainly to blame, but people. Second, it fits a real situation: the flood exists, so why not the shark too? Third, it usually comes from someone we like. If my aunt sends it to me, it must be true. Checking takes less than a minute. Who published it first? Do other sources report on it as well? What does an image search find? And the most important question of all: do I want it to be true? It is then that we should be most careful. My aunt, by the way, has learned from the matter. Last week she sent me a picture of a cow on a roof, with the comment: source checked. The cow was real.
+q What is wrong with the picture? | It was put together artificially | It shows a dolphin, It was taken at sea
+q Who mainly spreads false news, according to studies? | Ordinary people | Computer programs, Newspapers
+q When should we be especially careful? | When we would like to believe something | When a picture is blurred, When it rains
+q What has the aunt learned? | To check where a picture comes from | To take better pictures, Not to send anything
+h In the advertising agency | So, the client makes socks. Ordinary grey socks. What is our idea? How about: socks that change your life? Nobody believes that. Socks do not change lives. Mine did. I once slipped on a stair because of my socks and met my wife in hospital. That is a lovely story, but we cannot recommend that people fall down the stairs. What makes these socks different from others? Honestly? Nothing. They are simply good. They do not get holes. Then let us say exactly that. What, that they are nothing special? Yes. Grey socks. No holes. That is all. That is the shortest slogan I have ever heard. Everyone else is shouting. If we speak quietly, people will listen. And the picture? A foot. Only a foot? A foot that is content. How does one recognise a contented foot? That is your job, you are the photographer. The client will think we have not worked. We will show him the other forty suggestions first. After those, he will love this one. You are clever. No, I am tired. And my socks have holes.
+q What is special about the product? | It lasts | It is colourful, It is very cheap
+q How did the colleague meet his wife? | After a fall | At work, In a sock shop
+q Why should the slogan be quiet? | Because all the others are loud | Because the client is shy, Because it is cheaper
+q Why are the other suggestions shown first? | So that the last one seems better | Because they are cheaper, Because the client asked for them
+t Should advertising aimed at children be banned? Write a comment of about 150 words for an online newspaper: state your opinion, give reasons and an example, and reply to a possible objection.
+x debate
