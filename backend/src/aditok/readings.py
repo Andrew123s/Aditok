@@ -36,10 +36,11 @@ _ARABIC = {
     **{"ي": "y", "ى": "ā", "ة": "a"},
 }
 _SHORT = {"\u064e": "a", "\u064f": "u", "\u0650": "i", "\u0652": ""}
-_SHORT |= {"\u064b": "an", "\u064c": "un", "\u064d": "in"}
+_SHORT |= {"\u064b": "an", "\u064c": "un", "\u064d": "in", "\u0670": "ā"}
 _DOUBLE = "\u0651"
 _HINDI = {
     **dict(zip("अआइईउऊऋएऐओऔ", "a ā i ī u ū ri e ai o au".split(), strict=True)),
+    "ऑ": "o",
     **dict(
         zip(
             "कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह",
@@ -72,8 +73,19 @@ _SAID = {
     **{"曜日": "ようび", "何も": "なにも", "何か": "なにか", "何 を": "なに を", "何を": "なにを"},
     **{"他 に": "ほか に", "正義": "せいぎ", "節": "せつ", "書き留め": "かきとめ"},
 }
-_STOPS = {"、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "「": "", "」": "", "・": " "}
-_SIGNS = dict(zip("ािीुूृेैोौ", "ā i ī u ū ri e ai o au".split(), strict=True)) | {"ॉ": "o"}
+_STOPS = {
+    "、": ",",
+    "。": ".",
+    "？": "?",
+    "！": "!",
+    "：": ":",
+    "،": ",",
+    "؟": "?",
+    "「": "",
+    "」": "",
+    "・": " ",
+}
+_SIGNS = dict(zip("ािीुूृेैोौ", "ā i ī u ū ri e ai o au".split(), strict=True)) | {"ॉ": "o", "ः": "h"}
 
 
 @cache
@@ -101,65 +113,92 @@ def ipa(text: str, code: str) -> str:
 
 
 def arabic(text: str) -> str:
-    """Only for words written with their vowels."""
-    text = re.sub(f"([\u064b-\u0650]){_DOUBLE}", rf"{_DOUBLE}\1", text)
-    out: list[str] = []
-    last = ""
-    for n, sign in enumerate(text):
-        after = text[n + 1 : n + 2]
-        if sign == "ا" and after in _SHORT and last in ("", " "):
-            last = sign
-            continue
-        if sign == _DOUBLE:
-            at = len(out) - 1
-            while at > 0 and out[at] in ("a", "i", "u", "an"):
-                at -= 1
-            out.insert(at, out[at])
-        elif sign in _SHORT:
-            out.append(_SHORT[sign])
-        elif sign == "ا" and last == "\u064b":
-            pass
-        elif (sign, last) in (("ا", "\u064e"), ("و", "\u064f"), ("ي", "\u0650")) and (
-            after not in _SHORT or after == "\u0652"
-        ):
-            out[-1] = {"ا": "ā", "و": "ū", "ي": "ī"}[sign]
-        elif sign == "ا" and last not in ("", " "):
-            out.append("ā")
-        elif sign == "ى" and last == "\u064e":
-            out[-1] = "ā"
-        elif sign == "ا" and after == "ل":
-            out.append("a")
+    """For words written with their vowels. A long vowel may stand without its short sign."""
+    if " " in text and 8 * len(re.findall("[\u064b-\u0652]", text)) < len(text):
+        return ""
+    return " ".join(_arabic_word(word) for word in text.split())
+
+
+def _arabic_word(word: str) -> str:
+    parts = re.findall(r"(\w|[^\w\u064b-\u0652\u0670])([\u064b-\u0652\u0670]*)", word)
+    out = ""
+    for n, (sign, marks) in enumerate(parts):
+        after, after_marks = parts[n + 1] if n + 1 < len(parts) else ("", "")
+        before = parts[n - 1] if n else ("", "")
+        vowel = "".join(_SHORT.get(m, "") for m in marks)
+        if sign == "ا":
+            if not n:
+                out += vowel or ("" if after == "ل" else "ā")
+                if after == "ل" and not vowel:
+                    out += "a"
+            elif "\u064b" not in before[1]:
+                out = out.removesuffix("a") + "ā"
+        elif sign == "ى":
+            out = out.removesuffix("a") + "ā"
         elif sign == "ة":
-            if out and out[-1] == "a":
-                out.pop()
-            out.append("a")
+            stem = out if out.endswith(("a", "ā")) else out + "a"
+            out = stem + ("t" + vowel if vowel else "")
+        elif sign in "وي" and n and not marks and before[0] != "ا" and after not in ("ا", "ى", "ة"):
+            short = "u" if sign == "و" else "i"
+            if out.endswith("a") and before[1]:
+                out += _ARABIC[sign]
+            elif "\u0652" in before[1]:
+                out += _ARABIC[sign]
+            else:
+                out = out.removesuffix(short) + ("ū" if sign == "و" else "ī")
+        elif (
+            sign == "ل" and n and before[0] == "ا" and out.endswith("a") and _DOUBLE in after_marks
+        ):
+            continue  # the l of the article takes the sound of the next letter
         else:
-            out.append(_ARABIC.get(sign, sign if sign.isspace() else ""))
-        last = sign
-    return "".join(out)
+            letter = _ARABIC.get(sign, "") or _STOPS.get(sign, sign if sign in ".,!?" else "")
+            if letter.startswith("ʾ") and not n:
+                letter = letter[1:]
+            out += letter * (2 if _DOUBLE in marks else 1) + vowel
+    return out
+
+
+_C = "(?:chh|[kgcjṭḍtdpbṛs]h|[bdfghjklmnprstvyzṭḍṛṇ])"
+_V = "[aāiīuūeoə]"
+_MIDDLE = re.compile(f"({_V})(~?{_C})ə(?={_C}{_V})")
+
+
+_SPOKEN = {"कृपया": "kripayā", "सतही": "satahī", "महँगा": "mahangā"}
 
 
 def hindi(text: str) -> str:
     words = []
-    for word in text.split():
-        out: list[str] = []
+    for word in re.findall(r"[^\s.,!?:;।-]+|[.,!?:;।-]", text):
+        if word in _SPOKEN:
+            words.append(_SPOKEN[word])
+            continue
+        out = ""
         for n, sign in enumerate(word):
             after = word[n + 1 : n + 2]
             if sign in _SIGNS:
-                out.append(_SIGNS[sign])
+                out += _SIGNS[sign]
             elif sign in "ंँ":
-                out.append("n")
-            elif sign == "़" or sign == "्":
+                nasal = sign == "ँ" or word[n - 1] in "िीेैोौ"
+                out += "~" if nasal else "m" if after and after in "पफबभ" else "n"
+            elif sign in "़्":
                 continue
+            elif sign == "।":
+                out += "."
             elif sign in _HINDI:
                 follows = word[n + 2 : n + 3] if after == "़" else after
-                end = n + (2 if after == "़" else 1) >= len(word)
-                vowel = sign in "अआइईउऊऋएऐओऔ" or follows == "्" or follows in _SIGNS
+                vowel = sign in "अआइईउऊऋएऐओऔऑ" or follows == "्" or follows in _SIGNS
                 letter = {"ड": "ṛ", "ढ": "ṛh", "ज": "z", "फ": "f"}.get(sign) if after == "़" else ""
-                silent = vowel or (end and len(word) > 1)
-                out.append((letter or _HINDI[sign]) + ("" if silent else "a"))
-        words.append("".join(out))
-    return " ".join(words)
+                out += (letter or _HINDI[sign]) + ("" if vowel else "ə")
+            else:
+                out += sign
+        # The short a is written nowhere and silent at the end and between two open syllables.
+        if len(out) > 2:
+            out = out.removesuffix("ə")
+        for end in reversed([m.end() - 1 for m in _MIDDLE.finditer(out)]):
+            if re.match(_C + _V, out[end + 1 :]):
+                out = out[:end] + out[end + 1 :]
+        words.append(out.replace("jn", "gy").replace("~", "n").replace("ə", "a"))
+    return re.sub(r" ([.,!?:;])", r"\1", " ".join(words)).replace(" - ", "-")
 
 
 @cache
@@ -282,7 +321,7 @@ def latin(text: str, code: str) -> str:
     if code == "ru":
         return "".join(_CYRILLIC.get(c, c) for c in text.lower())
     if code == "ar":
-        return arabic(text) if any(c in _SHORT for c in text) else ""
+        return arabic(text)
     return hindi(text) if code == "hi" else ""
 
 
