@@ -25,10 +25,11 @@ class SystemVoice(context: Context) {
 
     private val german: Boolean by lazy {
         val offline = engine.voices.orEmpty().filter {
-            it.locale.language == "de" && !it.isNetworkConnectionRequired &&
+            // Some engines say "deu" and others "de".
+            it.locale.language in setOf("de", "deu") && !it.isNetworkConnectionRequired &&
                 TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features
         }
-        val best = offline.filter { it.locale.country == "DE" }.ifEmpty { offline }
+        val best = offline.filter { it.locale.country in setOf("DE", "DEU") }.ifEmpty { offline }
             .maxWithOrNull(compareBy({ it.quality }, { -it.latency }))
         engine.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
             override fun onStart(id: String) = Unit
