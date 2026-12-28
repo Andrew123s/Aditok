@@ -1,0 +1,401 @@
+# English, for people who speak one of the other languages. The kinds of line are explained in fr.txt.
+# The sentences and texts are the ones in plan.txt, so here an s line starts with the word in focus.
+
+u hello | Hello and goodbye | Hi is a friendly hello. Good morning is for the morning, good evening for the evening. Good night is only for going to bed. Say please when you ask and thank you when you get something.
+w hello; goodbye; thank you; please; yes; no; good morning; good night
+s Good | Goodbye, Well | The greeting is good morning.
+s Yes | No, You | The word for agreeing is yes.
+s No | Yes, Not | The word for saying no is no.
+s tomorrow | today, yesterday | The next day is tomorrow.
+c In Britain, people say thank you to the bus driver when they get off.
+
+u iam | I am, you are, this is | The verb changes with the person: I am, you are, he is, she is, this is. In a question, the verb comes first: are you Paul?
+w I; you; woman/women; man/men; child/children; friend/friends; name/names; what
+s am | is, are | With I, use am.
+s Are | Is, Am | With you, use are.
+s is | are, am | With this, use is.
+s What | Who, Where | You ask for a thing, so it is what.
+
+u count | More than one | Most words add s: one coffee, three coffees. Some change: child, children; man, men. Ask for a price with how much is it?
+w one; two; three; four; five; six; seven; eight; nine; ten
+s children | child, childs | More than one child is children.
+s Three | Third, Thirteen | The number is three.
+s much | many, more | For a price, ask how much.
+s costs | cost, costing | With it, the verb takes s.
+
+u things | A, an and the | Use a for one thing, not a special one: a book. Before a vowel it is an: an apple. Use the for a special one: the house. The does not change, and the adjective does not change either.
+w water; coffee/coffees; bread; house/houses; car/cars; book/books; red; blue; big; small
+s a | an, the | One book, not a special one: a book.
+s The | A, An | A special house: the house.
+s is | are, am | One car: is.
+s would | will, want | The polite form is I would like.
+
+u introduce | He lives, she speaks | With he, she and it, the verb takes s: I live, he lives. For questions, use do: where do you live? You are thirty years old: English uses to be for age.
+w country/countries; city/cities; language/languages; to speak; to live; year/years; phone/phones; address/addresses; old; young; here; a little
+s in | on, at | With a city, use in.
+s speak | speaks, speaking | With you, the verb has no s.
+s comes | come, coming | With he, the verb takes s.
+s do | does, are | With you, the question takes do.
+s are | is, am | With we, use are.
+s am | have, is | For your age, use I am.
+
+u family | Have and has | I have, you have, but he has and she has. To say no, use do not or does not and the simple verb: he does not have a dog.
+w family/families; brother/brothers; sister/sisters; mother/mothers; father/fathers; grandfather/grandfathers; grandmother/grandmothers; son/sons; daughter/daughters; dog/dogs; cat/cats; married
+s have | has, having | With I, use have.
+s has | have, having | With she, use has.
+s My | Me, I | The word before father is my.
+s does | do, is | With he, no is does not.
+s Do | Does, Are | With you, the question takes do.
+s live | lives, living | Parents are more than one, so there is no s.
+
+u home | There is, there are | Use there is for one thing and there are for more. On is for a surface: on the table. In is for inside: in the kitchen.
+w flat/flats; room/rooms; kitchen/kitchens; bathroom/bathrooms; bed/beds; chair/chairs; table/tables; lamp/lamps; window/windows; garden/gardens; new; expensive
+s is | are, has | One table: is.
+s small | smalls, little of | The adjective does not change: small.
+s windows | window, windowes | Two of them: windows.
+s Where | Who, When | You ask for a place, so it is where.
+s on | in, at | A surface takes on.
+s Our | Us, We | The word before flat is our.
+
+u food | I would like | I would like is polite, I want is not. Things you cannot count have no a: bread, milk, meat. For no, use do not: I do not eat meat.
+w cheese; apple/apples; egg/eggs; milk; tea; soup/soups; cake/cakes; meat; bill/bills; to eat; to drink; good
+s like | likes, liking | After would, the verb has no s.
+s eat | eats, eating | After do not, use the simple verb.
+s drink | drinks, drinking | After do you, use the simple verb.
+s cost | costs, costing | More than one apple, so there is no s.
+s very | much, many | Before an adjective, use very.
+s bill | build, bell | What you pay in a restaurant is the bill.
+
+u time | Every day and now | For habits, use the simple verb: I work, she sleeps. For now, use am, is or are and ing: I am not working today. At seven o'clock, on Monday, in the evening.
+w clock/clocks; day/days; evening/evenings; week/weeks; weekend/weekends; breakfast/breakfasts; today; tomorrow; to sleep; to get up; to work; late
+s at | on, in | With a clock time, use at.
+s time | hour, clock | You ask what time it is.
+s on | in, at | With a day, use on.
+s read | reads, reading | With I, the verb has no s.
+s sleeps | sleep, sleeping | With she, the verb takes s.
+s working | work, works | For today, now: am and the ing form.
+
+u freetime | Can and like doing | After can, use the simple verb: I can swim. After like, use the ing form: I like playing. After want, use to: he wants to go.
+w football; music; film/films; guitar/guitars; to swim; to dance; to cook; to read; to play; bicycle/bicycles; boring; great
+s swim | swims, swimming | After can, use the simple verb.
+s Can | Do, Are | You ask if somebody is able to: can.
+s to | for, at | After wants, use to and a verb.
+s playing | plays, played | After like, use the ing form.
+s to | at, on | You listen to something.
+s boring | bored, bore | The film is boring; the person is bored.
+
+u city | Asking the way | Ask where is the station? Give the way with a simple verb: go straight on, turn left. Things are on the left or on the right.
+w station/stations; bank/banks; hospital/hospitals; park/parks; pharmacy/pharmacies; school/schools; hotel/hotels; bridge/bridges; left; right; straight on; far
+s Where | Who, What | You ask for a place, so it is where.
+s straight | right, strait | Not left and not right: straight on.
+s on | in, at | Left and right take on.
+s There | Their, They | To say that a thing exists, use there is.
+s from | of, by | Far takes from.
+s understand | understands, understanding | After do not, use the simple verb.
+
+u travel | Going places | By train, by bus, by plane: no the. You go to a place, but you go home without to. For a plan, use the ing form: we are flying tomorrow.
+w train/trains; bus/buses; plane/planes; ticket/tickets; suitcase/suitcases; passport/passports; holiday/holidays; sea/seas; mountain/mountains; rain; fast; cold
+s by | with, in | The way you travel takes by.
+s flying | fly, flies | For a plan, use are and the ing form.
+s leave | leaves, leaving | After does, use the simple verb.
+s to | at, in | Where you are going takes to.
+s too | to, two | More than is good: too.
+s in | on, at | With a season, use in.
+
+u health | Must, have to, may | After must and may, use the simple verb: you must go. Have to means the same as must, and changes with he: he has to stay. My head hurts, but my eyes hurt.
+w head/heads; leg/legs; arm/arms; hand/hands; eye/eyes; tooth/teeth; doctor/doctors; fever/fevers; medicine/medicines; appointment/appointments; ill; tired
+s have | am, has | You have a fever.
+s hurts | hurt, hurting | One head: hurts.
+s must | musts, have | After you must, there is no to.
+s has | have, must | With he, it is has to.
+s May | Must, Am | You ask if it is allowed: may I.
+s an | a, the | Before a vowel, a becomes an.
+
+u work | Because, a teacher, I will | Because gives the reason. A job takes a or an: he is a teacher. When you decide something now, use will: I will call you.
+w work; office/offices; teacher/teachers; university/universities; student/students; computer/computers; colleague/colleagues; money; exam/exams; to learn; to call; break/breaks
+s because | but, when | The reason comes after because.
+s works | work, working | With she, the verb takes s.
+s your | you, yours | The word before job is your.
+s a | an, the | A job takes a.
+s will | am, do | A promise for tomorrow takes will.
+s work | works, working | After does not, use the simple verb.
+
+u past | The simple past | Many verbs add ed: worked, watched. Others change: go, went; buy, bought; eat, ate; see, saw. In questions and with not, use did and the simple verb: did you see, I did not work.
+w yesterday; last week; present/presents; pizza/pizzas; snow; photo/photos; to buy; to see; to go; to meet; museum/museums; night/nights
+s ate | eat, eated | The past of eat is ate.
+s went | go, goed | The past of go is went.
+s see | saw, seen | After did, use the simple verb.
+s bought | buy, buyed | The past of buy is bought.
+s did | do, does | A question about the past takes did.
+s did | do, was | Not, in the past, is did not.
+
+u compare | Cheaper than, the best | Short words add er and est: cheap, cheaper, cheapest. Long words use more and most: more important. Good is special: good, better, best. As ... as means the same amount.
+w cheap; heavy; light; quiet; loud; comfortable; price/prices; size/sizes; quality/qualities; to choose
+s than | then, as | After cheaper, use than.
+s faster | fast, fastest | Two things compared: faster.
+s best | better, good | Above all others: the best.
+s as | than, so | The pair is as ... as.
+s Which | Who, Where | One of two: which.
+s smaller | small, smallest | Two offices compared: smaller.
+
+u childhood | How it was | For one event, use the simple past: we lost our dog. For habits, add always, often or never, or use used to. When means at the time that.
+w childhood/childhoods; village/villages; neighbour/neighbours; toy/toys; holidays; memory/memories; to remember; always; often; never
+s was | am, were | With I, the past of am is was.
+s played | play, playing | Play adds ed in the past.
+s told | tell, telled | The past of tell is told.
+s never | ever, always | Not at any time: never.
+s lost | lose, losed | The past of lose is lost.
+s remember | remembers, remembering | After do you, use the simple verb.
+
+u plans | Going to, will, would you like | For a plan, use going to: I am going to learn. For a guess or a promise, use will: it will rain. After when, use the simple verb, not will: when I have time.
+w plan/plans; idea/ideas; party/parties; invitation/invitations; to invite; to bring; to forget; maybe; soon; next year
+s going | go, goes | A plan takes going to.
+s will | is, does | A guess about tomorrow takes will.
+s yet | already, still | Not until now: not yet.
+s bring | brings, bringing | After will, use the simple verb.
+s have | will, had | After when, for the future, use the simple verb.
+s Would | Will, Do | The polite question is would you like.
+
+u advice | Should, must not, do not have to | Should gives advice. Must not means it is forbidden. Do not have to means it is not necessary. After try, use to: try to sleep.
+w rule/rules; problem/problems; advice; health; stress; sport/sports; vegetables; to smoke; to try; dangerous
+s should | shall to, are | Advice takes should.
+s must | have, should to | It is forbidden: must not.
+s have | must, had | It is not necessary: do not have to.
+s to | for, at | After try, use to and a verb.
+s If | When, Than | A condition starts with if.
+s eat | eats, eating | After to, use the simple verb.
+
+u complaint | Has been, could you please | For something that started before and still goes on, use has been and for: broken for three days. Could you please is a polite request. Late takes was: the train was late.
+w mistake/mistakes; order/orders; delay/delays; receipt/receipts; customer/customers; to repair; to exchange; to complain; broken; wrong
+s for | since, from | With a length of time, use for.
+s ordered | order, ordering | It is finished: ordered.
+s Could | Can to, Did | The polite request is could you.
+s exchange | exchanging, exchanged | After would like to, use the simple verb.
+s lost | lose, losing | After have, the form of lose is lost.
+s late | later, lately | Not on time is late.
+
+u people | Who and look like | Who joins a person to more information: the person who helped me. Look like is for the face, be like for the character. I have known him for ten years, not I know him since.
+w character/characters; hair; glasses; friendly; shy; funny; honest; patient; to laugh; to get to know
+s with | by, of | The woman has glasses: with.
+s like | as, alike | To have a similar face is to look like.
+s who | which, what | For a person, use who.
+s known | know, knew | After have, the form of know is known.
+s met | meet, meeted | The past of meet is met.
+s but | and, or | Two things that do not fit together: but.
+
+u experience | Have you ever, had left | Have you ever asks about your whole life. Had and the third form say that something happened before something else: I had left when you called. While I was waiting shows what was going on.
+w experience/experiences; adventure/adventures; abroad; decision/decisions; fear/fears; courage; to travel; to miss something; to give up; suddenly
+s ever | never, always | At any time in your life: ever.
+s had | have, was | It happened before the call: had left.
+s been | be, being | After have, use been.
+s eaten | ate, eat | After have, the form of eat is eaten.
+s While | During, Because | Before a sentence with a verb, use while.
+s After | Before to, Since | First school, then travel: after.
+
+u opinion | Although, therefore, agree | Although introduces something surprising, therefore a result. You agree with a person: I agree with you, not I am agree. Say I do not think that, not I think that not.
+w opinion/opinions; reason/reasons; advantage/advantages; disadvantage/disadvantages; society/societies; to agree; to convince; although; therefore; on the other hand
+s opinion | opinions, mind of | The fixed phrase is in my opinion.
+s Although | Because, Therefore | It is surprising: although.
+s agree | agrees, agreeing | Agree is a normal verb: I agree.
+s think | thinks, thinking | After do not, use the simple verb.
+s therefore | because, although | A result starts with therefore.
+s hand | side, arm | The fixed phrase is on the one hand.
+
+u conditions | If I had, I would | For something unreal, use the past after if and would in the other half: if I had time, I would learn. For something possible, use the simple verb and will: if it rains, we will stay.
+w condition/conditions; chance/chances; possibility/possibilities; risk/risks; insurance; luck; to depend on; to happen; otherwise; probably
+s had | have, would | After if, for something unreal, use had.
+s would | will, did | Something unreal takes would.
+s rains | rain, will | After if, for something possible, use the simple verb.
+s otherwise | therefore, although | If not is otherwise.
+s on | of, from | Depend takes on.
+s came | come, comes | After if, for something unreal, use the past.
+
+u media | What others said | When you report the past, the verb moves back: I have no time becomes she said that she had no time. A yes or no question is reported with whether or if.
+w news; article/articles; source/sources; headline/headlines; advertising; rumour/rumours; to publish; to claim; to check; reliable
+s said | told, says to | Without a person after it, use said.
+s whether | that, what | A yes or no question is reported with whether.
+s published | publish, publishing | After was, use the third form.
+s told | said, tell | With a person after it, use told.
+s who | which, whose | You ask for a person: who.
+s sent | send, sended | The past of send is sent.
+
+u career | Used to doing, interested in | Many words need a fixed partner: apply for, interested in, responsible for, used to. After them, the verb takes ing: I am used to working in a team.
+w application/applications; job interview/job interviews; salary/salaries; training; skill/skills; responsibility/responsibilities; team/teams; to apply; to earn; successful
+s for | to, at | You apply for a job.
+s in | on, for | Interested takes in.
+s responsible | responsibility, responsibly | After is, use the adjective.
+s would | will to, did | Not sure yet: how much I would earn.
+s working | work, worked | After used to, in this meaning, use the ing form.
+s left | leave, leaved | The past of leave is left.
+
+u nature | The more, the more | The more ... the more shows that two things grow together. Must be protected is the passive after must. Instead of takes the ing form. In order to gives the aim.
+w environment/environments; climate/climates; forest/forests; rubbish; energy; to protect; to waste; to reduce; harmful; sustainable
+s more | most, many | The pair is the more ... the more.
+s be | is, been | After must, use be.
+s driving | drive, drove | After instead of, use the ing form.
+s order | ordering, aim | The fixed phrase is in order to.
+s cleaner | clean, cleanest | Two times compared: cleaner.
+s Without | With, Unless | No trees at all: without.
+
+u process | The passive | The passive is a form of be and the third form of the verb. Going on now: is being rebuilt. Not finished until now: have not been published. It is assumed that is formal.
+w process/processes; measure/measures; research; development/developments; result/results; influence/influences; to produce; to test; to improve; gradually
+s being | been, be | Going on now: is being rebuilt.
+s been | being, be | After have, use been.
+s tested | test, testing | After be, use the third form.
+s assumed | assume, assuming | After it is, use the third form.
+s by | with, from | The fixed phrase is by hand.
+s done | did, do | After be, the form of do is done.
+
+u regret | If I had known | For an unreal past, use had and the third form after if, and would have in the other half. Should have and could have look back at a mistake. After I wish, use the past: I wish I had.
+w regret/regrets; consequence/consequences; opportunity/opportunities; blame; responsibility for a mistake; to avoid; to realise; to apologise; to forgive; in hindsight
+s known | knew, know | After had, the form of know is known.
+s asked | ask, asking | After should have, use the third form.
+s could | can, able | It was possible, but it did not happen: could have.
+s if | when, that | The fixed phrase is as if.
+s had | have, would | After I wish, use the past.
+s managed | manage, managing | After would have, use the third form.
+
+u argue | Even if, not only, provided that | Even if introduces something that changes nothing. After not only at the start, the verb comes before the subject: not only is it cheaper. Provided that means only if.
+w argument/arguments; claim/claims; evidence; objection/objections; contradiction/contradictions; compromise/compromises; to emphasise; to doubt; nevertheless; provided that
+s Even | Ever, Also | The fixed phrase is even if.
+s doubt | doubts, doubtful | With I, the verb has no s.
+s only | alone, just that | The fixed phrase is not only.
+s evidence | evidences, evident | Evidence has no plural.
+s provided | providing of, unless | Only if everyone pays: provided that.
+s nevertheless | therefore, moreover | In spite of that: nevertheless.
+
+u negotiate | Formal proposals | After suggest, use that and the simple verb, or the ing form: I suggest postponing. After as soon as, use the simple verb, not will. Given means because of.
+w meeting/meetings; proposal/proposals; deadline/deadlines; contract/contracts; budget/budgets; agreement/agreements; to negotiate; to postpone; to suggest; as soon as
+s postpone | to, postponing | After suggest that we, use the simple verb.
+s soon | early, fast | The fixed phrase is as soon as.
+s under | over, below | Conditions take under.
+s back | again, behind | To return to a point is to come back to it.
+s helpful | helpfully, helping | After would be, use the adjective.
+s Given | Giving, Give | Because of the deadline: given.
+
+u society | Whose, whoever, regardless of | Whose shows what belongs to a person: people whose parents. Whoever means any person who. The older I get, the less: two things change together.
+w generation/generations; tradition/traditions; prejudice/prejudices; equality; volunteer/volunteers; minority/minorities; to belong; to integrate; to respect; increasingly
+s live | lives, living | People is more than one: live.
+s whose | who, which | The parents belong to them: whose.
+s but | than, or | The pair is not ... but.
+s Whoever | However, Whatever | Any person who: whoever.
+s less | fewer to, little | The pair is the older ... the less.
+s Regardless | Without, Despite | The fixed phrase is regardless of.
+
+u technology | Will have been, hardly | Will have been looks back from the future: by 2050 most cars will have been replaced. After hardly at the start, the verb comes first: hardly had I bought. Without takes the ing form.
+w device/devices; data; privacy; artificial intelligence; invention/inventions; progress; to replace; to rely on; to store; so-called
+s By | Until, Since | Not later than 2050: by.
+s noticing | notice, noticed | After without someone, use the ing form.
+s reading | read, reads | After worth, use the ing form.
+s Hardly | Hard, Nearly | Only just: hardly.
+s on | in, at | Rely takes on.
+s whether | that, which | Yes or no: whether.
+
+u nuance | Careful statements | He is said to have left reports something without promising that it is true. May well and might make a statement softer. By no means is a strong not.
+w assumption/assumptions; tendency/tendencies; approximately; allegedly; to imply; to hint; considerable; ambiguous; to a certain extent; as far as I know
+s said | told, says | The fixed form is he is said to.
+s well | good, better | It is quite possible: may well.
+s might | must, will | Careful and possible: might.
+s caution | cautious, cautiously | After with, use the noun.
+s overlooked | overlook, overlooking | After to have, use the third form.
+s means | way, ways | The fixed phrase is by no means.
+
+u academic | Academic style | Academic English avoids I and uses the passive: it cannot be concluded. With regard to names the topic. Neither ... nor joins two things that are both not true.
+w hypothesis/hypotheses; thesis/theses; method/methods; sample/samples; correlation/correlations; cause/causes; to examine; to refute; significant; with regard to
+s affects | effects, affect | The verb is to affect; an effect is the noun.
+s concluded | conclude, concluding | After be, use the third form.
+s regard | regards of, respect | The fixed phrase is with regard to.
+s nor | or, not | The pair is neither ... nor.
+s mentioned | mention, mentioning | After been, use the third form.
+s consistent | consisting, consist | To agree with is to be consistent with.
+
+u politics | Had the law, demanded that | In formal English if can be left out: had the law been passed. After demand that, use the simple verb: that the tax be abolished. Remains to be seen means nobody knows yet.
+w election/elections; government/governments; law/laws; tax/taxes; majority/majorities; opposition; to vote; to abolish; to demand; in favour of
+s Had | Have, Would | If the law had been passed: had the law.
+s having | have, had | After accused of, use the ing form.
+s However | Whatever, Whoever | In any way: however.
+s be | is, was | After demanded that, use the simple verb.
+s least | last, less | The fixed phrase is not least.
+s seen | see, seeing | After be, the form of see is seen.
+
+u idioms | Fixed expressions | Idioms are learned whole: to be fed up with, to beat about the bush, to get away with it, to make a fuss. You cannot guess them word by word.
+w saying/sayings; slang; joke/jokes; misunderstanding/misunderstandings; literally; figuratively; to tease; to exaggerate; to break the ice; it is up to you
+s later | late, latest | The fixed phrase is sooner or later.
+s fed | feed, full | To have had enough is to be fed up.
+s bush | tree, hedge | English beats about the bush.
+s away | off, out | To go unpunished is to get away with it.
+s fuss | mess, noise | English makes a fuss.
+s devil | wolf, angel | English speaks of the devil.
+
+u formal | Formal letters | Formal letters open with Dear Sir or Madam and close with Yours faithfully; with a name it is Yours sincerely. Should you have any questions is a polite if. Hereby means with this letter.
+w request/requests; complaint in writing; enclosure/enclosures; obligation/obligations; regulation/regulations; applicant/applicants; to inform; to confirm; to reject; in accordance with
+s hereby | here, thereby | With this letter: hereby.
+s regret | regrets, sorry | The formal we are sorry is we regret.
+s hesitate | hesitating, wait | The fixed phrase is do not hesitate.
+s grateful | thankfully, great | The polite form is I would be grateful.
+s latest | last, later | The fixed phrase is at the latest.
+s Should | Would, Shall | A polite if: should you have.
+
+u arts | Judge a work | What puts a point first: what is remarkable is its silence. Hardly any means almost no. Far from takes the ing form. Succeed takes in and the ing form.
+w exhibition/exhibitions; novel/novels; plot/plots; author/authors; audience/audiences; stage/stages; to interpret; to move someone; remarkable; superficial
+s Hardly | Hard, Almost | Almost no other: hardly any other.
+s its | it's, his | The silence of the film: its.
+s set | sat, placed in | Where a story happens: it is set in.
+s being | be, been | After far from, use the ing form.
+s in | to, at | Succeed takes in.
+s who | whom, which | Who is guilty: who.
+
+u register | Tone between the lines | With all due respect announces a disagreement. To put it mildly warns that it was worse. That is all very well, but dismisses an idea. The words are polite; the message is not.
+w irony/ironies; sarcasm; understatement/understatements; euphemism/euphemisms; connotation/connotations; condescending; blunt; to insinuate; to mince words; tongue in cheek
+s due | do, owed | The fixed phrase is with all due respect.
+s possibly | possible, impossibly | With could not, use possibly.
+s mildly | mild, softly | The fixed phrase is to put it mildly.
+s well | good, fine and | The fixed phrase is all very well.
+s excelled | excel, exceeded | After have, use the third form: excelled yourself.
+s Far | Long, Away | The fixed phrase is far be it from me.
+
+u rhetoric | Figures that persuade | A question can make a point: what use is freedom? Contrast works in pairs: not because, but because. After never before at the start, the verb comes first: never before have so few.
+w rhetoric; metaphor/metaphors; premise/premises; fallacy/fallacies; credibility; to persuade; to appeal to; to concede; compelling; so to speak
+s use | useful, using | The fixed phrase is what use is.
+s because | why, although | The pair is not because, but because.
+s Granted | Grant, Granting | I admit it: granted.
+s falls | fall, falling | One argument: falls.
+s follows | follow, following | What follows takes s.
+s have | has, had to | So few people is more than one: have.
+
+u law | The language of law | Legal English uses fixed forms: until proven guilty, liable for. Had he remained silent means if he had. Unless means if not.
+w justice; verdict/verdicts; evidence in court; conscience/consciences; dilemma/dilemmas; precedent/precedents; to sue; to justify; to be liable for; notwithstanding
+s Ignorance | Ignorant, Ignoring | Before of, use the noun.
+s until | unless, by | Up to the moment when: until.
+s remained | remain, remaining | After had, use the third form.
+s justify | justifies, justified | After does not, use the simple verb.
+s unless | until, if | If not is unless.
+s just | justice, justly | After is, use the adjective.
+
+u literature | Literary English | No sooner had ... than joins two events that almost touch. Nothing left but means only this is left. As others speak is a formal like. It is we who pass stresses we.
+w narrator/narrators; stanza/stanzas; rhythm/rhythms; allusion/allusions; melancholy; twilight; to evoke; to fade; fleeting; as it were
+s waiting | waited, wait | It went on for a long time: had been waiting.
+s than | then, when | The pair is no sooner ... than.
+s as | like that, than | Before a verb, careful English uses as.
+s but | than, only | Nothing except: nothing but.
+s knowing | know, knew | After without, use the ing form.
+s who | which, whom | After it is we, use who.
+
+u science | Precision and doubt | Were it otherwise is a formal if it were different. Turn out means that something shows itself in the end. It is precisely the exceptions that stresses exactly this.
+w uncertainty/uncertainties; phenomenon/phenomena; theory/theories; experiment/experiments; margin of error; consensus; to verify; to contradict; counterintuitive; inasmuch as
+s absence | absent, absently | After the, use the noun.
+s as | than, so | The pair is as ... as.
+s Were | Was, Would | If it were otherwise: were it.
+s precisely | precise, precision | It describes how one measures: precisely.
+s turned | turn, turning | In the past: turned out.
+s that | what, who | The pair is it is ... that.
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: you can leave a village, but the village does not leave you. Strange as it may sound means although it sounds strange.
+w proverb/proverbs; wisdom; custom/customs; heritage; identity/identities; homeland/homelands; to pass on; to preserve; to take root; from time immemorial
+s differently | different, difference | It describes how one sees: differently.
+s as | than, so | The fixed form is strange as it may sound.
+s leave | leaves, leaving | After does not, use the simple verb.
+s lost | lose, losing | After is, the form of lose is lost.
+s along | long, alone | To join in the laughing is to laugh along.
+s quieter | quiet, quietly | More quiet is quieter.
+

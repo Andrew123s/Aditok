@@ -1,0 +1,531 @@
+# Czech. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Ahoj means both hello and bye, but only with friends. Dobrý den is polite and works all day. Prosím is please, and also you are welcome.
+w ahoj; na shledanou; děkuji; prosím; ano; ne; dobré ráno; dobrou noc
+s Dobré ráno, Anno! | ráno | noc, večer | In the morning, the greeting is dobré ráno.
+s Ano, prosím. | Ano | Ne, A | Yes is ano.
+s Ne, děkuji. | Ne | Ano, Není | No is ne.
+s Na shledanou, uvidíme se zítra! | zítra | dnes, včera | Tomorrow is zítra.
+c Czechs say dobrý den when they enter a small shop or a lift, and na shledanou when they leave, even to strangers.
+
+u iam | Jsem, jsi, je | To be: jsem (I am), jsi (you are), je (he, she, it is). The verb already tells who it is, so já and ty are usually left out.
+w já; ty; žena/ženy; muž/muži; dítě/děti; kamarád/kamarádi; jméno/jména; co
+s Já jsem Anna. | jsem | jsi, je | I am is jsem.
+s Ty jsi Paul? | jsi | jsem, je | You are is jsi.
+s To je můj kamarád. | je | jsem, jsou | This is, is to je.
+s Jak se jmenuješ? | jmenuješ | jmenuji, jmenuje | With you, the verb ends in š.
+
+u count | Numbers and prices | Two, three and four take the normal plural: dvě děti, tři kávy. From five on, the word changes again: pět eur, deset korun. Learn those forms as you meet them.
+w jedna; dva; tři; čtyři; pět; šest; sedm; osm; devět; deset
+s Mám dvě děti. | děti | dítě, dětí | After dvě, dítě becomes děti.
+s Tři kávy, prosím. | kávy | káva, káv | After tři, káva becomes kávy.
+s Kolik to stojí? | Kolik | Jak, Co | How much is kolik.
+s Stojí to pět eur. | eur | euro, eura | From five on, it is eur.
+
+u things | Three kinds of nouns | Czech nouns are masculine, feminine or neuter, and there is no word for a or the. Words in a are mostly feminine. The adjective matches: velký dům, červená kniha, červené auto.
+w voda; káva; chléb; dům/domy; auto/auta; kniha/knihy; červený; modrý; velký; malý
+s To je kniha. | kniha | knihu, knihy | After to je, use the basic form.
+s Ten dům je velký. | velký | velká, velké | Dům is masculine, so it is velký.
+s To auto je červené. | červené | červený, červená | Auto is neuter, so it is červené.
+s Chtěl bych vodu, prosím. | vodu | voda, vody | What you would like changes: voda becomes vodu.
+
+u introduce | Places and verbs | In a city takes v and a changed ending: Berlín, v Berlíně. From is z: ze Španělska. Verbs in the I form often end in m, u or i: bydlím, mluvím, jsem.
+w země/země; město/města; jazyk/jazyky; mluvit; bydlet; rok/roky; telefon/telefony; adresa/adresy; starý; mladý; tady; trochu
+s Bydlím v Berlíně. | Berlíně | Berlín, Berlína | After v, Berlín becomes Berlíně.
+s Mluvíš velmi dobře. | Mluvíš | Mluvím, Mluví | For you, the verb ends in š.
+s On je ze Španělska. | ze | v, do | From is z, or ze when it is hard to say.
+s Kde bydlíš? | bydlíš | bydlím, bydlí | For you, the verb ends in š.
+s My jsme z Anglie. | jsme | jsou, jste | We are is jsme.
+s Je mi třicet let. | mi | já, mě | Czech says it is to me thirty years: mi.
+r Ahoj! Jmenuji se Lena a jsem z Polska. Teď bydlím tady. Mluvím polsky, anglicky a trochu česky. Můj kamarád se jmenuje Paul. Je mu dvacet let.
+h Dobré ráno! Já jsem Tom. Jak se jmenuješ? Jmenuji se Sara. Odkud jsi, Saro? Jsem z Itálie, ale bydlím v Berlíně.
+o Ahoj! Já jsem Mara. Jak se jmenuješ?
+
+u family | Whom I have | After mám, feminine words change a to u: mám sestru, dceru, kočku. Masculine people and animals add a: mám bratra, syna, psa. My is můj, moje or má; not is ne at the front of the verb: nemám.
+w rodina/rodiny; bratr/bratři; sestra/sestry; matka/matky; otec/otcové; dědeček/dědečkové; babička/babičky; syn/synové; dcera/dcery; pes/psi; kočka/kočky; ženatý
+s Mám bratra a sestru. | sestru | sestra, sestry | After mám, sestra becomes sestru.
+s Ona má dceru. | dceru | dcera, dcery | After má, dcera becomes dceru.
+s Můj otec je velmi milý. | Můj | Moje, Mého | Otec is masculine: můj.
+s On nemá psa. | psa | pes, psi | After nemá, pes becomes psa.
+s Máš kočku? | Máš | Mám, Má | For you, the verb ends in š.
+s Moji rodiče bydlí v Římě. | Římě | Řím, Říma | After v, Řím becomes Římě.
+r Jmenuji se Jonas. Moje rodina je velká. Mám dva bratry a jednu sestru. Moje sestra se jmenuje Mia a je vdaná. Má syna. Moji rodiče mají psa, ale nemají kočku.
+h To je moje matka. Jmenuje se Karin. A to je můj bratr Felix. Je mu dvacet let. Nemám sestru, ale mám kočku.
+o Máš sourozence?
+
+u home | Je tam, na, v | There is, is just je or je tam. On is na, in is v, and the noun changes: stůl, na stole; kuchyně, v kuchyni. After two, three and four use the plural: dvě okna.
+w byt/byty; pokoj/pokoje; kuchyně/kuchyně; koupelna/koupelny; postel/postele; židle/židle; stůl/stoly; lampa/lampy; okno/okna; zahrada/zahrady; nový; drahý
+s Ten stůl je nový. | nový | nová, nové | Stůl is masculine, so it is nový.
+s Kuchyně je malá. | malá | malý, malé | Kuchyně is feminine, so it is malá.
+s Ten pokoj má dvě okna. | okna | okno, oken | After dvě, okno becomes okna.
+s Kde je koupelna? | Kde | Kdy, Kdo | Where is kde.
+s Lampa je na stole. | stole | stůl, stolu | After na, stůl becomes stole.
+s Náš byt nemá zahradu. | zahradu | zahrada, zahrady | After nemá, zahrada becomes zahradu.
+r Byt má dva pokoje, kuchyni a koupelnu. Koupelna je malá, ale kuchyně je velká a nová. Je tam zahrada. Byt není drahý.
+h Můj pokoj je malý, ale hezký. Mám postel, stůl a dvě židle. Lampa je nová. Okno je velmi velké.
+o Dobrý den! To je ten byt. Co byste chtěl vědět?
+
+u food | Jím, piju, dám si | At a table, order with dám si or chtěl bych (a woman says chtěla bych), and change a to u: kávu, polévku. One thing stojí, and more than one also stojí.
+w sýr/sýry; jablko/jablka; vejce/vejce; mléko; čaj/čaje; polévka/polévky; dort/dorty; maso; účet/účty; jíst; pít; dobrý
+s Chtěl bych kávu, prosím. | kávu | káva, kávy | What you would like changes: káva becomes kávu.
+s Nejím maso. | Nejím | Nejíš, Nejí | I do not eat is nejím.
+s Piješ čaj? | Piješ | Piju, Pije | For you, the verb ends in š.
+s Jablka stojí dvě eura. | eura | euro, eur | After dvě, euro becomes eura.
+s Polévka je velmi dobrá. | dobrá | dobrý, dobré | Polévka is feminine, so it is dobrá.
+s Účet, prosím! | Účet | Účtu, Účty | When you ask for the bill, účet keeps its basic form.
+r Ben dnes vaří polévku. Potřebuje mléko a sýr. Doma má ještě chléb, ale nemá vejce. V supermarketu stojí sýr tři eura. Ben kupuje také dort.
+h Dobré ráno, co si dáte? Dám si čaj a dort, prosím. S mlékem? Ne, děkuji. Stojí to pět eur.
+o Dobrý den! Co si dáte?
+
+u time | V sedm hodin, v pondělí | At a time and on a day are both v: v sedm hodin, v pondělí. In the evening is večer, one word. For not today, put ne on the verb: dnes nepracuji.
+w hodiny; den/dny; večer/večery; týden/týdny; víkend/víkendy; snídaně/snídaně; dnes; zítra; spát; vstávat; pracovat; pozdě
+s Vstávám v sedm hodin. | hodin | hodiny, hodina | From five on, it is hodin.
+s Kolik je hodin? | Kolik | Jak, Kdy | Czech asks how many hours it is: kolik.
+s Pracuji v pondělí. | v | na, do | On a day is v.
+s Večer čtu knihu. | knihu | kniha, knihy | What you read changes: kniha becomes knihu.
+s Ona spí do deseti hodin. | do | od, v | Until is do.
+s Dnes nepracuji. | nepracuji | pracuji, nepracuje | Not goes on the front of the verb: ne.
+r V pondělí Nina vstává v šest hodin. Pije kávu, ale nesnídá. Pracuje do pěti hodin. Večer vaří a čte knihu. V jedenáct hodin spí.
+h Máš čas v sobotu? Ne, v sobotu pracuji. A v neděli? Ano, v neděli mám čas. Dobře, ve tři hodiny v kavárně.
+o Máš o víkendu čas?
+
+u freetime | Umím, chci, rád | Umím plavat means I know how to swim. After umím and chci, the second verb keeps its basic form in t. To like doing something, add rád: a man says rád hraju, a woman ráda hraju.
+w fotbal; hudba; film/filmy; kytara/kytary; plavat; tančit; vařit; číst; hrát; kolo/kola; nudný; skvělý
+s Umím dobře plavat. | plavat | plavu, plave | After umím, the second verb keeps its basic form.
+s Umíš hrát na kytaru? | kytaru | kytara, kytary | After hrát na, kytara becomes kytaru.
+s On chce jít do kina. | kina | kino, kině | After do, kino becomes kina.
+s Rád hraju fotbal. | Rád | Mám, Dobře | To like doing something is rád.
+s Večer posloucháme hudbu. | posloucháme | poslouchají, poslouchám | For we, the verb ends in me.
+s Ten film není nudný. | nudný | nudná, nudné | Film is masculine, so it is nudný.
+r V sobotu Tim hraje fotbal. Večer chce tančit, ale neumí dobře tančit. V neděli čte knihu nebo vaří s kamarády. Nemá rád muzea. Jsou nudná.
+h Chceš jít dnes do kina? Ne, chci plavat. Já neumím plavat. Tak můžeme spolu vařit!
+o Co rád děláš?
+
+u city | Asking the way | Ask with kde je. A polite command ends in te: jděte rovně. Left is vlevo when something is there and doleva when you turn. Far from here is daleko odsud.
+w nádraží/nádraží; banka/banky; nemocnice/nemocnice; park/parky; lékárna/lékárny; škola/školy; hotel/hotely; most/mosty; vlevo; vpravo; rovně; daleko
+s Kde je nádraží? | je | jsou, jsem | One station: je.
+s Jděte rovně, prosím. | rovně | vlevo, vpravo | Straight on is rovně.
+s Banka je vlevo. | vlevo | vpravo, levý | On the left is vlevo.
+s Tady je park. | Tady | Tam, Teď | Here is tady.
+s Je ten hotel daleko odsud? | daleko | blízko, dlouho | Far is daleko.
+s Promiňte, nerozumím. | nerozumím | nerozumíš, rozumím | Not goes on the front of the verb: ne.
+r V naší ulici je škola, banka a park. Lékárna je vlevo, hotel je vpravo. Nádraží není daleko: jděte deset minut rovně. Nemocnice tady není.
+h Promiňte, kde je banka? Jděte rovně a pak doleva. Je to daleko? Ne, jen pět minut. Děkuji!
+o Dobrý den! Mohu vám pomoci?
+
+u travel | Jet, letět, do | To go by something is jet: jedu vlakem. The vehicle takes the ending em: vlakem, autobusem. To a place is do, with a changed ending: do Říma, do Berlína.
+w vlak/vlaky; autobus/autobusy; letadlo/letadla; jízdenka/jízdenky; kufr/kufry; pas/pasy; dovolená; moře/moře; hora/hory; déšť; rychlý; studený
+s Jezdím do práce vlakem. | vlakem | vlak, vlaku | By train is vlakem.
+s Zítra letíme do Říma. | Říma | Řím, Římě | After do, Řím becomes Říma.
+s Kdy odjíždí autobus? | Kdy | Kde, Kdo | When is kdy.
+s Jízdenku do Berlína, prosím. | Berlína | Berlín, Berlíně | After do, Berlín becomes Berlína.
+s Můj kufr je příliš velký. | příliš | velmi, trochu | Too is příliš.
+s V zimě je zima. | je | jsou, má | It is cold is je zima.
+r Milá babičko, jsme v Itálii u moře. Voda je teplá, ale dnes je zima a prší. Zítra jedeme autobusem do Říma. V pátek letíme domů. Emma
+h Kdy odjíždí vlak do Berlína? V deset hodin. Kolik stojí jízdenka? Třicet eur. Je ten vlak rychlý? Ano, jen dvě hodiny.
+o Dobrý den! Kam chcete jet?
+
+u health | Bolí mě and musím | What hurts comes with mě: bolí mě hlava, the head hurts me. Must is musím, musíš, musí, then a verb in t. I need is potřebuji, and the thing changes.
+w hlava/hlavy; noha/nohy; paže/paže; ruka/ruce; oko/oči; zub/zuby; lékař/lékaři; horečka/horečky; lék/léky; termín/termíny; nemocný; unavený
+s Mám horečku. | horečku | horečka, horečky | After mám, horečka becomes horečku.
+s Bolí mě hlava. | mě | já, mi | The head hurts me: mě.
+s Musíš jít k lékaři. | jít | jdeš, jde | After musíš, the second verb keeps its basic form.
+s On musí zůstat v posteli. | musí | musím, musíš | For he, it is musí.
+s Mohu si sem sednout? | Mohu | Může, Můžeš | May I is mohu.
+s Potřebuji termín. | Potřebuji | Potřebuje, Potřebuješ | I need is potřebuji.
+r Dobré ráno, paní Weberová. Jsem nemocný. Mám horečku a bolí mě hlava. V jedenáct hodin mám termín u lékaře. Dnes nemohu pracovat. Ali
+h Co je vám? Bolí mě paže. Odkdy? Už tři dny. Máte horečku? Ne. Dobře. Berte tento lék dvakrát denně.
+o Dobrý den! Co vás trápí?
+
+u work | Protože and the future | Because is protože. What you are takes no small word: je učitel. For tomorrow, some verbs carry the future in themselves: zavolám, I will call.
+w práce/práce; kancelář/kanceláře; učitel/učitelé; univerzita/univerzity; student/studenti; počítač/počítače; kolega/kolegové; peníze; zkouška/zkoušky; učit se; volat; přestávka/přestávky
+s Učím se, protože tady chci pracovat. | protože | ale, když | Because is protože.
+s Ona pracuje v kanceláři. | kanceláři | kancelář, kanceláře | After v, kancelář becomes kanceláři.
+s Jaké je vaše povolání? | Jaké | Kdo, Kolik | What kind of, for a neuter word, is jaké.
+s On je učitel. | je | má, jsou | A job takes je.
+s Zítra ti zavolám. | ti | ty, tě | To you is ti.
+s Můj počítač nefunguje. | nefunguje | nefungují, nefunguji | One computer does not work: nefunguje.
+r Samira je studentka. O víkendu pracuje v kavárně, protože potřebuje peníze. Práce není nudná, protože její kolegové jsou milí. Ve čtvrtek má zkoušku.
+h Dobré ráno, já jsem nová kolegyně. Vítejte! To je vaše kancelář a to je váš počítač. Kdy máme přestávku? Ve dvanáct hodin.
+o Ahoj! Ty jsi tu nový, že?
+
+u past | The past in l | The past ends in l for a man, la for a woman and li for a group: koupil, koupila, koupili. For I add jsem, for you jsi, for we jsme: viděl jsem. For he, she and they add nothing.
+w včera; minulý týden; dárek/dárky; pizza/pizzy; sníh; fotka/fotky; koupit; vidět; jít; potkat; muzeum/muzea; noc/noci
+s Včera jsem jedl pizzu. | jsem | jsi, je | I, in the past, takes jsem.
+s Šli jsme domů. | Šli | Šel, Jdeme | More than one person went: šli.
+s Viděl jsi ten film? | jsi | jsem, je | You, in the past, takes jsi.
+s Ona koupila dárek. | koupila | koupil, koupit | For a woman, the past ends in la.
+s Co jsi dělal o víkendu? | dělal | dělat, děláš | The past form of dělat is dělal.
+s Minulý týden jsem nepracoval. | nepracoval | nepracuji, pracoval | Not goes on the front of the verb: ne.
+r Včera Oskar vstal v deset hodin. Jedl chléb a pil kávu. Pak šel do města a koupil dárek. Večer se díval s kamarády na film.
+h Co jsi dělal v sobotu? Jel jsem do Říma. Skvělé! A co jsi tam dělal? Byl jsem v muzeu a udělal jsem hodně fotek.
+o Co jsi dělal o víkendu?
+
+u compare | Levnější než, nejlepší | To compare, change the ending to ější or ší: levný, levnější. Than is než. The most adds nej: nejlevnější. Good is special: dobrý, lepší, nejlepší. As ... as is stejně ... jako.
+w levný; těžký; lehký; klidný; hlučný; pohodlný; cena/ceny; velikost/velikosti; kvalita/kvality; vybrat si
+s Tento byt je levnější než ten starý. | než | jako, od | Than is než.
+s Vlak je rychlejší než autobus. | rychlejší | rychlý, nejrychlejší | Faster is rychlejší.
+s To je nejlepší restaurace ve městě. | nejlepší | lepší, dobrá | The best is nejlepší.
+s Červená taška je stejně těžká jako ta modrá. | jako | než, jak | As ... as is stejně ... jako.
+s Která se ti líbí víc? | Která | Kdo, Kde | Which one, for a feminine word, is která.
+s Nová kancelář je klidnější, ale menší. | menší | malá, nejmenší | Smaller is menší.
+r Dnes jsme si prohlédli dva byty. První je levnější a blíž k nádraží, ale ulice je velmi hlučná. Druhý je větší a klidnější, ale stojí o sto eur víc. Mé ženě se víc líbí ten druhý. Myslím, že klid je důležitější než peníze, takže si ho vezmeme.
+h Máte tuto bundu ve větší velikosti? Ano, ale jen v černé. Je stejně teplá jako ta červená? Je ještě teplejší a dnes je levnější. Tak si ji vezmu.
+
+u childhood | How it was | For habits in the past, use the repeated verb: hráli jsme si, vyprávěla, chodil. For one event, use the finished verb: ztratili jsme psa. When, about the past, is když.
+w dětství; vesnice/vesnice; soused/sousedé; hračka/hračky; prázdniny; vzpomínka/vzpomínky; pamatovat si; vždycky; často; nikdy
+s Když jsem byl dítě, bydlel jsem ve vesnici. | Když | Kdy, Kde | When, joining two sentences, is když.
+s Často jsme si hráli na zahradě. | zahradě | zahrada, zahradu | After na, for a place, zahrada becomes zahradě.
+s Babička nám vždycky vyprávěla příběhy. | vyprávěla | vyprávěl, vypráví | For a woman, the past ends in la.
+s Nikdy jsem nechtěl jít spát. | nechtěl | chtěl, nechci | After nikdy, the verb also takes ne.
+s Jednoho dne jsme ztratili našeho psa. | ztratili | ztráceli, ztratil | One event for we: ztratili.
+s Pamatuješ si na našeho starého souseda? | souseda | soused, sousedem | After na, for a person, soused becomes souseda.
+r Když mi bylo osm, trávili jsme každé léto u prarodičů v malé vesnici. Plavali jsme v řece a hráli jsme si venku, dokud nebyla tma. Jednoho dne náš pes utekl. Hledali jsme ho celou noc. Ráno seděl přede dveřmi a měl hlad.
+h Kdo je to na té fotce? To jsem já, když mi bylo pět. Tehdy jsme měli velký dům. A kdo je ten muž? To byl náš soused. Vždycky nám dával jablka.
+
+u plans | Budu and přinesu | For something that will go on, use budu and a verb: budu se učit. Verbs for one finished act carry the future in themselves: přinesu, navštívím. When I have time is až budu mít čas.
+w plán/plány; nápad/nápady; oslava/oslavy; pozvánka/pozvánky; pozvat; přinést; zapomenout; možná; brzy; příští rok
+s Příští rok se budu učit řídit. | budu | bude, jsem | I will, with a verb in t, is budu.
+s Myslím, že zítra bude pršet. | že | co, jestli | That, joining two parts, is že.
+s Ještě jsem se nerozhodl. | Ještě | Už, Vždy | Not yet is ještě ne.
+s Přinesu něco k pití. | k | do, na | Something to drink is něco k pití.
+s Až budu mít čas, navštívím tě. | Až | Když, Pokud | When, for the future, is až.
+s Chtěl bys přijít na mou oslavu? | oslavu | oslava, oslavy | After na, for going there, oslava becomes oslavu.
+r Ahoj Marie, v sobotu budu slavit narozeniny a rád bych tě pozval. Začneme v sedm u mě doma. Leo bude vařit a Nina přinese hudbu. Nemusíš nosit dárek, ale možná můžeš udělat salát. Když bude hezky, budeme jíst na zahradě. Napiš mi prosím do čtvrtka. Jan
+h Ahoj, tady Jan. Přijdeš v sobotu? Moc ráda, ale musím do osmi pracovat. To nevadí, přijď později. Můžu přivést sestru? Samozřejmě!
+o Ahoj! Vypadáš spokojeně. Co chystáš?
+
+u advice | Měl bys, nesmíš, nemusíš | You should is měl bys to a man, měla bys to a woman. You must not is nesmíš, you do not have to is nemusíš. Commands: pij, zkus, dej si.
+w pravidlo/pravidla; problém/problémy; rada/rady; zdraví; stres; sport/sporty; zelenina; kouřit; zkusit; nebezpečný
+s Měl bys pít víc vody. | vody | voda, vodu | After víc, voda becomes vody.
+s Tady nesmíš kouřit. | nesmíš | nemusíš, smíš | It is forbidden: nesmíš.
+s Nemusíš čekat. | Nemusíš | Nesmíš, Musíš | It is not necessary: nemusíš.
+s Zkus spát osm hodin. | spát | spíš, spi | After zkus, the verb keeps its basic form.
+s Jestli jsi unavený, dej si přestávku. | Jestli | Proto, Protože | If is jestli.
+s Je důležité jíst zeleninu. | zeleninu | zelenina, zeleniny | What you eat changes: zelenina becomes zeleninu.
+r Mám novou práci a jsem pořád unavený. Večer se hodiny dívám na telefon a pak nemohu spát. Co mám dělat? Doktor Lind odpovídá: Měl byste dát telefon do jiného pokoje hodinu předtím, než jdete spát. Zkuste vstávat každý den ve stejnou dobu. A v poledne jděte na procházku: světlo a pohyb pomáhají víc než káva.
+h Promiňte, tady nesmíte jíst. Ach, omlouvám se. Kde mohu jíst? U vchodu je kavárna. Musím mít čepici? Ne, nemusíte, ale nejdřív se musíte osprchovat.
+o Jsem tak unavená. Zase jsem špatně spala. Co mám dělat?
+
+u complaint | Už tři dny, mohl byste | For something still going on, use už and the present: už tři dny nefunguje. Mohl byste is a polite could you to a man, mohla byste to a woman.
+w chyba/chyby; objednávka/objednávky; zpoždění/zpoždění; účtenka/účtenky; zákazník/zákazníci; opravit; vyměnit; stěžovat si; rozbitý; špatný
+s Topení už tři dny nefunguje. | už | ještě, jen | For, up to now, is už.
+s Objednal jsem si polévku, ne salát. | polévku | polévka, polévky | What you ordered changes: polévka becomes polévku.
+s Mohl byste to dnes opravit, prosím? | byste | bys, bych | To a stranger, use byste.
+s Rád bych vyměnil tuto košili. | tuto | tato, tento | Košile is what you exchange: tuto košili.
+s Bohužel jsem ztratil účtenku. | účtenku | účtenka, účtenky | What you lost changes: účtenka becomes účtenku.
+s Vlak měl dvě hodiny zpoždění. | hodiny | hodin, hodina | After dvě, it is hodiny.
+r Vážení, minulý víkend jsem byla ubytovaná ve vašem hotelu. Bohužel jsem nebyla spokojená. Sprcha byla rozbitá a netekla teplá voda. Dvakrát jsem to řekla na recepci, ale nikdo nepřišel. Snídaně byla dobrá a personál byl milý. Přesto bych chtěla část peněz zpátky. S pozdravem Eva Nováková
+h Promiňte, tohle jsem si neobjednal. Ach, co jste si objednal? Rybu s rýží. Moc se omlouvám, hned ji přinesu. Nápoje jsou samozřejmě zdarma.
+o Dobrý den. Jak vám mohu pomoci?
+
+u people | Který and s | Který joins a person or thing to more information and matches it: muž, který; žena, která. With is s, and the noun changes: s brýlemi. To know a person is znát, to know a fact vědět.
+w povaha/povahy; vlasy; brýle; přátelský; stydlivý; vtipný; čestný; trpělivý; smát se; seznámit se
+s Moje nejlepší kamarádka je ta žena s brýlemi. | brýlemi | brýle, brýlí | After s, brýle becomes brýlemi.
+s Je podobný svému otci. | otci | otec, otce | After podobný, otec becomes otci.
+s Je to člověk, který mi pomohl. | který | která, kdo | Člověk is masculine: který.
+s Znám ho deset let. | Znám | Vím, Zná | To know a person is znát.
+s Seznámili jsme se na univerzitě. | univerzitě | univerzita, univerzitu | After na, for a place, it is univerzitě.
+s Je stydlivý, ale velmi vtipný. | stydlivý | stydlivá, stydlivé | One man: stydlivý.
+r Lucii znám deset let. Seznámily jsme se na univerzitě, v kurzu, který nám oběma připadal hrozný. Má krátké tmavé vlasy a směje se velmi hlasitě. Je upřímná: když udělám chybu, řekne mi to. Není moc trpělivá a vždycky chodí pozdě. Ale když jsem byla loni nemocná, byla to ona, kdo přišel každý den.
+h Jak poznám tvého bratra? Je vysoký a má vousy. Vždycky nosí zelený klobouk. A jaký je? Trochu stydlivý, ale velmi přátelský. Zeptej se ho na fotbal a bude mluvit celé hodiny.
+o Zítra vyzvednu tvého kamaráda. Jak ho poznám?
+
+u experience | Stories in the past | Czech has one past for everything; small words show the order: už, předtím, potom. After I had finished is když jsem dokončil. While is zatímco. Still going on takes the present: učím se už dva roky.
+w zkušenost/zkušenosti; dobrodružství/dobrodružství; v zahraničí; rozhodnutí/rozhodnutí; strach; odvaha; cestovat; stýskat se; vzdát se; najednou
+s Bydlel jsi někdy v zahraničí? | někdy | nikdy, vždy | Ever is někdy.
+s Už jsem odešel, když jsi zavolal. | Už | Ještě, Až | Already is už.
+s Učím se už dva roky. | roky | rok, let | After dva, rok becomes roky.
+s Nikdy jsem nejedl nic tak dobrého. | nic | něco, nikdo | After nikdy, anything is nic.
+s Zatímco jsem čekal, začalo pršet. | Zatímco | Protože, Až | While is zatímco.
+s Když jsem dokončil školu, rok jsem cestoval. | dokončil | dokončím, dokončit | It was finished before: dokončil.
+r Když jsem dokončila školu, nevěděla jsem, co chci dělat. Rodiče chtěli, abych studovala, ale já jsem odjela do Portugalska a pracovala na farmě. První měsíc byl těžký: nikomu jsem nerozuměla a stýskalo se mi po kamarádech. Ale nevzdala jsem se. Na jaře se mi už zdálo portugalsky. Plánovala jsem zůstat šest měsíců. Nakonec jsem zůstala dva roky.
+h Měl jsi někdy opravdu strach? Ano, jednou v horách. Ztratili jsme cestu a už se stmívalo. Co jste dělali? Zůstali jsme, kde jsme byli, a čekali na ráno. To bylo správné rozhodnutí.
+o Měl jsi někdy opravdu strach?
+
+u opinion | Ačkoli, proto, že | Although is ačkoli or i když. Therefore is proto; because is protože. Do not mix them. I agree is souhlasím s, with a changed noun: souhlasím s tebou.
+w názor/názory; důvod/důvody; výhoda/výhody; nevýhoda/nevýhody; společnost/společnosti; souhlasit; přesvědčit; ačkoli; proto; na druhou stranu
+s Podle mého názoru je město příliš drahé. | názoru | názor, názory | After podle, názor becomes názoru.
+s Ačkoli pršelo, šli jsme na procházku. | Ačkoli | Protože, Proto | Although is ačkoli.
+s Souhlasím s tebou, ale je tu ještě jeden důvod. | tebou | ty, tebe | After s, you is tebou.
+s Nemyslím si, že je to pravda. | že | jestli, co | That, joining two parts, is že.
+s Mnoho lidí pracuje doma; proto jsou ulice prázdnější. | proto | protože, přesto | Therefore is proto.
+s Na jednu stranu je to praktické, na druhou stranu je to drahé. | druhou | druhá, druhý | After na, it is na druhou stranu.
+r Město chce uzavřít centrum pro auta. Myslím, že je to správné. Vzduch bude lepší a děti si budou moci hrát venku. Samozřejmě to má i nevýhody: starší lidé, kteří nemohou daleko chodit, potřebují jiné řešení a některé obchody se bojí, že přijdou o zákazníky. V jiných městech však obchody vydělaly víc, když auta zmizela. Proto bychom to měli rok zkusit a pak se rozhodnout.
+h Rád pracuji z domova, protože ušetřím dvě hodiny denně. Opravdu? Mně kolegové chybí, ačkoli někteří jsou dost hluční. To je pravda, člověk méně mluví s lidmi. Pro mě by byly ideální dva dny doma.
+o Chtějí uzavřít centrum pro auta. Co si o tom myslíš?
+
+u conditions | Kdybych měl, naučil bych se | For something unreal, use kdybych, kdybys, kdyby and the past form in l, and in the other half bych, bys, by. For something possible, use jestli or když: když bude pršet.
+w podmínka/podmínky; šance/šance; možnost/možnosti; riziko/rizika; pojištění/pojištění; štěstí; záviset na; stát se; jinak; pravděpodobně
+s Kdybych měl víc času, naučil bych se malovat. | Kdybych | Kdyby, Když | For I, it is kdybych.
+s Co bys dělal na mém místě? | bys | bych, by | For you, it is bys.
+s Jestli bude pršet, zůstaneme doma. | bude | by, je | A real possibility in the future takes bude.
+s Radši si pospěš, jinak ti ujede vlak. | jinak | jiný, proto | Otherwise is jinak.
+s Záleží na tom, kolik to stojí. | na | od, o | It depends on is záleží na.
+s Byl bych rád, kdybys přišel. | přišel | přijdeš, přijít | After kdybys, use the form in l.
+r Ptali jsme se lidí na ulici. Teresa, 45 let, by hned přestala pracovat a koupila by si domek u moře. Amir, 23 let, by dal polovinu rodičům, protože bez nich by nikdy nemohl studovat. Jen starý pan Holm nebyl nadšený: Kdybych měl milion, asi bych špatně spal, řekl. Mám zahradu, psa a dobré sousedy. Na co bych ho potřeboval?
+h Na tvém místě bych to auto prodal. Ale co když ho budu potřebovat do práce? Tak jeď vlakem. A když vlak nepojede? Pak bys přišel jednou za rok pozdě. To je levnější než pojištění.
+o Představ si, že jsi vyhrál milion. Co bys udělal jako první?
+
+u media | What others said | Czech keeps the time of the original words: ona řekla, že nemá čas. A yes or no question is reported with jestli. Was published is byl zveřejněn or byla zveřejněna.
+w zprávy; článek/články; zdroj/zdroje; titulek/titulky; reklama/reklamy; fáma/fámy; zveřejnit; tvrdit; ověřit; spolehlivý
+s Řekla, že nemá čas. | nemá | neměla, nemám | Czech keeps the time of her own words: nemá.
+s Zeptal se mě, jestli jsem četl ten článek. | jestli | že, když | A yes or no question is reported with jestli.
+s Zpráva byla zveřejněna včera. | byla | byl, bylo | Zpráva is feminine: byla.
+s Někdo mi řekl, že obchod zavírá. | Někdo | Něco, Nikdo | Someone is někdo.
+s Nevím, kdo to napsal. | kdo | který, co | Who, in a question, is kdo.
+s Fotka, kterou jsi mi poslal, je stará. | kterou | která, který | You sent it, so která becomes kterou.
+r V pondělí někdo napsal na internetu, že se jediné kino v našem městě zavírá. Do úterý zprávu sdílelo tři sta lidí a jedny noviny ji zveřejnily. Nikdo se nezeptal majitelky. Když jí konečně zavolala jedna novinářka, zasmála se. Řekla, že jen opravuje střechu a že se kino za dva týdny zase otevře. Ta zpráva je na internetu dodnes. Opravu sdílelo jedenáct lidí.
+h Slyšel jsi to? Říkají, že muzeum bude od května zdarma. Kdo to řekl? Řekl mi to kolega. Já jsem četla, že je zdarma jen v neděli. Kde jsi to četla? Přímo na stránkách muzea.
+o Vypadáš překvapeně. Slyšel jsi nějakou novinku?
+
+u career | Verbs with their small words | Many verbs need a fixed small word and ending: zajímat se o, odpovídat za, být zvyklý na, ucházet se o. Learn them together: zajímám se o práci, odpovídám za knihy.
+w žádost/žádosti; pohovor/pohovory; plat/platy; vzdělání; dovednost/dovednosti; odpovědnost; tým/týmy; ucházet se; vydělávat; úspěšný
+s Ucházím se o místo, které jste inzerovali. | o | za, na | To apply for is ucházet se o.
+s Zajímá mě práce s dětmi. | dětmi | děti, dětí | After s, děti becomes dětmi.
+s Je odpovědná za pět zaměstnanců. | za | pro, na | Responsible for is odpovědný za.
+s Rád bych věděl, kolik bych vydělával. | vydělával | vydělávám, vydělávat | After bych, use the form in l.
+s Jsem zvyklý pracovat v týmu. | pracovat | pracuji, pracoval | After zvyklý, the verb keeps its basic form.
+s Odešel jsem z poslední práce, protože jsem se chtěl naučit víc. | protože | proto, aby | Because is protože.
+r Vážená paní Bergová, četl jsem váš inzerát a rád bych se ucházel o místo ve vašem knihkupectví. Poslední tři roky pracuji v knihovně, kde odpovídám za dětské knihy. Jsem zvyklý pracovat s lidmi a mluvím třemi jazyky. Hledám nové místo, protože se knihovna na podzim zavírá. Rád vám řeknu víc při pohovoru. S pozdravem Milan Horák
+h Proč chcete pracovat u nás? Protože bych rád převzal větší odpovědnost. V čem jste méně dobrý? Někdy je pro mě těžké říct ne. To je upřímné. Kdy byste mohl začít? V prvním březnovém týdnu.
+o Dobrý den! Řekněte mi něco o sobě, prosím.
+
+u nature | Čím víc, tím víc; aby | The more, the more is čím víc ... tím víc. In order to is abychom, abych, aby and the form in l. Instead of is místo toho, aby. Must be protected is musí být chráněn.
+w životní prostředí; podnebí; les/lesy; odpad/odpady; energie/energie; chránit; plýtvat; snížit; škodlivý; udržitelný
+s Čím víc kupujeme, tím víc vyhazujeme. | tím | čím, ten | The pair is čím ... tím.
+s Les musí být chráněn. | být | je, byl | After musí, use být.
+s Místo řízení jezdím na kole. | kole | kolo, kola | After na, kolo becomes kole.
+s Používáme méně vody, abychom ušetřili peníze. | abychom | aby, abych | For we, in order to is abychom.
+s Řeka je čistší než dřív. | čistší | čistá, nejčistší | Cleaner is čistší.
+s Bez stromů by bylo ve městě mnohem tepleji. | stromů | stromy, stromech | After bez, stromy becomes stromů.
+r Každou první sobotu v měsíci se deset dobrovolníků schází ve staré škole. Opravují věci, které by jiní vyhodili: lampy, topinkovače, kalhoty. Neplatí se nic, ale člověk musí zůstat a pomáhat. Tak se lidé naučí, jak se to dělá, říká Olga, která kavárnu založila. Loni se opravilo čtyři sta věcí. Nejtěžší byly hodiny, které nešly od roku 1962. Teď se zpožďují jen o pět minut.
+h Náš účet za vodu byl dvakrát vyšší než loni. Našli jste důvod? Ano, záchod byl měsíce rozbitý. Takže to nebyla zahrada? Ne. Opravili jsme to sami a teď spotřebujeme o třetinu méně.
+o V tomhle domě vyhazujeme moc věcí. Máš nějaký nápad?
+
+u process | The passive and se | Often se makes a passive: víno se vyrábí ručně. The longer form is být and a form in n or t: výsledky nebyly zveřejněny. Předpokládá se means it is assumed.
+w proces/procesy; opatření/opatření; výzkum/výzkumy; vývoj; výsledek/výsledky; vliv/vlivy; vyrábět; testovat; zlepšit; postupně
+s Most se znovu staví. | se | si, ho | Czech makes this passive with se.
+s Výsledky ještě nebyly zveřejněny. | nebyly | nebyl, nebyla | Výsledky is a masculine plural for things: nebyly.
+s Lék musel být nejdřív testován. | být | je, byl | After musel, use být.
+s Předpokládá se, že ceny porostou. | že | aby, jestli | That, joining two parts, is že.
+s Toto víno se vyrábí ručně. | ručně | ruční, ruka | By hand is ručně.
+s Nedalo se s tím nic dělat. | nic | něco, nikdo | Nothing, after ne, is nic.
+r Než se káva vypije, má za sebou dlouhou cestu. Plody se sbírají ručně, protože nedozrávají všechny najednou. Zrna se potom perou, až dva týdny suší na slunci a třídí. Teprve po přepravě se praží, protože pražená káva během několika týdnů ztrácí aroma. Odhaduje se, že na jediný šálek je potřeba víc než sto zrn. Zemědělci, kteří ji pěstují, dostanou jen malou část toho, co se za ni zaplatí.
+h Divadlo je zavřené už rok. Slyšel jsem, že ho mají zbourat. Ne, rekonstruuje se. Mělo být hotové na jaře, ale ve zdech se našel azbest. Takže se nedá nic dělat, dokud nebude odstraněn.
+o Vysvětlete prosím skupině, jak váš proces funguje.
+
+u regret | If I had known | For an unreal past, everyday Czech uses the same kdybych and bych: kdybych to věděl, přišel bych dřív. I should have is měl jsem, you could have is mohl jsi. As if is jako by.
+w lítost; následek/následky; příležitost/příležitosti; výčitka/výčitky; vina/viny; vyhnout se; uvědomit si; omluvit se; odpustit; zpětně
+s Kdybych to věděl, přišel bych dřív. | věděl | vím, vědět | After kdybych, use the form in l.
+s Měl jsem se tě nejdřív zeptat. | zeptat | zeptal, zeptám | After měl jsem, the verb keeps its basic form.
+s Mohl jsi mi to říct. | Mohl | Můžeš, Moci | You could have is mohl jsi.
+s Chová se, jako by se nic nestalo. | by | že, byl | As if is jako by.
+s Přál bych si mít víc trpělivosti. | trpělivosti | trpělivost, trpělivostí | After víc, use trpělivosti.
+s Bez tvé pomoci bych to nezvládl. | pomoci | pomoc, pomocí | After bez, pomoc becomes pomoci.
+r Dvacet let nosil Henrik u sebe dopis, který nikdy neodeslal. Omlouval se v něm svému bratrovi. Kdyby se nepohádali o otcův dům, myslel si často, viděli by své děti vyrůstat spolu. Když konečně zazvonil, otevřela mu mladá žena. Podívala se na něj, jako by ho čekala. Vy musíte být můj strýc, řekla. Vždycky říkal, že přijdete.
+h Teď už jsme mohli být na pláži. Já vím, měl jsem nařídit dva budíky. Není to jen tvoje vina. Mohla jsem zkontrolovat letenky. No, kdybychom ten let stihli, nikdy bychom nepotkali ty dva hudebníky.
+o Je nějaké rozhodnutí, které bys dnes udělal jinak?
+
+u argue | Concede and doubt | Even if is i kdyby with the form in l: i kdyby to byla pravda. Pochybuji, že means I doubt that. Not only ... but also is nejen ... ale i. Provided that is pod podmínkou, že.
+w argument/argumenty; tvrzení/tvrzení; důkaz/důkazy; námitka/námitky; rozpor/rozpory; kompromis/kompromisy; zdůraznit; pochybovat; přesto; pod podmínkou, že
+s I kdyby to byla pravda, nic by to nezměnilo. | kdyby | když, jestli | Even if, for something unreal, is i kdyby.
+s Pochybuji, že to ten problém vyřeší. | že | aby, protože | I doubt that is pochybuji, že.
+s Je to nejen levnější, ale i bezpečnější. | nejen | jen, jenom | Not only is nejen.
+s Neexistuje důkaz, že to funguje. | důkaz | důkazy, důkazu | One piece of evidence is důkaz.
+s Mohli bychom se dohodnout, pod podmínkou, že všichni zaplatí stejně. | podmínkou | podmínka, podmínku | After pod, here, it is podmínkou.
+s Studie je nová; přesto je už kritizována. | přesto | proto, protože | Nevertheless is přesto.
+r Zastánci čtyřdenního týdne tvrdí, že odpočatí lidé pracují lépe, a několik pokusů jim zřejmě dává za pravdu: výkon zůstal stejný, zatímco počet dnů nemoci klesl o třetinu. Kritici namítají, že se takové pokusy dělají hlavně v kancelářích. Zdravotní sestra se nemůže o pacienty starat rychleji jen proto, že má v pátek volno. To je pravda, ale je to argument pro to, aby se přijalo víc sester, ne proti kratším týdnům. Přesto ten, kdo slibuje, že změna nebude nic stát, neříká celou pravdu.
+h Vy říkáte, že turismus ničí staré město. Já říkám, že ho ničí nekontrolovaný turismus. Ale bez návštěvníků by polovina restaurací zavřela. To nepopírám. Pochybuji ale, že potřebujeme deset tisíc návštěvníků denně. Co tedy navrhujete? Omezení, pod podmínkou, že se nejdřív zeptáme obyvatel.
+o Já si myslím, že život na vesnici je lepší než ve městě. Co ty na to?
+
+u negotiate | Formal proposals | Navrhuji, abychom and the form in l is I suggest that we. As soon as is jakmile. Given is vzhledem k, with a changed noun. It would be helpful if is pomohlo by, kdybyste.
+w schůzka/schůzky; návrh/návrhy; termín/termíny; smlouva/smlouvy; rozpočet/rozpočty; dohoda/dohody; vyjednávat; odložit; navrhnout; jakmile
+s Navrhuji, abychom schůzku odložili. | odložili | odložíme, odložit | After abychom, use the form in l.
+s Jakmile bude smlouva podepsaná, můžeme začít. | Jakmile | Jako, Jaký | As soon as is jakmile.
+s Za těchto podmínek nemůžeme tu cenu přijmout. | podmínek | podmínky, podmínkách | After za těchto, it is podmínek.
+s Mohli bychom se vrátit k prvnímu bodu? | bodu | bod, bodě | After k, bod becomes bodu.
+s Pomohlo by, kdybyste nám poslali ta čísla. | poslali | pošlete, poslat | After kdybyste, use the form in l.
+s Vzhledem ke krátkému termínu potřebujeme víc lidí. | termínu | termín, termíny | After vzhledem k, termín becomes termínu.
+r Přítomni: paní Okafor, pan Lind, paní Sato. Pan Lind oznámil, že dodavatel nemůže dodržet dohodnutý termín a žádá o další čtyři týdny. Paní Sato upozornila, že by zákazník pak měl nárok na vrácení peněz. Bylo dohodnuto, že paní Okafor do desátého vyjedná částečnou dodávku. Pokud by dodavatel odmítl, bude osloven jiný podnik. Otázka rozpočtu byla odložena na příští schůzku.
+h Vaše nabídka je zajímavá, ale cena je nad naším rozpočtem. Kolik byste mohli dát? O deset procent méně. To by šlo, kdybyste objednali na dva roky místo na jeden. To bych musel probrat se šéfem. Dám vám vědět do pátku.
+o Měl jste čas podívat se na naši nabídku?
+
+u society | Jejichž, kdo | Whose, for more than one person, is jejichž: lidé, jejichž rodiče. Whoever is kdo, with a singular verb. Not this but that is ne ... ale. More and more is stále víc.
+w generace/generace; tradice/tradice; předsudek/předsudky; rovnost; dobrovolník/dobrovolníci; menšina/menšiny; patřit; začlenit se; respektovat; stále více
+s Stále více lidí žije samo. | lidí | lidé, lidem | After více, lidé becomes lidí.
+s Lidé, jejichž rodiče se přistěhovali, často mluví dvěma jazyky. | jejichž | jehož, kteří | Whose, for more than one person, is jejichž.
+s Nechybí peníze, ale čas. | ale | a, nebo | But is ale.
+s Kdo se sem přistěhuje, měl by se naučit jazyk. | Kdo | Který, Co | Whoever is kdo.
+s Čím jsem starší, tím méně mi to vadí. | tím | čím, ten | The pair is čím ... tím.
+s Bez ohledu na věk se může zúčastnit každý. | každý | někdo, všichni | Everyone, with a singular verb, is každý.
+r V domě na konci ulice bydlí dvanáct důchodců vedle třiceti studentů. Nájem je nízký, pod jednou podmínkou: každý student stráví třicet hodin měsíčně se staršími obyvateli. Někteří vaří, jiní vysvětlují chytré telefony, jeden prostě hraje šachy. To, co bylo plánováno jako řešení nedostatku bytů, se změnilo v něco jiného. Myslel jsem, že pomáhám já jim, říká Yusuf, jehož prarodiče žijí čtyři tisíce kilometrů daleko. Trvalo mi rok, než jsem si všiml, že je to naopak.
+h Doma mluvíme dvěma jazyky, který zrovna přijde první. Není to pro děti matoucí? Dřív si to lidé mysleli, ale výzkum ukázal opak. Moji rodiče se mnou přestali mluvit tím svým, protože jim to poradila učitelka. To je škoda. Ano, dnes se ho učím ve večerním kurzu.
+o Někdy si myslím, že mladí a staří žijí v různých světech. Souhlasíš?
+
+u technology | Aniž by, bude nahrazena | Without someone doing it is aniž by and the form in l: aniž by si toho někdo všiml. What will be finished by a date: bude nahrazena. Hardly ... when is sotva ... už.
+w zařízení/zařízení; údaje; soukromí; umělá inteligence; vynález/vynálezy; pokrok/pokroky; nahradit; spoléhat se na; ukládat; takzvaný
+s Do roku 2050 bude většina aut nahrazena. | bude | budou, byla | Většina is one feminine word: bude nahrazena.
+s Údaje se ukládají, aniž by si toho někdo všiml. | aniž | ani, bez | Without, before a sentence, is aniž.
+s Stojí za to přečíst si drobné písmo. | za | na, o | It is worth it is stojí za to.
+s Sotva jsem si koupil telefon, vyšel nový. | Sotva | Skoro, Stále | Hardly is sotva.
+s Spoléháme se na stroje, kterým nerozumíme. | kterým | které, kterými | After rozumět, které becomes kterým.
+s Otázka není, jestli se to stane, ale kdy. | jestli | že, když | Whether is jestli.
+r Program si prohlédl dva miliony rentgenových snímků, víc, než jich kterýkoli lékař uvidí za celý život. V testu našel víc nádorů než odborníci. A přesto se nemocnice rozhodla používat ho jen jako druhý názor. Důvodem bylo trapné zjištění: v některých případech program nerozpoznal nemoc, ale typ přístroje, který se náhodou používal u vážných případů. Měl pravdu ze špatného důvodu. Lékaře se člověk může zeptat proč. Stroj odpovědět nedokázal.
+h Moje lednička mi právě řekla, že piju moc mléka. Děláš si legraci. Ne, ukládá všechno, co koupím, a posílá údaje výrobci. Souhlasil jsi s tím? Zřejmě ano, na straně čtyřicet jedna v podmínkách. Já bych ji vytáhla ze zásuvky. Pak se mléko zkazí.
+o Já říkám: ať rozhoduje stroj, který dělá méně chyb. Nesouhlasíš?
+
+u nuance | Careful statements | Prý and údajně mark news you do not vouch for: prý opustil zemi. Může to tak být softens agreement, zdá se, že softens a claim. By no means is zdaleka ne or rozhodně ne.
+w předpoklad/předpoklady; tendence/tendence; přibližně; údajně; naznačovat; dát najevo; značný; nejednoznačný; do určité míry; pokud vím
+s Prý opustil zemi. | Prý | Že, Ano | Prý marks an unconfirmed report.
+s To může být pravda, ale mnoho to nedokazuje. | být | je, byla | After může, use být.
+s Člověk by mohl mít dojem, že se nikoho neptali. | nikoho | někoho, nikdo | After ptát se, nikdo becomes nikoho.
+s Čísla je třeba brát s opatrností. | opatrností | opatrnost, opatrnosti | After s, it is opatrností.
+s Zdá se, že něco přehlédla. | přehlédla | přehlédl, přehlédnout | For a woman, the past ends in la.
+s Není vůbec jisté, že bude souhlasit. | bude | je, by | For the future, use bude.
+r Ministr dal na vědomí, že nebylo přijato žádné rozhodnutí. Kdo zná jazyk ministerstev, zbystřil. Nebylo přijato žádné rozhodnutí neznamenalo, že žádný plán neexistuje; znamenalo to, že se o něm ještě nemá mluvit. Opozice prý dostala kopii už před týdny. Mluvčí to odmítl komentovat, což je, jak známo, také komentář.
+h Takže projekt byl neúspěch? Takhle bych to neřekl. A jak byste to řekl? Řekněme, že úplně nesplnil očekávání. O kolik? Značně. Takže to byl neúspěch. Mezi námi, ano.
+o Říká se, že váš projekt neuspěl. Je to pravda?
+
+u academic | Impersonal academic style | Scholarly Czech avoids já: zkoumá se, lze vyvodit, nelze tvrdit. Lze means it is possible, nelze it is not. Neither ... nor is ani ... ani. With regard to is pokud jde o.
+w hypotéza/hypotézy; teze/teze; metoda/metody; vzorek/vzorky; korelace/korelace; příčina/příčiny; zkoumat; vyvrátit; významný; pokud jde o
+s Tato studie zkoumá, jak spánek ovlivňuje paměť. | paměť | paměti, pamětí | What sleep influences keeps the form paměť.
+s Z toho nelze vyvodit, že jedno způsobuje druhé. | nelze | lze, nejde o | It is not possible is nelze.
+s Pokud jde o metodu, je třeba vznést dvě námitky. | metodu | metoda, metody | After pokud jde o, metoda becomes metodu.
+s Hypotéza nebyla ani potvrzena, ani vyvrácena. | ani | nebo, i | Neither ... nor is ani ... ani.
+s Jak už bylo zmíněno, vzorek byl malý. | bylo | byl, byla | It was mentioned takes the neuter: bylo.
+s Výsledky jsou v souladu s dřívějšími zjištěními. | zjištěními | zjištění, zjištěním | After s, for more than one, it is zjištěními.
+r V oblastech, kde je hodně čápů, se rodí víc dětí. Korelace je statisticky významná, jak s nadsázkou ukázal jeden často citovaný článek. Čápi samozřejmě děti nenosí. Velké venkovské oblasti mají prostě víc obojího: víc hnízd i víc lidí. Příklad je tak užitečný právě tím, jak je zřejmý. Jakmile jde o výživu, vzdělání nebo obrazovky, stejná chyba se snadno přehlédne, tím spíš, když výsledek potvrzuje to, čemu jsme už věřili.
+h Váš vzorek tvořilo dvacet čtyři studentů. Není to dost málo? Je a v diskusi to říkám. Proč tedy v názvu děláte tak obecné závěry? Název byl nápad časopisu. Ten můj měl otazník.
+o Váš vzorek je dost malý. Jak obhájíte svůj závěr?
+
+u politics | Demands and unreal pasts | Požadovali, aby and the form in l is they demanded that. An unreal past: kdyby byl zákon přijat, byli by lidé přišli o domov. However you look at it is ať se na to díváte jakkoli.
+w volby; vláda/vlády; zákon/zákony; daň/daně; většina/většiny; opozice; hlasovat; zrušit; požadovat; pro
+s Kdyby byl zákon přijat, tisíce lidí by přišly o domov. | přijat | přijmout, přijal | Was passed is byl přijat.
+s Vláda je obviněna z toho, že ignorovala varování. | že | aby, jestli | Of having done is z toho, že.
+s Ať se na to díváte jakkoli, někdo musí zaplatit. | někdo | něco, nikdo | Someone is někdo.
+s Požadovali, aby byla daň zrušena. | aby | že, když | After požadovat, use aby.
+s Strana vyhrála, v neposlední řadě díky mladým voličům. | díky | kvůli, přes | Thanks to is díky.
+s Uvidíme, jestli bude slib dodržen. | jestli | že, aby | Whether is jestli.
+r Rada zasedá v úterý ve tři, kdy je většina těch, o kterých rozhoduje, v práci. Léta stála v sále prázdná židle, kterou bývalý starosta myslel jako vtip: místo pro občana. Loni na jaře si na ni sedla pekařka a požádala o slovo. Protože to žádné pravidlo nezakazovalo, směla mluvit. Od té doby je židle každé úterý obsazená, schůze trvají o hodinu déle a dvě rozhodnutí byla zrušena. Návrh židli odstranit neprošel o jeden hlas.
+h Účast byla nejnižší za třicet let. Kdo dnes večer vyhraje, toho zvolila sotva čtvrtina obyvatel. To není důvod pochybovat o výsledku. O výsledku ne. O nadšení ano.
+o Když bude moci mluvit každý, nikdy neskončíme. Přesvědčte mě.
+
+u idioms | Fixed expressions | Idioms are learned whole. Mít něčeho dost is to be fed up, chodit kolem horké kaše (to walk around hot porridge) is to beat about the bush, prošlo mu to means he got away with it.
+w rčení/rčení; slang; vtip/vtipy; nedorozumění/nedorozumění; doslova; obrazně; škádlit; přehánět; prolomit ledy; je to na tobě
+s Dřív nebo později to vyjde najevo. | později | pozdě, pozdní | Sooner or later is dřív nebo později.
+s Už mám čekání dost. | dost | málo, plno | To be fed up is mít dost.
+s Nechoď kolem horké kaše a řekni mi pravdu. | kaše | polévky, kávy | Czech walks around hot porridge.
+s Zase mu to prošlo. | prošlo | prošel, projde | It passed him by: prošlo.
+s Nestojí za to dělat kolem toho rozruch. | rozruch | rozum, rozdíl | A fuss is rozruch.
+s My o vlku a vlk za dveřmi! | vlk | čert, pes | Czech speaks of the wolf, not the devil.
+r Když jsem se sem přistěhoval, měl jsem všechny zkoušky, jaké existují. První týden řekl kolega, že venku padají trakaře, a já jsem se podíval z okna, kde ty trakaře jsou. Učebnice vás naučí jazyk, kterým lidé píšou. Nikdo vám neřekne, že jak se máš není otázka nebo že zajímavé může znamenat hrozné. Psal jsem si seznam vět, které neznamenaly to, co říkaly. Po roce měl tři sta položek. Po dvou letech jsem si jich přestal všímat, a to byla, myslím, ta pravá zkouška.
+h Jaká byla oslava? Řekněme, že ledy se prolomily rychle: Marek upustil dort. Ne! Na koho? Na šéfa. A co on? Smál se, až plakal. Pak si vzal největší kus ze země.
+o Znáte tu někoho, nebo se taky schováváte u jídla?
+
+u formal | Official letters | Official letters open with Vážení or Vážená paní and use fixed phrases: tímto potvrzuji, s lítostí vám oznamujeme, byl bych vděčný. Vás and Vaše are written with a capital. The close is s pozdravem.
+w žádost/žádosti; stížnost/stížnosti; příloha/přílohy; povinnost/povinnosti; předpis/předpisy; žadatel/žadatelé; informovat; potvrdit; zamítnout; v souladu s
+s Tímto potvrzuji přijetí Vašeho dopisu. | dopisu | dopis, dopisem | After přijetí, dopis becomes dopisu.
+s S lítostí Vám oznamujeme, že Vaše žádost byla zamítnuta. | zamítnuta | zamítnut, zamítnout | Žádost is feminine: zamítnuta.
+s Neváhejte mě prosím kontaktovat. | Neváhejte | Nečekejte, Neváháte | The polite command is neváhejte.
+s Byl bych vděčný za rychlou odpověď. | odpověď | odpovědi, odpovědí | After vděčný za, it is odpověď.
+s Dokumenty musí být odevzdány nejpozději 1. března. | nejpozději | později, pozdě | At the latest is nejpozději.
+s Budete-li mít jakékoli otázky, zavolejte nám. | otázky | otázka, otázek | Any questions, more than one, is otázky.
+r Vážení, tímto podávám námitku proti Vašemu rozhodnutí ze 4. května, kterým byla zamítnuta moje žádost o parkovací povolení. Jako důvod bylo uvedeno, že moje adresa leží mimo zónu. Podle mapy na Vašich vlastních stránkách však do zóny patří domy s čísly 1 až 30; já bydlím v čísle 28. Přikládám kopii mapy a své nájemní smlouvy. Žádám Vás, abyste rozhodnutí přezkoumali a přijetí tohoto dopisu mi písemně potvrdili. S pozdravem Clara Moreau
+h Vaše žádost je neúplná. Co chybí? Formulář 12b. O tom formuláři mi nikdo neřekl. Stojí to v dopise ze třetího. Ten dopis jsem nikdy nedostal. Proto jsme vám poslali další. Kdy? Pozítří.
+o Vaše žádost byla zamítnuta. O co se jedná?
+
+u arts | Judge a work | To, co puts a point first: to, co je na filmu pozoruhodné, je ticho. Není vůbec nudný means it is anything but boring. Daří se mu means he succeeds. Leaves it to is nechává na, with a changed noun.
+w výstava/výstavy; román/romány; děj/děje; autor/autoři; publikum; jeviště/jeviště; interpretovat; dojmout; pozoruhodný; povrchní
+s Sotva který jiný román mě tolik ovlivnil. | tolik | tak, moc | So much, with a verb, is tolik.
+s Pozoruhodné je na tom filmu jeho ticho. | jeho | jejich, její | Film is masculine, so its is jeho.
+s Hra se odehrává v hotelu na okraji války. | války | válka, válku | On the edge of a war: války.
+s Druhá polovina není vůbec nudná, je skvělá. | nudná | nudný, nudné | Polovina is feminine: nudná.
+s Autorovi se daří rozesmát nás nad námi samými. | daří | dařit, dal | He succeeds is daří se mu.
+s Nechává na divácích, aby rozhodli, kdo je vinen. | kdo | který, co | Who, in a question, is kdo.
+r Devadesát minut se v tomto filmu neděje skoro nic: starší pár vyklízí dům. Každému předmětu, který vezmou do ruky, je věnováno několik vteřin, hrnku, vysvědčení, klíči, který už nepatří k žádnému zámku. Režisérka nám věří, že si z toho, co ti dva neříkají, složíme příběh ztraceného dítěte. Někoho to bude nudit. Kdo je ochoten se dívat, odejde z kina a zavolá někomu, s kým dlouho nemluvil. Jedna chyba se nemá zamlčet: hudba vysvětluje to, co nám obrazy už dávno řekly.
+h Nerozuměla jsem konci. Právě to se mi líbilo. Tak kdo byl ten muž u okna? Možná nikdo. Možná jsme to byli my, diváci. To je trochu přitažené za vlasy. Proč se tedy v tu chvíli rozsvítilo světlo nad našimi sedadly?
+o Pořád nemám slov. Co říkáš na ten konec?
+
+u register | Tone between the lines | Při vší úctě announces a disagreement. Mírně řečeno warns that it was worse. To je všechno hezké, ale dismisses an idea. Diminutives such as pivečko can sound warm or mocking.
+w ironie; sarkasmus; zdrženlivé vyjádření; eufemismus/eufemismy; konotace/konotace; povýšený; přímočarý; naznačovat něco zlého; brát si servítky; s nadsázkou
+s Při vší úctě, to je nesmysl. | úctě | úcta, úctu | After při, úcta becomes úctě.
+s To mi opravdu nepřísluší komentovat. | mi | já, mě | It is not for me takes mi.
+s Nebyl, mírně řečeno, nadšený. | mírně | mírný, mírná | Mildly is mírně.
+s To je všechno hezké, ale kdo to zaplatí? | kdo | který, co | Who, in a question, is kdo.
+s Tentokrát ses opravdu překonal. | ses | sis, se | You, with se in the past, is ses.
+s Nerad kritizuji, ale chybí střecha. | střecha | střechu, střechy | What is missing keeps its basic form: střecha.
+r V naší firmě není nikdo nikdy kritizován. Zaměstnanec, který nic nedokáže, se vždy snažil. Ten, kdo pije, byl oblíbený pro svou společenskost, a ten, kdo odporuje, uměl vyjádřit svůj názor. Jazyk pracovních posudků je tak zdvořilý, že se z něj stala tajná šifra, a jako každá tajná šifra byla už dávno rozluštěna. Upřímná pochvala se tím stala nemožnou. Když jsem nedávno o kolegyni napsal, že je prostě dobrá, zavolali z personálního oddělení, co provedla.
+h To je ale odvážný klobouk. Odvážný? Většina lidí by se nejdřív někoho zeptala. Já jsem se někoho zeptal. A ten tě takhle pustil ven? Byl jsi to ty, minulý týden. To jsem musel být velmi zdvořilý.
+o To je ale odvážný klobouk. Vybral sis ho sám?
+
+u rhetoric | Figures that persuade | A question can make a point: k čemu je svoboda? Contrast works in pairs: ne proto, že je to snadné, ale proto, že je to správné. Kdo opens a general truth: kdo to říká, musí také ...
+w rétorika; metafora/metafory; předpoklad argumentu/předpoklady argumentu; klamný závěr/klamné závěry; důvěryhodnost; přemluvit; apelovat na; připustit; přesvědčivý; takříkajíc
+s K čemu je svoboda někomu, kdo nemá co jíst? | kdo | který, co | Who, after někomu, is kdo.
+s Ne proto, že je to snadné, ale proto, že je to správné. | správné | správný, správně | After je to, the adjective is neuter: správné.
+s Připouštím, plán má slabiny; nedělat nic jich má víc. | jich | je, jim | Of them, with an amount, is jich.
+s Argument stojí a padá se svým předpokladem. | předpokladem | předpoklad, předpokladu | After se, it is předpokladem.
+s Kdo to říká, musí také říct, co z toho plyne. | toho | to, tom | After z, to becomes toho.
+s Ještě nikdy nevlastnilo tak málo lidí tak mnoho. | lidí | lidé, lidem | After málo, lidé becomes lidí.
+r Nic nepřesvědčí tak jako příklad a nic tak neoklame. Kdo chce dokázat, že kouření neškodí, potřebuje nám jen představit svého dědečka, devadesát čtyři let, dvě krabičky denně. Dědeček je skutečný, jeho kašel je okouzlující a proti němu stojí jen čísla, která nikdy nikomu nenabídnou židli. Dobrý řečník to ví a dá číslům tvář. Poctivý řečník dodá, kolik tváří je na druhé straně. Škoda, že toho druhého zvou tak zřídka.
+h Začínáte větou děkuji, že jste přišli. To dělá každý. Právě. Začněte větou, kterou si mají pamatovat zítra. A poděkování? Na konci, až budou rádi, že jste skončil. A když zapomenu text? Udělejte pauzu. Publikum ji bude považovat za hloubku.
+o Začněte. Máte třicet vteřin na to, abyste mě přesvědčil.
+
+u law | The language of law | Legal Czech uses fixed forms: neznalost zákona neomlouvá, dokud není prokázána vina. Unless is ledaže. Had he is kdyby byl. What is legal is to, co je legální.
+w spravedlnost; rozsudek/rozsudky; důkaz u soudu/důkazy u soudu; svědomí; dilema/dilemata; precedens/precedenty; žalovat; ospravedlnit; ručit za; bez ohledu na
+s Neznalost zákona neomlouvá. | zákona | zákon, zákonu | Ignorance of the law: zákona.
+s Obžalovaný je považován za nevinného, dokud není prokázána vina. | dokud | než, když | As long as, or until, is dokud.
+s Kdyby byl mlčel, byl by osvobozen. | mlčel | mlčí, mlčet | After kdyby byl, use the form in l.
+s Účel nesvětí prostředky. | Účel | Účelu, Účely | The end, as the subject, keeps its basic form.
+s Pronajímatel ručí za škody, ledaže prokáže opak. | ledaže | protože, jestliže | Unless is ledaže.
+s Co je legální, není nutně spravedlivé. | spravedlivé | spravedlivý, spravedlivě | After co, the adjective is neuter: spravedlivé.
+r Převozník odmítne převézt cestujícího, protože ho poznal: před lety ten muž udal jeho otce. Nejbližší most je dvě hodiny daleko; na druhém břehu cestujícímu rodí žena. Zákon převozníkovi ukládá, aby převezl každého, kdo zaplatí. U zkoušky téměř všichni studenti rozhodnou ve prospěch cestujícího, a právem. Pak profesorka položí druhou otázku: a co byste udělali vy, kdybyste seděli v té lodi? Za třicet let, říká, na ni ještě nikdo neodpověděl rychle.
+h Říkáte, že jste obžalovaného jasně viděl. Ano. V noci, ze čtyřiceti metrů? Byla tam pouliční lampa. Ta lampa nesvítí od srpna. Tak svítil měsíc. Podle kalendáře byl nov. Pak musím mít velmi dobrou paměť.
+o Smí člověk porušit zákon, aby někomu pomohl?
+
+u literature | Literary Czech | Written stories play with word order: what is new comes last. No sooner ... than is sotva ... už. Nothing but is nic než. Aniž by means without doing.
+w vypravěč/vypravěči; sloka/sloky; rytmus/rytmy; narážka/narážky; melancholie; soumrak/soumraky; vyvolat; vytrácet se; prchavý; jaksi
+s Dům čekal, nebo se mu to tak zdálo. | mu | on, ho | It seemed to him takes mu.
+s Sotva sníh napadl, už byl pryč. | Sotva | Skoro, Stále | Hardly is sotva.
+s Mluvila o válce tak, jak jiní mluví o počasí. | počasí | počasím, počasími | After o, počasí stays the same.
+s Nezbylo nic než vůně deště. | deště | déšť, dešti | The smell of rain: deště.
+s Věděl, aniž věděl jak, že je konec. | aniž | ani, až | Without, before a sentence, is aniž.
+s Čas neplyne; plyneme my. | my | nás, nám | We, stressed at the end, is my.
+r Večer, když se ulice vyprázdnila, natahoval hodinář své hodiny, celkem jedenačtyřicet, a žádné dvoje neukazovaly stejný čas. Cizí lidé ho měli za nepořádného. Ve skutečnosti mu každé hodiny nechal někdo, kdo se pro ně nevrátil, a on je zastavil, nebo zpomalil, nebo nechal běžet napřed, přesně tak, jak si ty lidi pamatoval: netrpělivou vdovu, chlapce, který chodil vždycky pozdě. Jen jedny hodiny šly přesně. Visely čelem ke zdi, a když se ho na ně ptali, říkal, že patří zákazníkovi, který teprve přijde.
+h Jak dlouho jste pracoval na první větě? Čtyři roky. A na zbytku knihy? Jedno léto. Co bylo na té první větě špatně? Nic. Jen za ní ještě nebyla žádná kniha.
+o Četl jste mou povídku. Komu patří ty hodiny otočené ke zdi?
+
+u science | Precision and doubt | Ukázat se means to turn out: ukázalo se to jako mylné. Čím ... tím builds pairs. Právě stresses exactly this: právě výjimky. Kdyby tomu bylo jinak opens an unreal case.
+w nejistota/nejistoty; jev/jevy; teorie/teorie; experiment/experimenty; mez chyby/meze chyby; shoda; ověřovat; odporovat; neintuitivní; do té míry, že
+s Nepřítomnost důkazů není důkazem nepřítomnosti. | důkazů | důkazy, důkazům | Absence of evidence: důkazů.
+s Ta teorie je stejně elegantní, jako je těžké ji ověřit. | ji | ona, jí | It, for teorie as what you verify, is ji.
+s Kdyby tomu bylo jinak, planety by nezůstaly na svých drahách. | nezůstaly | nezůstali, nezůstanou | Planety is a feminine plural: nezůstaly.
+s Čím přesněji člověk měří, tím víc pochybuje. | přesněji | přesně, přesný | More precisely is přesněji.
+s Co se dlouho považovalo za jisté, se ukázalo jako mylné. | mylné | mylný, mylně | After co, the adjective is neuter: mylné.
+s Zajímají nás právě výjimky. | výjimky | výjimek, výjimkám | What interests us keeps the basic plural: výjimky.
+r Muzeum neúspěšných pokusů by muselo být největší budovou na světě. Ve vstupní hale by viselo varování: nic zde nebylo zbytečné. Neboť kdo by zveřejňoval samé úspěchy, odsoudil by nás ostatní k tomu, abychom všechny neúspěchy opakovali. Přesně to se však děje, protože téměř žádný časopis neotiskne výsledek, který zní: nefungovalo to. A tak se stejnou slepou uličkou chodí v deseti laboratořích najednou a každá si myslí, že je sama. Pochybnost má ve vědě dobrou pověst. Chybí jí jen adresa.
+h Kdy jste věděl, že máte pravdu? To pořád nevím. Ale máte cenu. Ta cena je za otázku. A když vás zítra někdo vyvrátí? Pak doufám, že mě pozvou na oslavu.
+o Slyšela jsem už mnoho teorií. V čem je ta vaše lepší?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: kolik řečí umíš, tolikrát jsi člověkem. Ať to zní jakkoli divně means strange as it may sound. Kdo opens a general truth.
+w přísloví/přísloví; moudrost/moudrosti; zvyk/zvyky; dědictví; identita/identity; vlast/vlasti; předávat; zachovat; zapustit kořeny; odnepaměti
+s Každý jazyk vidí svět trochu jinak. | jinak | jiný, jiné | Differently is jinak.
+s Ať to zní jakkoli divně, sním v obou jazycích. | jazycích | jazyky, jazyků | After v obou, it is jazycích.
+s Můžeš opustit vesnici, ale vesnice neopustí tebe. | tebe | ty, tobě | You, stressed as the one who is left, is tebe.
+s Co se nezapíše, to se snadno ztratí. | ztratí | ztratit, ztratil | It gets lost is ztratí se.
+s Kdo se umí smát s ostatními, není cizinec. | ostatními | ostatní, ostatních | After s, for more than one, it is ostatními.
+s Cesta tady nekončí; jen se ztiší. | Cesta | Cestu, Cesty | The journey, as the subject, keeps its basic form.
+r Jsou slova, která špatně cestují. Jedno pojmenovává světlo, které padá skrz listí, jiné touhu po místě, kde člověk nikdy nebyl. Sběratelé je rádi uvádějí jako důkaz, že každý národ cítí jinak. Já věřím opaku. Kdo si nechá to slovo vysvětlit, přikývne; ten pocit dávno zná a chyběla mu jen rukojeť, za kterou by ho uchopil. Učit se jazyk tedy neznamená přestěhovat se do jiného světa. Znamená to najít ve vlastním domě pokoj, jehož dveře jsme vždycky považovali za zeď.
+h Moje babička byla v údolí poslední, kdo tím jazykem mluvil. Nahrál sis ji? Tři léta. Co říkala? Hlavně recepty a nadávky. A co ses z toho naučil? Že pořádně nadávat se dá jen v jazyce, ve kterém byl člověk malý.
+o Je v tvém jazyce slovo, které ti ve všech ostatních chybí?
+
+m desk | Dobrý den! Jak se jmenujete?
+m clothes | Dobrý den! Hledáte něco?
+m hotel | Dobrý večer! Máte rezervaci?
+m emergency | Tísňová linka 112. Co se stalo?
+m office | Dobrý den! Jste objednaný?
+m class | Vítejte v kurzu! Co studujete?
+m story | Je noc. Jsi ve městě sám. Vidíš otevřené dveře. Co uděláš?
+m free | Ahoj! Jak se dnes máš?
+m phone | Zákaznická linka, dobrý den. Co pro vás mohu udělat?
+m meeting | Jsme tu všichni. Začnete?

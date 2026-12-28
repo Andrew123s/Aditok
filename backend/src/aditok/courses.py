@@ -111,19 +111,32 @@ def read_plan() -> list[Part]:
     return units
 
 
+def english_text(text: str) -> str:
+    """In the English course nobody can speak "English and a little English"."""
+    return text.replace("English and a little {L}", "Spanish and a little English")
+
+
 def read_language(code: str) -> dict[str, Part]:
+    """What one language's file says. English takes its sentences and texts from the plan."""
     units: dict[str, Part] = {}
     unit: Part = {}
+    plan = {p["key"]: p for p in read_plan()} if code == "en" else {}
     for number, kind, rest in lines(FOLDER / f"{code}.txt"):
         f = split(rest)
         try:
             if kind == "u":
                 unit = units[f[0]] = {"title": f[1], "text": f[2], "words": [], "says": []}
+                planned = plan.get(f[0], {})
+                for name in ("read", "hear"):
+                    if planned.get(name):
+                        unit[name[0]] = english_text(planned[name]["text"])
             elif kind == "w":
                 for word in split(rest, ";"):
                     one, _, plural = word.partition("/")
                     unit["words"].append((one.strip(), plural.strip()))
             elif kind == "s":
+                if plan:
+                    f = [planned["says"][len(unit["says"])], *f]
                 wrong = split(f[2].replace("、", ","), ",")
                 unit["says"].append((f[0], f[1], wrong, f[3]))
             elif kind == "m":
@@ -155,7 +168,13 @@ def joined(plan: Part, own: Part, code: str, base: Part | None) -> Part:
         if not plan[kind] or line not in own:
             return None
         fill = json.loads(json.dumps(plan[kind]).replace("{L}", name))
-        return {**fill, "english": fill["text"], "text": own[line]}
+        meaning = fill["text"]
+        if base:  # that text names the language of its own course, so it does not fit here
+            meaning = None if "{L}" in plan[kind]["text"] else base.get(line)
+            fill = json.loads(
+                json.dumps(fill).replace('"Polish", "English"', '"Polish", "Spanish"')
+            )
+        return {**fill, "english": meaning, "text": own[line]}
 
     return {
         "level": plan["level"],
@@ -268,6 +287,8 @@ def build(code: str, base: str | None = None) -> Part:
 def german() -> Part:
     """The hand-made A1 course keeps its lessons and their ids. The other levels go around it."""
     a1, rest = courses()[0], build("de")
+    for part in ("units", "items"):  # de.txt has A1 only to give the English course its meanings
+        rest[part] = [x for x in rest[part] if x["cefr"] != "A1"]
     by_level = sorted([*a1["units"], *rest["units"]], key=lambda u: LEVELS.index(u["cefr"]))
     return {**a1, "items": a1["items"] + rest["items"], "units": by_level}
 
@@ -281,8 +302,8 @@ def openings(code: str) -> dict[str, str]:
     }
 
 
-def scenes(code: str) -> list[dict[str, str]]:
-    """Every scene, with Mara's first words where the language file has them."""
+def scenes(code: str, base: str | None = None) -> list[dict[str, str]]:
+    """Every scene, with Mara's first words. The English course gets their meaning from `base`."""
     listed = json.loads((ROOT / "content" / "scenes.json").read_text(encoding="utf-8"))["scenes"]
     said = openings(code)
     if code != "de":
@@ -290,6 +311,12 @@ def scenes(code: str) -> list[dict[str, str]]:
     more = json.loads((FOLDER / "scenes.json").read_text(encoding="utf-8"))["scenes"]
     own = {s["key"] for s in listed}
     listed = listed + [{**s, "opening": ""} for s in more if s["key"] not in own]
+    if code == "en":
+        meant = scenes(base) if base else listed
+        return [
+            {**s, "opening": s["english"], "english": m["opening"]}
+            for s, m in zip(listed, meant, strict=True)
+        ]
     return [{**s, "opening": s["opening"] or said.get(s["key"], "")} for s in listed]
 
 
@@ -310,7 +337,7 @@ def main() -> None:
             problems.append(str(error))
             continue
         problems += [f"{course['key']}: {p}" for p in check(course)]
-        written: dict[str, Any] = packed(course, scenes(code))
+        written: dict[str, Any] = packed(course, scenes(code, base))
         levels = [x for x in LEVELS if any(u["cefr"] == x for u in course["units"])]
         listed.append(
             {"id": written["id"], "language_code": code, "name": course["name"]}
