@@ -1,0 +1,354 @@
+# See plan.txt. The same units and words, in the same order, with their plurals.
+# The sentences and texts are the ones in plan.txt, so here an s line starts with the word in focus.
+
+u housing
+w flat share/flat shares; tenant/tenants; landlord/landlords; rent/rents; extra costs; deposit/deposits; rental contract/rental contracts; viewing appointment/viewing appointments; estate agent/estate agents; to move in; to move out; furnished
+w floor/floors; stairwell/stairwells; lift/lifts; cellar/cellars; balcony/balconies; heating; neighbour/neighbours; house rules; rubbish; to renovate; to turn down; noisy
+w flatmate/flatmates; household/households; washing-up liquid; cleaning rota/cleaning rotas; privacy; consideration; compromise/compromises; to share; to tidy up; to get on with; to get annoyed about; tidy
+g What is going on, what is always so, what is done | Am, is or are with ing shows what is going on at the moment: I am looking for a flat. The simple verb is for what is always so: we live here. Have or has with the third form looks at the result now: she has rented the room.
+s looking | look, looked | Going on at the moment: am with the ing form.
+s is | are, has | One person who is not you or me: is.
+s live | lives, living | With we, the simple verb has no ending: live.
+s rented | rent, renting | After has, use the third form: rented.
+s best | better, good | Better than all the others: the best.
+s lives | live, living | With he, she or it, the simple verb takes s: lives.
+s seen | saw, see | After have, the form of see is seen.
+s bought | buyed, buy | After have, the form of buy is bought.
+g With or without the | Things in general take no the: bright rooms are expensive, life is easier. The is for the ones we both know: the flat, the kitchen. Before one thing for the first time, use a, or an before a vowel sound. A describing word has no plural: large windows.
+s rooms | room, the rooms | Rooms in general: the plural without the.
+s has | have, is | The flat has something: one thing takes has.
+s without | with, unless | Not having something is without.
+s are | is, be | Tenants are several people: are.
+s easier | easy, easiest | Two times compared, a short word in y takes ier.
+s a | an, some | One flatmate, before a consonant sound: a.
+
+u wellbeing
+w cold/colds; cough/coughs; fever; pain/pains; wound/wounds; allergy/allergies; inflammation; to catch a cold; to hurt; to vomit; dizzy; contagious
+w surgery/surgeries; surgery hours; health insurance; prescription/prescriptions; ointment/ointments; tablet/tablets; side effect/side effects; examination/examinations; sick note/sick notes; to examine; to prescribe; sober
+w habit/habits; diet/diets; exercise; stress; sleep; relaxation; to rest; to do without; to lose weight; to look after; balanced; exhausted
+g Yourself, or nothing at all | Myself, yourself and himself are only used when the action comes back to the same person: did you hurt yourself? Many languages use such a word more often. In English you just rest, hurry, wash and feel, without myself. Parts of the body take my or your: I brush my teeth.
+s caught | catched, catch | After have, the form of catch is caught.
+s rest | resting, rested | After should, use the simple verb.
+s forward | towards, front | The fixed phrase is to look forward to.
+s hurry | hurrying, hurried | After have to, use the simple verb.
+s yourself | you, himself | The action comes back to you: yourself.
+s my | me, the | Parts of the body take my, your or his.
+s care | careful, caring | The fixed phrase is to take care of.
+s feel | feels, feeling | After do not, use the simple verb: feel.
+g To do or doing | After decide, try, forget, advise someone and it is important, the next verb takes to: I have decided to exercise. After stop, for a habit that is over, it takes ing: he has stopped smoking. Do not opens an order that forbids something.
+s to | for, that | Advise someone takes to and the verb.
+s sleep | sleeping, slept | After to, use the simple verb.
+s decided | decide, deciding | After have, use the third form.
+s less | fewer, little | Sugar cannot be counted: less, not fewer.
+s smoking | smoke, to smoke | A habit that is over: stop with the ing form.
+s cook | cooking, cooked | Time to do something: to and the simple verb.
+s forget | forgot, forgetting | After do not, use the simple verb.
+s sit | sitting, sat | After it is healthy to, use the simple verb.
+
+u bonds
+w relationship/relationships; friendship/friendships; relatives; cousin/cousins; siblings; twin/twins; couple/couples; childhood; trust; to know each other; to trust; close
+w argument/arguments; reason/reasons; misunderstanding/misunderstandings; lie/lies; disappointment/disappointments; to argue; to apologise; to make up; to forgive; to separate; jealous; honest
+w character/characters; patient; reliable; stubborn; shy; helpful; curious; proud; generous; to rely on; to remind of; to laugh about
+g The friend I told you about | Who, which and that can be left out when another person does the action: the friend I told you about. The small word then stays at the end: the people I work with. Whose shows what belongs to someone, where is for a place. Without anyone else doing something, who must stay.
+s about | with, for | You tell someone about a friend, and about stays at the end.
+s with | to, by | You live with someone, and with stays at the end.
+s work | works, working | With I, the simple verb: work.
+s where | which, who | A place where something happens: where.
+s whose | who, which | The dog belongs to the neighbour: whose.
+s on | at, with | You rely on someone, and on stays at the end.
+s argued | arguing, argue | It is over: the past form argued.
+s Everything | Every, All things | All that he says, in one word: everything.
+g Ask, tell, say, write | Some verbs take the person at once: ask a colleague, tell a boy the way, help a tourist, trust a person. Others need to: write to a customer, say something to a friend. The neighbour's name shows with 's what belongs to one person. Mr stands before the family name.
+s know | knows, knowing | With I, the simple verb: know.
+s for | about, after | To want advice from someone: ask for advice.
+s this | these, those | One person, here: this.
+s wrote | written, write | The past of write is wrote.
+s Do | Does, Are | A question with you begins with do.
+s told | said, spoke | With a person right after it, use told.
+s neighbour's | neighbours, neighbour | What belongs to one neighbour: neighbour's.
+s helped | help, helping | It is over: helped.
+
+u consumer
+w special offer/special offers; discount/discounts; receipt/receipts; price tag/price tags; payment by instalments; customer service; delivery/deliveries; parcel/parcels; to order; to deliver; to return; to exchange
+w complaint/complaints; guarantee/guarantees; defect/defects; repair/repairs; refund/refunds; reminder/reminders; to complain; to work; to break; to replace; faulty; responsible
+w account/accounts; bank transfer/bank transfers; bill/bills; amount/amounts; debts; savings; to withdraw money; to pay in; to transfer; to owe; to afford; to save
+g Because of, despite, during, instead of | These stand before a noun, not before a whole sentence: because of the delay, despite the guarantee, during the repair, instead of a discount. Because and although need a verb: because the parcel was late. Of joins two things: the price of the delivery.
+s of | from, for | Before a noun, the reason is because of.
+s Despite | Although, Because | Before a noun, against what you expect: despite.
+s During | While, Since | Before a noun, use during; while needs a verb.
+s different | difference, differently | After is, use the describing word: different.
+s poor | poorly, poorer | After is, use the describing word: poor.
+s too | to, enough | More than is good: too high.
+s end | ending, last | The fixed phrase is at the end of.
+s Instead | Except, Rather | In its place: instead of.
+g A question inside a sentence | Inside another sentence, a question keeps the order of a statement: not where is it, but could you tell me where it is. Do, does and did drop out: do you know how much it costs? For yes or no, use whether or if.
+s will | does, is | A statement's order: when the parcel will arrive.
+s who | which, whom | You ask for the person who does it: who.
+s whether | that, what | It could be yes or no: whether.
+s costs | cost, does | No does inside the sentence, so the verb takes s: costs.
+s work | works, working | After does not, use the simple verb.
+s if | that, unless | It could be yes or no: if.
+s how | who, what | In what way: how.
+s where | were, which | You ask for the place: where.
+
+u learning
+w primary school/primary schools; school-leaving certificate/school-leaving certificates; apprenticeship/apprenticeships; vocational school/vocational schools; degree course/degree courses; semester/semesters; lecture/lectures; subject/subjects; knowledge; to enrol; to graduate; compulsory
+w power of memory; progress; effort/efforts; example/examples; practice exercise/practice exercises; mistake/mistakes; to repeat; to look up; to concentrate; to learn by heart; to understand; difficult
+w adult education centre/adult education centres; participant/participants; registration; beginner/beginners; advanced learner/advanced learners; examiner/examiners; to register; to take part in; to pass; to fail; to prepare for; successful
+g When, whenever, until, as soon as | When is for one time or a time of life, whenever for every time. Before and after say what came first; until says how long, since from when. About the future, these words take the simple verb, never will: as soon as I have the results, I will call you.
+s When | If, Whether | A time of life in the past: when.
+s Whenever | However, Wherever | Every single time: whenever.
+s passed | pass, passing | It is over: passed.
+s Before | After, Until | First no German, then the course: before.
+s Since | For, During | From that point until now: since.
+s until | since, by | Up to the moment when it works: until.
+s have | will, had | After as soon as, about the future, use the simple verb: have.
+s finished | finish, finishing | After had, use the third form: finished.
+g Had to, could, was allowed to | Must has no past, so use had to: we had to learn poems. Could is what someone was able to do, was allowed to what the rules let them do. Was supposed to is what others expected. After did not, the simple verb comes back: they did not want.
+s had | must, have | The past of must is had to.
+s allowed | allow, let | What the rules let you do: was allowed to.
+s could | can, able | The past of can is could.
+s supposed | suppose, expecting | What others expected: was supposed to.
+s want | wanted, wants | After did not, use the simple verb.
+s knew | knowed, known | The past of know is knew.
+s thought | think, thinked | The past of think is thought.
+s brought | bringed, bring | The past of bring is brought.
+
+u journeys
+w travel agency/travel agencies; destination/destinations; accommodation; half board; travel insurance; travel guide/travel guides; luggage; departure/departures; stay/stays; to book; to cancel; to set off
+w delay/delays; connection/connections; platform/platforms; passenger/passengers; traffic jam/traffic jams; motorway/motorways; petrol station/petrol stations; breakdown/breakdowns; to change trains; to miss; to get stuck; late
+w border/borders; coast/coasts; island/islands; landscape/landscapes; sight/sights; souvenir/souvenirs; tradition/traditions; adventure/adventures; to discover; to visit; to impress; unforgettable
+g Where things are and where they go | In is inside, on touches a surface, under is below, next to is beside, along follows a line. To is for movement: we are flying to an island. Arrive takes at for a place and in for a town, never to. On the wall, on the beach and on the motorway are fixed.
+s along | across, among | Following the line of the coast: along.
+s under | over, between | Below the bed: under.
+s in | on, at | Inside the drawer: in.
+s to | at, in | Movement towards a place: to.
+s on | in, at | It touches the wall: on.
+s directly | direct, directed | It says how the hotel lies, so it takes ly.
+s next | near, beside | The phrase with to is next to.
+s broke | broken, breaked | The past of break is broke.
+g A story in the past | A story uses the past form, step by step: we arrived, it began to rain, he took a map. Many of the most common verbs have a form of their own: leave, left; bring, brought; find, found. Nobody, nowhere and nothing already say no, so the verb stays without not.
+s arrived | arrive, arriving | It is over: arrived.
+s began | begun, begin | The past of begin is began.
+s Nobody | Anybody, Somebody | Not one person: nobody, and no not after it.
+s anywhere | nowhere, somewhere | After no, use anywhere, not a second no.
+s drove | driven, drive | The past of drive is drove.
+s us | we, our | After the verb, we becomes us.
+s took | taken, taked | The past of take is took.
+s found | finded, find | The past of find is found.
+
+u eating
+w recipe/recipes; ingredient/ingredients; dough; pan/pans; pot/pots; oven/ovens; spice/spices; slice/slices; to fry; to bake; to cut; to stir
+w starter/starters; main course/main courses; dessert/desserts; side dish/side dishes; portion/portions; tip/tips; cutlery; to taste; to recommend; to order food; vegetarian; spicy
+w foodstuff/foodstuffs; organic product/organic products; meat; legumes; waste; expiry date/expiry dates; supermarket/supermarkets; market/markets; to throw away; to grow; healthy; fresh
+g Fresher, the freshest, as fresh as | Short words take er and est, and double the last letter after a short vowel: bigger. Words in y take ier and iest: spicier. Than follows the first, the stands before the second. Good becomes better, best. As healthy as says that two things are equal.
+s fresher | fresh, freshest | Two breads compared: fresher than.
+s best | better, goodest | The top of all: the best.
+s bigger | biger, biggest | A short word doubles its last letter: bigger.
+s better | gooder, best | Good, of two, becomes better.
+s eaten | ate, eat | After have, the form of eat is eaten.
+s cheapest | cheaper, cheap | The top of all, after the: cheapest.
+s easier | easy, easiest | The more ... the easier: both halves compare.
+s as | than, like | Two equal things: just as healthy as.
+g How something is made: is cut, are washed | A recipe says what is done, not who does it: is or are with the third form. The potatoes are washed, the cake is baked. After must, use be: must be left alone. Still stands between is and the third form: is still baked.
+s washed | wash, washing | What is done to them: are washed.
+s are | is, be | Onions are several: are cut.
+s be | is, been | After must, use be.
+s baked | bake, baking | What is done to it: is baked.
+s much | many, lot | Food cannot be counted: too much.
+s still | yet, already | It goes on until now: still.
+s not | no, without | It is forbidden: must not.
+s served | serve, serving | What is done to it: is served.
+
+u gadgets
+w device/devices; screen/screens; keyboard/keyboards; battery/batteries; charger/chargers; headphones; printer/printers; cable/cables; to switch on; to switch off; to charge; to install
+w password/passwords; online account/online accounts; file/files; link/links; message/messages; browser/browsers; to log in; to delete; to save a file; to download; to click; secure
+w screen time; notification/notifications; distraction/distractions; data protection; to share a post; to scroll; to block; to manage without; to get used to; addicted; constantly; private
+g Was done, has been done, can be done | The passive works in every time, only be changes: was repaired, has been sent, must be changed, could not be installed. The third form always stays the same. No longer stands after the first helping verb: can no longer be charged.
+s repaired | repair, repairing | What was done to it: was repaired.
+s was | were, has | One account, yesterday: was blocked.
+s were | was, are | Photos are several: were deleted.
+s be | been, is | After must, use be.
+s longer | long, more | It used to work and now it does not: no longer.
+s developed | develop, developing | What was done to it: was developed.
+s been | being, be | After has, use been.
+s could | can, able | It was not possible then: could not.
+g Have it repaired, let me try | Have something done means that someone else does it for you: I am having my phone repaired. The thing stands in the middle, the third form after it. Let someone do takes the verb without to: let me try. To with a verb gives the aim: a cable to charge the phone.
+s repaired | repair, repairing | Someone else does it: have the phone repaired.
+s installed | install, installing | Someone else does it: has the printer installed.
+s switched | switch, switching | How it stays: leave it switched on.
+s try | to try, trying | After let me, use the verb without to.
+s never | ever, always | Not once: never, and no not beside it.
+s charge | charging, charged | The aim: to and the simple verb.
+s so | because, although | What he wants to reach: so that.
+s cannot | must, does | It is not possible: cannot.
+
+u festivals
+w festival/festivals; public holiday/public holidays; custom/customs; wedding/weddings; birthday party/birthday parties; guest/guests; invitation/invitations; costume/costumes; to celebrate; to invite; to decorate; festive
+w present/presents; surprise/surprises; card/cards; candle/candles; fireworks; ribbon/ribbons; to wrap; to unwrap; to give as a present; to congratulate; to be pleased about; to thank for
+w generation/generations; family members; religion/religions; origin/origins; homeland/homelands; everyday habit/everyday habits; to belong to; to take place; to bring back memories; strange; familiar; common
+g Both ... and, neither ... nor, either ... or | These words come in pairs: both Christmas and New Year; neither fireworks nor music, with no not; either dance or watch; not only the children but also the grandparents. The second word is fixed: neither goes with nor, either with or.
+s both | either, neither | The one and the other: both ... and.
+s nor | or, and | Neither is followed by nor.
+s either | neither, both | One of the two: either ... or.
+s but | because, so | Something that goes against the first part: but.
+s anyway | although, already | In spite of it, at the end: anyway.
+s also | too, either | Not only is followed by but also.
+s both | either, also | The one and the other: both ... and.
+s neither | either, both | Not the one and not the other: neither ... nor.
+g Verbs and their little word | The small word belongs to the verb: remind someone of, be pleased about, thank someone for, wait for, talk about, congratulate someone on. In a question it goes to the end: what are you looking forward to? After look forward to, the verb takes ing: seeing you.
+s of | on, to | Remind someone takes of.
+s about | for, from | To be happy because of it: pleased about.
+s forward | towards, after | The fixed phrase is look forward to.
+s seeing | see, saw | After look forward to, use the ing form.
+s for | on, of | You thank someone for something.
+s Who | What, Whose | You ask for a person: who.
+s about | of, for | You talk about something.
+s on | for, to | You congratulate someone on something.
+
+u streets
+w town hall/town halls; pedestrian zone/pedestrian zones; crossing/crossings; traffic light/traffic lights; bridge/bridges; underground car park/underground car parks; suburb/suburbs; district/districts; to cross; to turn off; central; quiet
+w public transport; tram/trams; ticket/tickets; monthly pass/monthly passes; inspector/inspectors; cycle path/cycle paths; driving licence/driving licences; accident/accidents; to park; to brake; to overtake; careful
+w noise/noises; inhabitant/inhabitants; building site/building sites; cost of housing; green space/green spaces; cultural offer; to grow in size; to build; to modernise; to complain about; crowded; affordable
+g Past, through, opposite, along | Words for the way: past means you do not stop there, through goes in and out again, over crosses from above, along follows a line. Around is on all sides, between has two neighbours. Opposite needs no to or of: opposite the bridge. From ... to gives both ends.
+s past | passed, pass | The word for the way is past; passed is a verb.
+s through | though, threw | In at one end and out at the other: through.
+s opposite | across, against | On the other side, facing it: opposite.
+s along | among, long | Following the line of the river: along.
+s Around | Between, Through | On all sides of the lake: around.
+s from | of, off | Where the way starts: from.
+s between | among, behind | Two neighbours: between ... and.
+s over | above, on | From one side to the other: over the bridge.
+g So, which is why, unless, by doing | So and which is why bring in a result, and nevertheless something surprising, at the start of a new sentence. Unless means if not, and takes no not of its own: unless something happens. By with the ing form says how: you save time by booking online.
+s Because | Although, So | The reason comes first: because.
+s so | because, than | The result: so.
+s because | so, although | The reason: because.
+s which | what, that | The whole first part is the reason: which is why.
+s nevertheless | therefore, otherwise | Surprising after the rain: nevertheless.
+s Although | Because, Despite | Surprising, with a verb after it: although.
+s Unless | Without, Because | If nothing happens: unless something happens.
+s booking | book, booked | After by, use the ing form.
+
+u helping
+w club/clubs; member/members; volunteer/volunteers; donation/donations; refugee/refugees; neighbourhood help; to support; to collect; to donate; to organise; voluntary; grateful
+w election/elections; political party/political parties; government/governments; citizen/citizens; law/laws; right/rights; vote/votes; mayor/mayors; to vote; to demand; to decide; democratic
+w proposal/proposals; majority; conflict/conflicts; solution/solutions; middle way; goal/goals; to discuss; to suggest; to reject; to agree on; fair; common to all
+g Will, and what is probably so | Will speaks of the future: the city will build a school. It is also for a promise or a decision made this moment: I will think about it. Will probably makes it less sure. Will be can even be a guess about now: he will be at home by now.
+s build | builds, building | After will, use the simple verb.
+s think | thinking, thought | After will, use the simple verb.
+s be | are, been | After will, use be.
+s probably | probable, possible | It says how sure it is, so it takes ly.
+s by | until, since | Not later than now: by now.
+s regret | regrets, regretting | After will not, use the simple verb.
+s in | on, for | Interested takes in.
+s about | of, for | The topic is what it is about.
+g Small words before a whole thought | After a small word such as of, for or on, a verb takes ing: proud of having helped. A question can follow as well: it depends on how many people come. For someone to do something names who does it: they fight for the park to stay.
+s in | on, about | Interested takes in.
+s on | of, from | Depend takes on.
+s for | to, about | What you want to reach: fight for.
+s having | have, had | After of, use the ing form: having helped.
+s agreed | agree, agreeing | It is over: agreed.
+s part | place, parts | The fixed phrase is take part in.
+s care | careful, caring | The fixed phrase is take care of.
+s thought | think, thinking | After had, use the third form: thought.
+
+u leisure
+w exhibition/exhibitions; painting/paintings; stage/stages; audience/audiences; performance/performances; director/directors; admission; box office/box offices; to perform; to applaud; famous; sold out
+w novel/novels; author/authors; chapter/chapters; fictional character/fictional characters; plot/plots; ending/endings; review/reviews; subtitles; to act; to be set in; exciting; boring
+w hobby/hobbies; choir/choirs; instrument/instruments; sports club/sports clubs; hike/hikes; training session/training sessions; to rehearse; to collect stamps; to relax; to spend time; to train; creative
+g Word order: who, what, where, when | English keeps the order person, verb, thing, place, time: the author wrote the novel in Paris in 1920. The time can also open the sentence, but the verb does not move: tomorrow I am going. Give it to her, or give her the book: with it, the person comes last with to.
+s going | go, went | A plan for tomorrow: am going.
+s stay | stayed, staying | After had to, use the simple verb.
+s to | for, at | Give something to someone.
+s showed | shown, show | It is over: showed.
+s him | he, his | After to, he becomes him.
+s takes | take, taking | One concert: takes place.
+s likes | like, liking | With she, the verb takes s.
+s wrote | written, writes | The past of write is wrote.
+g What kind of, which, what a | What kind of asks for the type, which chooses from a few. One stands for the thing you have just named: this one, that one. What a ...! shows a strong feeling about one thing. I would recommend is politer than I recommend, and anyone who means every person who.
+s kind | kinds, art | The type of music: what kind of.
+s Which | Who, Whose | You choose from a few: which.
+s one | thing, it | It stands for the thing just named: this one.
+s What | How, Which | A strong feeling about one thing: what a.
+s who | which, whose | For a person: who.
+s set | setting, sits | Where a story happens: is set in.
+s deeply | deep, depth | It says how impressed, so it takes ly.
+s anyone | someone's, everything | Every person who: anyone who.
+
+u experience
+w joy; sadness; anger; let-down; excitement; hope/hopes; to cry; to laugh; to be ashamed; full of pride; nervous; relieved
+w birth/births; early years; youth; move/moves; farewell/farewells; memory/memories; to happen; to experience; to grow up; to succeed; to fail at something; unexpected
+g I saw or I have seen | The past form is for a finished time: she got up at five, I studied there for three years. Have with the third form has no finished time and matters now: I have seen this film, I have forgotten his name. With yesterday, last year or at five, never use have.
+s walked | walk, walking | A finished action: walked.
+s stayed | stay, staying | A finished action: stayed.
+s got | get, gotten | At five is a finished time: got up.
+s seen | saw, see | After have, the form of see is seen.
+s happened | did happen, happen | When what is the doer, there is no did: what happened?
+s became | become, becomed | The past of become is became.
+s for | since, during | A length of time takes for.
+s forgotten | forgot, forget | After have, the form of forget is forgotten.
+
+u opinion
+w point of view/points of view; line of argument/lines of argument; topic/topics; doubt/doubts; prejudice/prejudices; agreement/agreements; to debate; to contradict; to claim something wrongly; to consider right; convinced; controversial
+w working time; leisure; strain; break/breaks; pressure; quality of life; to work part-time; to recover; to waste time; flexible; exhausting; well-balanced
+g Four ways to say not | Do not and does not are for what is so now, did not for the past, have not ... yet for what may still come. No goes straight before a noun: no doubts. No longer means that it used to be so. Not everyone means some do and some do not.
+s do | does, am | With I, the verb agree takes do not.
+s work | works, working | After does not, use the simple verb.
+s yet | already, still | It may still come: not ... yet.
+s longer | long, more | It used to be so: no longer.
+s not | no, none | Before a or an, use not: that is not a good argument.
+s no | not, none | Straight before a noun: no doubts.
+s everyone | someone, anything | Some do and some do not: not everyone.
+s understand | understood, understands | After did not, use the simple verb.
+
+u conditions
+w prize/prizes; lottery/lotteries; fortune/fortunes; loan/loans; safety; damage; to win; to lose; to bet; to insure; valuable; careless
+w wish/wishes; dream/dreams; goal in life/goals in life; future; fate; coincidence/coincidences; to dream of; to wish for; to imagine; to make possible; realistic; impossible
+g Could, should, I wish I were | Could and would make advice and requests polite: you could ask, could you help me? Should says what is right to do. After I wish, use the past although you mean now: I wish I were braver. As if takes the past too: as if he knew everything.
+s ask | asks, asking | After could, use the simple verb.
+s leave | left, leaving | After should, use the simple verb.
+s about | at, for | You think about something.
+s Could | Should, Are | A polite request: could you.
+s could | can, will | Something unreal after if takes the past: could.
+s would | will, is | Something only wished for: would.
+s were | am, be | After I wish, use the past: were.
+s knew | know, knows | After as if, for something unreal, use the past.
+
+u media
+w newspaper/newspapers; magazine/magazines; broadcast/broadcasts; programme/programmes; report/reports; interview/interviews; reader/readers; viewer/viewers; to report; to broadcast; to inform; up to date
+w comment/comments; contribution/contributions; opinion poll/opinion polls; study/studies; proof; outright lie/outright lies; to spread; to doubt; to refute; to trust a source; public; false
+g Who, whom, whose, where | Who does the action: the journalist who wrote it. Whom receives it, mostly in writing: the woman whom I interviewed, the man to whom I sent the photo. In speech people leave it out. Whose is for what belongs to someone, where for a place. After all, use that or nothing.
+s who | which, whose | He did it himself: who.
+s whom | whose, which | I interviewed her, she did not do it: whom.
+s watched | watch, watching | Yesterday is over: watched.
+s to | for, at | You send something to someone: to whom.
+s live | lives, living | People are several: live.
+s all | every, whole | Everything I know: that is all.
+s where | which, who | A place where something happens: where.
+s whose | who, which | The book belongs to the author: whose.
+
+u career
+w employee/employees; employer/employers; colleague/colleagues; department/departments; work contract/work contracts; working hours; overtime; meeting/meetings; to be off work; to hand in one's notice; to hire; employed
+w curriculum vitae; certificate/certificates; job advertisement/job advertisements; reference/references; experience at work; strength/strengths; weakness/weaknesses; internship/internships; to apply in writing; to introduce oneself; dependable; independent
+g The sick man, someone new, a friend of mine | A describing word needs a noun or one after it: the sick man, a new one. Only with the and for a whole group can it stand alone: the unemployed. One of several is of mine: an acquaintance of mine. After something, the describing word follows: something new.
+s mine | me, my | One of my acquaintances: of mine.
+s unemployed | unemployment, employ | It describes the man: unemployed.
+s an | a, one | Before a vowel sound: an employee.
+s live | lives, living | Relatives are several: live.
+s has | have, must | One man: has to.
+s something | anything, nothing | We do need it: something new.
+s wish | wishes, wishing | With I, the simple verb: wish.
+s founded | found, finding | To start a company is found, and its past is founded.
+
+u nature
+w climate change; storm/storms; heat; drought/droughts; flood/floods; temperature/temperatures; to rise; to melt; to warm up; to cause; extreme; dry
+w electricity; solar energy; waste separation; deposit bottle/deposit bottles; packaging; endangered species; to recycle; to separate rubbish; to plant; to do without plastic; renewable; environmentally friendly
+g Time words: ago, in, from, until, within, for | Ago looks back and stands after the time: two years ago. In looks ahead: in a week. From gives the start, until the end, within the limit, for the length: for the whole night. During the day, but at night and at the weekend.
+s ago | before, since | Counted back from now: two years ago.
+s In | On, At | Counted ahead from now: in a week.
+s From | Since, Of | The start, still to come: from Monday.
+s until | by, since | It stays open up to eight: until.
+s Within | While, Between | Not longer than a year: within.
+s for | since, at | A length of time: for the whole night.
+s During | While, Since | Before a noun: during the day.
+s At | In, To | The fixed phrase is at the weekend.

@@ -212,8 +212,11 @@ def read_more(name: str) -> dict[str, Part]:
     s         as in the main files
     r, h, q   as in the main files, but a unit can have several texts
     t, x, o   as in the main files, only for new units
+
+    English takes its sentences and texts from the plan, as in the main files.
     """
     path, planned = FOLDER / "more" / f"{name}.txt", name.startswith("plan")
+    english = read_more("plan") if name == "en" else {}
     units: dict[str, Part] = {}
     unit: Part = {}
     level = ""
@@ -226,6 +229,9 @@ def read_more(name: str) -> dict[str, Part]:
                 unit = {"level": level, "key": f[0], "title": f[1] if len(f) > 1 else ""}
                 unit |= {"words": [], "points": [], "says": [], "r": [], "h": []}
                 units[f[0]] = unit
+                if english:
+                    for texts in ("r", "h"):
+                        unit[texts] = [text["text"] for text in english[f[0]][texts]]
             elif kind == "w" and planned:
                 pairs = [word.partition(" ") for word in split(f[1], ";")]
                 unit["words"].append(
@@ -242,6 +248,8 @@ def read_more(name: str) -> dict[str, Part]:
             elif kind == "s" and planned:
                 unit["says"].append(rest)
             elif kind == "s":
+                if english:
+                    f = [english[unit["key"]]["says"][len(unit["says"])], *f]
                 unit["says"].append((f[0], f[1], split(f[2].replace("、", ","), ","), f[3]))
             elif kind in ("r", "h") and planned:
                 unit[kind].append({"title": f[0], "text": f[1], "questions": []})
@@ -254,13 +262,14 @@ def read_more(name: str) -> dict[str, Part]:
                 unit[kind] = rest
             else:
                 raise ValueError(f"unknown line kind {kind!r}")
-        except (ValueError, IndexError) as error:
+        except (ValueError, IndexError, KeyError) as error:
             raise ValueError(f"more/{name}.txt, line {number}: {error}") from error
     return units
 
 
-def joined_more(plan: Part, own: Part, code: str) -> Part:
-    """The deeper part of one unit in the form that aditok.course builds from."""
+def joined_more(plan: Part, own: Part, code: str, base: Part | None = None) -> Part:
+    """The deeper part of one unit in the form that aditok.course builds from. `base` gives the
+    meanings when the course is not taught in English."""
     how, key = tongue(code), plan["key"]
     counts = {
         "groups of words": (len(plan["words"]), len(own["words"])),
@@ -274,10 +283,13 @@ def joined_more(plan: Part, own: Part, code: str) -> Part:
     for what, (there, here) in counts.items():
         if there != here:
             raise ValueError(f"more/{code}/{key}: {here} {what}, not {there}")
+    meant = [word for words in base["words"] for word, _ in words] if base else []
     groups, n = [], 0
     for (title, meanings), said in zip(plan["words"], own["words"], strict=True):
         group = []
         for (picture, english), (word, plural) in zip(meanings, said, strict=True):
+            if base:
+                english = meant[n]
             group.append(
                 {"key": f"{key}-m{n}", "picture": picture, "target": word, "plural": plural}
                 | {"meaning": english}
@@ -289,7 +301,11 @@ def joined_more(plan: Part, own: Part, code: str) -> Part:
         {"key": f"{key}-m{i}", "target": said, "meaning": meaning, "focus": focus}
         | {"wrong": wrong, "hint": hint}
         for i, (meaning, (said, focus, wrong, hint)) in enumerate(
-            zip(plan["says"], own["says"], strict=True)
+            zip(
+                [whole_of(said[0]) for said in base["says"]] if base else plan["says"],
+                own["says"],
+                strict=True,
+            )
         )
     ]
     starts = [p["from"] for p in own["points"]] + [len(says)]
@@ -304,7 +320,10 @@ def joined_more(plan: Part, own: Part, code: str) -> Part:
             for i, point in enumerate(own["points"])
         ],
         **{
-            name: [{**text, "text": told} for text, told in zip(plan[kind], own[kind], strict=True)]
+            name: [
+                {**text, "text": told} | ({"meaning": base[kind][i]} if base else {})
+                for i, (text, told) in enumerate(zip(plan[kind], own[kind], strict=True))
+            ]
             for name, kind in (("reads", "r"), ("hears", "h"))
         },
         "write": plan.get("t"),
@@ -312,8 +331,9 @@ def joined_more(plan: Part, own: Part, code: str) -> Part:
     }
 
 
-def deepen(units: list[Part], items: list[Part], code: str) -> None:
+def deepen(units: list[Part], items: list[Part], code: str, base: str | None = None) -> None:
     """Adds the lessons of `courses/more/` to a course: to its units, or as new ones after them."""
+    meanings = read_more(base) if base else {}
     own, how = read_more(code), tongue(code)
     planned = read_more("plan")
     unknown = own.keys() - planned.keys()
@@ -321,9 +341,11 @@ def deepen(units: list[Part], items: list[Part], code: str) -> None:
         raise ValueError(f"more/{code}.txt: not in the plan: {', '.join(sorted(unknown))}")
     by_key = {unit["key"]: unit for unit in units}
     for key, plan in planned.items():
-        if key not in own:
+        if key not in own or (base and key not in meanings):
             continue
-        part = joined_more(plan, own[key], code)
+        if base:  # it stops here if the base lacks a word, a sentence or a text
+            joined_more(plan, meanings[key], base)
+        part = joined_more(plan, own[key], code, meanings.get(key))
         lessons, teaches = more_lessons(part, how, new=key not in by_key)
         items += teaches
         if key in by_key:
@@ -462,8 +484,7 @@ def build(code: str, base: str | None = None) -> Part:
         built["culture"] = own[part["key"]].get("c")
         units.append(built)
         items += teaches + items_of(part)
-    if not base:  # the plan of the deeper lessons gives their meanings in English only
-        deepen(units, items, code)
+    deepen(units, items, code, base)
     taught_in = base or "en"
     return {
         "key": f"{code}-from-{taught_in}",

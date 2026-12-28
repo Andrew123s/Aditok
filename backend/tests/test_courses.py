@@ -86,3 +86,12 @@ def test_mara_can_open_every_scene(code):
 )
 def test_other_scripts_can_be_read_in_latin_letters(code, text, latin):
     assert readings(code)(text)["latin"].lower() == latin
+
+
+def test_the_deeper_english_lessons_have_their_meanings_from_the_other_language():
+    course = build("en", "es")
+    unit = next(u for u in course["units"] if u["key"] == "housing")
+    words = [i["detail"] for i in course["items"] if i["key"].startswith("word-housing-m")]
+    assert (words[1]["target"], words[1]["meaning"]) == ("tenant", "el inquilino")
+    said = [a["body"] for x in unit["lessons"] for a in x["activities"] if a["kind"] == "read"]
+    assert all(body["text"] != body["meaning"] for body in said)
