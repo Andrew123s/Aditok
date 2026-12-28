@@ -1,0 +1,276 @@
+# The deeper lessons: more words, more grammar, longer texts, for a level at a time.
+# courses/plan.txt has the short course that every language has. A language joins a unit here as
+# soon as its own file in this folder has it. aditok.courses.read_more explains the lines.
+
+level B1
+
+unit housing | Find a place to live
+w Looking for a flat | flat share; tenant; landlord; rent; extra costs; deposit; rental contract; viewing appointment; estate agent; to move in; to move out; furnished
+w In the building | floor; stairwell; lift; cellar; balcony; heating; neighbour; house rules; rubbish; to renovate; to turn down; noisy
+w Living together | flatmate; household; washing-up liquid; cleaning rota; privacy; consideration; compromise; to share; to tidy up; to get on with; to get annoyed about; tidy
+s I am looking for a bright flat with a small balcony.
+s The new landlord is very friendly.
+s We live in an old house on the edge of town.
+s She has rented the furnished room.
+s The big kitchen is the best thing about the flat.
+s He lives with a nice flatmate.
+s Have you already seen the new kitchen?
+s They have bought an old wardrobe.
+s Bright rooms are expensive here.
+s The flat has high ceilings and large windows.
+s I cannot live without fresh air.
+s Quiet tenants are always welcome.
+s With good neighbours, life is easier.
+s We are looking for a flatmate with a sense of humour.
+r Four people, one kitchen | When Leonie moved to Leipzig, she actually wanted to live alone. But small flats in the centre were too expensive, and at every viewing appointment thirty other people were standing in the stairwell. After two months she gave up and answered an advert for a flat share: Friendly household of three looks for a tidy person with a sense of humour. The interview took place in the kitchen and lasted three hours. Nobody asked about her income. Instead, the others wanted to know what annoys her in everyday life. Dirty pans, said Leonie honestly. The three laughed, because exactly that had been the reason why the last flatmate had moved out. Today there is a cleaning rota on the fridge, and everyone keeps to it, at least most of the time. Of course there are arguments, for example about loud music or the heating. In winter Leonie would like it warmer, while Jonas opens every window. They have found a compromise: in the kitchen it may be warm, in the hall it stays cold. Would she move into a flat of her own if she earned more? She thinks for a moment. Perhaps later, she says. But then I would have to laugh alone at breakfast.
+q Why did Leonie not rent a flat of her own at first? | It cost too much | She disliked being alone, She found no advert
+q What did the others ask at the interview? | What annoys her | How much she earns, Where she works
+q Why had the last flatmate left? | Because of dirty pans | Because of the rent, Because of loud music
+q How did they solve the problem with the heating? | Different rooms have different temperatures | Everybody pays for one room, The windows stay closed
+q What would Leonie miss in a flat of her own? | Company in the morning | The cleaning rota, The central location
+r House rules | Dear tenants, please note the following rules. Quiet hours are from 1 p.m. to 3 p.m. and from 10 p.m. to 6 a.m. During these times, please do not use a washing machine or a drill. Bicycles belong in the cellar and not in the stairwell, because the escape route must stay free. Bulky rubbish is collected only by appointment. Anyone who leaves old furniture beside the bins must pay for the removal. Barbecues with charcoal are forbidden on the balconies; an electric grill is allowed as long as the neighbours are not disturbed. If you want to keep a dog or a cat, ask the landlord for written permission first. Small animals such as hamsters are allowed without permission. If the heating or the lift breaks down, call the caretaker, at the weekend too.
+q When may you use a drill? | At 11 in the morning | At 2 in the afternoon, At 11 at night
+q What must you do with an old wardrobe? | Arrange an appointment | Put it beside the bins, Leave it in the cellar
+q What is allowed on the balcony? | An electric grill | A charcoal grill, A bicycle
+q Who needs written permission? | Someone with a cat | Someone with a hamster, Someone with a bicycle
+h A call about a flat | Schneider, good afternoon. Good afternoon, my name is Amira Haddad. I am calling about the two-room flat in Garden Street. Is it still available? Yes, but there is a lot of interest. May I ask what you do for a living? I work as a nurse at the hospital, and I would live there with my daughter. I see. The rent is 780 euros, plus 160 euros for extra costs. The deposit is two months' rent. And from when is the flat free? From the first of March. The previous tenants move out in the middle of February, and then the bathroom will be renovated. Is there a lift? Unfortunately not, and the flat is on the fourth floor. But you have a wonderful view of the park. That does not matter to us, we are fit. Could I have a look at the flat this week? On Thursday at half past five there would still be an appointment. That works well, I finish work at four. Please bring proof of your income. And one more thing: the bell is broken, so please call me when you are at the door.
+q How much does the flat cost each month with extra costs? | 940 euros | 780 euros, 1560 euros
+q What happens before the new tenants move in? | The bathroom is renovated | The lift is repaired, The kitchen is painted
+q What is the disadvantage of the flat? | It has no lift | It has no view, It is far from the hospital
+q What should Amira do when she arrives? | Phone | Ring the bell, Wait in the park
+t You are looking for a flatmate. Write an advert of about 80 words: describe the room and the flat, say who lives there and what kind of person you are looking for.
+x flat
+
+unit wellbeing | Health and habits
+w Not feeling well | cold; cough; fever; pain; wound; allergy; inflammation; to catch a cold; to hurt; to vomit; dizzy; contagious
+w At the doctor's | surgery; surgery hours; health insurance; prescription; ointment; tablet; side effect; examination; sick note; to examine; to prescribe; sober
+w Living healthily | habit; diet; exercise; stress; sleep; relaxation; to rest; to do without; to lose weight; to look after; balanced; exhausted
+s I have caught a cold.
+s You should rest for a few days.
+s He is looking forward to the weekend.
+s We have to hurry.
+s Did you hurt yourself?
+s I brush my teeth before breakfast.
+s You must take care of yourself.
+s They do not feel well today.
+s The doctor advised me to drink more water.
+s It is important to sleep enough.
+s I have decided to exercise more.
+s She tries to eat less sugar.
+s He has stopped smoking.
+s I have no time to cook.
+s Do not forget to take the tablets.
+s It is not healthy to sit all day.
+r Ten thousand steps | For years Bernd Krause, 52, went to work by car, sat at a desk for nine hours and lay down on the sofa in the evening. When his doctor told him that his blood pressure was far too high, he was shocked. She did not prescribe any tablets, however, but a walk: half an hour every day, in any weather. At first I thought it was a joke, says Krause. The first week was terrible. His knees hurt, and in the rain he would have loved to turn back. But he had promised his daughter to keep going for a month. After three weeks he noticed that he was sleeping better. After two months he got off the bus two stops earlier of his own accord. Today he walks about ten thousand steps a day. He has lost eight kilos without doing without anything, not even his Sunday cake. The number of steps, by the way, is not a medical rule. It comes from an advertisement for a Japanese step counter in the 1960s. Studies show that far fewer steps are already good for your health. What matters is that you start, says his doctor, and that you find something that you enjoy.
+q What did the doctor recommend? | Walking every day | Taking tablets, Doing sport in a club
+q Why did Bernd not give up in the first week? | He had promised someone | His knees felt better, The weather was good
+q What changed first? | His sleep | His weight, His blood pressure
+q Where does the number ten thousand come from? | From advertising | From a study, From his doctor
+q What does the doctor think is most important? | Beginning and enjoying it | Counting every step, Eating no cake
+r What helps against stress? | In our forum, readers tell us how they relax. Maren: I used to take my work home with me. Now I switch off my phone at seven o'clock. My boss was surprised at first, but he has got used to it. Yusuf: Everyone recommends yoga. I tried it, and it made me even more nervous. I bake bread. You cannot hurry dough, and that is exactly what calms me down. Petra: I have three children and care for my mother. If somebody advises me to simply rest for an hour, I have to laugh. What would really help me is someone who does the shopping. Oskar: Since I retired, I have had more stress than before, because everybody thinks I have time. I had to learn to say no.
+q Who does something with their hands to relax? | Yusuf | Maren, Oskar
+q What does Petra need? | Practical help | A yoga course, An hour of sleep
+q What has Maren changed? | She cannot be reached in the evening | She has a new boss, She works at home
+q What was difficult for Oskar? | Refusing | Working, Baking
+h At the doctor's | Good morning, Mr Novak. What is the matter? I have had a cough for ten days, and at night I can hardly sleep. Do you have a fever as well? At the weekend I had 38.5, but since yesterday it has gone. I see. Please take off your jumper, I would like to listen to your lungs. Breathe in deeply. And out again. Does that hurt? A little, here on the right. Your lungs are clear, luckily. It is a heavy cold and not an inflammation of the lungs. I will prescribe you a syrup for the night. Take it only in the evening, because it makes you tired. And during the day? Drink a lot, tea or water, and stay at home. Do you need a sick note? Yes, please, for my employer. I will write you off sick until Friday. If the fever comes back, call me at once and do not wait until the appointment. Are you allergic to anything? Only to penicillin. Good that you say so, but there is none in the syrup.
+q How long has Mr Novak had a cough? | For ten days | Since the weekend, Since yesterday
+q When should he take the syrup? | In the evening | In the morning, Three times a day
+q What should he do if the fever returns? | Phone immediately | Go to hospital, Wait until Friday
+q What does the doctor find? | A bad cold | An inflammation of the lungs, An allergy
+t A friend writes that they are always tired and stressed. Answer in about 80 words: say what helped you, give two pieces of advice and suggest doing something together.
+x doctor
+
+unit bonds | Family and friends
+w People close to you | relationship; friendship; relatives; cousin; siblings; twin; couple; childhood; trust; to know each other; to trust; close
+w Good days and bad days | argument; reason; misunderstanding; lie; disappointment; to argue; to apologise; to make up; to forgive; to separate; jealous; honest
+w What people are like | character; patient; reliable; stubborn; shy; helpful; curious; proud; generous; to rely on; to remind of; to laugh about
+s That is the friend I told you about.
+s The woman he lives with is a doctor.
+s The people I work with are nice.
+s This is the café where we met.
+s The neighbour whose dog barks is on holiday.
+s I have a friend I can rely on.
+s The topic we argued about was not important.
+s Everything he says is true.
+s I know the student from Italy.
+s We asked a colleague for advice.
+s I do not trust this person.
+s She wrote to the customer yesterday.
+s Do you know Mr Weber?
+s He told a boy the way.
+s The neighbour's name is Lukas.
+s We helped the tourist with his suitcase.
+r Friends for forty years | Hanne and Gisela met on the first day of school, because their surnames both began with K and they had to sit next to each other. They could not stand each other. Hanne was loud and curious, Gisela shy and very tidy. That changed only when Hanne broke her arm in the second year. Gisela, who sat on her right, wrote everything for her without being asked. From then on they were inseparable. They shared secrets, clothes and, for one summer, even the boy they were both in love with, without him knowing it. At thirty they had an argument that lasted almost two years. It was about money that Hanne had borrowed. Today neither of them knows exactly how much it was. It was Gisela's mother who brought them together again: she invited both of them to her birthday and did not tell either that the other was coming. We were so angry with her that we suddenly agreed again, says Hanne. What is the secret of a long friendship? Gisela, who thinks about every question for a long time, says: You need somebody to whom you can tell the truth. Hanne laughs. And someone who forgives you for it.
+q Why did they sit next to each other at school? | Because of their names | Because they were friends, Because both were shy
+q What made them friends? | Help after an accident | A shared secret, A birthday party
+q What was the long argument about? | Money | A boy, Clothes
+q Who ended the argument? | Gisela's mother | Hanne, A teacher
+q What does Gisela think a friend must accept? | The truth | Every joke, Long silences
+r Dear Aunt Berta | Dear Aunt Berta, thank you very much for the parcel that arrived on Friday. The scarf you knitted is wonderful, and it is exactly the colour I like best. Unfortunately I could not come to your party. I had an exam the next day which I had already had to postpone once. I hope you are not angry with me. Mum told me that Uncle Rolf talked about his sailing boat for two hours again. I would have liked to see your face! By the way, I have met someone. His name is Emil, he is a cook, and he is the first person with whom I can be silent without it being unpleasant. We would like to visit you at Easter, if that suits you. Emil has offered to cook, so you would have a day off. Do you still have the recipe for Grandma's potato soup? He absolutely wants to try it. Love, Clara
+q Why did Clara miss the party? | She had an exam the next day | She was angry, She was with Emil
+q What did Aunt Berta send? | Something she had made herself | A recipe, A boat
+q What does Clara like about Emil? | They can be quiet together | He talks a lot, He sails
+q What does Clara ask for? | A recipe | Money, A parcel
+h We need to talk | Tom, do you have a minute? Sure, what is it? You were half an hour late again yesterday, and I was standing outside the cinema in the rain. I am sorry, the meeting took longer. That can happen. But you did not call, and that annoyed me. My battery was empty. Tom, that was the third time this month. I feel as if my time were not important to you. I did not know that it annoyed you so much. You always say that it does not matter. Yes, because I do not like arguing. But it does matter to me. You are right. I should have borrowed a colleague's phone. What can I do? Simply let me know in time. If I know that you are coming later, I can sit in a café. All right, I promise. And I invite you to the cinema on Friday. I will be there at half past seven. The film begins at eight. Exactly. This time I will be the one who waits.
+q What annoyed the woman most? | That he did not call | That the film was bad, That he lost her phone
+q Why had she not said so before? | She avoids arguments | It never happened before, She did not notice
+q What does she want in future? | A message in time | A present, A new phone
+q When will Tom be at the cinema? | At half past seven | At eight, At seven
+t Describe a person who is important to you in about 80 words: how you met, what they are like and what you have experienced together.
+x free
+
+unit consumer | Buy, complain, exchange
+w Shopping | special offer; discount; receipt; price tag; payment by instalments; customer service; delivery; parcel; to order; to deliver; to return; to exchange
+w Something is wrong | complaint; guarantee; defect; repair; refund; reminder; to complain; to work; to break; to replace; faulty; responsible
+w Money | account; bank transfer; bill; amount; debts; savings; to withdraw money; to pay in; to transfer; to owe; to afford; to save
+s Because of the delay I would like my money back.
+s Despite the guarantee I had to pay.
+s During the repair I was given another phone.
+s The colour of the sofa is different from the photo.
+s The quality of this shoe is poor.
+s The price of the delivery was too high.
+s At the end of the month I have no money left.
+s Instead of a discount they gave me a voucher.
+s Could you tell me when the parcel will arrive?
+s I would like to know who is responsible.
+s I am not sure whether I kept the receipt.
+s Do you know how much the repair costs?
+s She asked why the machine does not work.
+s He wants to know if he can exchange the jacket.
+s Can you explain to me how I return the goods?
+s I have forgotten where I bought it.
+r Always the cheapest? | Jana Berger works in the customer service of an online shop for clothes. Eight out of ten calls are about the same thing: something does not fit and is supposed to go back. In Germany you can return goods ordered online within fourteen days, without giving a reason. Many customers therefore order the same trousers in three sizes. For us that is normal, says Berger, but hardly anyone asks what it costs. Each parcel has to be opened, checked, ironed and packed again. Some items can no longer be sold as new because of small stains. The company has tried a few things. It described the sizes more precisely and showed the clothes on people with different figures. As a result, the number of returns fell by almost a fifth. A fee for returns, on the other hand, was dropped after three months, because regular customers complained. And how does she shop herself? Berger laughs. Since she started working there, she has been going to the shop around the corner. The advice is better, she says, and I know straight away whether the trousers fit. It takes me an hour, but I need nothing more for the rest of the year.
+q What are most calls about? | Sending clothes back | Late deliveries, Wrong bills
+q What does the law allow online customers to do? | Return goods without a reason | Pay after three months, Keep one item for free
+q What reduced the number of returns? | Better information about sizes | A fee, Lower prices
+q Why was the fee dropped? | Regular customers were unhappy | It was forbidden, It was too cheap
+q Why does Jana Berger shop near her home? | She can try things on and get advice | It is cheaper, She gets a discount
+r Complaint about a coffee machine | Dear Sir or Madam, on 4 March I bought a coffee machine of the brand Mokka Plus in your branch in Bremen for 189 euros. A copy of the receipt is enclosed. After only three weeks, water ran out of the bottom of the machine. I therefore brought it back, and your colleague promised me that it would be repaired within ten days. Unfortunately I had to wait five weeks. Since yesterday the machine has been back in my kitchen, and it is leaking again. I am very disappointed, above all because I had to ask on the phone four times and was told something different each time. I do not want a second repair. Please send me a new machine of the same model by 15 May or refund the purchase price. You can reach me by phone in the evenings from six o'clock. I look forward to your prompt reply. Yours faithfully, Dieter Lohse
+q What is wrong with the machine? | It leaks | It is too loud, It does not get hot
+q How long did the repair take? | Five weeks | Ten days, Three weeks
+q What annoyed Mr Lohse in addition? | Contradictory information | The price, The colour
+q What does he not accept? | Another repair | A new machine, His money back
+h At the service desk | Next, please. Hello. I bought these headphones here two weeks ago, and the left side has not worked since yesterday. Do you still have the receipt? Yes, here. Thank you. Did you drop them, or did they get wet? No, neither. I only use them in the office. Then it is a case for the guarantee. We can send them in; that takes about three weeks. Three weeks? I need them every day. Can I not simply have new ones? This model is sold out at the moment. But I could offer you the one that came out after it. It costs twenty euros more. And I would have to pay the twenty euros? Normally, yes. Just a moment, I will ask my boss. So, because the headphones are not even a month old, we will give you the new model at the same price. That is really nice, thank you. Please keep the new receipt, because the guarantee starts again today.
+q What is the problem? | One side is silent | The battery is empty, The colour is wrong
+q Why does the customer not want to send them in? | She needs them daily | It costs money, She lost the receipt
+q What happens in the end? | She gets a newer model for the same price | She pays twenty euros more, She gets her money back
+q Why is the new receipt important? | A new guarantee begins | She gets a discount, She can change the colour
+t You ordered a jacket online. It arrived two weeks late and in the wrong colour. Write an email of about 80 words to the shop: explain the problem, say what you want and ask for a reply.
+x complain
+
+unit learning | School and lifelong learning
+w School and training | primary school; school-leaving certificate; apprenticeship; vocational school; degree course; semester; lecture; subject; knowledge; to enrol; to graduate; compulsory
+w Learning | memory; progress; effort; example; exercise; mistake; to repeat; to look up; to concentrate; to learn by heart; to understand; difficult
+w Courses and exams | adult education centre; participant; registration; beginner; advanced learner; examiner; to register; to take part in; to pass; to fail; to prepare for; successful
+s When I was a child, I wanted to become a vet.
+s Whenever I had a test, I could not sleep.
+s When I passed the exam, we celebrated.
+s Before I started the course, I spoke no German.
+s Since I have been learning with a friend, it is more fun.
+s I will keep practising until I can do it.
+s As soon as I have the results, I will call you.
+s After she had finished her training, she moved to Hamburg.
+s We had to learn poems by heart.
+s As a child I was not allowed to watch television.
+s He could already read at the age of four.
+s She was supposed to become a teacher.
+s They did not want to go to school.
+s I knew the answer but said nothing.
+s At that time I thought that maths was useless.
+s My teacher often brought books for me.
+r Back at school at 61 | On Monday evenings Rosa Lindner sits in the second row, right next to the window. Around her are people who could be her grandchildren. They all want to catch up on their school-leaving certificate, and so does she. When Rosa was fifteen, she had to leave school, because her parents needed help on the farm. My brother was allowed to go on, she says. With a girl it was not considered important. She worked in a laundry for forty years, brought up two sons and was, as she says, not unhappy. But whenever forms had to be filled in, she was ashamed. When she retired, her sons gave her a cruise. She exchanged the voucher for a course at the adult education centre. The beginning was hard. Rosa could no longer remember how to learn. She fell asleep over her maths book, and in the first test she got the worst mark in the class. Then a nineteen-year-old, Samir, suggested that they practise together. He explained percentages to her; she corrected his essays. In June both of them passed. And what comes next? Rosa has already enrolled: for English. Then I can finally understand, she says, what my grandchildren are saying about me.
+q Why did Rosa leave school early? | She had to help at home | She had bad marks, She wanted to earn money
+q What did she find unpleasant for years? | Filling in forms | Working in a laundry, Travelling
+q What did she do with her sons' present? | She used it for a course | She went on a cruise, She gave it to Samir
+q How did Rosa and Samir help each other? | Each explained what they were good at | He did her homework, She paid him
+q Why does she want to learn English? | To understand her grandchildren | To work abroad, To pass another exam
+r Courses in autumn | Course 101, Photography for beginners: You have a camera but only ever use the automatic setting? On two weekends we go through the city together. Bring your own camera. Course 214, German B1 in the evening: twice a week, with exam preparation. A placement test before registration is compulsory. Course 230, German for the hospital: for nurses and doctors from B1, Saturdays, online. Course 318, Cooking without meat: five evenings, food is included in the price. Course 402, First steps on the computer: in the morning, in small groups, at a calm pace. No previous knowledge necessary. Course 417, Creating your own website: for advanced users, please bring a laptop. Registration is possible until 10 September, in person or on our website. Anyone who cancels less than a week before the start must pay half the fee.
+q Which course suits a nurse who works during the week? | 230 | 214, 402
+q Which course suits someone who has never used a computer? | 402 | 417, 101
+q What must you do before course 214? | Take a test | Buy a book, Send a photo
+q What happens if you cancel three days before the start? | You pay half | You pay nothing, You pay everything
+h Two ways of learning | How do you learn words, Milan? I write them on cards, German on the front, Croatian on the back. Ten a day. And does that help? With words, yes. But when I have to speak, nothing comes to mind. That is how it was with me too. Then I began to talk to myself. To yourself? Yes, while cooking. Now I am cutting the onions, now I am putting the pan on the cooker. My neighbour thinks I am crazy. But since then I have been speaking much more fluently. Perhaps I will try that. And what about grammar? I hate tables. When I read a sentence that I like, I copy it out and change it. That sounds sensible. I have registered for the exam in May. Really? Me too! Then let us practise the speaking part together. Gladly. On Wednesday at my place? I will cook and talk to myself, and you will correct me.
+q What is Milan's problem? | Speaking | Remembering words, Reading
+q What did the woman do to speak better? | She talked to herself | She took a course, She called her neighbour
+q How does she learn grammar? | She changes sentences she likes | She learns tables, She writes cards
+q What do they both plan? | To take an exam in May | To open a restaurant, To move together
+t What helps you when you learn a language? Write a forum post of about 80 words: describe your method, say what does not work for you and give a tip.
+x class
+
+unit journeys | On the road
+w Planning a trip | travel agency; destination; accommodation; half board; insurance; travel guide; luggage; departure; stay; to book; to cancel; to set off
+w On the way | delay; connection; platform; passenger; traffic jam; motorway; petrol station; breakdown; to change trains; to miss; to get stuck; late
+w Seeing the world | border; coast; island; landscape; sight; souvenir; tradition; adventure; to discover; to visit; to impress; unforgettable
+s We drove along the coast.
+s She put the suitcase under the bed.
+s The passport is lying in the drawer.
+s We are flying to an island in the south.
+s Hang the map on the wall, please.
+s The hotel is directly on the beach.
+s He sat down next to me.
+s The car broke down on the motorway.
+s The train left at six, and we arrived in the evening.
+s First we lost our way, then it began to rain.
+s Nobody knew where we were.
+s There was no room free anywhere.
+s We stayed one night and drove on the next morning.
+s An old man brought us some soup.
+s He took a map and showed us the way.
+s I found the key only after the trip.
+r The wrong Frankfurt | It was the first time that Paulo had travelled alone. He had booked everything himself: the flight to Berlin, two nights in a youth hostel and then a train ticket to Frankfurt, where his cousin was waiting for him. On the train he read, looked out of the window and wondered why the journey took only an hour. When he got off, he looked for the skyscrapers his cousin had always raved about. There was a river, a bridge and a quiet square with a bakery. He rang his cousin. I am standing at the main exit, said Paulo. Me too, said his cousin. It took five minutes before they understood. Germany has two cities called Frankfurt: one on the Main and one on the Oder, right on the Polish border, almost six hundred kilometres apart. Paulo sat down on his suitcase and did not know whether to laugh or cry. The baker, who had listened to everything, brought him a coffee and told him that it happened several times a year. There was no train until the next morning. So Paulo walked across the bridge to Poland, ate the best dumplings of his life and slept at the baker's sister's. My cousin's Frankfurt was quite nice as well, he says today. But I tell everybody about the other one.
+q Why was Paulo surprised on the train? | The journey was so short | There were no other passengers, The train was so slow
+q What had gone wrong? | He was in a different city with the same name | His cousin had forgotten him, He had got off too early
+q Who helped him? | A baker | His cousin, A policeman
+q Where did he spend the night? | With the baker's relative | At the station, In a youth hostel
+q How does he see the mistake today? | It gave him his best story | He is still angry, He would rather forget it
+r Travelling without flying? | Is it still all right to fly on holiday? That is what we asked our readers. Birgit, 58: I have not been on a plane for six years. We go by train and stay longer instead. The holiday already begins at the station. Kemal, 34: My parents live in Izmir. By train that would take three days. Anyone who demands that I give up flying has no family abroad. Lotte, 19: Of course flying harms the climate. But it is not enough if I stay at home while others fly to a meeting for one day. The rules have to change, not just people. Hannes, 45: I work hard all year. Two weeks in the sun do me good, and nobody is going to spoil that for me.
+q Who has changed their own way of travelling? | Birgit | Kemal, Hannes
+q Who thinks politicians should do something? | Lotte | Birgit, Kemal
+q Why does Kemal fly? | To see his family | To save money, For work
+q What is Hannes's opinion? | He wants to go on flying | He feels guilty, He prefers trains
+h Announcements at the station | Attention on platform seven. The Intercity to Cologne, scheduled departure 14.12, is about forty minutes late today. The reason is a signal failure. Passengers for Dortmund, please use the regional express from platform three at 14.20. Your tickets are valid there too. Attention on platform five. The train to Munich will leave from platform nine today. I repeat: from platform nine. The restaurant car is closed; you can get drinks and snacks in coach eleven. An announcement for the owner of a red suitcase: a red suitcase without an owner is standing in front of the travel centre. Please pick it up at once, otherwise the police will be informed. Dear passengers, the lift to platforms one and two is out of order. If you need help with your luggage, please contact the staff at the information desk.
+q Why is the train to Cologne late? | There is a technical fault | The weather is bad, A passenger is ill
+q What should passengers for Dortmund do? | Take another train | Buy a new ticket, Wait on platform seven
+q Where does the train to Munich leave? | Platform nine | Platform five, Platform eleven
+q What should the owner of the suitcase do? | Collect it immediately | Call the police, Go to platform one
+t Write to a friend about a journey on which something went wrong, in about 80 words: where you were going, what happened and how it ended.
+x story
+
+unit eating | Food and cooking
+w In the kitchen | recipe; ingredient; dough; pan; pot; oven; spice; slice; to fry; to bake; to cut; to stir
+w At the table | starter; main course; dessert; side dish; portion; tip; cutlery; to taste; to recommend; to order; vegetarian; spicy
+w What we eat | foodstuff; organic product; meat; legumes; waste; expiry date; supermarket; market; to throw away; to grow; healthy; fresh
+s This bread is fresher than that one.
+s That is the best soup I have ever eaten.
+s We need a bigger pan.
+s The older recipe tastes better.
+s I have never eaten a spicier dish.
+s He buys the cheapest vegetables.
+s The more you cook, the easier it gets.
+s Tea is just as healthy as water.
+s The potatoes are washed first.
+s Then the onions are cut into small pieces.
+s The dough must be left alone for an hour.
+s The cake is baked for forty minutes.
+s Too much food is thrown away.
+s Here bread is still baked by hand.
+s The sauce must not be boiled.
+s The soup is served with fresh bread.
+r The café that saves food | At half past three in the afternoon, Mehtab Singh does not yet know what will be on the menu at six. It depends on what the bicycle courier brings. Today it is eleven kilos of carrots, three boxes of brown bananas and a sack of bread rolls from the day before. Everything comes from supermarkets and bakeries that would otherwise have thrown it away. In Germany, about eleven million tonnes of food end up in the bin every year, more than half of it in private households. Singh, who used to cook in an expensive hotel, could no longer watch that. Four years ago he opened his café. There is only one dish a day, and there are no prices. Each guest pays as much as they want or can. That works, he says, because most people are fairer than you think. A student puts two euros into the box, a lawyer twenty. On some evenings there is not enough, but on average it is all right. The carrots are now turning into a soup with ginger, the bananas into a cake, the rolls into dumplings. People often ask him whether the food is still good. He then tells them to do what their grandmother did: look, smell, taste. The date on the packet, he says, is a recommendation and not a warning.
+q What decides what is cooked? | What is delivered | What the guests want, The season's menu
+q Where is most food thrown away? | In people's homes | In supermarkets, In restaurants
+q What did Singh do before? | He worked in a hotel | He was a courier, He was a lawyer
+q How do the guests pay? | As much as they choose | A fixed price, Nothing at all
+q What does he say about the date on the packet? | You should trust your senses more | You must follow it exactly, It is printed too small
+r Potato pancakes from Grandma | For four people you need a kilo of potatoes, one onion, two eggs, three spoonfuls of flour, salt and oil. The potatoes are peeled and grated coarsely. Put them in a cloth and squeeze out the water. That is the most important step, because wet pancakes do not become crisp. The onion is cut into very small pieces and mixed with the potatoes, the eggs, the flour and the salt. Heat plenty of oil in a pan. Put a spoonful of the mixture into the pan and press it flat. The pancakes are fried on each side for about four minutes until they are golden brown. Turn them only once, otherwise they fall apart. They taste best straight from the pan, with apple sauce or, if you prefer something savoury, with sour cream. What is left over can be eaten cold the next day. In our family, however, nothing was ever left over.
+q Why must the water be removed? | So that they become crisp | So that they taste salty, So that they cook faster
+q How often should they be turned? | Once | Never, Several times
+q What do you eat with them if you like it sweet? | Apple sauce | Sour cream, Sugar
+q What does the last sentence mean? | Everybody loved them | Grandma cooked too little, They do not taste good cold
+h In the restaurant | Have you already chosen? Almost. What can you recommend today? The fish is very fresh, and it is served with spinach and potatoes. I do not eat fish. Is there something vegetarian? The mushroom risotto, or lentils with vegetables. The lentils are a bit spicy. Spicy is good. Then I will take the lentils. And for you? I would like the schnitzel, but with salad instead of chips, please. With pleasure. Anything to drink? A bottle of still water and two glasses. By the way, are there nuts in the lentils? I am allergic to them. One moment, I will ask in the kitchen. No, no nuts, but there are some in the dessert of the day, in the chocolate cake. Then for me later rather the fruit salad. Very good. Shall I bring you some bread first? That would be lovely, we have been hungry since noon.
+q Why does the woman not take the fish? | She does not eat it | It is too expensive, It is not fresh
+q What does the man change? | The side dish | The drink, The main course
+q What must the woman avoid? | Nuts | Spicy food, Mushrooms
+q What will she have for dessert? | Fruit salad | Chocolate cake, Nothing
+t Describe a dish from your country in about 80 words: what goes into it, how it is prepared and when it is eaten.
+x cafe

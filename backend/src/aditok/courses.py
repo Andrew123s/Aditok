@@ -17,7 +17,7 @@ from typing import Any
 
 from aditok.config import ROOT
 from aditok.content import check, courses, packed
-from aditok.course import Part, Tongue, build_unit, items_of, split
+from aditok.course import Part, Tongue, build_unit, items_of, more_lessons, split
 from aditok.readings import readings
 
 FOLDER = ROOT / "courses"
@@ -202,6 +202,147 @@ def joined(plan: Part, own: Part, code: str, base: Part | None) -> Part:
     }
 
 
+def read_more(name: str) -> dict[str, Part]:
+    """One file of `courses/more/`, by unit. The plan and the languages share most line kinds.
+
+    level     Pre-A1 to C2, only in the plan
+    unit, u   key | title. A key of the main plan adds to that unit, a new one is a unit of its own
+    w         plan: title | picture English; ...     language: word/plural; ...
+    g         title | text, only in a language: the sentences below it practise this point
+    s         as in the main files
+    r, h, q   as in the main files, but a unit can have several texts
+    t, x, o   as in the main files, only for new units
+    """
+    path, planned = FOLDER / "more" / f"{name}.txt", name.startswith("plan")
+    units: dict[str, Part] = {}
+    unit: Part = {}
+    level = ""
+    for number, kind, rest in lines(path) if path.exists() else []:
+        f = split(rest)
+        try:
+            if kind == "level":
+                level = f[0]
+            elif kind in ("unit", "u"):
+                unit = {"level": level, "key": f[0], "title": f[1] if len(f) > 1 else ""}
+                unit |= {"words": [], "points": [], "says": [], "r": [], "h": []}
+                units[f[0]] = unit
+            elif kind == "w" and planned:
+                pairs = [word.partition(" ") for word in split(f[1], ";")]
+                unit["words"].append(
+                    (
+                        f[0],
+                        [("", f"{a} {c}".strip()) if a.isascii() else (a, c) for a, _, c in pairs],
+                    )
+                )
+            elif kind == "w":
+                pairs = [word.partition("/") for word in split(rest, ";")]
+                unit["words"].append([(a.strip(), c.strip()) for a, _, c in pairs])
+            elif kind == "g":
+                unit["points"].append({"title": f[0], "text": f[1], "from": len(unit["says"])})
+            elif kind == "s" and planned:
+                unit["says"].append(rest)
+            elif kind == "s":
+                unit["says"].append((f[0], f[1], split(f[2].replace("、", ","), ","), f[3]))
+            elif kind in ("r", "h") and planned:
+                unit[kind].append({"title": f[0], "text": f[1], "questions": []})
+                questions = unit[kind][-1]["questions"]
+            elif kind in ("r", "h"):
+                unit[kind].append(rest)
+            elif kind == "q":
+                questions.append({"ask": f[0], "right": f[1], "wrong": split(f[2], ",")})
+            elif kind in ("t", "x", "o"):
+                unit[kind] = rest
+            else:
+                raise ValueError(f"unknown line kind {kind!r}")
+        except (ValueError, IndexError) as error:
+            raise ValueError(f"more/{name}.txt, line {number}: {error}") from error
+    return units
+
+
+def joined_more(plan: Part, own: Part, code: str) -> Part:
+    """The deeper part of one unit in the form that aditok.course builds from."""
+    how, key = tongue(code), plan["key"]
+    counts = {
+        "groups of words": (len(plan["words"]), len(own["words"])),
+        "sentences": (len(plan["says"]), len(own["says"])),
+        "texts": (len(plan["r"]), len(own["r"])),
+        "recordings": (len(plan["h"]), len(own["h"])),
+    } | {
+        f"words in {title!r}": (len(there), len(here))
+        for (title, there), here in zip(plan["words"], own["words"], strict=False)
+    }
+    for what, (there, here) in counts.items():
+        if there != here:
+            raise ValueError(f"more/{code}/{key}: {here} {what}, not {there}")
+    groups, n = [], 0
+    for (title, meanings), said in zip(plan["words"], own["words"], strict=True):
+        group = []
+        for (picture, english), (word, plural) in zip(meanings, said, strict=True):
+            group.append(
+                {"key": f"{key}-m{n}", "picture": picture, "target": word, "plural": plural}
+                | {"meaning": english}
+                | how.readings(word)
+            )
+            n += 1
+        groups.append({"title": title, "words": group})
+    says = [
+        {"key": f"{key}-m{i}", "target": said, "meaning": meaning, "focus": focus}
+        | {"wrong": wrong, "hint": hint}
+        for i, (meaning, (said, focus, wrong, hint)) in enumerate(
+            zip(plan["says"], own["says"], strict=True)
+        )
+    ]
+    starts = [p["from"] for p in own["points"]] + [len(says)]
+    return {
+        "key": key,
+        "level": plan["level"],
+        "title": plan["title"],
+        "groups": groups,
+        "points": [
+            {"key": f"grammar-{key}-m{i}", "title": point["title"], "text": point["text"]}
+            | {"says": says[starts[i] : starts[i + 1]]}
+            for i, point in enumerate(own["points"])
+        ],
+        **{
+            name: [{**text, "text": told} for text, told in zip(plan[kind], own[kind], strict=True)]
+            for name, kind in (("reads", "r"), ("hears", "h"))
+        },
+        "write": plan.get("t"),
+        "scene": plan.get("x"),
+    }
+
+
+def deepen(units: list[Part], items: list[Part], code: str) -> None:
+    """Adds the lessons of `courses/more/` to a course: to its units, or as new ones after them."""
+    own, how = read_more(code), tongue(code)
+    planned = read_more("plan")
+    unknown = own.keys() - planned.keys()
+    if unknown:
+        raise ValueError(f"more/{code}.txt: not in the plan: {', '.join(sorted(unknown))}")
+    by_key = {unit["key"]: unit for unit in units}
+    for key, plan in planned.items():
+        if key not in own:
+            continue
+        part = joined_more(plan, own[key], code)
+        lessons, teaches = more_lessons(part, how, new=key not in by_key)
+        items += teaches
+        if key in by_key:
+            by_key[key]["lessons"] += lessons
+            continue
+        unit = {
+            "key": key,
+            "cefr": plan["level"],
+            "title": plan["title"],
+            "example": how.gap.join(part["points"][0]["says"][0]["target"].split()),
+            "writing_task": part["write"],
+            "scene": part["scene"],
+            "lessons": lessons,
+            "culture": None,
+        }
+        same = [n for n, x in enumerate(units) if x["cefr"] == plan["level"]]
+        units.insert(same[-1] + 1 if same else len(units), unit)
+
+
 def whole_of(sentence: str) -> str:
     """Japanese and Chinese sentences are written with spaces in the files."""
     return re.sub(r"(?<=[^\x00-\u2e7f]) (?=[^\x00-\u2e7f])", "", sentence)
@@ -273,6 +414,8 @@ def build(code: str, base: str | None = None) -> Part:
         built["culture"] = own[part["key"]].get("c")
         units.append(built)
         items += teaches + items_of(part)
+    if not base:  # the plan of the deeper lessons gives their meanings in English only
+        deepen(units, items, code)
     taught_in = base or "en"
     return {
         "key": f"{code}-from-{taught_in}",

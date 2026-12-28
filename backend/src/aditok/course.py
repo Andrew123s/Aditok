@@ -389,6 +389,97 @@ def build_unit(unit: Part, pictures: Counter[str], how: Tongue = GERMAN) -> Part
     }
 
 
+def more_lessons(part: Part, how: Tongue, new: bool) -> tuple[list[Part], list[Part]]:
+    """The lessons of a deeper unit, and what they teach: words by theme, every grammar point,
+    several texts to read and to hear, and a checkpoint that comes back to all of it."""
+    key, level = part["key"], part["level"]
+    says = [s for point in part["points"] for s in point["says"]]
+    skills = {"listening": f"{key}-listening", "reading": f"{key}-reading"}
+    items: list[Part] = [
+        {"key": skill, "kind": "can_do", "name": f"{name.capitalize()}: {part['title']}"}
+        | {"cefr": level, "detail": {}}
+        for name, skill in skills.items()
+        if new
+    ]
+    made: list[tuple[str, str, Part, list[Part]]] = []
+    check: list[Part] = []
+    for i, group in enumerate(part["groups"]):
+        words = group["words"]
+        meet = [x for n in range(len(words)) for x in word_exercises(words, n, set(), how)]
+        recalled = [recall(words, n, how) for n in range(len(words))]
+        made.append((f"more-words-{i}", group["title"], {"words": words}, meet + recalled))
+        check += recalled[i % 3 :: 5]
+        items += [
+            {"key": f"word-{key_of(w)}", "kind": "word", "name": w["target"], "cefr": level}
+            | {"detail": {**w, "unit": part["title"]}}
+            for w in words
+        ]
+    for i, point in enumerate(part["points"]):
+        item, sentences = [point["key"]], point["says"]
+        items.append(
+            {"key": point["key"], "kind": "grammar", "name": point["title"], "cefr": level}
+            | {"detail": {}}
+        )
+        half = len(sentences) // 2
+        made.append(
+            (
+                f"more-grammar-{i}",
+                point["title"],
+                {"title": point["title"], "text": point["text"]},
+                [choose(s, item, n, how) for n, s in enumerate(sentences)]
+                + [produce("build", s, item, how) for s in sentences[:half]]
+                + [produce("type", s, item, how) for s in sentences[half:]],
+            )
+        )
+        check += [produce("type", s, item, how) for s in sentences[:half][:2]]
+    for name, kind, texts, title in (
+        ("reading", "read", part["reads"], "Read"),
+        ("listening", "listen", part["hears"], "Listen"),
+    ):
+        for i, text in enumerate(texts):
+            questions = [
+                ask(kind, text, q, skills[name], n + i, how)
+                for n, q in enumerate(text["questions"])
+            ]
+            if kind == "listen":
+                questions += [dictate(s, [skills[name]], how) for s in says[i :: len(texts) * 3]]
+            made.append((f"more-{kind}-{i}", f"{title}: {text['title']}", {}, questions))
+    made.append(("more-check", "Checkpoint", {}, check))
+    lessons = [
+        {"key": k, "title": title, "intro": intro, "activities": activities}
+        | {"minutes": max(3, round(len(activities) * 0.5 + words_in(activities) / 120))}
+        for k, title, intro, activities in made
+    ]
+    return lessons, items
+
+
+def words_in(activities: list[Part]) -> int:
+    """How much there is to read or to hear. Questions about one text share it."""
+    texts = {a["body"].get("text") or a["body"].get("speech", "") for a in activities}
+    return sum(len(text.split()) for text in texts)
+
+
+def recall(words: list[Part], n: int, how: Tongue) -> Part:
+    """From the meaning back to the word."""
+    word = words[n]
+    others = [words[(n + step) % len(words)]["target"] for step in (1, 3, 5)]
+    return {
+        "key": f"recall-{key_of(word)}",
+        "kind": "choose",
+        "skill": "vocabulary",
+        "items": [f"word-{key_of(word)}"],
+        "body": {
+            "prompt": f"How do you say: {word['meaning']}?",
+            "before": "",
+            "after": "",
+            "options": turned([word["target"], *others], n + 1),
+            "answer": [word["target"]],
+            "hint": f"That is something else. Think of {word['meaning']}.",
+            "praise": f"Right. {word['target']} is {word['meaning']}.",
+        },
+    }
+
+
 def items_of(unit: Part) -> list[Part]:
     """What the unit teaches: a grammar point, words, and two skills."""
     new: list[tuple[str, str, str, Part]] = [
