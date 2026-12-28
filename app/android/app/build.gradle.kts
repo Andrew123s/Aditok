@@ -9,7 +9,8 @@ plugins {
 
 android {
     namespace = "app.aditok.aditok"
-    compileSdk = flutter.compileSdkVersion
+    // The reminder library asks for this version.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
