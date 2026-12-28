@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from aditok.config import ROOT
-from aditok.content import check, courses, packed
+from aditok.content import check, courses, packed, small
 from aditok.course import Part, Tongue, build_unit, items_of, more_lessons, split
 from aditok.readings import readings
 
@@ -571,7 +571,7 @@ def main() -> None:
             | {"units": len(course["units"]), "file": f"{course['key']}.json"}
         )
         if out:
-            text = json.dumps(written, ensure_ascii=False, separators=(",", ":"))
+            text = json.dumps(small(written), ensure_ascii=False, separators=(",", ":"))
             (out / f"{course['key']}.json").write_text(text + "\n", encoding="utf-8")
         print(f"{course['key']}: {len(course['units'])} units, {', '.join(levels)}")
     if out:

@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'package:uuid/uuid.dart';
+
 import 'store.dart';
 import 'tongue.dart';
 
@@ -37,7 +39,29 @@ class CourseInfo {
 
 /// One course that comes with the app. Built by `aditok-courses` in the backend.
 class Course {
-  factory Course.read(String text) => Course._(jsonDecode(text) as Row);
+  factory Course.read(String text) => Course._(_whole(jsonDecode(text) as Row));
+
+  /// The files leave out the ids of activities, which take much room. This works them out again,
+  /// always the same ones, because a learner's answers are stored under them.
+  static Row _whole(Row j) {
+    final items = [for (final x in j['items']) x['id'] as String];
+    final lessons = [
+      for (final unit in j['units']) ...unit['lessons'],
+      for (final mock in j['mocks'] ?? const []) ...mock['parts'],
+    ];
+    for (final lesson in lessons) {
+      for (final a in lesson['activities']) {
+        if (a['id'] != null) continue;
+        final id = _idOf('${lesson['id']}/${a['key']}');
+        a['id'] = id;
+        a['version_id'] = _idOf('$id/1');
+        a['items'] = [for (final n in a['items']) items[n]];
+      }
+    }
+    return j;
+  }
+
+  static String _idOf(String name) => const Uuid().v5(Namespace.url.value, 'aditok/$name');
 
   Course._(Row j)
     : id = j['id'],

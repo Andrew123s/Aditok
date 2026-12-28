@@ -245,6 +245,7 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
     def activity(lesson_id: UUID, a: dict[str, Any]) -> dict[str, Any]:
         activity_id = stable_id(str(lesson_id), a["key"])
         return {
+            "key": a["key"],
             "id": str(activity_id),
             "version_id": str(stable_id(str(activity_id), "1")),
             "kind": a["kind"],
@@ -308,6 +309,18 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
         "scenes": scenes,
         **({"mocks": mocks} if mocks else {}),
     }
+
+
+def small(course: dict[str, Any]) -> dict[str, Any]:
+    """A packed course without the ids that the app can work out itself. They are random letters,
+    which no compression makes smaller: they were half of what a course took in the app."""
+    places = {item["id"]: n for n, item in enumerate(course["items"])}
+    lessons = [x for unit in course["units"] for x in unit["lessons"]]
+    for lesson in lessons + [x for mock in course.get("mocks", []) for x in mock["parts"]]:
+        for a in lesson["activities"]:
+            del a["id"], a["version_id"]
+            a["items"] = [places[item] for item in a["items"]]
+    return course
 
 
 def main() -> None:
