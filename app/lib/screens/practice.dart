@@ -229,14 +229,18 @@ class _WritingScreenState extends State<WritingScreen> {
       children: [
         Panel(
           color: p.lilac,
-          child: Text(task, style: Theme.of(context).textTheme.titleMedium),
+          child: Text(
+            task,
+            textDirection: directionOf(task),
+            style: Theme.of(context).textTheme.titleMedium,
+          ),
         ),
         const SizedBox(height: 14),
         TextField(
           controller: _text,
           minLines: 5,
           maxLines: 12,
-          maxLength: 1500,
+          maxLength: 2200, // An exam can ask for 250 words.
           textDirection: study.direction,
           decoration: field(p, 'Write here in ${study.name}'),
         ),

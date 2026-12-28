@@ -584,10 +584,17 @@ class _ExerciseViewState extends State<ExerciseView> {
       if (e.title.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 10),
-          child: Text(e.title, style: Theme.of(context).textTheme.titleMedium),
+          child: Text(
+            e.title,
+            textDirection: directionOf(e.title),
+            style: Theme.of(context).textTheme.titleMedium,
+          ),
         ),
       if (e.task.isNotEmpty)
-        Padding(padding: const EdgeInsets.only(bottom: 10), child: Text(e.task)),
+        Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Text(e.task, textDirection: directionOf(e.task)),
+        ),
       if (!_long) ..._text,
       if (e.sound)
         Padding(
@@ -632,7 +639,11 @@ class _ExerciseViewState extends State<ExerciseView> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(prompt, style: display(23, color: p.ink)),
+            Text(
+              prompt,
+              textDirection: directionOf(prompt),
+              style: display(23, color: p.ink),
+            ),
             if (e.word != null)
               Padding(
                 padding: const EdgeInsets.only(top: 4),

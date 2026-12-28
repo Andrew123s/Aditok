@@ -167,6 +167,12 @@ void main() {
     expect(find.text('Your results'), findsOneWidget);
   });
 
+  test('a line runs the way its first word does', () {
+    expect(directionOf('١) ماذا قالت؟'), TextDirection.rtl);
+    expect(directionOf('What does "سلام" mean?'), TextDirection.ltr);
+    expect(directionOf('15. Привет!'), TextDirection.ltr);
+  });
+
   testWidgets('a word in a text can be tapped, in Chinese too', (tester) async {
     await open(tester);
     await press(tester, 'Choose a language');

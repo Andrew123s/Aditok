@@ -31,6 +31,13 @@ extension Script on Study {
   };
 }
 
+/// The way a line runs that can be in English or in the language that is learned. An Arabic one read
+/// from the left has its full stop at the wrong end.
+TextDirection directionOf(String text) =>
+    RegExp(r'^\P{L}*[\u0600-\u06ff]', unicode: true).hasMatch(text)
+    ? TextDirection.rtl
+    : TextDirection.ltr;
+
 /// Chinese and Japanese share signs that they draw differently, so the script is named.
 Locale localeOf(String code) =>
     code == 'zh' ? const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans') : Locale(code);

@@ -390,7 +390,7 @@ class _ResultPage extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(m.prompt),
+                    Text(m.prompt, textDirection: directionOf(m.prompt)),
                     if (m.sentence.isNotEmpty) Spoken(m.sentence),
                     const SizedBox(height: 6),
                     Text('Right: ${m.right}', style: const TextStyle(fontWeight: FontWeight.w700)),
