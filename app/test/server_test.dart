@@ -1,39 +1,15 @@
-import 'package:aditok/api.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:aditok/screens/nav.dart';
-import 'package:aditok/server.dart';
 import 'package:aditok/session.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
-import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
 import 'engine_test.dart' show MemoryKeys, germanA1, readCourseFile;
 import 'support.dart';
-
-/// The app as it is on a phone, without a server and without internet.
-class _Phone implements Server, TokenStore {
-  _Phone(this.engine);
-
-  final Engine engine;
-
-  @override
-  bool get isOwn => true;
-
-  @override
-  Future<Uri> find() async => Uri.parse('http://aditok');
-
-  @override
-  Future<String?> saved() async => engine.hasLearner ? 'here' : null;
-
-  @override
-  Future<void> save(String? token) async {}
-}
 
 void main() {
   setUpAll(loadFonts);
@@ -42,21 +18,13 @@ void main() {
   late bool online;
 
   Session phone(Store store) {
-    SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
     final internet = MockClient(
       (request) async => online
           ? http.Response('{}', request.headers['authorization'] == 'Bearer good' ? 200 : 401)
           : throw http.ClientException('offline'),
     );
-    final here = _Phone(
+    return phoneSession(
       Engine(store: store, shelf: [germanA1], read: readCourseFile, http: internet, keys: keys),
-    );
-    return Session(
-      api: Api(here.engine),
-      server: here,
-      tokens: here,
-      settings: SharedPreferencesAsync(),
-      sounds: FakeSounds(),
     );
   }
 

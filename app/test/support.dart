@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:aditok/api.dart';
+import 'package:aditok/engine/engine.dart';
 import 'package:aditok/main.dart';
 import 'package:aditok/screens/nav.dart';
 import 'package:aditok/server.dart';
@@ -9,7 +10,7 @@ import 'package:aditok/session.dart';
 import 'package:aditok/sound.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart' show Navigator, NavigatorState;
+import 'package:material_ui/material_ui.dart' show Navigator, NavigatorState, Scrollable;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -128,7 +129,21 @@ class FakeServer {
         return http.Response('', 204);
       case 'GET /v1/courses':
         reply = [
-          {'id': 'c1'},
+          {
+            'id': 'c1',
+            'language_code': 'de',
+            'name': 'German',
+            'own_name': 'Deutsch',
+            'taught_in_name': 'English',
+            'taught_in_own': 'English',
+            'articles': ['der', 'die', 'das'],
+            'levels': ['Pre-A1', 'A1', 'A2'],
+            'current': true,
+            'begun': true,
+            'level': 'A1',
+            'lessons_done': 1,
+            'lessons_total': 2,
+          },
         ];
       case 'POST /v1/enrolments':
         reply = {'id': 'e1'};
@@ -233,6 +248,7 @@ class FakeServer {
       ('POST', ['turns', _, 'dispute']) => 'nothing',
       ('POST', ['writings']) => 'writing',
       ('POST', ['placement']) => 'placed',
+      ('POST', ['placement', 'check']) => 'wrong',
       ('POST', ['words', _, 'review']) || ('POST', ['words']) => 'nothing',
       ('GET', [final only]) => only,
       _ => '',
@@ -240,6 +256,7 @@ class FakeServer {
     return switch (name) {
       'nothing' => <String, Object>{},
       'placed' => {'first_unit': 1, 'title': 'Numbers and details'},
+      'wrong' => {'right': false},
       'again' => {'heard': 'Ich habe einen Bruder.', 'right': true},
       'turn' when !clearSpeech => {'unclear': true},
       _ => replies[name],
@@ -256,6 +273,40 @@ class FakeServer {
       sounds: sounds,
     );
   }
+}
+
+/// The app as it is on a phone, without a server and without internet.
+class PhoneServer implements Server, TokenStore {
+  PhoneServer(this.engine);
+
+  final Engine engine;
+
+  @override
+  bool get isOwn => true;
+
+  @override
+  Future<Uri> find() async {
+    await engine.open();
+    return Uri.parse('http://aditok');
+  }
+
+  @override
+  Future<String?> saved() async => engine.hasLearner ? 'here' : null;
+
+  @override
+  Future<void> save(String? token) async {}
+}
+
+Session phoneSession(Engine engine) {
+  SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
+  final here = PhoneServer(engine);
+  return Session(
+    api: Api(engine),
+    server: here,
+    tokens: here,
+    settings: SharedPreferencesAsync(),
+    sounds: FakeSounds(),
+  );
 }
 
 Future<void> loadFonts() async {
@@ -312,6 +363,13 @@ Future<void> back(WidgetTester tester) async {
 /// Scrolls to something and taps it.
 Future<void> press(WidgetTester tester, String label) async {
   await tester.pumpAndSettle();
+  if (find.text(label).evaluate().isEmpty) {
+    await tester.scrollUntilVisible(
+      find.text(label),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+  }
   final shown = find.text(label).hitTestable();
   final target = shown.evaluate().isEmpty ? find.text(label).last : shown.last;
   await tester.ensureVisible(target);

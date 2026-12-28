@@ -76,12 +76,12 @@ class _LanguageScreenState extends State<LanguageScreen> {
 
   void _pick(List<Study> all, Study study) {
     final same = all.where((s) => s.code == study.code).toList();
-    _open(same.length > 1 ? _BaseScreen(studies: same, then: _level) : _levelOf(study));
+    same.length > 1 ? _open(_BaseScreen(studies: same, then: _level)) : _level(study);
   }
 
-  void _level(Study study) => _open(_levelOf(study));
-
-  Widget _levelOf(Study study) => LevelScreen(study: study, then: widget.then);
+  void _level(Study study) => study.levels.length > 1
+      ? _open(LevelScreen(study: study, then: widget.then))
+      : widget.then(context, (study: study, level: null));
 
   @override
   Widget build(BuildContext context) {

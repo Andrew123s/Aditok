@@ -125,7 +125,6 @@ void main() {
     await go(tester, Area.learn);
     await press(tester, 'Find my starting point');
     await press(tester, 'I do not know');
-    await press(tester, 'Stop here and show my starting point');
     expect(find.text('Numbers and details'), findsOneWidget);
   });
 
