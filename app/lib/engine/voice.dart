@@ -21,6 +21,9 @@ abstract interface class Voice {
 
 /// Writes down what was said without a language model that would repair the grammar.
 abstract interface class Ears {
+  /// False while its model has not been downloaded.
+  bool get ready;
+
   /// Loads what is needed ahead of the first recording.
   void warm();
 
@@ -28,7 +31,7 @@ abstract interface class Ears {
   Future<String?> hear(Uint8List wav);
 }
 
-const _voiceFiles = [
+const voiceFiles = [
   'duration_predictor.int8.onnx',
   'text_encoder.int8.onnx',
   'vector_estimator.int8.onnx',
@@ -50,15 +53,15 @@ const smallVoices = {
   ],
   'sw': ['sw-model.onnx', 'sw-tokens.txt'],
 };
-const _earFiles = ['model.int8.onnx', 'tokens.txt'];
+const earFiles = ['model.int8.onnx', 'tokens.txt'];
 
-bool _all(String folder, List<String> names) =>
+bool allThere(String folder, Iterable<String> names) =>
     names.every((name) => File('$folder/$name').existsSync());
 
 /// Mara's own voice where the device is quick enough for it, and otherwise the voice that the
 /// device came with. It sounds plainer, but it answers at once.
 class QuickVoice implements Voice {
-  QuickVoice(this._own, this._pace, this._system) {
+  QuickVoice(this._own, this._pace, this._system, [this._installed = const {}]) {
     _choice.ignore(); // Starts it, so that the answer is there before the first sentence.
   }
 
@@ -73,6 +76,9 @@ class QuickVoice implements Voice {
 
   /// Null when the device has no voice for the language.
   final Future<Uint8List?> Function(String text, String language, {required bool slow}) _system;
+
+  /// The languages that the device has a voice of its own for.
+  final Set<String> _installed;
   bool? _quick;
   late final Future<bool> _choice = _pace.then(
     (pace) => _quick = pace <= _slowest,
@@ -80,10 +86,13 @@ class QuickVoice implements Voice {
   );
 
   @override
-  bool speaks(String language) => _own.speaks(language);
+  bool speaks(String language) => _own.speaks(language) || _installed.contains(language);
 
   @override
   Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) async {
+    if (!_own.speaks(language)) {
+      return await _system(text, language, slow: slow) ?? (throw StateError('no voice'));
+    }
     if (smallVoices.containsKey(language)) {
       return _own.say(text, language, slow: slow, speaker: speaker);
     }
@@ -96,17 +105,35 @@ class QuickVoice implements Voice {
 /// Supertonic 3 on this device, with the same speaker and pace as on the server, and beside it the
 /// small voices for the languages it cannot speak.
 class DeviceVoice implements Voice {
-  DeviceVoice._(String folder)
-    : _worker = _Worker(_speaker, folder)..warm(),
-      _small = {
-        for (final MapEntry(key: language, value: files) in smallVoices.entries)
-          if (_all(folder, files))
-            language: _Worker(language == 'zh' ? _chinese : _swahili, folder),
-      };
+  DeviceVoice(this._folder) {
+    look();
+  }
 
   /// Null when the voice is not in this folder. Otherwise it starts to load.
   static DeviceVoice? from(String? folder) =>
-      folder != null && _all(folder, _voiceFiles) ? DeviceVoice._(folder) : null;
+      folder != null && allThere(folder, voiceFiles) ? DeviceVoice(folder) : null;
+
+  final String _folder;
+  _Worker? _worker;
+  final _small = <String, _Worker>{};
+
+  /// Finds out which voices are in the folder now. On a phone they come and go.
+  void look() {
+    final here = allThere(_folder, voiceFiles);
+    if (!here) {
+      _worker = null;
+    } else if (_worker == null) {
+      final worker = _worker = _Worker(_speaker, _folder)..warm();
+      if (!_pace.isCompleted) _pace.complete(_measure(worker));
+    }
+    for (final MapEntry(key: language, value: files) in smallVoices.entries) {
+      if (allThere(_folder, files)) {
+        _small[language] ??= _Worker(language == 'zh' ? _chinese : _swahili, _folder);
+      } else {
+        _small.remove(language);
+      }
+    }
+  }
 
   static const _kept = 40;
 
@@ -116,29 +143,29 @@ class DeviceVoice implements Voice {
   };
 
   /// Seconds of work for one second of speech, once the voice is loaded.
-  late final Future<double> pace = _measure();
+  Future<double> get pace => _pace.future;
+  final _pace = Completer<double>();
 
-  Future<double> _measure() async {
-    await _worker.ask(null);
+  static Future<double> _measure(_Worker worker) async {
+    await worker.ask(null);
     final clock = Stopwatch()..start();
-    final sound = await _worker.ask(('Guten Tag, ich bin Mara.', 'de', false, 1)) as Uint8List;
+    final sound = await worker.ask(('Guten Tag, ich bin Mara.', 'de', false, 1)) as Uint8List;
     final seconds = clock.elapsedMilliseconds / 1000;
     final rate = ByteData.sublistView(sound).getUint32(28, Endian.little);
     return seconds / ((sound.length - 44) / rate);
   }
 
-  final _Worker _worker;
-  final Map<String, _Worker> _small;
   final _said = <(String, String, bool, int), Future<Uint8List>>{};
 
   @override
-  bool speaks(String language) => _spoken.contains(language) || _small.containsKey(language);
+  bool speaks(String language) =>
+      _small.containsKey(language) || _worker != null && _spoken.contains(language);
 
   @override
   Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) {
     final key = (text, language, slow, speaker);
     final known =
-        _said.remove(key) ?? (_small[language] ?? _worker).ask(key).then((x) => x! as Uint8List);
+        _said.remove(key) ?? (_small[language] ?? _worker!).ask(key).then((x) => x! as Uint8List);
     _said[key] = known;
     if (_said.length > _kept) _said.remove(_said.keys.first);
     return known;
@@ -146,7 +173,7 @@ class DeviceVoice implements Voice {
 
   static Object? Function(Object?) _speaker(String folder) {
     so.initBindings();
-    String at(int n) => '$folder/${_voiceFiles[n]}';
+    String at(int n) => '$folder/${voiceFiles[n]}';
     final model = so.OfflineTts(
       so.OfflineTtsConfig(
         model: so.OfflineTtsModelConfig(
@@ -236,20 +263,30 @@ Object? Function(Object?) _swahili(String folder) {
 
 /// NVIDIA's German FastConformer on this device.
 class DeviceEars implements Ears {
-  DeviceEars._(String folder) : _worker = _Worker(_listener, folder);
+  DeviceEars(this._folder) {
+    look();
+  }
 
   static DeviceEars? from(String? folder) =>
-      folder != null && _all(folder, _earFiles) ? DeviceEars._(folder) : null;
+      folder != null && allThere(folder, earFiles) ? DeviceEars(folder) : null;
 
-  final _Worker _worker;
+  final String _folder;
+  _Worker? _worker;
+
+  /// Finds out whether the model is in the folder now.
+  void look() =>
+      _worker = allThere(_folder, earFiles) ? _worker ?? _Worker(_listener, _folder) : null;
 
   @override
-  void warm() => _worker.warm();
+  bool get ready => _worker != null;
+
+  @override
+  void warm() => _worker?.warm();
 
   @override
   Future<String?> hear(Uint8List wav) async {
     try {
-      return await _worker.ask(wav) as String?;
+      return await _worker?.ask(wav) as String?;
     } on StateError {
       return null; // The hosted listeners are still there.
     }
@@ -260,8 +297,8 @@ class DeviceEars implements Ears {
     final model = so.OfflineRecognizer(
       so.OfflineRecognizerConfig(
         model: so.OfflineModelConfig(
-          nemoCtc: so.OfflineNemoEncDecCtcModelConfig(model: '$folder/${_earFiles[0]}'),
-          tokens: '$folder/${_earFiles[1]}',
+          nemoCtc: so.OfflineNemoEncDecCtcModelConfig(model: '$folder/${earFiles[0]}'),
+          tokens: '$folder/${earFiles[1]}',
           numThreads: _threads,
           debug: false,
         ),

@@ -34,6 +34,9 @@ http.Response _says(Object data) => http.Response(
 );
 
 class _SlowEars implements Ears {
+  @override
+  bool get ready => true;
+
   final heard = Completer<String?>();
 
   @override

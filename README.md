@@ -47,12 +47,7 @@ uv run uvicorn --factory aditok.main:create_app --port 8000
 
 ## Build the Android app
 
-Put Mara's voice into the app once (about 300 MB, not in the repository). Without it the app works, but silently:
-
-```sh
-cd backend
-uv run aditok-voice ../app/android/app/src/main/assets/voice
-```
+The app holds no speech models. On the phone a learner downloads the voice for their language once (`app/lib/engine/packs.dart`), from the same releases that `aditok-voice` installs on a computer. Until then the phone's own voice reads aloud. Change both lists together.
 
 ```sh
 cd app

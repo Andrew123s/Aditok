@@ -25,6 +25,9 @@ class MemoryKeys implements KeyRing {
 }
 
 class ScriptedEars implements Ears {
+  @override
+  bool get ready => true;
+
   String? next;
 
   @override

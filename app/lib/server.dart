@@ -9,6 +9,7 @@ import 'package:path_provider/path_provider.dart';
 import 'api.dart';
 import 'engine/course.dart';
 import 'engine/engine.dart';
+import 'engine/packs.dart';
 import 'engine/store.dart';
 import 'engine/voice.dart';
 import 'session.dart';
@@ -17,6 +18,9 @@ import 'session.dart';
 abstract interface class Server {
   /// Whether it runs on this device, for this learner alone. Then it needs the learner's own keys.
   bool get isOwn;
+
+  /// The speech models that this device downloads. Null where they came with the app.
+  Packs? get packs;
 
   Future<Uri> find();
 }
@@ -29,6 +33,9 @@ class FixedServer implements Server {
 
   @override
   bool get isOwn => false;
+
+  @override
+  Packs? get packs => null;
 
   @override
   Future<Uri> find() async => address;
@@ -63,6 +70,9 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   bool get isOwn => true;
 
   @override
+  Packs? packs;
+
+  @override
   Future<Uri> find() async {
     try {
       _engine ??= await _open();
@@ -79,44 +89,52 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   Future<Engine> _open() async {
     final folder = _home ?? await getApplicationSupportDirectory();
     await folder.create(recursive: true);
-    final models = await _models();
+    final shelf = CourseInfo.read(await rootBundle.loadString('assets/course/courses.json'));
+    final (voice, ears) = await _speech({for (final course in shelf) course.languageCode});
     final engine = Engine(
       store: Store('${folder.path}/aditok.db'),
-      shelf: CourseInfo.read(await rootBundle.loadString('assets/course/courses.json')),
+      shelf: shelf,
       read: (file) => rootBundle.loadString('assets/course/$file', cache: false),
       http: _internet,
       keys: SecureKeys(),
-      voice: _voice(DeviceVoice.from(models)),
-      ears: DeviceEars.from(models),
+      voice: voice,
+      ears: ears,
     );
     await engine.open();
     return engine;
   }
 
-  static Voice? _voice(DeviceVoice? own) =>
-      own != null && Platform.isAndroid ? QuickVoice(own, own.pace, _systemVoice) : own;
-
-  static Future<Uint8List?> _systemVoice(String text, String language, {required bool slow}) async {
-    try {
-      return await _files.invokeMethod<Uint8List>('say', {
-        'text': text,
-        'language': language,
-        'slow': slow,
-      });
-    } on PlatformException catch (error) {
-      debugPrint('$error');
-      return null;
+  /// On a computer the models are beside the program. A phone downloads them, and speaks with the
+  /// voice it came with until then.
+  Future<(Voice?, Ears?)> _speech(Set<String> languages) async {
+    if (!Platform.isAndroid && !Platform.isIOS) {
+      final folder = '${File(Platform.resolvedExecutable).parent.path}/voice';
+      return (DeviceVoice.from(folder), DeviceEars.from(folder));
     }
+    final folder =
+        await _ask<String>('folder') ?? '${(await getApplicationSupportDirectory()).path}/voice';
+    final own = DeviceVoice(folder), ears = DeviceEars(folder);
+    packs = Packs(
+      folder,
+      _internet,
+      changed: () {
+        own.look();
+        ears.look();
+      },
+    );
+    final installed = await _ask<List<Object?>>('voices', {
+      'languages': [...languages],
+    }).timeout(const Duration(seconds: 3), onTimeout: () => null);
+    return (QuickVoice(own, own.pace, _systemVoice, {...?installed?.cast<String>()}), ears);
   }
 
-  /// Where the voice is: beside the program on a computer, and on a phone where it was unpacked,
-  /// which happens once. Null in a build without it.
-  Future<String?> _models() async {
-    if (!Platform.isAndroid && !Platform.isIOS) {
-      return '${File(Platform.resolvedExecutable).parent.path}/voice';
-    }
+  static Future<Uint8List?> _systemVoice(String text, String language, {required bool slow}) =>
+      _ask('say', {'text': text, 'language': language, 'slow': slow});
+
+  /// Null when this phone cannot do it.
+  static Future<T?> _ask<T>(String what, [Object? how]) async {
     try {
-      return await _files.invokeMethod<String>('voice');
+      return await _files.invokeMethod<T>(what, how);
     } on MissingPluginException {
       return null;
     } on PlatformException catch (error) {

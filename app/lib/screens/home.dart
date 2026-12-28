@@ -1,12 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../engine/packs.dart';
 import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'nav.dart';
 import 'placement.dart';
+import 'voice.dart';
 
 String greeting(DateTime now) => switch (now.hour) {
   >= 4 && < 12 => 'Good morning',
@@ -94,6 +96,15 @@ class _HomeScreenState extends State<HomeScreen> {
               detail: 'Choose a scene and speak ${study.name}',
               onTap: () => nav.open(Area.speak),
             ),
+            if (widget.session.voiceMissing)
+              IconRow(
+                tile: IconTile(Icons.record_voice_over_outlined, color: p.lilac),
+                title: "Get Mara's voice",
+                detail:
+                    '${megabytes(voicePackOf(study.code).bytes)}, once. '
+                    '${widget.session.can.speaks ? 'Until then your phone reads aloud' : 'Until then the lessons are silent'}',
+                onTap: () => nav.show(VoiceScreen(session: widget.session)),
+              ),
             if (data.lessonsDone == 0)
               IconRow(
                 tile: IconTile(Icons.signpost_outlined, color: p.lilac),

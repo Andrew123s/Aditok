@@ -435,7 +435,7 @@ class Engine extends http.BaseClient {
   Row get _abilities => {
     'mara': _gateway.talkers.isNotEmpty,
     'corrections': _gateway.talkers.length >= agree,
-    'hears': _gateway.listeners.isNotEmpty || _ears != null,
+    'hears': _gateway.listeners.isNotEmpty || (_ears?.ready ?? false),
     'speaks': voice?.speaks(_current?.course.tongue.code ?? 'de') ?? false,
     'sees': _gateway.talkers.any((p) => p.sees),
   };

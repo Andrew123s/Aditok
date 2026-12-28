@@ -44,6 +44,14 @@ class SystemVoice(context: Context) {
             .maxWithOrNull(compareBy({ it.quality }, { -it.latency }))
     }
 
+    /** Those of the languages that this phone can read aloud. Not on the main thread. */
+    @Synchronized
+    fun knows(languages: List<String>): List<String> =
+        if (!opened.await(5, TimeUnit.SECONDS) || !works) emptyList()
+        else languages.filter { best.getOrPut(it) { find(it) } != null }
+
+    private var listens = false
+
     private fun Locale.isO3() = runCatching { isO3Language }.getOrDefault(language)
 
     private fun listen() =
@@ -69,7 +77,8 @@ class SystemVoice(context: Context) {
     @Synchronized
     fun say(text: String, language: String, slow: Boolean): ByteArray? {
         if (!opened.await(5, TimeUnit.SECONDS) || !works) return null
-        if (best.isEmpty()) listen()
+        if (!listens) listen()
+        listens = true
         val voice = best.getOrPut(language) { find(language) } ?: return null
         if (engine.setVoice(voice) != TextToSpeech.SUCCESS) return null
         val id = "aditok-${count.incrementAndGet()}"

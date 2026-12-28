@@ -157,7 +157,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             detail: 'Minutes a day and an end date',
             onTap: () => nav.show(GoalScreen(session: session)),
           ),
-          if (session.can.speaks || study.varieties.isNotEmpty)
+          if (session.can.speaks || session.packs != null || study.varieties.isNotEmpty)
             IconRow(
               tile: IconTile(Icons.record_voice_over_outlined, color: p.rose),
               title: 'Voice and region',

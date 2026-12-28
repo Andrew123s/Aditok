@@ -9,6 +9,7 @@ import 'package:uuid/uuid.dart';
 import 'api.dart';
 import 'server.dart';
 import 'engine/melody.dart';
+import 'engine/packs.dart';
 import 'reminders.dart';
 import 'sound.dart';
 
@@ -84,6 +85,8 @@ class Session extends ChangeNotifier {
       street = await settings.getBool('street') ?? street;
       remindAt = await settings.getInt('remind_at');
       api.base = await server.find();
+      packs?.removeListener(_packsChanged);
+      packs?.addListener(_packsChanged);
       api.token = await tokens.saved();
       if (api.token == null) {
         stage = Stage.signedOut;
@@ -103,6 +106,18 @@ class Session extends ChangeNotifier {
 
   /// Whether the learner's own keys open the AI services.
   bool get usesOwnKeys => server.isOwn;
+
+  /// The speech models that this device downloads. Null where they came with the app.
+  Packs? get packs => server.packs;
+
+  /// Mara's own voice for this language is still to be downloaded.
+  bool get voiceMissing => !(packs?.has(voicePackOf(study.code)) ?? true);
+
+  Future<void> _packsChanged() async {
+    if (packs!.busy || stage != Stage.ready) return;
+    can = Abilities(await api.call('GET', '/abilities'));
+    notifyListeners();
+  }
 
   Future<void> _load() async {
     final me = await api.call('GET', '/me') as Json;

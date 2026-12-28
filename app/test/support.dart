@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:aditok/api.dart';
 import 'package:aditok/engine/engine.dart';
+import 'package:aditok/engine/packs.dart';
 import 'package:aditok/main.dart';
 import 'package:aditok/screens/nav.dart';
 import 'package:aditok/server.dart';
@@ -283,9 +284,12 @@ class FakeServer {
 
 /// The app as it is on a phone, without a server and without internet.
 class PhoneServer implements Server, TokenStore {
-  PhoneServer(this.engine);
+  PhoneServer(this.engine, [this.packs]);
 
   final Engine engine;
+
+  @override
+  final Packs? packs;
 
   @override
   bool get isOwn => true;
@@ -303,9 +307,9 @@ class PhoneServer implements Server, TokenStore {
   Future<void> save(String? token) async {}
 }
 
-Session phoneSession(Engine engine) {
+Session phoneSession(Engine engine, [Packs? packs]) {
   SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
-  final here = PhoneServer(engine);
+  final here = PhoneServer(engine, packs);
   return Session(
     api: Api(engine),
     server: here,

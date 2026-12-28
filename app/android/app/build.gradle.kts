@@ -48,11 +48,6 @@ android {
         }
     }
 
-    // Speech models are stored as they are, so their size is known and copying them is quick.
-    androidResources {
-        noCompress += listOf("onnx", "fst", "bin", "json", "txt")
-    }
-
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName(if (signing != null) "release" else "debug")
