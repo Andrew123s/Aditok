@@ -628,6 +628,7 @@ class MockExam {
   MockExam(Json j)
     : id = j['id'],
       name = j['name'],
+      note = j['note'],
       parts = [
         for (final x in j['parts'])
           (
@@ -648,6 +649,9 @@ class MockExam {
       ];
 
   final String id, name;
+
+  /// How it differs from the real one. Empty when it is as long and has the same parts.
+  final String note;
   final List<({String key, String title, int questions, int minutes})> parts;
 
   /// The amount is words to write or minutes to speak.

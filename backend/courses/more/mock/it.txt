@@ -1,0 +1,118 @@
+# In the shape of the CILS Uno B1. Every text and question here is Aditok's own. The format is explained in de.txt.
+
+exam B1 | CILS Uno B1
+
+part listening | 30
+
+h Prova 1: Dialogo 1 | Ascolta il dialogo e scegli la risposta giusta. | Buongiorno, vorrei cambiare questo maglione. Certo, signora. Ha lo scontrino? Sì, eccolo. È un regalo per mio marito, ma le maniche sono troppo corte. Purtroppo la taglia più grande è finita in blu. Ce l'ho in grigio. No, il grigio non gli piace. Allora posso farle un buono, valido sei mesi. Va bene, tornerò con lui.
+q La signora alla fine | prende il maglione grigio; accetta un buono; riceve i soldi | accetta un buono
+h Prova 1: Dialogo 2 | Ascolta il dialogo e scegli la risposta giusta. | Pronto, Studio medico Ferri. Buongiorno, ho un appuntamento domani alle nove, ma mio figlio ha la febbre e non posso lasciarlo solo. Vuole spostarlo a giovedì? Giovedì lavoro fino alle sei. Allora alle sei e mezza, è l'ultimo posto. Perfetto, grazie mille. Mi raccomando, porti gli esami del sangue.
+q L'uomo telefona perché | suo figlio ha bisogno del medico; vuole cambiare il giorno della visita; ha perso gli esami | vuole cambiare il giorno della visita
+h Prova 1: Dialogo 3 | Ascolta il dialogo e scegli la risposta giusta. | Scusi, questo autobus va allo stadio? No, deve prendere il dodici. Ma oggi c'è la partita e il centro è chiuso al traffico. E allora come faccio? A piedi ci vogliono venti minuti. Oppure c'è la metropolitana, due fermate. Con questo caldo prendo la metro. La stazione è proprio dietro la chiesa.
+q Il signore decide di | andare a piedi; aspettare il dodici; usare la metropolitana | usare la metropolitana
+h Prova 1: Dialogo 4 | Ascolta il dialogo e scegli la risposta giusta. | Allora, com'era il ristorante nuovo? Guarda, il cibo era ottimo, soprattutto il pesce. Però abbiamo aspettato un'ora! Un'ora? E il conto? Meno di quanto pensassi. Il cameriere si è scusato e ci ha offerto il dolce. Ci torneresti? Sì, ma non di sabato sera.
+q Secondo la donna, il problema del ristorante è | il servizio lento; il prezzo; la qualità del pesce | il servizio lento
+h Prova 1: Dialogo 5 | Ascolta il dialogo e scegli la risposta giusta. | Professoressa, posso consegnare la relazione lunedì? Il termine era oggi, Matteo. Lo so, ma il computer si è rotto e ho perso tutto. Non ne avevi una copia? Solo della prima parte. Va bene, consegnami oggi la prima parte e il resto lunedì. Ma la prossima volta salva il lavoro due volte!
+q Matteo oggi deve | consegnare una parte del lavoro; comprare un computer; ricominciare da capo | consegnare una parte del lavoro
+h Prova 1: Dialogo 6 | Ascolta il dialogo e scegli la risposta giusta. | Ciao Giulia, vieni in piscina domenica? Mi piacerebbe, ma ho promesso a mia nonna di aiutarla in giardino. Tutto il giorno? No, la mattina. Ma poi lei cucina sempre per dieci persone e non riesco più a muovermi! Allora passiamo a prenderti alle quattro. D'accordo, alle quattro avrò digerito.
+q Domenica pomeriggio Giulia | lavora in giardino; va in piscina; cucina con la nonna | va in piscina
+h Prova 1: Dialogo 7 | Ascolta il dialogo e scegli la risposta giusta. | Buongiorno, chiamo per l'appartamento in via Verdi. È ancora libero? Sì, ma da agosto. Il prezzo comprende il riscaldamento? No, solo l'acqua e la pulizia delle scale. E si possono tenere animali? Un gatto sì, un cane grande preferirei di no. Io ho un pappagallo. Un pappagallo? Mah, se non canta di notte!
+q Nel prezzo dell'appartamento è compresa | l'acqua; l'elettricità; il riscaldamento | l'acqua
+
+h Prova 2: Una libreria su quattro ruote | Ascolta l'intervista alla radio e scegli la risposta giusta. | Giornalista: Oggi è con noi Silvia Conti, che gira i paesi dell'Appennino con un furgone pieno di libri. Silvia, com'è cominciata? Silvia: Lavoravo in una grande libreria di Bologna. Quando ha chiuso, il padrone mi ha regalato duemila libri che non sapeva dove mettere. Li ho portati nel garage di mio padre, e lui dopo un mese mi ha detto: o vanno via i libri, o vai via tu! Così ho comprato un vecchio furgone che vendeva panini. Giornalista: E si sente ancora l'odore? Silvia: Solo d'estate. I bambini dicono che i miei libri fanno venire fame. Giornalista: Chi sono i suoi clienti? Silvia: Pensavo di vendere soprattutto agli anziani. Invece vengono moltissimi ragazzi, perché nei loro paesi non c'è niente e l'autobus passa due volte al giorno. Con loro parlo anche di altro, della scuola, degli amori. Giornalista: Si riesce a vivere così? Silvia: Con i libri da soli, no. D'inverno, quando le strade sono ghiacciate, sto ferma tre mesi e traduco dall'inglese. Ma alcuni comuni mi pagano per leggere storie nelle scuole, e questo aiuta. Giornalista: Un ricordo speciale? Silvia: Un signore di ottantasei anni che non sapeva leggere. Comprava ogni mese un libro e se lo faceva leggere dal nipote. L'anno scorso, a Natale, mi ha scritto un biglietto. Tre righe, con le lettere storte. Aveva imparato. Ce l'ho attaccato sul vetro del furgone. Giornalista: Progetti? Silvia: Vorrei un secondo furgone, ma guidato da un'altra persona. Io due non li posso guidare!
+q Silvia ha ricevuto i libri | da suo padre; dal suo vecchio datore di lavoro; da un comune | dal suo vecchio datore di lavoro
+q Il padre di Silvia | voleva liberare il garage; vendeva panini; le ha comprato il furgone | voleva liberare il garage
+q Silvia non si aspettava | tanti clienti anziani; tanti clienti giovani; tanti turisti | tanti clienti giovani
+q In inverno Silvia | visita più paesi; lavora in una libreria; fa la traduttrice | fa la traduttrice
+q Alcuni comuni la pagano per | leggere nelle scuole; insegnare inglese; aprire una biblioteca | leggere nelle scuole
+q Il signore di ottantasei anni | ha scritto un libro; ha imparato a leggere e scrivere; ha regalato un furgone | ha imparato a leggere e scrivere
+q Per il futuro Silvia vorrebbe | smettere di viaggiare; tornare a Bologna; lavorare insieme a qualcuno | lavorare insieme a qualcuno
+
+h Prova 3: Visita all'orto botanico | Ascolta la guida. L'informazione è presente nel testo? | Benvenuti all'orto botanico. Mi chiamo Fabio e vi accompagnerò per circa un'ora. Il giardino è nato nel Seicento per coltivare le piante che servivano ai medici, e ancora oggi ne conserva più di trecento. Prima di partire, qualche regola: non toccate le piante con il cartellino rosso, perché possono irritare la pelle. Le foto sono permesse ovunque, ma senza flash nelle serre. // Cominceremo dalla grande quercia, che ha quasi quattrocento anni. Durante un temporale, nel 1987, un fulmine l'ha colpita e tutti pensavano che sarebbe morta. L'anno dopo aveva di nuovo le foglie. Poi entreremo nella serra tropicale: fa molto caldo, quindi vi consiglio di lasciare le giacche all'ingresso. Qui, se siamo fortunati, vedremo un fiore che si apre una sola notte all'anno. Quest'anno dovrebbe succedere la prossima settimana, e il giardino resterà aperto fino a mezzanotte. // Dopo la serra faremo una pausa vicino al laghetto. Ci sono delle panchine e una fontana con acqua da bere; il bar invece è chiuso per lavori fino a settembre. L'ultima parte è il giardino dei profumi, pensato per le persone che non vedono: le piante si possono toccare e annusare, e i nomi sono scritti anche in braille. All'uscita troverete dei semi in regalo. Prendetene una bustina a testa, per favore, e fateci sapere che cosa è cresciuto!
+q In passato il giardino serviva alla medicina. | Sì; No | Sì
+q Le piante con il cartellino rosso sono molto rare. | Sì; No | No
+q Nelle serre non si può usare il flash. | Sì; No | Sì
+q La quercia è morta dopo un temporale. | Sì; No | No
+q È meglio non portare la giacca nella serra. | Sì; No | Sì
+q Il fiore speciale si è aperto la settimana scorsa. | Sì; No | No
+q Vicino al laghetto si può bere un caffè. | Sì; No | No
+q Nel giardino dei profumi è permesso toccare le piante. | Sì; No | Sì
+q Ogni visitatore può prendere dei semi. | Sì; No | Sì
+q La visita costa meno per i bambini. | Sì; No | No
+
+part reading | 50
+
+r Prova 1: La scuola di cucina di nonna Ada | Leggi il testo e scegli la risposta giusta. | A settantotto anni Ada Ricci non aveva mai usato un computer. Oggi le sue lezioni di cucina in diretta sono seguite da quarantamila persone. Tutto è iniziato quando il nipote Lorenzo, che studia a Dublino, le ha telefonato disperato: aveva invitato a cena alcuni amici e aveva promesso di preparare la pasta fatta in casa, ma non sapeva da dove cominciare. Ada ha provato a spiegarglielo a voce, poi si è arrabbiata e ha chiesto alla vicina di riprenderla con il telefono. // Il video, sette minuti in tutto, è finito su internet perché Lorenzo l'ha mandato agli amici e gli amici l'hanno condiviso. Più che la ricetta, è piaciuto il carattere di Ada, che sgrida il nipote, canta e racconta storie del paese. «Non peso mai niente», dice, «le mani sanno già quanto basta». Nei commenti molti le chiedevano altre ricette; qualcuno le scriveva soltanto che gli ricordava la propria nonna. // Così, ogni giovedì alle sei, la cucina di Ada si trasforma in uno studio. Lorenzo, da lontano, si occupa della parte tecnica, mentre la vicina, Marisa, tiene il telefono. Le lezioni sono gratuite. All'inizio alcune aziende hanno offerto dei soldi ad Ada per far vedere la loro farina o le loro pentole, ma lei ha rifiutato: «Se una pentola è brutta, io lo dico. E poi, cosa faccio?» Accetta invece volentieri le cartoline che le arrivano da tutto il mondo e che ormai coprono il frigorifero. // Il successo ha cambiato anche il paese. La domenica arrivano visitatori che vogliono conoscerla, e il forno in piazza ha ricominciato a fare il pane di castagne che lei prepara in uno dei video. Il sindaco vorrebbe aprire una vera scuola di cucina nella vecchia stazione. Ada non è convinta. Le piacerebbe insegnare ai ragazzi del posto, ma ha paura che diventi un lavoro. «Ho lavorato in fabbrica per trentacinque anni», spiega. «Adesso voglio divertirmi, e il martedì gioco a carte».
+q Lorenzo ha telefonato alla nonna perché | aveva bisogno di aiuto; voleva invitarla a cena; cercava lavoro | aveva bisogno di aiuto
+q Il primo video di Ada è diventato famoso | grazie a un'azienda; attraverso gli amici del nipote; per una ricetta segreta | attraverso gli amici del nipote
+q Al pubblico è piaciuto soprattutto | il modo di fare di Ada; il paese; il prezzo delle lezioni | il modo di fare di Ada
+q Durante le lezioni, Marisa | cucina insieme ad Ada; risponde ai commenti; riprende con il telefono | riprende con il telefono
+q Ada non fa pubblicità perché | guadagna già abbastanza; vuole dire quello che pensa; non le piacciono le pentole | vuole dire quello che pensa
+q Nel paese, dopo il successo dei video, | sono arrivati dei turisti; ha chiuso il forno; è stata aperta una scuola | sono arrivati dei turisti
+q Ada non è sicura del progetto del sindaco perché | la stazione è lontana; non ama i ragazzi; non vuole un impegno troppo serio | non vuole un impegno troppo serio
+
+r Prova 2: Regolamento della biblioteca | Leggi il regolamento. L'informazione è presente nel testo? | Iscrizione. L'iscrizione è gratuita e vale un anno. Per ottenere la tessera bisogna presentare un documento d'identità; per i minori di quattordici anni serve la firma di un genitore. Chi perde la tessera paga tre euro per averne una nuova. // Prestito. Si possono prendere in prestito fino a otto libri per trenta giorni e tre film per una settimana. Il prestito dei libri si può prolungare una volta, anche per telefono, se nessun altro li ha prenotati. Le enciclopedie e i giornali si leggono soltanto in sede. // Ritardi. Chi riporta un libro in ritardo non paga una multa, ma non può prendere altri libri per lo stesso numero di giorni. Chi rovina o perde un libro deve ricomprarlo. // Sale. Nella sala studio al primo piano si chiede il silenzio. Chi vuole lavorare in gruppo può prenotare una delle due sale al piano terra, per un massimo di tre ore. È permesso portare bottiglie d'acqua chiuse; il cibo va consumato nel cortile. // Computer. I computer sono a disposizione degli iscritti per un'ora al giorno. La stampa costa dieci centesimi a pagina. // Orari. La biblioteca è aperta dal martedì al sabato, dalle nove alle diciannove. In agosto apre solo la mattina. Quando la biblioteca è chiusa, i libri si possono restituire nella cassetta accanto al portone.
+q Un ragazzo di dodici anni può iscriversi con il permesso di un genitore. | Sì; No | Sì
+q La tessera va rinnovata ogni sei mesi. | Sì; No | No
+q I film si possono tenere meno tempo dei libri. | Sì; No | Sì
+q Per prolungare il prestito è necessario andare in biblioteca. | Sì; No | No
+q I giornali non si possono portare a casa. | Sì; No | Sì
+q Chi restituisce tardi un libro deve pagare. | Sì; No | No
+q Per studiare in gruppo si può riservare una sala. | Sì; No | Sì
+q Si può mangiare un panino in cortile. | Sì; No | Sì
+q I computer si possono usare senza limiti di tempo. | Sì; No | No
+q Il lunedì non è possibile restituire i libri. | Sì; No | No
+
+r Prova 3: La valigia sbagliata | Leggi la storia. Le parti da A a G non sono in ordine. La prima è la D. | A) Arrivata in albergo, ha aperto la valigia per prendere il pigiama e ha trovato, al suo posto, un paio di scarpe da calcio e una tromba. // B) Lui rideva, perché aveva appena provato a mettersi il pigiama a fiori di Paola. Si sono dati appuntamento alla stazione il mattino dopo. // C) Appena è arrivato il treno, il ragazzo l'ha aiutata a salire e ha messo le valigie di tutti e due una accanto all'altra. Erano nere e identiche. // D) Un venerdì di marzo Paola aspettava alla stazione di Firenze il treno per Trieste, dove il giorno dopo si sposava sua cugina. // E) Dopo lo scambio hanno preso un caffè insieme, e poi un altro. Paola è arrivata al matrimonio in ritardo, ma con un invitato in più. // F) Accanto a lei, sulla panchina, un ragazzo con una valigia nera leggeva degli spartiti e batteva il tempo con il piede. // G) Per fortuna, dentro la custodia dello strumento c'era un biglietto con un numero di telefono. Paola ha chiamato subito.
+q Qual è la seconda parte? | A; B; C; E; F; G | F
+q Qual è la terza parte? | A; B; C; E; F; G | C
+q Qual è la quarta parte? | A; B; C; E; F; G | A
+q Qual è la quinta parte? | A; B; C; E; F; G | G
+q Qual è la sesta parte? | A; B; C; E; F; G | B
+q Qual è l'ultima parte? | A; B; C; E; F; G | E
+
+part language | 60
+
+r Prova 1: Una giornata al mercato | Completa il testo con gli articoli, le preposizioni e i pronomi. | Ogni sabato vado al mercato [1] miei figli. Partiamo presto, perché [2] otto c'è già molta gente. Il più piccolo vuole sempre fermarsi [3] signora che vende il miele: [4] fa assaggiare tre o quattro tipi, e lui sceglie sempre quello di castagno. Io compro la frutta e la verdura; di solito [5] prendo abbastanza per tutta la settimana. Mia figlia invece cerca i fiori. L'ultima volta ha visto delle rose gialle e me [6] ha chieste per la nonna. Prima [7] tornare a casa mangiamo [8] gnocco fritto, che al mercato è più buono che al ristorante. Il pane lo compriamo dal fornaio [9] cui andava già mio padre. Il sabato è il giorno [10] mi piace di più.
+q Spazio 1 | con i; dai; per i | con i
+q Spazio 2 | nelle; alle; dalle | alle
+q Spazio 3 | dalla; nella; sulla | dalla
+q Spazio 4 | lo; ci; gli | gli
+q Spazio 5 | ne; ci; la | ne
+q Spazio 6 | la; le; li | le
+q Spazio 7 | a; che; di | di
+q Spazio 8 | un; lo; uno | lo
+q Spazio 9 | da; di; che | da
+q Spazio 10 | cui; quale; che | che
+r Prova 2: La casa al mare | Completa il testo con la forma giusta del verbo. | Quando ero bambino, ogni estate i miei genitori [1] una piccola casa al mare. Un anno, il giorno della partenza, mio padre [2] le chiavi di casa. Le abbiamo cercate dappertutto, mentre la macchina, già piena, ci [3] davanti al portone. Alla fine le ha trovate mia sorella: il cane le [4] sotto il divano la sera prima. Siamo partiti con tre ore di ritardo. Oggi quella casa è in vendita, e mia sorella vorrebbe che la [5] insieme. Io non sono sicuro. Se [6] più soldi, non ci penserei un momento. Lei però è convinta: dice che i suoi figli ci [7] tutte le estati, e che da vecchi ci [8] anche noi. Domani telefoniamo al proprietario. Spero che non l'[9] già a qualcun altro. E se risponde di sì, [10] le chiavi!
+q Spazio 1 | affittavano; hanno affittato; affitterebbero | affittavano
+q Spazio 2 | perdeva; ha perso; perderà | ha perso
+q Spazio 3 | ha aspettato; aspetta; aspettava | aspettava
+q Spazio 4 | aveva nascoste; nasconde; nasconderà | aveva nascoste
+q Spazio 5 | compriamo; comprassimo; compreremo | comprassimo
+q Spazio 6 | avrei; avevo; avessi | avessi
+q Spazio 7 | passeranno; passino; passavano | passeranno
+q Spazio 8 | vivevamo; vivremo; vivessimo | vivremo
+q Spazio 9 | ha venduta; vendeva; abbia venduta | abbia venduta
+q Spazio 10 | nascondi; nascondiamo; nascondevamo | nascondiamo
+r Prova 3: Perché camminare fa bene | Completa il testo con la parola giusta. | Camminare è lo sport più semplice che ci sia: non costa niente, non richiede un'attrezzatura [1] e si può fare a qualsiasi età. Secondo i medici, bastano trenta minuti al giorno per [2] il rischio di molte malattie. Il segreto è la regolarità: meglio poco tutti i giorni [3] tanto una volta al mese. Chi lavora in ufficio può scendere dall'autobus una [4] prima e fare l'ultimo pezzo a piedi. Camminare aiuta anche l'umore. [5] si è nervosi, una passeggiata nel verde calma più di una pastiglia. [6] bisogna scegliere le scarpe giuste, altrimenti possono arrivare dolori alla schiena. Il primo mese è il più difficile, ma [7] piano piano il corpo si abitua. Alla fine, chi ha [8] a camminare raramente smette.
+q Spazio 1 | speciale; gentile; vuota | speciale
+q Spazio 2 | alzare; ridurre; dimenticare | ridurre
+q Spazio 3 | di; come; che | che
+q Spazio 4 | fermata; stazione; partenza | fermata
+q Spazio 5 | Finché; Quando; Benché | Quando
+q Spazio 6 | Perciò; Infatti; Però | Però
+q Spazio 7 | poi; mai; ancora | poi
+q Spazio 8 | finito; cominciato; rifiutato | cominciato
+r Prova 4: Che cosa dici? | Leggi ogni situazione e scegli la frase più adatta. | Ogni domanda descrive una situazione della vita di tutti i giorni. Pensa a chi hai davanti: una persona che conosci bene o una persona a cui dai del Lei.
+q Sei in treno e fa freddo. Chiedi a una signora che non conosci di chiudere il finestrino. | Chiudi quel finestrino!; Le dispiacerebbe chiudere il finestrino?; Perché non hai chiuso? | Le dispiacerebbe chiudere il finestrino?
+q Un collega ti dice che ha avuto una bambina. | Congratulazioni, sono proprio contento per te!; Mi dispiace molto, coraggio!; Buon appetito! | Congratulazioni, sono proprio contento per te!
+q Un'amica ti invita a teatro, ma quella sera lavori. | Ma che noia il teatro.; Ci vengo di sicuro.; Mi piacerebbe tanto, ma purtroppo devo lavorare. | Mi piacerebbe tanto, ma purtroppo devo lavorare.
+q In un negozio vuoi provare una giacca. | Potrei provarla, per favore?; Me la regala?; Quanto pesa? | Potrei provarla, per favore?
+q Hai rotto una tazza a casa di un amico. | Potevi stare più attento!; Scusami, te ne ricompro una.; Non fa niente, figurati. | Scusami, te ne ricompro una.
+q Non hai capito che cosa ha detto il medico. | Lei parla male.; Certo, tutto chiaro.; Scusi, potrebbe ripetere più lentamente? | Scusi, potrebbe ripetere più lentamente?
+
+write Prova 1: Un viaggio che ricordi | 110 | Racconta un viaggio che non hai dimenticato. Di' dove sei andato o andata e con chi, che cosa è successo, che cosa ti è piaciuto e che cosa no, e spiega perché lo ricordi ancora oggi. Scrivi da 100 a 120 parole.
+write Prova 2: Lettera a un'amica | 65 | Un'amica italiana ti ha ospitato per una settimana a casa sua. Scrivile una lettera informale: ringraziala, dille che cosa ti è piaciuto di più e invitala a venire da te. Scrivi da 50 a 80 parole.
+speak Prova 1: Un dialogo | 3 | Sei all'ufficio oggetti smarriti della stazione. Ieri hai lasciato lo zaino sul treno. Parla con l'impiegata: spiega che cosa è successo, descrivi lo zaino e che cosa c'era dentro, rispondi alle sue domande e chiedi che cosa devi fare adesso.
+speak Prova 2: Un monologo | 2 | Parla per circa due minuti di questo argomento: la mia casa ideale. Di' dove sarebbe, come sarebbe fatta, con chi ci vivresti e che cosa non dovrebbe mancare. Spiega perché.

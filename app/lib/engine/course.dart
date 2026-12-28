@@ -182,12 +182,16 @@ class MockExam {
     : id = j['id'],
       cefr = j['cefr'],
       name = j['name'],
+      note = j['note'] ?? '',
       tasks = (j['tasks'] as List).cast() {
     final unit = CourseUnit._(0, {...j, 'title': name, 'example': '', 'lessons': const []});
     parts = [for (final x in j['parts']) CourseLesson._(unit, x)];
   }
 
   final String id, cefr, name;
+
+  /// How it differs from the real one. Empty when it is as long and has the same parts.
+  final String note;
   late final List<CourseLesson> parts;
 
   /// What to write and to say: kind, title, amount in words or minutes, and text.

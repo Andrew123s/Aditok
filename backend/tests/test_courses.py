@@ -88,6 +88,21 @@ def test_other_scripts_can_be_read_in_latin_letters(code, text, latin):
     assert readings(code)(text)["latin"].lower() == latin
 
 
+def test_every_language_has_a_practice_exam_at_b1():
+    parts = {"reading", "listening"}
+    for code in LANGUAGES:
+        base = "sw" if code == "en" else None
+        course = german() if code == "de" else build(code, base)
+        [exam] = [x for x in course["mocks"] if x["cefr"] == "B1"]
+        keys = {part["key"] for part in exam["parts"]}
+        assert parts <= keys <= parts | {"language"}, code
+        assert not check(course), code
+        for part in exam["parts"]:
+            assert len(part["activities"]) >= 9, (code, part["key"])
+        # The JLPT is the only one that asks for neither.
+        assert bool(exam["tasks"]) == (code != "ja"), code
+
+
 def test_the_deeper_english_lessons_have_their_meanings_from_the_other_language():
     course = build("en", "es")
     unit = next(u for u in course["units"] if u["key"] == "housing")

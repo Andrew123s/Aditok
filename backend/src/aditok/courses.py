@@ -367,21 +367,26 @@ def deepen(units: list[Part], items: list[Part], code: str, base: str | None = N
         units.insert(same[-1] + 1 if same else len(units), unit)
 
 
+EXAM_PARTS = {"language": "Grammar and words", "reading": "Reading", "listening": "Listening"}
+
+
 def read_mocks(code: str, units: list[Part]) -> list[Part]:
     """The practice exams of a language: `courses/more/mock/xx.txt`. The questions count for the
-    reading and listening of the first unit of their level."""
+    reading and listening of the first unit of their level. Words and grammar are asked in
+    writing, so they count for reading."""
     path = FOLDER / "more" / "mock" / f"{code}.txt"
     mocks: list[Part] = []
     for number, kind, rest in lines(path) if path.exists() else []:
         f = [x.strip() for x in rest.split("|")]
         try:
             if kind == "exam":
-                level, name = f
+                level, name, *note = f
                 item = next(u["key"] for u in units if u["cefr"] == level)
                 mocks.append({"key": f"mock-{level}-{len(mocks)}", "cefr": level, "name": name})
-                mocks[-1] |= {"parts": [], "tasks": []}
+                mocks[-1] |= {"note": note[0] if note else "", "parts": [], "tasks": []}
             elif kind == "part":
                 part: Part = {"key": f[0], "minutes": int(f[1]), "activities": []}
+                part["title"] = EXAM_PARTS[f[0]]
                 mocks[-1]["parts"].append(part)
             elif kind in ("r", "h"):
                 title, task, text = f
@@ -389,13 +394,14 @@ def read_mocks(code: str, units: list[Part]) -> list[Part]:
             elif kind == "q":
                 asked, options, right = f
                 number_of = len(part["activities"])
-                reads = part["key"] == "reading"
+                skill = "listening" if part["key"] == "listening" else "reading"
+                reads = skill == "reading"
                 part["activities"].append(
                     {
                         "key": f"{part['key']}-{number_of}",
                         "kind": "read" if reads else "listen",
-                        "skill": part["key"],
-                        "items": [f"{item}-{part['key']}"],
+                        "skill": skill,
+                        "items": [f"{item}-{skill}"],
                         "body": {"prompt": asked, "title": title, "task": task}
                         | {"text" if reads else "speech": text}
                         | {"options": split(options, ";"), "answer": [right]}
@@ -408,7 +414,7 @@ def read_mocks(code: str, units: list[Part]) -> list[Part]:
                 )
             else:
                 raise ValueError(f"unknown line kind {kind!r}")
-        except (ValueError, IndexError, StopIteration) as error:
+        except (ValueError, IndexError, KeyError, StopIteration) as error:
             raise ValueError(f"mock/{code}.txt, line {number}: {error}") from error
     return mocks
 
@@ -496,7 +502,7 @@ def build(code: str, base: str | None = None) -> Part:
         "articles": list(how.articles),
         "items": items,
         "units": units,
-        "mocks": [] if base else read_mocks(code, units),
+        "mocks": read_mocks(code, units),
     }
 
 

@@ -5,7 +5,7 @@ import 'package:aditok/engine/store.dart';
 import 'package:flutter_test/flutter_test.dart' hide find;
 import 'package:http/http.dart' as http;
 
-import 'courses_test.dart' show Learner, find;
+import 'courses_test.dart' show Learner, find, shelf;
 import 'engine_test.dart' show readCourseFile;
 
 /// An AI service that answers each kind of request with what the test gives.
@@ -231,6 +231,46 @@ void main() {
         expect(result['mistakes'], hasLength(total - right));
         expect((await me.ask('GET', '/exam'))['results'], hasLength(1));
       }
+    }
+  });
+
+  test('every language has a whole exam at B1, and it can be taken', () async {
+    for (final course in shelf.where((c) => c.languageCode != 'en' || c.file.contains('from-sw'))) {
+      final me = Learner();
+      await me.join();
+      await me.choose(course, level: 'B1');
+      final own = Course.read(await readCourseFile(course.file));
+      final info = await me.ask('GET', '/exam'), mock = info['mocks'][0];
+      final kinds = {for (final t in mock['tasks']) t['kind']};
+      expect(kinds, {
+        if (info['writes']) 'write',
+        if (info['speaks']) 'speak',
+      }, reason: course.file);
+      final parts = (await me.ask('POST', '/exam', {'mock': mock['id']}))['parts'] as List;
+      for (final p in parts.where((p) => p['key'] == 'listening')) {
+        for (final q in p['activities']) {
+          final long = own.byVersion[q['version_id']]!.body['speech'].length > 400;
+          if (long) expect(q['body']['sounds'], greaterThan(4), reason: course.file);
+        }
+      }
+      final result = await me.ask('POST', '/exam/answers', {
+        'attempts': [
+          for (final p in parts)
+            for (final q in p['activities'])
+              {
+                'id': q['version_id'],
+                'activity_version_id': q['version_id'],
+                'answer': own.byVersion[q['version_id']]!.body['answer'],
+                'duration_ms': 1000,
+                'device_time': DateTime.now().toUtc().toIso8601String(),
+              },
+        ],
+      });
+      expect(
+        [for (final p in result['parts']) (p['title'], p['right'], p['of'])],
+        [for (final p in parts) (p['title'], p['activities'].length, p['activities'].length)],
+        reason: course.file,
+      );
     }
   });
 

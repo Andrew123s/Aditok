@@ -269,9 +269,8 @@ def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, An
             "id": str(stable_id(course["key"], mock["key"])),
             "cefr": mock["cefr"],
             "name": mock["name"],
-            "parts": [
-                lesson(mock, {**part, "title": part["key"].capitalize()}) for part in mock["parts"]
-            ],
+            **({"note": mock["note"]} if mock["note"] else {}),
+            "parts": [lesson(mock, part) for part in mock["parts"]],
             "tasks": mock["tasks"],
         }
         for mock in course.get("mocks", [])

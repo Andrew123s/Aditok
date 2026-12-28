@@ -1,5 +1,6 @@
 # Practice exams in the shape of a real one. Every text and question here is Aditok's own.
-# exam LEVEL | name        part reading or listening | minutes
+# exam LEVEL | name | how it differs from the real one, if it does
+# part reading, listening or language (words and grammar) | minutes
 # r / h  title | what to do | text, with // for a new paragraph        q question | options; in order | the right one
 # write / speak  title | about how many words or minutes | the task
 

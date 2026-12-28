@@ -1,0 +1,62 @@
+# A general exam in four parts. Every text and question here is Aditok's own. The format is explained in de.txt.
+
+exam B1 | General exam B1 | There is no exam that everyone takes in Swahili, so this one has the usual four parts, at level B1.
+
+part reading | 45
+
+r Matini 1: Matangazo ya mtaani | Soma matangazo na uchague tangazo linalomfaa kila mtu. | A) Darasa la kushona: jifunze kushona nguo kwa wiki sita. Vyerehani vipo. Kila Jumamosi asubuhi. Ada ni shilingi elfu thelathini. // B) Tunatafuta dereva wa basi la shule. Awe na leseni na uzoefu wa miaka mitatu. Kazi ni ya asubuhi na mchana tu. // C) Chumba cha kupanga karibu na soko, umeme na maji vimo ndani ya bei. Kinamfaa mtu mmoja. Hakuna nafasi ya gari. // D) Timu ya mpira ya wanawake inakaribisha wachezaji wapya wa umri wowote. Mazoezi ni Jumatano jioni uwanjani. Hakuna malipo. // E) Daktari wa macho atakuwa katika zahanati yetu tarehe tano hadi saba. Kupimwa ni bure, miwani kwa bei nafuu. // F) Tunanunua simu na kompyuta zilizoharibika. Lete chochote ulicho nacho, utalipwa papo hapo.
+q Bibi Zawadi hawezi tena kusoma gazeti vizuri, na hana pesa nyingi. | A; B; C; D; E; F | E
+q Juma ana kompyuta ya zamani isiyofanya kazi. Hataki kuitupa bure. | A; B; C; D; E; F | F
+q Neema anataka kufanya mazoezi pamoja na watu wengine baada ya kazi. | A; B; C; D; E; F | D
+q Musa amehamia mjini peke yake na anatafuta mahali pa kuishi. | A; B; C; D; E; F | C
+q Amina anataka kutengeneza nguo zake mwenyewe, lakini hana cherehani. | A; B; C; D; E; F | A
+
+r Matini 2: Mwalimu wa wavuvi | Soma habari na uchague jibu sahihi. | Kila siku saa kumi jioni, mashua zinaporudi ufukweni, Bi Fatuma Salim anafungua darasa lake chini ya mwembe. Wanafunzi wake si watoto, bali wavuvi wenye mikono migumu na nyuso zilizochomwa na jua. Mkubwa kuliko wote ana miaka sitini na nane. // Bi Fatuma alikuwa mwalimu wa shule ya msingi kwa miaka thelathini. Alipostaafu, alipanga kupumzika na kulima bustani yake. Lakini siku moja jirani yake, mvuvi aitwaye Bakari, alimwomba amsomee mkataba. Kampuni moja ilitaka kununua samaki wake wote kwa mwaka mzima. Bi Fatuma alisoma na kushangaa: bei iliyoandikwa ilikuwa nusu ya bei ya sokoni. Bakari alikuwa karibu kutia sahihi. // Jioni hiyo Bi Fatuma aliamua kuanza darasa. Mwanzoni walikuja watu wanne tu, na wengine waliwacheka. “Mzee mzima anajifunza herufi kama mtoto!” walisema. Baada ya miezi mitatu, Bakari aliweza kusoma habari za hali ya hewa kwenye simu yake. Siku moja alisoma kwamba dhoruba inakuja, akawaonya wenzake wasiende baharini. Mashua mbili kutoka kijiji kingine zilizama siku hiyo. Tangu hapo hakuna aliyecheka tena. // Leo wanafunzi ni arobaini na wanne. Wanasoma, wanaandika na kufanya hesabu za mauzo yao. Hawalipi ada, lakini Bi Fatuma hajanunua samaki kwa miaka miwili. // Wavuvi wenyewe wameanzisha chama. Sasa wanauza samaki pamoja na wanapata bei nzuri zaidi. Mwaka huu wanataka kununua jokofu kubwa ili samaki wasiharibike. Na bustani ya Bi Fatuma? “Imejaa magugu,” anasema akicheka, “lakini moyo wangu umejaa furaha.”
+q Bi Fatuma alikuwa na mpango gani alipostaafu? | Kufungua shule; Kupumzika na kulima; Kuuza samaki | Kupumzika na kulima
+q Kulikuwa na tatizo gani katika mkataba wa Bakari? | Bei ilikuwa ndogo mno; Ulikuwa wa miaka mingi; Haukuwa na sahihi | Bei ilikuwa ndogo mno
+q Mwanzoni, watu wengine walifikiri nini kuhusu darasa? | Ni ghali sana; Ni la watoto wa shule tu; Ni jambo la kuchekesha | Ni jambo la kuchekesha
+q Kwa nini watu waliacha kucheka? | Kwa sababu Bakari aliwaokoa wenzake; Kwa sababu darasa lilihamishwa; Kwa sababu walilipwa pesa | Kwa sababu Bakari aliwaokoa wenzake
+q Maneno “hajanunua samaki kwa miaka miwili” yanamaanisha kwamba | hapendi samaki tena; wanafunzi wanampa samaki; samaki wamepungua | wanafunzi wanampa samaki
+q Chama cha wavuvi kinataka kununua nini mwaka huu? | Mashua mpya; Simu; Jokofu | Jokofu
+
+r Matini 3: Je, tutumie mifuko ya plastiki? | Soma makala. Je, sentensi ni kweli au si kweli? | Miaka michache iliyopita, mifuko ya plastiki ilionekana kila mahali: barabarani, mitini na hata ndani ya matumbo ya ng’ombe. Kisha nchi kadhaa za Afrika Mashariki zikaipiga marufuku. Wafanyabiashara wengi walilalamika. Walisema wateja hawatakubali kulipia mfuko wa nguo, na kwamba biashara itakufa. // Je, ilikuwa hivyo? Mama Rehema, anayeuza mboga katika soko la Tanga, anasema wiki za kwanza zilikuwa ngumu. Wateja walisahau mifuko yao nyumbani na wengine walikasirika. Lakini baada ya mwezi mmoja, karibu kila mtu alikuja na kikapu chake. “Mama yangu alitumia kikapu maisha yake yote,” anasema. “Hatukuanza kitu kipya, tulirudi nyumbani.” // Mabadiliko haya yameleta kazi pia. Katika kijiji cha jirani, kikundi cha wanawake ishirini kinasuka vikapu vya ukili na kuviuza mjini. Mapato yao yameongezeka mara tatu. // Hata hivyo, tatizo halijaisha. Chupa za plastiki bado zinatupwa ovyo, na katika baadhi ya maduka mifuko bado inauzwa kwa siri. Wataalamu wanasema sheria peke yake haitoshi. Watoto wanapaswa kujifunza shuleni jinsi ya kutunza mazingira, na kila mtaa unahitaji mahali pazuri pa kutupa taka.
+q Wafanyabiashara wengi walifurahia sheria tangu mwanzo. | Kweli; Si kweli | Si kweli
+q Baada ya muda, wateja walizoea kuja na vikapu. | Kweli; Si kweli | Kweli
+q Mama Rehema anaona kikapu ni kitu kipya kabisa. | Kweli; Si kweli | Si kweli
+q Wanawake wa kikundi wanapata pesa zaidi kuliko zamani. | Kweli; Si kweli | Kweli
+q Hakuna tena mifuko ya plastiki inayouzwa. | Kweli; Si kweli | Si kweli
+q Wataalamu wanataka watoto wafundishwe kuhusu mazingira. | Kweli; Si kweli | Kweli
+
+part listening | 25
+
+h Sauti 1: Ujumbe wa simu | Sikiliza ujumbe na uchague jibu sahihi. | Habari Daudi, ni mimi Rukia. Nakupigia kuhusu safari ya Jumamosi. Basi letu halitaondoka saa mbili asubuhi, litaondoka saa moja, kwa hiyo tukutane kituoni saa kumi na mbili na nusu. Tiketi ninazo mimi. Tafadhali lete maji na matunda, chakula cha mchana tutanunua njiani. Usisahau koti, kule milimani kuna baridi sana usiku. Kwaheri!
+q Watakutana saa ngapi? | Saa kumi na mbili na nusu; Saa moja; Saa mbili | Saa kumi na mbili na nusu
+q Kwa nini Daudi anahitaji koti? | Mvua itanyesha; Ndani ya basi kuna upepo; Usiku ni baridi milimani | Usiku ni baridi milimani
+
+h Sauti 2: Tangazo hospitalini | Sikiliza tangazo na uchague jibu sahihi. | Tafadhali sikilizeni. Kuanzia wiki ijayo, idara ya watoto itahamia jengo jipya nyuma ya duka la dawa. Watakaokuja kwa chanjo wafike kabla ya saa nne asubuhi na walete kadi ya mtoto. Kwa wagonjwa wa dharura hakuna mabadiliko, mlango mkubwa utakuwa wazi usiku na mchana. Kwa maswali, muulizeni mhudumu mwenye sare ya kijani. Asanteni.
+q Ni nini kitabadilika wiki ijayo? | Bei ya dawa; Mahali pa idara ya watoto; Saa za kufungua mlango mkubwa | Mahali pa idara ya watoto
+q Mzazi anayekuja kwa chanjo alete nini? | Kadi ya mtoto; Dawa; Sare ya kijani | Kadi ya mtoto
+
+h Sauti 3: Mazungumzo dukani | Sikiliza mazungumzo na uchague jibu sahihi. | Mteja: Shikamoo mzee. Muuzaji: Marahaba mwanangu, karibu. Mteja: Natafuta zawadi ya harusi ya dada yangu. Hiki kitenge ni bei gani? Muuzaji: Shilingi elfu arobaini. Mteja: Aa, ni ghali. Naomba unipunguzie. Muuzaji: Hiki ni cha hali ya juu, hakichuji rangi. Ukichukua viwili nitakupa kwa elfu sabini. Mteja: Kimoja kinanitosha. Je, elfu thelathini na tano? Muuzaji: Haya, kwa sababu ni harusi. Unataka cha bluu au cha manjano? Mteja: Dada anapenda bluu, lakini anacho tayari. Nipe cha manjano. Muuzaji: Vizuri. Nitakifunga kwenye karatasi nzuri, hutalipa zaidi.
+q Mteja ananunua zawadi ya nani? | Mama yake; Dada yake; Rafiki yake | Dada yake
+q Mwishoni mteja analipa kiasi gani? | Elfu arobaini; Elfu sabini; Elfu thelathini na tano | Elfu thelathini na tano
+q Kwa nini mteja hachukui kitenge cha bluu? | Dada yake tayari ana cha bluu; Kinachuja rangi; Ni ghali zaidi | Dada yake tayari ana cha bluu
+
+h Sauti 4: Mahojiano na mwanamuziki | Sikiliza mahojiano ya redio na uchague jibu sahihi. | Mtangazaji: Leo tuko na Joseph Mrema, anayetengeneza ala za muziki kutokana na takataka. Joseph, ulianzaje? Joseph: Nilipokuwa na miaka kumi na mbili nilitaka gitaa, lakini baba hakuwa na uwezo wa kuninunulia. Basi nikachukua kopo la mafuta, kipande cha ubao na nyaya za breki za baiskeli. Sauti ilikuwa mbaya, lakini lilikuwa gitaa langu! Mtangazaji: Na baba alisemaje? Joseph: Alikasirika, kwa sababu zile nyaya zilikuwa za baiskeli yake! Mtangazaji: Sasa una bendi. Joseph: Ndiyo, tuko vijana tisa. Tunapiga ngoma za mapipa, filimbi za mabomba ya maji na magitaa ya makopo. Mwaka jana tulialikwa kwenye tamasha Zanzibar. Mtangazaji: Changamoto kubwa ni nini? Joseph: Watu wanapenda kutuangalia, lakini hawataki kulipa. Wanasema, “Hizi ni takataka tu.” Kwa hiyo wengi wetu tuna kazi nyingine. Mimi ni fundi wa baiskeli asubuhi. Mtangazaji: Mnafundisha pia? Joseph: Kila Jumapili tunawafundisha watoto wa mtaa. Kila mtoto anatengeneza ala yake na kwenda nayo nyumbani. Wazazi wengine wanalalamika kuhusu kelele, lakini mama mmoja aliniambia mtoto wake sasa anaenda shuleni kwa furaha, kwa sababu amepewa nafasi ya kupiga ngoma asubuhi. Mtangazaji: Ndoto yako ni ipi? Joseph: Kufungua karakana kubwa ambapo vijana wasio na kazi watatengeneza ala za kuuza. Takataka zipo nyingi, na vipaji pia vipo.
+q Kwa nini Joseph alitengeneza gitaa lake la kwanza? | Mwalimu alimwambia; Baba yake hakuweza kumnunulia; Alitaka kuliuza | Baba yake hakuweza kumnunulia
+q Kwa nini baba yake alikasirika? | Joseph alitumia vitu vya baiskeli yake; Joseph hakwenda shule; Sauti ilikuwa kubwa | Joseph alitumia vitu vya baiskeli yake
+q Tatizo kubwa la bendi ni nini? | Hawana ala; Hawaalikwi popote; Watu hawataki kulipa | Watu hawataki kulipa
+q Watoto wanafanya nini Jumapili? | Wanatengeneza baiskeli; Wanatengeneza ala zao; Wanauza makopo | Wanatengeneza ala zao
+q Joseph angependa kufanya nini baadaye? | Kufungua karakana ya vijana; Kuhamia Zanzibar; Kuacha muziki | Kufungua karakana ya vijana
+
+h Sauti 5: Ziara ya hifadhi | Msikilize kiongozi. Je, sentensi ni kweli au si kweli? | Karibuni katika hifadhi yetu. Jina langu ni Lazaro na tutakuwa pamoja kwa saa tatu. Kwanza, sheria chache. Msitoke ndani ya gari isipokuwa mahali nitakapowaambia. Msiwape wanyama chakula, hata nyani, kwa sababu wakizoea wanaanza kuwaibia watu. Mnaweza kupiga picha, lakini bila kelele. Sasa ni asubuhi, na huu ndio wakati mzuri wa kuwaona simba, kwa sababu mchana wanalala kivulini. Jana tuliwaona watano karibu na mto. Tembo tutawaona baadaye, saa nne hivi, wanapokwenda kunywa maji. Twiga mmoja ana mtoto wa wiki mbili, kwa hiyo tutasimama mbali kidogo. Tutapumzika kwenye kilima, ambako kuna vyoo na meza za kulia chakula. Duka halipo, natumaini mmeleta maji ya kutosha. Kama hamna, nina chupa chache ndani ya gari.
+q Wageni wanaweza kutoka nje ya gari wakati wowote. | Kweli; Si kweli | Si kweli
+q Ni rahisi zaidi kuwaona simba asubuhi. | Kweli; Si kweli | Kweli
+q Kwenye kilima kuna duka la vinywaji. | Kweli; Si kweli | Si kweli
+q Lazaro ana maji kidogo ndani ya gari. | Kweli; Si kweli | Kweli
+
+write Kazi ya 1: Barua kwa rafiki | 80 | Rafiki yako alikusaidia ulipokuwa mgonjwa wiki iliyopita. Mwandikie barua. Mshukuru, mweleze unaendeleaje sasa, mwambie ulichokosa ulipokuwa mgonjwa, na umwalike kwa chakula nyumbani kwako. Taja siku na saa.
+write Kazi ya 2: Maoni yako | 120 | Umesoma gazetini: “Vijana wengi wanahamia mjini, na vijiji vinabaki na wazee tu.” Andika maoni yako. Eleza kwa nini vijana wanahama, taja faida na hasara, toa mfano kutoka nchini kwako, na upendekeze suluhisho.
+speak Sehemu ya 1: Kujitambulisha | 3 | Zungumza na mtahini kuhusu wewe mwenyewe: unatoka wapi, unafanya kazi gani au unasoma nini, unapenda kufanya nini wakati wa mapumziko, na kwa nini unajifunza Kiswahili. Atakuuliza maswali machache.
+speak Sehemu ya 2: Kutatua tatizo | 4 | Ulipanga chumba kwenye nyumba ya wageni, lakini ulipofika hakuna maji na feni haifanyi kazi. Zungumza na mwenyeji: eleza tatizo, sikiliza anachosema, pendekeza suluhisho, na mkubaliane. Tumia lugha ya heshima.
+speak Sehemu ya 3: Kuzungumza juu ya mada | 4 | Zungumza kwa dakika mbili au tatu kuhusu mada hii: Je, simu za mkononi zinasaidia au zinaharibu mazungumzo ya familia? Toa maoni yako, sababu na mfano kutoka maishani mwako, kisha ujibu maswali ya mtahini.

@@ -469,11 +469,12 @@ class Coach {
             {
               'id': mock.id,
               'name': mock.name,
+              'note': mock.note,
               'tasks': mock.tasks,
               'parts': [
                 for (final x in mock.parts)
                   {
-                    'key': x.title.toLowerCase(),
+                    'key': _partKey(x),
                     'title': x.title,
                     'questions': x.activities.length,
                     'minutes': x.minutes,
@@ -486,6 +487,9 @@ class Coach {
       ],
     };
   }
+
+  static String _partKey(CourseLesson part) =>
+      examParts.firstWhere((x) => x.title == part.title).key;
 
   List<Activity> _fit(List<String> kinds, String level) => [
     for (final a in _course.activities)
@@ -504,7 +508,7 @@ class Coach {
         'parts': [
           for (final x in mock.parts)
             {
-              'key': x.title.toLowerCase(),
+              'key': _partKey(x),
               'title': x.title,
               'minutes': x.minutes,
               'activities': [
@@ -559,7 +563,11 @@ class Coach {
       final right =
           answer.isNotEmpty && mark(a.kind, a.body, answer, _course.tongue).outcome == 'correct';
       if (answer.isNotEmpty) _learning.submit(sent);
-      final title = examParts.firstWhere((p) => p.kinds.contains(a.kind)).title;
+      // In a whole exam the part says it: words and grammar can be asked about a text there.
+      final part =
+          examParts.where((p) => p.title == a.lesson.title).firstOrNull ??
+          examParts.firstWhere((p) => p.kinds.contains(a.kind));
+      final title = part.title;
       final score = parts.putIfAbsent(title, () => [0, 0]);
       if (right) score[0]++;
       score[1]++;

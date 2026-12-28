@@ -60,15 +60,16 @@ class _ExamScreenState extends State<ExamScreen> {
   List<Widget> _whole(MockExam mock) {
     final p = Palette.of(context), session = widget.session;
     final parts = mock.parts.where((x) => x.key != 'listening' || session.can.speaks);
+    final titles = [for (final (n, x) in parts.indexed) n == 0 ? x.title : x.title.toLowerCase()];
     return [
       const SubHeading('A whole practice exam'),
       Rows([
         IconRow(
           tile: IconTile(Icons.timer_outlined, color: p.sky),
-          title: parts.map((x) => x.title).join(' and '),
+          title: titles.join(', '),
           detail:
               '${parts.map((x) => '${x.title}: ${count(x.questions, 'question')} in ${x.minutes} minutes').join('. ')}. '
-              'As long and in the same parts as the real one.',
+              '${mock.note.isEmpty ? 'As long and in the same parts as the real one.' : mock.note}',
           onTap: _busy ? null : () => _go(() => _test(mock)),
         ),
         if (session.can.mara)
