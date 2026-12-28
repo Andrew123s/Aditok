@@ -631,3 +631,167 @@ q Why did she make noodles herself? | She found none without plastic | She was b
 q What will she go on doing? | Using soap | Making noodles, Using tooth tablets
 q What has changed at home? | There is much less rubbish | She spends less money, The kitchen is cleaner
 q What does she miss? | Crisps | Shower gel, Noodles
+
+level B2
+
+unit process | How things are done
+w Making things | raw material; factory; machine; production; assembly line; product; quality; prototype; to manufacture; to pack; to assemble; durable
+w In the laboratory | experiment; hypothesis; sample; laboratory; scientist; discovery; method; chart; to observe; to analyse; to confirm; precise
+s The door can be opened from the inside.
+s This form must be filled in completely.
+s The mistake could not be explained.
+s The water is not drinkable.
+s The device is easy to repair.
+s The result must be checked twice.
+s The parts are delivered in the morning.
+s Not everything can be planned.
+r The glue that did not stick | In 1968 the American chemist Spencer Silver was looking for an especially strong glue. What he found was the opposite. His new material held paper only weakly and could be pulled off again without leaving a trace. For the company this was a failure, but Silver was convinced that something could be done with it. For years he told his colleagues about it in talks, and for years nobody knew what for. The solution came from one of the listeners. Art Fry sang in a choir, and the paper strips that marked the pages in his song book kept falling out. One evening he remembered the weak glue. The first notes were made by hand in his cellar. In the company they were an immediate success, but in the shops nobody bought them, because the product could not be explained in one sentence. Only when free samples were handed out to offices did people understand what they were good for. Afterwards nine out of ten wanted to have more. The story is often told to show that mistakes can be useful. That is true, but it is only half of the story. The other half is that somebody kept talking about his mistake for years.
+q What was special about the new glue? | It could be removed again | It was especially strong, It was made of paper
+q How did Art Fry come across his idea? | Through a problem in the choir | In his laboratory, Through an advertisement
+q Why did the shops sell little at first? | People did not see the use | The notes were too expensive, The glue was too weak
+q What does the writer add at the end? | Persistence was needed too | Mistakes are always useful, Luck decides everything
+r How to test a theory | A tea lover claims that she can taste whether the milk or the tea was poured into the cup first. How could that be checked? One cup is not enough, because even someone who only guesses is right half of the time. The statistician Ronald Fisher, who was present at such a conversation in the 1920s, proposed the following. Eight cups are prepared, four in one way and four in the other. They are served in random order, and the taster is told only that there are four of each kind. If she only guesses, the chance of sorting all eight correctly is one in seventy. If she succeeds, it can hardly be called luck. Three things can be learned from this. First, the conditions must be the same for all cups: the same temperature, the same amount, the same milk. Second, it has to be decided before the experiment, and not afterwards, which result will count as proof. Third, a single success proves less than many people think. It should be possible for others to repeat the test. It is said, by the way, that the lady sorted all eight cups correctly. The milk had probably never been taken so seriously.
+q Why is one cup not enough? | A guess would often be right | The tea gets cold, The taste changes
+q What is the taster told? | How many cups there are of each kind | The right order, The temperature
+q When must one decide what counts as proof? | Before the experiment | After the experiment, During the experiment
+q What do we learn about the lady? | She is said to have been right every time | She refused the test, She sorted four cups correctly
+h A tour of the factory | Welcome to our bicycle factory. Please put on your helmets. Is it always this loud here? Only in this hall. Here the frames are welded, and that can hardly be done quietly. The metal comes from recycled cars, by the way. Really? You can't tell. That is what everybody says. Over there the frames are painted. Each one is dipped three times and then dried for an hour. And who puts the bicycles together? That is still done by hand. We tested a robot, but it could not feel whether a screw was tight enough. How long does it take? About ninety minutes for each bicycle. At the end one of us rides it around the yard. In any weather? In any weather. Last winter a colleague slipped on the ice. She was not hurt, and neither was the bicycle. We put that in our advertisement. Can the bicycles be bought here directly? Yes, in the shop at the exit, and today visitors get ten percent off.
+q Where does the metal come from? | From old cars | From a mine, From old bicycles
+q Why does no robot assemble the bicycles? | It could not feel if screws were tight | It was too expensive, It was too loud
+q What happens at the end of production? | Someone tries the bicycle out | The bicycle is painted, A robot checks it
+q What do visitors get today? | A lower price | A free helmet, A repair
+
+unit regret | Regret and what might have been
+w Looking back | decision; turning point; detour; conscience; remorse; excuse; to regret; to hesitate; to make up for; to admit; to take back; too late
+w Luck and bad luck | bad luck; stroke of luck; obstacle; rescue; loss; mercy; to risk; to escape; to happen by chance; to go wrong; fortunately; unfortunately
+s If I had slept more, I would not be so tired now.
+s If we had left earlier, we would have caught the train.
+s I almost missed the plane.
+s You should not have said that.
+s If only I had listened to you!
+s I would have called you if my phone had not been broken.
+s Without the map we would have got lost.
+s He behaves as if he knew everything.
+r The ticket in the coat | In March, Paula Brenner bought a lottery ticket at the station, because she needed change for the locker. She put it in her coat and forgot it. In April it was warm, and she gave the coat to a charity shop. In May she read in the newspaper that the winner of two million had still not come forward; the ticket had been sold at the station, on the day of her journey. She remembered the coat at once. The charity shop had sold it to a student called Emil three weeks earlier. If the shop had not kept a list of its customers for a winter sale, she would never have found him. Emil had long since discovered the ticket. He had thrown it away, he said, because the coat was so old that he thought the ticket was too. For a moment neither of them said anything. Then Paula began to laugh and could not stop. Had she been angry, the story would have ended there. Instead they went for a coffee, for which neither of them had enough change. Today they run a small second-hand shop together. On the wall hangs a sign: Please check all pockets. Paula is sometimes asked whether she regrets it. Of course, she says. But only on the first of the month, when the rent is due.
+q Why did Paula buy the ticket? | She needed coins | She dreamed of winning, It was a present
+q How did she find Emil? | Through a list of customers | Through the newspaper, By chance in a café
+q What had happened to the ticket? | Emil had thrown it away | Emil had cashed it in, It was still in the coat
+q How does Paula feel about it today? | She regrets it only a little | She is still angry, She has forgotten it
+r What the dying regret, and what we can learn | A nurse who cared for people in their last weeks of life noticed that their regrets resembled each other. Few wished they had earned more money. Many said they should have worked less and kept in touch with their friends. Others wished they had had the courage to live the way they wanted, and not the way others expected. Psychologists have studied the question with less dramatic methods and found something similar. In the short term, people are annoyed about things they did: the wrong purchase, the careless remark. In the long term they regret what they did not do: the trip they never made, the declaration of love they never spoke. A possible explanation is that a mistake can be made up for or at least explained, whereas a missed chance remains open and becomes more beautiful each year. Should we therefore risk everything? Hardly. Anyone who says yes to everything will soon regret that as well. But a small exercise can help. Before a decision, imagine that you are eighty and looking back. What would you tell yourself? Most people know the answer surprisingly fast. The difficult part is listening to it before one is eighty.
+q What did many of the sick people regret? | Having neglected friends | Having earned too little, Having travelled too much
+q What do people regret in the long term? | What they left undone | Their purchases, Their careless remarks
+q Why does a missed chance hurt longer? | It can be imagined as better and better | It costs more money, Others talk about it
+q What does the text recommend? | Looking at a decision from old age | Saying yes to everything, Asking a psychologist
+h The wrong wedding | You will not believe what happened to me on Saturday. Tell me. I was at the wedding of my colleague Tom. At least, I thought I was. What do you mean? There were two weddings in the same hotel. I arrived late, sat down quickly in the last row and cried at the ceremony. Without noticing anything? The bride had her back to me! Only at dinner did I see that I did not know anybody. Why did you not leave at once? I should have, but by then I was sitting next to the bride's grandmother, and she was wonderful. She told me about her three husbands. And Tom? Tom called at nine and asked where I was. I was two floors below him, dancing. If you had read the sign at the entrance, you would have spared yourself all that. Then I would not have met Clara either. Who is Clara? The grandmother's granddaughter. We are going to the cinema tomorrow. And did you still congratulate Tom? Yes, at midnight, with a piece of the wrong cake.
+q What was the mistake? | He went to the wrong wedding | He forgot the present, He came on the wrong day
+q When did he notice it? | At dinner | During the ceremony, When Tom called
+q Why did he stay? | He enjoyed talking to an old lady | He was very hungry, He could not find the door
+q What good came of it? | He met Clara | He got a new job, Tom forgave him
+
+unit argue | Argue a point
+w Building a case | advantage; disadvantage; aspect; cause; effect; comparison; conclusion; statistics; to justify; to prove; to convince; decisive
+w In a debate | debate; speaker; opponent; supporter; statement; misconception; applause; to interrupt; to object; to agree; to exaggerate; objective
+s Although the price is high, many people buy it.
+s Despite the rain, the match took place.
+s The idea is good, but it is too expensive.
+s On the one hand it saves time, on the other hand it costs money.
+s Instead of complaining, we should do something.
+s The reason is that nobody asked.
+s As far as I know, the law has not been changed.
+s However well you prepare, there will always be questions.
+r Should museums be free? | In some countries the large museums charge nothing, in others a family pays as much as for an evening at the cinema. Which is fairer? Those in favour of free admission argue that art and history belong to everyone. Taxpayers have already paid for the collections, so they should not have to pay a second time at the door. Moreover, someone who pays nothing will also come in for half an hour, whereas someone who has bought an expensive ticket walks through every room until their feet hurt. The opponents point to the figures. When admission was abolished in several cities, the number of visits rose sharply. On closer inspection, however, it was mostly the same people who came more often. Those who had never been to a museum still stayed away. The price, it seems, is not the only barrier; perhaps not even the highest. Many people say that they do not feel welcome or are afraid of not understanding anything. This does not mean that the price does not matter. But whoever abolishes it and changes nothing else will be disappointed. A museum in Rotterdam once asked the residents of a nearby district what they would like to see. The answer was: ourselves. An exhibition of their photographs was visited by more neighbours than all the shows of the previous ten years.
+q What is an argument for free admission? | The public has already paid | Museums are too full, Art becomes cheaper
+q What did the figures show? | Mostly the same people came more often | Fewer people came, New visitors came in crowds
+q What else keeps people away? | The feeling of not belonging | The opening hours, The long distance
+q What did the neighbours want to see? | Their own lives | Famous paintings, A cinema
+r Letter to the editor: Quiet carriages | Your article praises the plan to have more quiet carriages on trains. I am in favour of consideration, but this plan goes in the wrong direction. First, it assumes that silence is the normal state and conversation a disturbance. When I was a child, people shared their sandwiches on the train and knew each other's life stories by the third station. Second, the plan will cause more trouble than it prevents. I travel to work every day, and the loudest arguments I have ever heard took place in the quiet carriage, namely about whether it was quiet enough. One man told a woman off because she was peeling an apple too loudly. Admittedly, there are people who shout into their phones as if there were no connection between the phone and the network. That annoys me too. However, a friendly word usually helps, and if it does not, a sign on the window will not help either. My suggestion: instead of quiet carriages, introduce a talking carriage. Whoever gets on there wants to talk. The others would automatically have their peace. I am sure that my carriage would be the fullest on the train. I would bring the sandwiches. Margarete Holl, 71
+q What does the writer think of quiet carriages? | They are a mistake | There are too few, They are too expensive
+q Where did she hear the loudest arguments? | In the quiet carriage | On the platform, At work
+q What does she admit? | Loud phone calls annoy her too | She talks too loudly, She never travels
+q What does she suggest instead? | A carriage for people who want to talk | More signs, A ban on phones
+h Radio debate: Dogs in the office | Our topic today: should dogs be allowed in the office? Ms Adler, you are in favour. Definitely. In our company three dogs come along every day, and the atmosphere has never been better. Mr Costa, you disagree. I like dogs. But I am allergic, and nobody asked me. When a colleague's dog lies under the table, I sneeze until the evening. That can be solved with separate rooms. Not in an open-plan office. And what about people who are afraid? They often do not dare to say so, because they do not want to spoil the fun. That is a fair point. We had a vote, but it was not secret. You see? Nevertheless, studies show that people with dogs take more breaks and are less stressed. Then give people more breaks! You do not need a dog for that. But admit it: nobody goes for a walk in the rain without a dog. That is true, I admit that. So where could you both agree? On fixed dog days, provided that the vote is secret. I could live with that. And I would bring my cat on the other days. Please don't. I am allergic to them as well.
+q What is Mr Costa's personal problem? | An allergy | Fear of dogs, Too much noise
+q What was wrong with the vote? | It was not secret | Too few took part, It came too late
+q What does Mr Costa admit? | Dogs get people outside | Dogs reduce costs, Studies are always right
+q What do they agree on? | Certain days for dogs | A ban on dogs, Separate buildings
+
+unit negotiate | At work: meetings and deals
+w Running a business | agenda; minutes; branch; head office; supplier; customer order; invoice; turnover; to sign; to chair; to report back; profitable
+w Reaching a deal | offer; counter-offer; condition; concession; penalty; business partner; interest; signature; to insist on; to give way; to come to an agreement; binding
+s He says that he has no time.
+s She says that the contract is ready.
+s The boss asked whether we agreed.
+s The company says that it cannot lower the price.
+s The customer says that he will pay tomorrow.
+s She asked us to be patient.
+s He wanted to know when the goods would arrive.
+s They told us that the order had already been sent.
+r The orange | Two sisters are arguing about the last orange. Each of them wants it whole. In the end they do what most people would do: they cut it in half. One eats her half and throws away the peel. The other grates the peel of her half for a cake and throws away the fruit. Had they talked about their reasons, each could have had everything she wanted. This little story is told in almost every course on negotiation, because it shows the most common mistake. People argue about positions, that is, about what they demand, and not about interests, that is, about why they demand it. Two questions help. The first is: What do you need it for? The second: What would happen if you did not get it? Whoever asks like this often discovers that the other side fears something it has not mentioned, such as losing face in front of the boss. Of course, it is not always as easy as with the orange. Sometimes both really do want the juice. Then it helps to have thought about an alternative beforehand. Those who know what they will do if no agreement is reached negotiate more calmly, and they notice in time when a bad deal is worse than none. And one more thing: it is worth being silent now and then. Many a concession has been made only because someone could not stand the pause.
+q What was the sisters' mistake? | They did not talk about their reasons | They bought too little, They let their mother decide
+q What is an interest in the sense of the text? | The reason behind a demand | A demand, A price
+q Why should you know your alternative? | You recognise a bad deal | You can threaten others, You save time
+q What can silence achieve? | The other side gives something up | The talks break down, Nobody notices the mistake
+r Email: Our meeting on Tuesday | Dear Mr Novak, thank you for the constructive conversation on Tuesday. As agreed, I am summarising the most important points. You explained that your costs had risen by eight percent since last year and that you could therefore no longer keep the old price. We made it clear that we can accept an increase of no more than four percent, since our own contracts run until December. We were able to agree on the following. From the first of May the price will rise by four percent. In return we will order for eighteen months instead of twelve, and we will pay within ten days instead of thirty. You assured us that deliveries would arrive before nine in the morning; for each late delivery we will receive a discount of two percent. One point remains open. You asked whether we would take over the cost of the new packaging. I have to discuss this with our management and will get back to you by Friday. If you agree with this summary, I would ask you to confirm it briefly in writing. Our legal department will then draw up the contract. By the way, my colleagues are still talking about the cake you brought along. It was, I am told, the most convincing argument of the day. Kind regards, Helena Brandt
+q Why does Mr Novak want a higher price? | His costs have gone up | Demand is higher, He wants to expand
+q What does the customer offer in return? | A longer contract and faster payment | A higher price in December, Free packaging
+q What happens if a delivery is late? | The price is reduced | The contract ends, The delivery is sent back
+q What has not been decided yet? | Who pays for the packaging | The start date, The delivery time
+h Asking for a raise | Come in, Ms Yilmaz. You wanted to talk to me? Yes, thank you for taking the time. I have been working here for three years, and since the summer I have also been leading the training of new staff. And you do it very well. Thank you. That is why I would like to talk about my salary. I was afraid of that. What did you have in mind? Ten percent more. Hm. To be honest, the budget for this year has already been fixed. I understand. But last year two people left the team, and each search cost more than my raise would. You have prepared well. What if I offered you five percent now? And the rest? In January, provided that the figures are good. Could we put that in writing? You do not give up easily. I learned that in the course for negotiation you sent me on. Then it is my own fault! All right. Five percent from next month, and we will talk again in January, in writing. One more small thing. Yes? The course had a second part. Goodbye, Ms Yilmaz!
+q What new task does Ms Yilmaz have? | She trains new colleagues | She manages the budget, She leads the company
+q What is her strongest argument? | Replacing staff is expensive | She has another offer, Others earn more
+q What do they agree on? | Five percent now, more to be discussed later | Ten percent at once, Nothing until January
+q Where did she learn to negotiate? | In a course the boss paid for | At university, From a book
+
+unit society | Living together
+w Social questions | poverty; prosperity; unemployment; pension; housing shortage; population; crime; justice; to exclude; to reduce; to increase; social
+w Starting again somewhere else | immigrant; residence permit; mother tongue; interpreter; integration course; authority; citizenship; prospects; to emigrate; to flee; to settle in; multilingual
+s The growing city needs new schools.
+s The flats built last year are already full.
+s People living alone need contact.
+s The promised help never came.
+s The following example shows the problem.
+s The families who arrived yesterday need beds.
+s The number of older people is rising.
+s There is a lack of affordable flats.
+r The table that never ends | It began with a power cut. On a January evening the lights went out in the whole of Weber Street, and because the electric cookers no longer worked, someone lit a barbecue in the yard. People brought down what would otherwise have spoiled in their fridges. Neighbours who had greeted each other for years without knowing each other's names were suddenly peeling potatoes together. When the light came back on after three hours, nobody went home. Since then the residents have met on the last Friday of every month. The rule is simple: everyone brings a dish and a chair. A family that had recently arrived from Eritrea introduced its flatbread, the retired baker from the ground floor looked at it with great interest, and today both of them bake together on Fridays. The table, assembled from doors and trestles, now measures over thirty metres. The district office wanted to support the project and offered money, printed napkins and a speech. The residents discussed it for a long time and accepted only the napkins. They were afraid that something would become an event that had been a habit. Not everyone is enthusiastic, of course. Mr Kranz from number nine complains regularly about the noise. But he complains at the table, with his mouth full.
+q What started the tradition? | The electricity failed | A district festival, A new neighbour
+q What does each person contribute? | Food and a seat | Money and drinks, A speech
+q Why did they refuse the money? | They wanted to stay informal | It was too little, They did not trust the office
+q What do we learn about Mr Kranz? | He grumbles, but takes part | He never comes, He organised it
+r Who looks after grandma? | In many countries the population is getting older while families are getting smaller. In the past four children shared the care of their parents; today there is often only one, who lives three hundred kilometres away. Who is to look after the old people? In northern Europe this is seen mainly as the task of the state. Trained staff come to the house several times a day, and the costs are covered by taxes. In the south the family traditionally takes over, often with the help of a carer from abroad, whose own parents have to manage without her in the meantime. Both models are under pressure. The state lacks staff, the families lack time. New ideas are being tried out in several places. In Japan, for example, people could collect hours by helping an old person in their neighbourhood and transfer them to their own parents at the other end of the country. The idea is attractive, because it needs no money, only trust. Critics object that care is more than an hour on an account. Whoever washes a stranger must know what they are doing. That is right. But a large part of what old people miss is neither medical nor difficult. When a study asked them what they wished for most, the most frequent answer was not better food or a bigger room. It was a conversation that nobody had to look at their watch during.
+q How has the family situation changed? | There are fewer children to share the care | Children live closer, Parents need less care
+q What is typical of the southern model? | The family is responsible | Taxes pay for everything, Hospitals take over
+q How does the Japanese idea work? | You help one person and your parents get help elsewhere | You pay into an account, The state sends staff
+q What do many old people wish for most? | Unhurried conversations | Better food, A bigger room
+h An interview with an interpreter | Today I am talking to Samir Aziz, who interprets in hospitals and offices. Mr Aziz, how did you come to this job? As a child. When we arrived here, I was nine and learned the language faster than my parents. So I sat with them at the doctor's and translated things that a child should not have to translate. For example? That my mother was seriously ill. I said the doctor thought she needed rest. She recovered, thank goodness, but I have never forgotten it. Is that why you do this work today? Yes. No child should have to sit there. What is the most difficult thing? Not the words. It is saying exactly what was said, even when it is rude or sad. Once an official said: explain it to him the way you would explain it to a child. And? I translated exactly that. There was silence. Then the man answered, very politely, that he was a professor of mathematics. And the official? He apologised, and I translated that too. With pleasure? I am not allowed to show pleasure. But I took a very short break.
+q Why did Samir translate as a child? | His parents did not know the language yet | It was his hobby, The school asked him
+q What did he not translate correctly? | How ill his mother was | The name of a medicine, An appointment
+q What is hardest for him today? | Passing on everything exactly | Learning new words, Working at night
+q What did the official have to do? | Say sorry | Learn mathematics, Leave the room
+
+unit technology | Technology and the future
+w The digital world | software; network; robot; sensor; algorithm; user; update; breakdown of a system; to programme; to monitor; to connect; automatic
+w The world of tomorrow | risk; benefit; forecast; self-driving car; satellite; energy source; standard of living; vision; to develop; to predict; to warn; sustainable
+s You protect your data by choosing a long password.
+s The car brakes by itself so that nobody is hurt.
+s Robots are used to help nurses.
+s The more we share, the more companies know about us.
+s The program learns by comparing millions of pictures.
+s As soon as the battery is empty, the device switches itself off.
+s Nobody knows what consequences that will have.
+s If nothing changes, many jobs will disappear.
+r The village without a signal | At the foot of a large radio telescope in the mountains lies a village in which there is no mobile phone reception. That is not because nobody has thought of it. It is forbidden. The telescope listens to signals from the depths of space, which are weaker than a snowflake falling to the ground, and a single microwave oven could drown them out. That is why Wi-Fi and wireless phones are not permitted within a radius of several kilometres. A technician drives through the streets with an antenna and looks for forbidden devices. Once he followed a suspicious signal for two days; in the end it came from an electric blanket for a dog. Some of the residents were born there and know nothing else. Others have moved there on purpose, because they were looking for peace. The young people, who like to exchange videos like everyone else, see it more critically. In order to send a message, they drive to a car park behind the hill, where on Friday evenings it is as crowded as in a disco. But even they admit one thing: when they meet, they talk. Visitors usually react in the same way. On the first day they reach for their phone every few minutes. On the second they ask for directions. On the third they ask whether there is a house for sale.
+q Why are phones forbidden? | They disturb the telescope | They are bad for health, They are too expensive
+q What caused the suspicious signal? | A blanket for a dog | A microwave, A secret phone
+q Where do young people send their messages? | From a car park behind the hill | From the telescope, From the disco
+q How do visitors change? | They begin to like the peace | They become more nervous, They leave on the second day
+r Can a machine be fair? | A company receives five thousand applications for forty positions. Instead of reading them all, it has a program make a first selection. The program has been trained with the data of previous years: it has learned which applicants were hired in the past and looks for similar ones. This sounds objective, since a machine has no prejudices. But the data have. If mostly men were hired in the past, the program concludes that men are better suited. In a well-known case it even marked down applications in which the word women's appeared, for example in women's chess club. Nobody had programmed that. The machine had simply learned from us, more thoroughly than we would have liked. Does it follow that we should do without such programs? Not necessarily. Humans judge unfairly too, only it is harder to prove. One and the same person decides differently before and after lunch. A program, on the other hand, can be tested: you send it the same application twice, once with a man's name and once with a woman's, and compare. What matters, therefore, is that three questions are answered. What data did it learn from? Who checks the results? And whom can I turn to if I believe that a mistake has been made? As long as the last question is answered with a computer voice, something is wrong.
+q What does the program compare applicants with? | People hired earlier | Its programmers, Other companies
+q Why was the program unfair? | The old data were one-sided | It was programmed badly on purpose, It was too slow
+q What advantage does a program have? | It can be tested | It has no faults, It needs no data
+q What does the writer demand? | A human being who is responsible | A ban on programs, A faster computer
+h My new smart home | Come in! Wait, I have to tell the door first. Door, open! Why does it not open? It does not recognise my voice, I have a cold. Then use the key. There is no key any more. That is the point of a smart home! And what do we do now? We wait until the vacuum cleaner drives past. It opens the terrace door to empty itself. You are joking. No, every day at five. Meanwhile it knows the house better than I do. And what else can your home do? The heating notices when I am on my way back. The fridge orders milk. How practical. In theory. Last week I was in Spain, and it ordered milk every day, because nobody was drinking any. That makes no sense. It thought the milk had gone bad. When I came back, there were nine bottles outside the door. Can you not switch that off? You can, but for that you need the app, and it needs an update, and for the update I have to be in the house. Listen, I hear something. That is the vacuum cleaner! Quick, to the terrace! Do you know what my door has? What? A handle.
+q Why does the door stay closed? | It does not recognise the voice | The battery is empty, The key is broken
+q How do they want to get in? | With the help of the vacuum cleaner | Through a window, With a second key
+q What went wrong during the holiday? | Too much milk was ordered | The heating was too warm, The fridge switched itself off
+q What does the friend think of it all? | Simple things work better | He wants the same, It is too expensive
