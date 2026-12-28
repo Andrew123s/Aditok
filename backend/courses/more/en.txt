@@ -706,3 +706,81 @@ s learned | learn, learning | He did not do it: should have learned.
 s told | tell, telling | You did not do it: could have told.
 s been | be, being | A wish about the past: had been.
 s went | go, gone | After it is high time, the past form: went.
+
+u nuance
+w anonymous tip/anonymous tips; source of information/sources of information; insider/insiders; press release/press releases; speculation/speculations; half-truth/half-truths; denial/denials; to leak; to play down; to put into perspective; to read between the lines; unconfirmed
+w probability/probabilities; suspicion/suspicions; reservation/reservations; discrepancy/discrepancies; impression/impressions; hunch/hunches; to presume; to cast doubt on; to rule out; to commit oneself; presumably; undeniable
+g How sure the speaker is: alleged to, claims to, must have | Is alleged to and is reported to pass on what others say. Claims to reports what people say about themselves. Must have is an almost certain guess about the past, may have a possible one, cannot have an impossible one.
+s alleged | allege, alleging | Others say so about him: is alleged to.
+s reported | reports, reporting | Others say so: is reported to.
+s claims | claim, claimed | She says so about herself, now: claims to.
+s must | should, can | An almost certain guess about the past: must have.
+s cannot | must, should | An impossible guess about the past: cannot have.
+s may | must, can | A possible guess about the past: may have.
+s probably | probable, probability | With a verb, use the ly form: probably.
+s far | long, much | The fixed phrase is to go so far as to.
+
+u academic
+w empirical study/empirical studies; literature review/literature reviews; variable/variables; research gap/research gaps; approach/approaches; data set/data sets; feasibility; to define; to carry out; to derive from; to be based on; representative
+w interpretation/interpretations; outlier/outliers; generalisation/generalisations; limitation/limitations; peer review; indication/indications; controversy/controversies; to replicate; to call for; to point out; consistent; contradictory
+g The dense style: passives, set openings, the more … the more | Academic English hides who acts: the data were collected, it is assumed that. Set openings are in contrast to, on the basis of, against the background of. The more … the more joins two growing things. Not only … but also links two results.
+s whether | that, what | An open question with yes or no: whether.
+s over | since, until | During a whole period: over a period of.
+s contrast | contrary, difference | The fixed phrase is in contrast to.
+s assumed | assume, assuming | It is, and the third form: it is assumed.
+s useful | use, usefully | After the more, before the noun: useful.
+s against | before, towards | The fixed phrase is against the background of.
+s also | too, even | The pair is not only … but also.
+s basis | base, reason | The fixed phrase is on the basis of.
+
+u politics
+w head of state/heads of state; parliament/parliaments; member of parliament/members of parliament; coalition/coalitions; separation of powers; referendum/referendums; decree/decrees; amendment/amendments; minister/ministers; to govern; to pass a law; constitutional
+w election campaign/election campaigns; candidate/candidates; polling station/polling stations; ballot paper/ballot papers; turnout; lobby/lobbies; bribery; scandal/scandals; to run for office; to resign; to nominate; populist
+g Conditions and concessions in formal style | Should at the start is a formal if: should the bill be rejected. No matter who and regardless of say that it makes no difference. Unless means if not. Under no circumstances pulls the helping verb before the subject: may the vote be repeated.
+s Should | Would, Must | A formal if, without if: should the bill be rejected.
+s matter | mind, problem | It makes no difference who: no matter who.
+s forced | force, forcing | After was, use the third form: forced to.
+s Regardless | Although, Despite | It makes no difference: regardless of.
+s over | under, for | What the quarrel was about: over the question.
+s up | on, down | It is for them to decide: it is up to.
+s Unless | If, Because | If nothing changes: unless something changes.
+s circumstances | conditions, cases | The fixed phrase is under no circumstances.
+
+u idioms
+w small talk; accent/accents; dialect/dialects; swear word/swear words; punchline/punchlines; wordplay; pet name/pet names; filler word/filler words; to chat; to gossip; to mumble; witty
+w faux pas/faux pas; awkward silence/awkward silences; nickname/nicknames; white lie/white lies; last straw; nuisance/nuisances; to keep a secret; to pull someone's leg; to change the subject; to have a lot on one's plate; to lose track; spontaneous
+g Short phrases that everybody knows | Such phrases are learned whole, with their small words: to hit the nail on the head, to put one's foot in it, to call it a day. Only the verb and the person change. A word cannot be replaced by a similar one, or the picture breaks.
+s laughing | laugh, laughed | To die doing something: the ing form.
+s say | tell, speak | You are quite right: you can say that again.
+s same | equal, similar | It makes no difference: all the same to me.
+s saying | said, words | Everybody knows it anyway: goes without saying.
+s nail | hammer, screw | The fixed picture is the nail and its head.
+s word | sentence, voice | To get a chance to speak: to get a word in.
+s foot | hand, shoe | To say something embarrassing: to put one's foot in it.
+s day | night, week | To stop working for now: to call it a day.
+
+u formal
+w application form/application forms; birth certificate/birth certificates; official stamp/official stamps; registry office/registry offices; processing time/processing times; notice of decision/notices of decision; fee notice/fee notices; power of attorney/powers of attorney; to apply for; to certify; to submit; legally binding
+w objection letter/objection letters; period of notice/periods of notice; ombudsman/ombudsmen; legal advice; instalment payment/instalment payments; repayment/repayments; settlement/settlements; to contest; to withdraw; to demand back; to waive; justified
+g The phrases that have legal weight | Formal letters use fixed openings: with reference to, I hereby, contrary to. Is to be paid means must be paid. To refrain from takes the ing form or a noun. I reserve the right to keeps a possibility open. We would appreciate it if carries a polite wish, with could.
+s reference | regard, reason | The fixed phrase is with reference to.
+s hereby | herewith, there | By means of this letter: hereby.
+s Contrary | Opposite, Against | Not as you say: contrary to.
+s refrain | stop, retain | To not do something, in formal style: to refrain from.
+s hear | heard, listen | After do not, the plain verb: hear.
+s could | can, will | After we would appreciate it if, use could.
+s paid | pay, paying | Must be paid: is to be, and the third form.
+s right | law, reason | To keep a possibility open: to reserve the right.
+
+u arts
+w sculpture/sculptures; oil painting/oil paintings; watercolour/watercolours; self-portrait/self-portraits; still life/still lifes; masterpiece/masterpieces; forgery/forgeries; brushstroke/brushstrokes; to depict; to restore; to hang up; abstract
+w novella/novellas; poem/poems; villain/villains; preface/prefaces; genre/genres; leitmotif/leitmotifs; adaptation/adaptations; bestseller/bestsellers; to leaf through; to criticise harshly; to portray; captivating
+g Putting weight on one part | What the picture lacks is puts the missing thing at the end. It was not until … that stresses how late something happened. No sooner takes had before the subject, and than. However good means no matter how good. Worth takes the ing form.
+s lacks | lack, misses | The picture is one thing: it lacks.
+s until | before, since | Only then, not earlier: it was not until.
+s than | when, that | The partner of no sooner is than.
+s However | Whatever, Although | No matter how good: however good.
+s written | wrote, writing | It was written by someone: the third form.
+s considered | considers, considering | After is, use the third form: considered.
+s worth | worthy, value | It pays to do it: it is worth seeing.
+s less | least, fewer | The more … the less.

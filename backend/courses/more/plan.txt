@@ -1251,3 +1251,167 @@ q What new idea do the two of them have? | The horse could be the brother | The 
 q What does the friend hope for at the end? | That they will win the meal | That the film will be cancelled, That the brother will come
 t You have seen a film or play that disappointed you although everybody praises it. Write a review of about 150 words: summarise the plot briefly, say what you liked and disliked, compare it with your expectations and give a recommendation.
 x review
+
+level C1
+
+unit nuance | Say it carefully
+w Rumour and report | anonymous tip; source of information; insider; press release; speculation; half-truth; denial; to leak; to play down; to put into perspective; to read between the lines; unconfirmed
+w Degrees of certainty | probability; suspicion; reservation; discrepancy; impression; hunch; to presume; to cast doubt on; to rule out; to commit oneself; presumably; undeniable
+s The minister is alleged to have known about it.
+s The company is reported to be in difficulties.
+s She claims never to have seen the letter.
+s He must have forgotten the appointment.
+s They cannot have left yet, the light is still on.
+s There may have been a misunderstanding.
+s That is probably not the whole truth.
+s I would not go so far as to call it a lie.
+r The rumour on the third floor | On Monday someone on the third floor said that the canteen might be closed for a few days. By Tuesday it was said to be closing for good. On Wednesday a colleague from accounts, who claimed to have it from a reliable source, reported that the whole building had been sold. Presumably to a hotel chain. By Thursday the hotel had a name, forty rooms and a swimming pool where the archive now stands. Two employees applied elsewhere; a third asked whether there would be a staff discount. On Friday the management issued a statement of one sentence: there was at present no reason for concern. That was the moment when real panic broke out, for nobody could remember the management ever having mentioned concern before. At the weekend the caretaker was finally asked. He had started it all, it turned out, though not intentionally. On Monday morning he had told someone in the lift that the canteen's dishwasher was broken and that he might have to close the kitchen until the new part arrived. The part came on the following Tuesday and cost eleven euros. The man who had resigned is said to be very happy in his new job.
+q What was the true core of the rumour? | A machine needed repairing | The house had been sold, The cook had resigned
+q What effect did the management's statement have? | It made people more nervous | It calmed everyone down, Nobody read it
+q How does the text make fun of rumours? | Each day adds invented details | It names the guilty colleagues, It compares them with news
+q What is suggested about the employee who left? | The rumour did him good | He regrets his decision, He now works in a hotel
+r How sure is probably? | If a doctor says that a treatment will probably work, what does the patient hear? In a study, volunteers were asked to translate such words into percentages. For probably the answers ranged from fifty-five to ninety. With possible the spread was even wider: some thought of five per cent, others of sixty. The confusion is not limited to medicine. In 1951 an American intelligence report spoke of a serious possibility of an attack. When the authors were later asked what they had meant, their figures lay between twenty and eighty per cent, although all of them had signed the same sentence. Since then experts have recommended using numbers wherever something depends on them. Why does hardly anyone do so? Numbers can be checked. Whoever forecasts a chance of seventy per cent can be shown to have been wrong; whoever says there is much to suggest it has always been right somehow. Vagueness is therefore not only a weakness of language, but also a comfortable hiding place. On the other hand, a precise number may pretend to a certainty that does not exist. The honest solution is probably, or let us say with seventy per cent certainty, to give both: a number and what it is based on.
+q What did the study show? | People understand the same word differently | Doctors avoid clear words, Patients prefer numbers
+q What was remarkable about the report's authors? | They disagreed without noticing it | They had made up the danger, They refused to sign
+q Why do people like to stay vague? | Nobody can prove them wrong | Numbers are hard to remember, It sounds friendlier
+q What does the text recommend? | A figure together with its reasons | Never giving a figure, Always asking a second doctor
+h The press conference | Can you confirm that the bridge will open in spring? I can confirm that we are working towards an opening. In spring? In the first half of the year. June is also in the first half of the year. That is correct. So it will be June. I did not say that. Would you rule it out? I would not like to rule anything out at this stage. There are said to be cracks in the third pillar. We are aware of certain irregularities. Are irregularities cracks? Let us say that they are being observed. By whom? By experts. And what do the experts say? That it is too early for a final assessment. Would you drive across the bridge yourself? In principle, yes. In principle? As soon as it is open. One last question. Is there anything you can say with certainty? Certainly. The buffet is on the left.
+q What does the spokeswoman avoid? | Naming a date | Greeting the journalists, Speaking about experts
+q What does she mean by irregularities? | Probably cracks | Missing money, Late deliveries
+q What does her answer about driving across reveal? | She has doubts herself | She has no car, She was the first to cross
+q What is the joke at the end? | Only the food is certain | The bridge is on the left, The questions were agreed on
+
+unit academic | Academic language
+w Planning a study | empirical study; literature review; variable; research gap; approach; data set; feasibility; to define; to carry out; to derive from; to be based on; representative
+w Discussing results | interpretation; outlier; generalisation; limitation; peer review; indication; controversy; to replicate; to call for; to point out; consistent; contradictory
+s The question remains open whether the effect lasts.
+s The data were collected over a period of three years.
+s In contrast to earlier studies, the age was taken into account.
+s It is assumed that the numbers will rise further.
+s The more precise the question, the more useful the answer.
+s This finding must be interpreted against the background of the crisis.
+s Not only the method but also the result was criticised.
+s On the basis of these data, no statement can be made.
+r The marshmallow and the time | Few experiments are as famous as the one with the marshmallow. In the late sixties the psychologist Walter Mischel placed a sweet in front of four-year-olds and promised them a second one if they did not touch the first until he returned. Some waited, some did not. Years later it emerged that those who had waited did better at school, and guidebooks concluded from this that self-control is the key to success in life. In 2018 the study was repeated with more than nine hundred children, and this time the researchers took the family's income and education into account. Much of the effect disappeared. The children who waited came more often from homes in which there was enough of everything and promises were kept. For a child who has learned that food may be gone tomorrow, eating at once is not weakness but common sense. Does this mean that the original study was wrong? Not necessarily. Its authors had themselves warned against drawing far-reaching conclusions, because the sample was small and came almost exclusively from a university nursery. The warning was in the article. It was simply not in the guidebooks.
+q What did the guidebooks conclude? | Self-control leads to success | Sweets harm children, Schools should teach patience
+q What did the later study take into account? | The families' circumstances | The children's weight, The kind of sweet
+q Why can eating at once be reasonable? | Experience teaches some that promises fail | Sweets melt quickly, Hungry children learn better
+q Whom does the text blame for the misunderstanding? | Those who ignored the authors' warning | Walter Mischel alone, The children's parents
+r Who checks the checkers? | Before a scientific article appears, two or three experts read it, usually without payment and without giving their names. This procedure, peer review, is considered the guarantee of good science. How well does it work? In 2014 the organisers of a large computer science conference tried it out on themselves. They had one tenth of the submitted papers assessed by two independent committees. For more than half of the papers accepted by one committee, the other had recommended rejection. The bottom of the pile was sorted out reliably; at the top, chance played a considerable part. Critics have therefore proposed a lottery: whatever passes a basic test goes into the drum. That sounds like a joke, but some foundations already award part of their money in this way, and it is said that the applicants complain less than before. Whoever loses has had bad luck and does not have to doubt himself. Defenders of the old procedure point out that reviewers do more than say yes or no. Their comments improve almost every text. That is true, as every author will admit, at the latest two weeks after having read them.
+q What did the conference's experiment show? | Decisions depend partly on chance | Experts always agree, Bad papers were accepted
+q What does peer review do well? | It recognises very weak work | It finds the best work, It saves money
+q What is an advantage of the lottery for applicants? | Losing hurts their pride less | They win more money, They need not write anything
+q What does the last sentence imply? | Authors are angry about criticism at first | Comments arrive too late, Reviewers write badly
+h The supervision meeting | I have read your chapter. And? It is very well written. That sounds as if a but were coming. On page four you write that the results prove your thesis. They do. They support it. Is there a difference? About thirty years of work. All right, support. And on page six you call the effect dramatic. It rose from two to four. Per cent? People. I see. How many took part? Fifty. Then write that it doubled, but give the numbers as well. And the last sentence, further research is needed? What is wrong with it? Every paper ends like that. Because it is true. Then say which research, by whom and why. I would do it myself, if I got the scholarship. Write that. In the paper? In the application. In the paper you leave it out.
+q What does the supervisor criticise first? | A word that promises too much | The style of the chapter, A missing source
+q Why is dramatic not suitable? | Very few people are concerned | The word is old-fashioned, The effect was negative
+q What does she advise about the doubling? | To give the figures too | To leave it out, To draw a chart
+q What does the student want? | To do the further research | To finish quickly, To change the topic
+
+unit politics | Politics and responsibility
+w How a state works | head of state; parliament; member of parliament; coalition; separation of powers; referendum; decree; amendment; minister; to govern; to pass a law; constitutional
+w Winning votes | election campaign; candidate; polling station; ballot paper; turnout; lobby; bribery; scandal; to run for office; to resign; to nominate; populist
+s Should the bill be rejected, there will be new elections.
+s No matter who wins, the problems remain.
+s The minister was forced to resign.
+s Regardless of the outcome, the debate was necessary.
+s The coalition broke up over the question of taxes.
+s It is up to parliament to decide.
+s Unless something changes, the voters will stay at home.
+s Under no circumstances may the vote be repeated.
+r The village that drew lots | When the mayor of a small community in the hills retired, nobody wanted to run for office. The job was unpaid, the evenings were long, and every decision made one enemy and no friends. After two elections without a candidate, the regional government threatened to merge the community with the neighbouring town, with which it had been quarrelling since 1911 over a bell. In its distress the council remembered ancient Athens, where many offices had been filled by lot. A lawyer found a gap in the regulations, and one Sunday a nine-year-old girl drew a name from a milk can. It was that of Hedda Lunde, a beekeeper, who had voted against the idea. She took office for one year and declared that she would treat the community like her bees: disturb it as little as possible and look closely. She answered letters by hand, cut the meetings to one hour by removing the chairs, and settled the matter of the bell by lending it to the town every other month. When her year was up, four people put their names forward. She had made the office look possible, one of them explained. Hedda voted for the girl with the milk can, who unfortunately was not yet eligible.
+q Why was there no candidate at first? | The job was hard and thankless | The election was forbidden, The town had objected
+q What danger threatened the community? | Losing its independence | Losing its school, A high fine
+q How did Hedda shorten the meetings? | People had to stand | She banned questions, She held them outdoors
+q What was the result of her year? | Others now wanted the job | The lot was used again, The bell was sold
+r The art of asking | Should the city permit more cars in the centre? Should the city protect the freedom to drive in the centre? Whoever asks the first question will get a different result from whoever asks the second, although both mean the same. Pollsters have known this since the forties, when an American experiment showed that many more people were willing not to allow something than to forbid it. In referendums the wording is therefore the object of long arguments. Some countries have an independent commission that tests every question on ordinary citizens before it is printed. Even the order matters. A name at the top of a ballot paper receives slightly more votes than the same name further down, which is why in some places the order changes from one polling station to the next. Does this mean that voters are easily led? Only to a limited extent. The effect is greatest where people have hardly thought about the matter, and vanishes almost completely where it concerns them directly. The best protection against a clever question is thus not a law, but an opinion that was there before it. Should you happen to have none, it is worth reading the question a second time, the other way round.
+q What did the American experiment show? | Wording changes the answers | Bans are popular, Most people have no opinion
+q Why do some places change the order of names? | The first place brings an advantage | Voters get bored, The paper is too short
+q When does the effect almost disappear? | When the issue affects people personally | When the question is long, When a commission checks it
+q What does the author advise undecided voters? | To turn the question around | To stay at home, To ask a pollster
+h In the election studio | Good evening. The first figures are in. Your party has lost half of its votes. We have reached half of our voters again, and I would like to thank them. That is one way of putting it. How do you explain the result? We did not succeed in getting our message across. What was the message? That is exactly what we will now analyse. Will you resign? That question does not arise tonight. I have just asked it. The voters have given us a clear mandate. To do what? To listen. Your deputy has already resigned. When? Ten minutes ago, on this very chair. He did not discuss that with me. Did you listen to him? Could we perhaps go to the weather? Gladly. It will be stormy, and there will be a change of wind overnight.
+q How does the politician present the defeat? | As if it were a success | As a counting error, As his own fault
+q What can he not say? | What the party stood for | How many votes were cast, Who won
+q What surprises him? | His deputy has left | He is on television, The storm is coming
+q What double meaning does the end have? | The weather describes the politics | The presenter is tired, The studio is cold
+
+unit idioms | Idioms and everyday speech
+w How people talk | small talk; accent; dialect; swear word; punchline; wordplay; pet name; filler word; to chat; to gossip; to mumble; witty
+w In everyday situations | faux pas; awkward silence; nickname; white lie; last straw; nuisance; to keep a secret; to pull someone's leg; to change the subject; to have a lot on one's plate; to lose track; spontaneous
+s I nearly died laughing.
+s You can say that again!
+s It is all the same to me.
+s That goes without saying.
+s She always hits the nail on the head.
+s I could not get a word in.
+s He really put his foot in it.
+s Let us call it a day.
+r The language of the lift | A lift is a machine for producing silence. Six people who would talk to each other at once around a table study the buttons as if they had to pass an exam on them. The linguist Priya Raman spent four months riding up and down in an office tower with a notebook, at first to general suspicion, later to general affection. According to her, there are exactly three permitted topics: the weather, the lift itself and the day of the week. Almost Friday, someone says on Thursday, and everyone nods as if at a deep truth. Whoever breaks the rules is remembered for years. A trainee once said between the second and the ninth floor that he was afraid of dying alone. Nobody answered, but at the ninth floor nobody got out either. They rode up to the top and down again, and for the first time Raman put her notebook away. What do such conversations achieve if they convey nothing? That is precisely their achievement, she writes. They say: I have seen you, and I am harmless. When the lift was replaced by a faster one, the employees complained. There was no longer time for the weather. The trainee, by the way, now organises a lunch table. It is always full, except on Fridays.
+q What did Raman study? | Conversations between strangers and colleagues | How machines work, Why people fear lifts
+q What was unusual about the trainee? | He said something personal | He never got out, He joked about Fridays
+q What do short conversations achieve? | They show that one means no harm | They pass on news, They save time
+q Why did the employees complain? | The ride had become too short | The new lift was loud, Raman had left
+r Why you should learn to swear carefully | In a foreign language, swear words weigh less. Those who burn their fingers curse in the language of their childhood; those who want to shock their friends without blushing choose another. Researchers can even measure this: when people hear insults or terms of affection in their mother tongue, their skin reacts more strongly than when the same words come in a language learned at school. That has advantages. In one study, people who thought through a moral dilemma in a foreign language decided more coolly, and others were less easily tempted into risky bets. For learners, however, there is a trap. Because the words feel light, one uses them too readily. What sounded funny in a film may silence a dinner table. The feeling for how much a word weighs comes last, long after grammar and vocabulary, and it cannot be looked up. One must see the faces. An old rule is therefore still worth following: do not use an expression until you have heard it three times from three different people, none of whom was angry. And if it does happen, nobody will hold it against you for long. A well-placed wrong word has begun more friendships than perfect grammar.
+q How does the body react to insults in one's mother tongue? | More strongly | Not at all, More slowly
+q What advantage can a foreign language have? | One judges with less emotion | One learns to bet, One never blushes
+q What does the text call a trap? | Underestimating how strong a word is | Learning grammar too late, Watching too many films
+q What is the point of the last sentence? | Mistakes can bring people closer | Grammar is useless, Friends should correct you
+h Lost for words | You look as if you had seen a ghost. Worse. I met my new boss. What is so bad about that? In the lift, this morning. I took him for the technician. Oh no. I told him it was about time he turned up. And what did he say? That he was sorry for the delay. Did you leave it at that? I wish I had. I asked him whether he had heard what a miser the new boss was supposed to be. You did not. He said he had heard that too. And then? Then the lift stopped at the top floor, and everybody applauded. For him. I would have sunk into the ground. We were on the twelfth floor. What happened next? He gave his speech, and at the end he thanked me for the honest welcome. That sounds as if he had a sense of humour. He also asked me to look after the lift from now on.
+q What was the misunderstanding? | He mistook the boss for a repairman | He got into the wrong lift, He came to work too late
+q What made matters worse? | He gossiped about the boss | He refused to say sorry, He laughed during the speech
+q How did the boss react? | With humour and a small revenge | He complained to the technician, He did not notice anything
+q What does he now have to do? | Take care of the lift | Give a speech, Look for another job
+
+unit formal | Formal letters
+w Dealing with authorities | application form; birth certificate; official stamp; registry office; processing time; notice of decision; fee notice; power of attorney; to apply for; to certify; to submit; legally binding
+w Objecting and negotiating | objection letter; period of notice; ombudsman; legal advice; instalment payment; repayment; settlement; to contest; to withdraw; to demand back; to waive; justified
+s With reference to your letter of 3 May, I would like to state the following.
+s I hereby withdraw my consent.
+s Contrary to your statement, the invoice has already been paid.
+s I must ask you to refrain from further calls.
+s If I do not hear from you by Friday, I will take legal advice.
+s We would appreciate it if you could extend the deadline.
+s The fee is to be paid within fourteen days.
+s I reserve the right to take further steps.
+r The man who took the form seriously | In the application for a fishing licence, question 17 read: Have you ever caught a fish? State where, when and which. Most applicants write no or a few words. Leopold Anders, a retired teacher, attached forty pages. He described a carp from the summer of 1961, his brother who had held the net, the letter in which their father had forbidden them to go to the river, and the evening when all three of them ate the fish without mentioning the ban. He added a drawing, two witnesses and a map to scale. The official in charge, Ms Petrescu, was entitled to reject applications that exceeded two pages. Instead she read it, first during her lunch break and then, contrary to the regulations, at home. The notice of decision came after three weeks. The licence was granted. Under remarks, where otherwise nothing is ever entered, there stood in small, regular handwriting: The authority would like to know what became of the brother. Anders replied within the prescribed period, in duplicate. The correspondence has now lasted two years and comprises six files. Both parties address each other as Dear Sir and Dear Madam. In the new form, question 17 has been given more lines.
+q What was unusual about the application? | One answer was extremely detailed | It was handed in too late, It contained no answers
+q What would the official have been allowed to do? | Refuse the application | Visit the applicant, Cut the text
+q What does the remark show? | The story had moved her | A document was missing, The brother had no licence
+q What has not changed between the two? | Their formal tone | The number of pages, Their opinion of fishing
+r Plain language, please | Before the deadline has expired, the person obliged to pay may, stating the grounds, lodge an objection. Did you understand that at first reading? Do not worry, according to surveys more than half of the population struggle with letters from authorities, including people with university degrees. The consequences are expensive. Whoever does not understand what is wanted calls, waits, sends the wrong document or nothing at all. An office in northern Europe calculated what a single unclear letter had cost it: eleven thousand calls. The letter was rewritten. You can object. Write to us by 4 June and tell us why. The calls fell by three quarters. Why, then, does officialese survive? Lawyers point out that the complicated wording has been tested in court; every new word carries a risk. Linguists add another reason: whoever writes like the law borrows a little of its authority. That works in both directions. When citizens object, they too suddenly begin to write hereby and with immediate effect. A clerk told the researchers that she always recognised the really dangerous letters immediately. They were short, polite and perfectly easy to understand.
+q What does the first sentence of the text illustrate? | How hard official language is | How to write an objection, How short deadlines are
+q What happened after the letter was rewritten? | Far fewer people called | More people objected, The office was closed
+q Why do lawyers defend the old wording? | Courts have already accepted it | It is shorter, Citizens are used to it
+q Which letters does the clerk fear? | Clear and courteous ones | Long and angry ones, Those written by lawyers
+h On hold | Welcome to the tax office. For a statement on your refund, press one. For a refund on your statement, press two. I would like to speak to a person. You would like to report a person. Is that correct? No! You have said no. Your application has been withdrawn. Which application? Please hold. Good morning, Keller speaking. At last! Has my application been withdrawn? One moment. According to the system you withdrew it a minute ago. That was the machine. The machine cannot withdraw anything, only you can. I only said no. In that case you may object within a month. By phone? In writing, stating the reasons. And what should I state as a reason? What happened. That I said no to a machine? You would be the third today. Was the objection successful in the other cases? I cannot give any information about that. But I would not lose heart. Can you at least connect me with someone who can undo it? Certainly. Please say yes.
+q How did the problem arise? | A machine misunderstood the caller | The caller missed a deadline, The clerk typed a wrong number
+q What must the caller do now? | Write an objection | Pay a fee, Come to the office
+q What does the clerk imply about other cases? | It has happened to others too | They were all rejected, They are being filmed
+q Why is the last sentence funny? | The caller must trust the machine again | The clerk is bored, The line goes dead
+
+unit arts | Art and culture
+w In the museum | sculpture; oil painting; watercolour; self-portrait; still life; masterpiece; forgery; brushstroke; to depict; to restore; to hang up; abstract
+w Talking about books and films | novella; poem; villain; preface; genre; leitmotif; adaptation; bestseller; to leaf through; to criticise harshly; to portray; captivating
+s What the picture lacks is depth.
+s It was not until the last chapter that I understood the title.
+s No sooner had the curtain risen than the lights went out.
+s However good the actors were, the play remained dull.
+s The novel, written in exile, was first published in 1938.
+s The painting is considered a masterpiece.
+s It is worth seeing the film twice.
+s The more often I look at it, the less I understand it.
+r The guard | For twenty-six years Tomas Vrana has been guarding a painting that nobody looks at. It hangs in room 14, between the toilets and a world-famous still life, and shows a field in the rain. Visitors spend an average of four seconds in front of it, mostly in order to check their phones. Vrana has calculated that he has looked at it longer than its painter did. In the first year he found it boring. In the third he discovered a figure at the edge of the field, no bigger than a grain of rice. In the ninth he was sure that the figure was not leaving but coming. When the museum wanted to move the picture to the storeroom, he asked permission to put up a small sign. He was given it, presumably because nobody expected anything of it. The sign says: There is somebody in this picture. Since then people have been standing in room 14, bending forward, squinting and calling their children. The average is now six minutes. The still life next door has been complaining, says Vrana, who has developed a sense of humour at work. He has never told anyone where the figure is. Asked whether it really exists, he replies that he sees it every day.
+q Why did few people look at the painting? | It seemed uninteresting beside a famous one | It hung too high, It was often being repaired
+q What did Vrana discover over the years? | More and more details | A signature, A forgery
+q What did the sign achieve? | People looked for longer | The painting was sold, The room was closed
+q What remains open at the end? | Whether the figure is really there | Who painted the picture, Whether Vrana will retire
+r Worth every penny? | In 1937 the critic Abraham Bredius, the greatest expert on Vermeer of his time, stood before a newly discovered picture and wrote that it was the masterpiece of the painter. A museum paid a fortune for it. Eight years later it turned out that the picture had been painted by a contemporary, Han van Meegeren, who had baked the canvas in an oven to make it look old. The court did not believe his confession until he painted another one before witnesses. Visitors who had wept in front of the picture now found it clumsy. But had it not remained the same picture? Philosophers have been arguing about this ever since. Some say that beauty lies in what we see; the name on the frame is a matter for dealers. Others reply that a work is also an act: whoever invents a new way of seeing achieves something different from whoever imitates it perfectly. Brain researchers have shown that the same picture gives test subjects more pleasure when they are told that it is genuine. So we do not look only with our eyes. Today van Meegeren's forgeries fetch considerable prices themselves. It is said that there are already forgeries of them.
+q What was the expert's mistake? | He took a forgery for a genuine work | He sold a genuine work too cheaply, He damaged a picture
+q How did van Meegeren prove that he was the painter? | He painted in front of others | He showed the oven, He named his teacher
+q What do the philosophers disagree about? | Whether a work's origin matters | Whether Vermeer was a genius, Whether forgers deserve prison
+q What irony does the text end with? | The forger himself is now being forged | The museum wants its money back, Nobody likes Vermeer any more
+h The book club | Who has finished the book? Finished in what sense? In the sense of having read it. I have read the first half twice. Why twice? I had forgotten that I had already read it. That is a judgement in itself. I found it captivating. You always do. This time I really mean it. What did you like? The narrator. You never know whether he is lying. I did. He was lying when he said that it would be short. And the ending? Do not give anything away, I have two hundred pages to go! The meeting was announced six weeks ago. I have children. The narrator has children too, or claims to. What shall we read next? Something thin. A volume of poems? How thin? Eighty pages, but you have to read them slowly. In that case I would rather have the six hundred.
+q What does one member say about the first half? | She did not remember reading it | It was the best part, It was badly translated
+q What makes the narrator interesting? | One cannot trust him | He is a child, He speaks in verse
+q Why should the ending not be revealed? | Someone has not finished reading | The author asked for it, There are two endings
+q Why does the last speaker prefer the thick book? | It can be read faster than poems | It costs less, It has pictures
