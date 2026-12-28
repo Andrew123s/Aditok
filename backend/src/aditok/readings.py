@@ -85,7 +85,7 @@ _STOPS = {
     "」": "",
     "・": " ",
 }
-_SIGNS = dict(zip("ािीुूृेैोौ", "ā i ī u ū ri e ai o au".split(), strict=True)) | {"ॉ": "o", "ः": "h"}
+_SIGNS = dict(zip("ािीुूृेैोौ", "ā i ī u ū ri e ai o au".split(), strict=True)) | {"ॉ": "o", "ः": "ah"}
 
 
 @cache
@@ -168,7 +168,7 @@ _SPOKEN = {"कृपया": "kripayā", "सतही": "satahī", "महँ�
 
 def hindi(text: str) -> str:
     words = []
-    for word in re.findall(r"[^\s.,!?:;।-]+|[.,!?:;।-]", text):
+    for word in re.findall(r"[^\s.,!?:;।-]+|[.,!?:;।-]", text.replace("ज्ञ", "ग्य")):
         if word in _SPOKEN:
             words.append(_SPOKEN[word])
             continue
@@ -179,7 +179,7 @@ def hindi(text: str) -> str:
                 out += _SIGNS[sign]
             elif sign in "ंँ":
                 nasal = sign == "ँ" or word[n - 1] in "िीेैोौ"
-                out += "~" if nasal else "m" if after and after in "पफबभ" else "n"
+                out += "m" if after and after in "पफबभ" else "~" if nasal else "n"
             elif sign in "़्":
                 continue
             elif sign == "।":
@@ -197,7 +197,7 @@ def hindi(text: str) -> str:
         for end in reversed([m.end() - 1 for m in _MIDDLE.finditer(out)]):
             if re.match(_C + _V, out[end + 1 :]):
                 out = out[:end] + out[end + 1 :]
-        words.append(out.replace("jn", "gy").replace("~", "n").replace("ə", "a"))
+        words.append(out.replace("~", "n").replace("ə", "a"))
     return re.sub(r" ([.,!?:;])", r"\1", " ".join(words)).replace(" - ", "-")
 
 
