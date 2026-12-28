@@ -211,28 +211,74 @@ def japanese(text: str) -> str:
     return re.sub(r"([,.?!:]) *(?=\w)", r"\1 ", romaji(kana)).strip()
 
 
+# Syllables without a tone of their own, which the dictionary gives with one.
+_NEUTRAL = (
+    "谢谢 xiè xie|爸爸 bà ba|妈妈 mā ma|哥哥 gē ge|姐姐 jiě jie|弟弟 dì di|妹妹 mèi mei|爷爷 yé ye|"
+    "奶奶 nǎi nai|朋友 péng you|名字 míng zi|早上 zǎo shang|晚上 wǎn shang|窗户 chuāng hu|"
+    "喜欢 xǐ huan|倒是 dào shì|女儿 nǚ 'ér|"
+    "时候 shí hou|舒服 shū fu|头发 tóu fa|认识 rèn shi|告诉 gào su|故事 gù shi|眼睛 yǎn jing|"
+    "学生 xué sheng|先生 xiān sheng|东西 dōng xi|知道 zhī dao|漂亮 piào liang|衣服 yī fu|"
+    "休息 xiū xi|"
+    "胳膊 gē bo|对不起 duì bu qǐ|意思 yì si|这个 zhè ge|哪儿 nǎ r|这儿 zhè r|那儿 nà r|点儿 diǎn r|"
+    "一点儿 yì diǎn r|试试 shì shi|早上好 zǎo shang hǎo|不耐烦 bú nài fán"
+)
+
+
+@cache
+def _syllables() -> Any:
+    import pypinyin
+
+    phrases = (x.split(" ", 1) for x in _NEUTRAL.split("|"))
+    pypinyin.load_phrases_dict({word: [[y] for y in said.split()] for word, said in phrases})
+    pypinyin.load_single_dict({ord("弹"): "tán", ord("谁"): "shéi", ord("个"): "ge"})
+    return pypinyin.lazy_pinyin
+
+
+def pinyin(text: str) -> str:
+    from pypinyin import Style
+
+    said: list[str] = []
+    for word in text.split():
+        if word == "得":
+            said.append("děi" if said and said[-1] in ("jiù", "zǒng") else "de")
+        else:
+            spoken = _syllables()(word, style=Style.TONE)
+            if word == "地" or (len(word) > 2 and word.endswith("地")):  # makes an adverb
+                spoken[-1] = "de"
+            said.append("".join(spoken))
+    return " ".join(said).translate(str.maketrans("，。！？：、", ",.!?:,"))
+
+
+def linked(text: str) -> str:
+    """Korean with the sounds that change before n and m: 합니다 is spoken 함니다."""
+    out = list(text)
+    for n, (sign, after) in enumerate(zip(text, text[1:], strict=False)):
+        if not ("가" <= sign <= "힣" and "가" <= after <= "힣"):
+            continue
+        last, first = (ord(sign) - 0xAC00) % 28, (ord(after) - 0xAC00) // 588
+        if first not in (2, 6):  # n and m
+            continue
+        if last in (17, 18, 26):
+            out[n] = chr(ord(sign) - last + 16)
+        elif last in (1, 2, 24):
+            out[n] = chr(ord(sign) - last + 21)
+        elif last in (7, 19, 20, 22, 23, 25):
+            out[n] = chr(ord(sign) - last + 4)
+    return "".join(out)
+
+
 def latin(text: str, code: str) -> str:
     """The word or sentence in Latin letters. Empty for languages that use them already."""
     if code == "ja":
         return japanese(text)
     if code == "zh":
-        from pypinyin import Style, lazy_pinyin
-        from pypinyin.contrib.tone_convert import to_tone
-
-        marked = [
-            "".join(
-                to_tone(x)
-                for x in lazy_pinyin(word, style=Style.TONE3, neutral_tone_with_five=False)
-            )
-            for word in text.split()
-        ]
-        return " ".join(marked)
+        return pinyin(text)
     if code == "ko":
         from korean_romanizer.romanizer import (  # type: ignore[import-not-found, import-untyped, unused-ignore]
             Romanizer,
         )
 
-        return str(Romanizer(text).romanize())
+        return str(Romanizer(linked(text)).romanize()).replace("lr", "ll")
     if code == "ru":
         return "".join(_CYRILLIC.get(c, c) for c in text.lower())
     if code == "ar":
