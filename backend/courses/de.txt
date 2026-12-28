@@ -1,0 +1,524 @@
+# German. The order follows plan.txt, the kinds of line are explained in fr.txt.
+# The A1 units here only give the English course its German meanings. The German course has its own
+# A1 units in content/de-a1.txt.
+
+u hello | Hello and goodbye | Hallo works all day. Tschüss is a friendly goodbye. Danke is thank you, and bitte means both please and you are welcome.
+w hallo; tschüss; danke; bitte; ja; nein; guten Morgen; gute Nacht
+s Guten Morgen, Anna! | Morgen | Nacht, Abend | In the morning, the greeting is guten Morgen.
+s Ja, bitte. | Ja | Nein, Je | Yes is ja.
+s Nein, danke. | Nein | Nicht, Kein | No is nein.
+s Tschüss, bis morgen! | morgen | heute, gestern | Tomorrow is morgen.
+c Germans often shake hands when they meet at work, and in many shops people say hallo and tschüss to everyone.
+
+u iam | Ich bin, du bist | To be: ich bin (I am), du bist (you are), das ist (this is). In a question the verb comes first: bist du Paul? All nouns start with a capital letter.
+w ich; du; die Frau/die Frauen; der Mann/die Männer; das Kind/die Kinder; der Freund/die Freunde; der Name/die Namen; was
+s Ich bin Anna. | bin | bist, ist | I am is ich bin.
+s Bist du Paul? | Bist | Bin, Ist | You are is du bist.
+s Das ist mein Freund. | ist | bin, bist | This is, is das ist.
+s Wie heißt du? | Wie | Was, Wer | German asks how you are called: wie.
+
+u count | Numbers and prices | Learn each noun with its plural: Kind, Kinder. Coffee and Euro stay the same after a number: drei Kaffee, fünf Euro.
+w eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn
+s Ich habe zwei Kinder. | Kinder | Kind, Kinds | After zwei, Kind becomes Kinder.
+s Drei Kaffee, bitte. | Drei | Dritte, Dreizehn | Three is drei.
+s Wie viel kostet das? | viel | viele, gut | How much is wie viel.
+s Das kostet fünf Euro. | kostet | kosten, koste | One thing costs: kostet.
+
+u things | Der, die and das | Every noun is a der, die or das word: der Kaffee, die Frau, das Haus. Learn the small word with the noun. After ist, the adjective has no ending: das Auto ist rot.
+w das Wasser; der Kaffee; das Brot/die Brote; das Haus/die Häuser; das Auto/die Autos; das Buch/die Bücher; rot; blau; groß; klein
+s Das ist ein Buch. | ein | eine, einen | Buch is a das word, so it is ein.
+s Das Haus ist groß. | Das | Der, Die | Haus is a das word.
+s Das Auto ist rot. | rot | rote, rotes | After ist, the adjective has no ending.
+s Ich möchte Wasser, bitte. | möchte | möchtest, mögen | I would like is ich möchte.
+
+u introduce | Verbs after ich, du and er | After ich the verb usually ends in e, after du in st, after er in t: ich wohne, du wohnst, er wohnt.
+w das Land/die Länder; die Stadt/die Städte; die Sprache/die Sprachen; sprechen; wohnen; das Jahr/die Jahre; das Telefon/die Telefone; die Adresse/die Adressen; alt; jung; hier; ein bisschen
+s Ich wohne in Berlin. | wohne | wohnst, wohnt | After ich, this verb ends in e.
+s Du sprichst sehr gut. | sprichst | spreche, spricht | After du, this verb ends in st.
+s Er kommt aus Spanien. | kommt | komme, kommst | After er, this verb ends in t.
+s Wo wohnst du? | wohnst | wohne, wohnt | After du, this verb ends in st.
+s Wir sind aus England. | sind | seid, bin | We are is wir sind.
+s Ich bin dreißig Jahre alt. | bin | habe, ist | I am is ich bin.
+r Hallo! Ich heiße Lena und ich komme aus Polen. Ich wohne jetzt hier. Ich spreche Polnisch, Englisch und ein bisschen Deutsch. Mein Freund heißt Paul. Er ist zwanzig Jahre alt.
+h Guten Morgen! Ich bin Tom. Wie heißt du? Ich heiße Sara. Woher kommst du, Sara? Ich komme aus Italien, aber ich wohne in Berlin.
+o Hallo! Ich bin Mara. Wie heißt du?
+
+u family | Haben and kein | To have: ich habe, du hast, sie hat. What you have changes after a der word: einen Bruder, keinen Hund.
+w die Familie/die Familien; der Bruder/die Brüder; die Schwester/die Schwestern; die Mutter/die Mütter; der Vater/die Väter; der Opa/die Opas; die Oma/die Omas; der Sohn/die Söhne; die Tochter/die Töchter; der Hund/die Hunde; die Katze/die Katzen; verheiratet
+s Ich habe einen Bruder und eine Schwester. | einen | ein, eine | Bruder is a der word, so it is einen here.
+s Sie hat eine Tochter. | hat | habe, hast | She has is sie hat.
+s Mein Vater ist sehr nett. | Mein | Meine, Meinen | Vater is a der word, so it is mein.
+s Er hat keinen Hund. | keinen | kein, keine | Hund is a der word, so it is keinen here.
+s Hast du eine Katze? | Hast | Habe, Hat | You have is du hast.
+s Meine Eltern wohnen in Rom. | wohnen | wohnt, wohne | Eltern is more than one: wohnen.
+r Ich heiße Jonas. Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Meine Schwester heißt Mia und sie ist verheiratet. Sie hat einen Sohn. Meine Eltern haben einen Hund, aber sie haben keine Katze.
+h Das ist meine Mutter. Sie heißt Karin. Und das ist mein Bruder Felix. Er ist zwanzig Jahre alt. Ich habe keine Schwester, aber ich habe eine Katze.
+o Hast du Geschwister?
+
+u home | Es gibt and where things are | There is, is es gibt. For where something is, der and das words take dem: auf dem Tisch.
+w die Wohnung/die Wohnungen; das Zimmer/die Zimmer; die Küche/die Küchen; das Bad/die Bäder; das Bett/die Betten; der Stuhl/die Stühle; der Tisch/die Tische; die Lampe/die Lampen; das Fenster/die Fenster; der Garten/die Gärten; neu; teuer
+s Der Tisch ist neu. | Der | Die, Das | Tisch is a der word.
+s Die Küche ist klein. | Die | Der, Das | Küche is a die word.
+s Das Zimmer hat zwei Fenster. | hat | habe, haben | One room has: hat.
+s Wo ist das Bad? | Wo | Wer, Wie | Where is wo.
+s Die Lampe steht auf dem Tisch. | dem | der, den | For where something is, use dem.
+s Unsere Wohnung hat keinen Garten. | keinen | kein, keine | Garten is a der word, so it is keinen here.
+r Die Wohnung hat zwei Zimmer, eine Küche und ein Bad. Das Bad ist klein, aber die Küche ist groß und neu. Es gibt einen Garten. Die Wohnung ist nicht teuer.
+h Mein Zimmer ist klein, aber schön. Ich habe ein Bett, einen Tisch und zwei Stühle. Die Lampe ist neu. Das Fenster ist sehr groß.
+o Guten Tag! Das ist die Wohnung. Was möchten Sie wissen?
+
+u food | Ordering | Ich möchte is a polite I would like, and a der word takes einen: einen Kaffee.
+w der Käse; der Apfel/die Äpfel; das Ei/die Eier; die Milch; der Tee; die Suppe/die Suppen; der Kuchen/die Kuchen; das Fleisch; die Rechnung/die Rechnungen; essen; trinken; lecker
+s Ich möchte einen Kaffee, bitte. | einen | ein, eine | Kaffee is a der word, so it is einen here.
+s Ich esse kein Fleisch. | kein | keine, nicht | Fleisch is a das word, so it is kein.
+s Trinkst du Tee? | Trinkst | Trinke, Trinkt | After du, the verb ends in st.
+s Die Äpfel kosten zwei Euro. | kosten | kostet, koste | More than one apple: kosten.
+s Die Suppe ist sehr gut. | sehr | viel, viele | Very is sehr.
+s Die Rechnung, bitte! | Die | Der, Das | Rechnung is a die word.
+r Ben kocht heute Suppe. Er braucht Milch und Käse. Er hat noch Brot zu Hause, aber er hat keine Eier. Im Supermarkt kostet der Käse drei Euro. Ben kauft auch einen Kuchen.
+h Guten Morgen, was möchten Sie? Ich möchte einen Tee und einen Kuchen, bitte. Mit Milch? Nein, danke. Das macht fünf Euro.
+o Guten Tag! Was möchten Sie?
+
+u time | The verb is second | When the sentence starts with a time, the verb still comes second: heute arbeite ich nicht.
+w die Uhr/die Uhren; der Tag/die Tage; der Abend/die Abende; die Woche/die Wochen; das Wochenende/die Wochenenden; das Frühstück; heute; morgen; schlafen; aufstehen; arbeiten; spät
+s Ich stehe um sieben Uhr auf. | auf | aus, an | Aufstehen splits: ich stehe auf.
+s Wie spät ist es? | spät | Uhr, Zeit | German asks how late it is.
+s Ich arbeite am Montag. | am | um, im | With a day, use am.
+s Am Abend lese ich ein Buch. | lese | liest, lesen | After ich, this verb ends in e.
+s Sie schläft bis zehn Uhr. | schläft | schlafe, schläfst | She sleeps is sie schläft.
+s Heute arbeite ich nicht. | nicht | kein, nein | Not, with a verb, is nicht.
+r Am Montag steht Nina um sechs Uhr auf. Sie trinkt Kaffee, aber sie frühstückt nicht. Sie arbeitet bis fünf Uhr. Am Abend kocht sie und liest ein Buch. Um elf Uhr schläft sie.
+h Hast du am Samstag Zeit? Nein, am Samstag arbeite ich. Und am Sonntag? Ja, am Sonntag habe ich Zeit. Gut, um drei Uhr im Café.
+o Hast du am Wochenende Zeit?
+
+u freetime | Können, wollen and gern | After kann and will, the second verb goes to the end. To like doing something, add gern.
+w der Fußball; die Musik; der Film/die Filme; die Gitarre/die Gitarren; schwimmen; tanzen; kochen; lesen; spielen; das Fahrrad/die Fahrräder; langweilig; toll
+s Ich kann gut schwimmen. | schwimmen | schwimme, schwimmt | After kann, the second verb keeps its basic form.
+s Kannst du Gitarre spielen? | Kannst | Kann, Können | You can is du kannst.
+s Er will ins Kino gehen. | will | willst, wollen | He wants is er will.
+s Ich spiele gern Fußball. | gern | gut, viel | To like doing something is gern.
+s Am Abend hören wir Musik. | hören | hört, höre | With wir, the verb ends in en.
+s Der Film ist nicht langweilig. | nicht | kein, nein | Not, with an adjective, is nicht.
+r Am Samstag spielt Tim Fußball. Am Abend will er tanzen, aber er kann nicht gut tanzen. Am Sonntag liest er ein Buch oder kocht mit Freunden. Museen mag er nicht. Sie sind langweilig.
+h Willst du heute ins Kino gehen? Nein, ich will schwimmen. Ich kann nicht schwimmen. Dann können wir zusammen kochen!
+o Was machst du gern?
+
+u city | Asking the way | Ask with wo ist. A polite command is gehen Sie.
+w der Bahnhof/die Bahnhöfe; die Bank/die Banken; das Krankenhaus/die Krankenhäuser; der Park/die Parks; die Apotheke/die Apotheken; die Schule/die Schulen; das Hotel/die Hotels; die Brücke/die Brücken; links; rechts; geradeaus; weit
+s Wo ist der Bahnhof? | der | die, das | Bahnhof is a der word.
+s Gehen Sie bitte geradeaus. | geradeaus | rechts, links | Straight on is geradeaus.
+s Die Bank ist links. | links | rechts, linke | Left is links.
+s Hier gibt es einen Park. | einen | ein, eine | Park is a der word, so it is einen here.
+s Ist das Hotel weit von hier? | weit | viel, oft | Far is weit.
+s Entschuldigung, ich verstehe nicht. | verstehe | verstehst, versteht | After ich, this verb ends in e.
+r In unserer Straße gibt es eine Schule, eine Bank und einen Park. Die Apotheke ist links, das Hotel ist rechts. Der Bahnhof ist nicht weit: Gehen Sie zehn Minuten geradeaus. Hier gibt es kein Krankenhaus.
+h Entschuldigung, wo ist die Bank? Gehen Sie geradeaus und dann links. Ist es weit? Nein, nur fünf Minuten. Vielen Dank!
+o Guten Tag! Kann ich Ihnen helfen?
+
+u travel | Going places | By train is mit dem Zug. To a city is nach.
+w der Zug/die Züge; der Bus/die Busse; das Flugzeug/die Flugzeuge; die Fahrkarte/die Fahrkarten; der Koffer/die Koffer; der Pass/die Pässe; der Urlaub/die Urlaube; das Meer/die Meere; der Berg/die Berge; der Regen; schnell; kalt
+s Ich fahre mit dem Zug zur Arbeit. | mit | bei, von | By train is mit dem Zug.
+s Morgen fliegen wir nach Rom. | nach | in, zu | To a city is nach.
+s Wann fährt der Bus ab? | fährt | fahre, fahren | One bus leaves: fährt ab.
+s Eine Fahrkarte nach Berlin, bitte. | Eine | Ein, Einen | Fahrkarte is a die word.
+s Mein Koffer ist zu groß. | zu | sehr, viel | Too is zu.
+s Im Winter ist es kalt. | Im | Am, Um | With a season, use im.
+r Liebe Oma, wir sind in Italien am Meer. Das Wasser ist warm, aber heute ist es kalt und es regnet. Morgen fahren wir mit dem Bus nach Rom. Am Freitag fliegen wir nach Hause. Emma
+h Wann fährt der Zug nach Berlin ab? Um zehn Uhr. Wie viel kostet eine Fahrkarte? Dreißig Euro. Ist der Zug schnell? Ja, nur zwei Stunden.
+o Guten Tag! Wohin möchten Sie fahren?
+
+u health | Müssen, dürfen and tut weh | After muss and darf, the second verb goes to the end. My head hurts is mein Kopf tut weh.
+w der Kopf/die Köpfe; das Bein/die Beine; der Arm/die Arme; die Hand/die Hände; das Auge/die Augen; der Zahn/die Zähne; der Arzt/die Ärzte; das Fieber; das Medikament/die Medikamente; der Termin/die Termine; krank; müde
+s Ich habe Fieber. | habe | bin, hat | You have a fever: habe.
+s Mein Kopf tut weh. | tut | tun, tue | One head hurts: tut weh.
+s Du musst zum Arzt gehen. | musst | muss, müssen | You must is du musst.
+s Er muss im Bett bleiben. | bleiben | bleibt, bleibe | After muss, the second verb keeps its basic form.
+s Darf ich hier sitzen? | Darf | Muss, Dürfen | May I is darf ich.
+s Ich brauche einen Termin. | einen | ein, eine | Termin is a der word, so it is einen here.
+r Guten Morgen, Frau Weber. Ich bin krank. Ich habe Fieber und mein Kopf tut weh. Um elf Uhr habe ich einen Termin beim Arzt. Ich kann heute nicht arbeiten. Ali
+h Was fehlt Ihnen? Mein Arm tut weh. Seit wann? Seit drei Tagen. Haben Sie Fieber? Nein. Gut. Nehmen Sie dieses Medikament zweimal am Tag.
+o Guten Tag! Was fehlt Ihnen?
+
+u work | Weil sends the verb to the end | After weil, the verb goes to the end. A job needs no article: er ist Lehrer.
+w die Arbeit/die Arbeiten; das Büro/die Büros; der Lehrer/die Lehrer; die Universität/die Universitäten; der Student/die Studenten; der Computer/die Computer; der Kollege/die Kollegen; das Geld; die Prüfung/die Prüfungen; lernen; anrufen; die Pause/die Pausen
+s Ich lerne, weil ich hier arbeiten will. | weil | aber, denn | Because, with the verb at the end, is weil.
+s Sie arbeitet in einem Büro. | arbeitet | arbeite, arbeiten | After sie for one person, this verb ends in et.
+s Was sind Sie von Beruf? | sind | ist, bist | After Sie, you are is sind.
+s Er ist Lehrer. | ist | hat, bin | A job takes ist.
+s Ich rufe dich morgen an. | an | auf, aus | Anrufen splits: ich rufe an.
+s Mein Computer funktioniert nicht. | nicht | kein, nein | Not, with a verb, is nicht.
+r Samira ist Studentin. Am Wochenende arbeitet sie in einem Café, weil sie Geld braucht. Die Arbeit ist nicht langweilig, weil ihre Kollegen nett sind. Am Donnerstag hat sie eine Prüfung.
+h Guten Morgen, ich bin die neue Kollegin. Willkommen! Das ist Ihr Büro und das ist Ihr Computer. Wann haben wir Pause? Um zwölf Uhr.
+o Hallo! Du bist neu hier, oder?
+
+u past | The Perfekt | Use habe and a form with ge: ich habe gekauft. Verbs of going use bin or sind.
+w gestern; letzte Woche; das Geschenk/die Geschenke; die Pizza/die Pizzas; der Schnee; das Foto/die Fotos; kaufen; sehen; gehen; treffen; das Museum/die Museen; die Nacht/die Nächte
+s Ich habe gestern Pizza gegessen. | gegessen | essen, isst | The past form of essen is gegessen.
+s Wir sind nach Hause gegangen. | sind | haben, ist | Gehen uses sein.
+s Hast du den Film gesehen? | gesehen | sehen, sieht | The past form of sehen is gesehen.
+s Sie hat ein Geschenk gekauft. | gekauft | kaufen, kauft | The past form of kaufen is gekauft.
+s Was hast du am Wochenende gemacht? | gemacht | machen, macht | The past form of machen is gemacht.
+s Letzte Woche habe ich nicht gearbeitet. | gearbeitet | arbeiten, arbeitet | The past form of arbeiten is gearbeitet.
+r Gestern ist Oskar um zehn Uhr aufgestanden. Er hat Brot gegessen und Kaffee getrunken. Dann ist er in die Stadt gegangen und hat ein Geschenk gekauft. Am Abend hat er mit Freunden einen Film gesehen.
+h Was hast du am Samstag gemacht? Ich bin nach Rom gefahren. Toll! Und was hast du dort gemacht? Ich war in einem Museum und habe viele Fotos gemacht.
+o Was hast du am Wochenende gemacht?
+
+u compare | Billiger als, am besten | To compare, add er: billig, billiger. Than is als. As ... as is so ... wie. Some words change their vowel: groß, größer. Good is special: gut, besser, am besten.
+w billig; schwer; leicht; ruhig; laut; bequem; der Preis/die Preise; die Größe/die Größen; die Qualität/die Qualitäten; wählen
+s Diese Wohnung ist billiger als die alte. | als | wie, dann | After a comparison with er, than is als.
+s Der Zug ist schneller als der Bus. | schneller | schnell, schnellste | Faster ends in er.
+s Das ist das beste Restaurant der Stadt. | beste | bessere, gute | The best is das beste.
+s Die rote Tasche ist so schwer wie die blaue. | wie | als, so | The pair is so ... wie.
+s Welche gefällt dir besser? | Welche | Was, Wer | Which one, for a die word, is welche.
+s Das neue Büro ist ruhiger, aber kleiner. | kleiner | klein, kleinste | Smaller ends in er.
+r Wir haben heute zwei Wohnungen angesehen. Die erste ist billiger und näher am Bahnhof, aber die Straße ist sehr laut. Die zweite ist größer und ruhiger, aber sie kostet hundert Euro mehr. Meiner Frau gefällt die zweite besser. Ich finde Ruhe wichtiger als Geld, also nehmen wir sie.
+h Haben Sie diese Jacke in einer größeren Größe? Ja, aber nur in Schwarz. Ist sie so warm wie die rote? Sie ist sogar wärmer, und heute ist sie billiger. Dann nehme ich sie.
+
+u childhood | The Präteritum | Stories and descriptions use the simple past: ich war, ich hatte, ich wollte, wir spielten. When, for one time in the past, is als, with the verb at the end.
+w die Kindheit; das Dorf/die Dörfer; der Nachbar/die Nachbarn; das Spielzeug/die Spielzeuge; die Ferien; die Erinnerung/die Erinnerungen; sich erinnern; immer; oft; nie
+s Als ich ein Kind war, wohnte ich in einem Dorf. | Als | Wenn, Wann | When, for a time in the past, is als.
+s Wir spielten oft im Garten. | spielten | spielte, spielen | With wir, this past form ends in ten.
+s Meine Oma erzählte uns immer Geschichten. | uns | wir, unser | She told them to us: uns.
+s Ich wollte nie ins Bett gehen. | wollte | wollten, will | I wanted is ich wollte.
+s Eines Tages verloren wir unseren Hund. | unseren | unser, unsere | Hund is a der word, so it is unseren here.
+s Erinnerst du dich an unseren alten Nachbarn? | an | auf, von | To remember is sich erinnern an.
+r Als ich acht war, verbrachten wir jeden Sommer bei meinen Großeltern in einem kleinen Dorf. Wir schwammen im Fluss und spielten draußen, bis es dunkel war. Eines Tages lief unser Hund weg. Wir suchten ihn die ganze Nacht. Am Morgen saß er vor der Tür und hatte Hunger.
+h Wer ist das auf dem Foto? Das bin ich mit fünf. Damals hatten wir ein großes Haus. Und wer ist der Mann? Das war unser Nachbar. Er hat uns immer Äpfel geschenkt.
+
+u plans | Werden and wenn | For the future, use werde and a verb at the end, or simply the present: ich bringe etwas mit. When and if are both wenn, with the verb at the end: wenn ich Zeit habe.
+w der Plan/die Pläne; die Idee/die Ideen; die Feier/die Feiern; die Einladung/die Einladungen; einladen; mitbringen; vergessen; vielleicht; bald; nächstes Jahr
+s Nächstes Jahr werde ich Auto fahren lernen. | werde | wird, werden | I will is ich werde.
+s Ich glaube, dass es morgen regnen wird. | dass | das, was | That, joining two sentences, is dass.
+s Ich habe mich noch nicht entschieden. | noch | schon, mehr | Not yet is noch nicht.
+s Ich bringe etwas zu trinken mit. | mit | an, bei | Mitbringen splits: ich bringe mit.
+s Wenn ich Zeit habe, besuche ich dich. | Wenn | Als, Wann | When, for the future, is wenn.
+s Möchtest du zu meiner Party kommen? | meiner | meine, meinem | After zu, a die word takes meiner.
+r Hallo Maria, am Samstag feiere ich meinen Geburtstag und möchte dich gern einladen. Wir fangen um sieben bei mir an. Leo kocht und Nina bringt Musik mit. Du musst kein Geschenk mitbringen, aber vielleicht kannst du einen Salat machen. Wenn das Wetter gut ist, essen wir im Garten. Schreib mir bitte bis Donnerstag. Jan
+h Hallo, hier ist Jan. Kommst du am Samstag? Sehr gern, aber ich muss bis acht arbeiten. Kein Problem, komm später. Kann ich meine Schwester mitbringen? Natürlich!
+o Hallo! Du klingst so fröhlich. Was hast du vor?
+
+u advice | Sollte, darf nicht, muss nicht | You should is du solltest. You must not is du darfst nicht. You do not have to is du musst nicht. Take care: musst nicht does not mean must not.
+w die Regel/die Regeln; das Problem/die Probleme; der Ratschlag/die Ratschläge; die Gesundheit; der Stress; der Sport; das Gemüse; rauchen; versuchen; gefährlich
+s Du solltest mehr Wasser trinken. | solltest | sollst zu, sollte | You should is du solltest.
+s Du darfst hier nicht rauchen. | darfst | musst, darf | It is forbidden: darfst nicht.
+s Du musst nicht warten. | musst | darfst, muss | It is not necessary: musst nicht.
+s Versuch, acht Stunden zu schlafen. | zu | um, für | After versuchen comes zu and a verb.
+s Wenn du müde bist, mach eine Pause. | bist | ist, sein | You are is du bist, here at the end.
+s Es ist wichtig, Gemüse zu essen. | essen | esse, isst | After zu, the verb keeps its basic form.
+r Ich habe eine neue Arbeit und bin immer müde. Am Abend schaue ich stundenlang auf mein Handy, und dann kann ich nicht schlafen. Was soll ich tun? Dr. Lind antwortet: Sie sollten das Handy eine Stunde vor dem Schlafen in ein anderes Zimmer legen. Versuchen Sie, jeden Tag zur gleichen Zeit aufzustehen. Und gehen Sie mittags spazieren: Licht und Bewegung helfen mehr als Kaffee.
+h Entschuldigung, Sie dürfen hier nicht essen. Oh, das tut mir leid. Wo kann ich essen? Am Eingang gibt es ein Café. Muss ich eine Badekappe tragen? Nein, das müssen Sie nicht, aber Sie müssen vorher duschen.
+o Ich bin so müde. Ich habe wieder schlecht geschlafen. Was soll ich machen?
+
+u complaint | Seit and polite requests | For something still going on, use the present and seit: seit drei Tagen. Könnten Sie is a polite could you, and the second verb goes to the end.
+w der Fehler/die Fehler; die Bestellung/die Bestellungen; die Verspätung/die Verspätungen; der Kassenbon/die Kassenbons; der Kunde/die Kunden; reparieren; umtauschen; sich beschweren; kaputt; falsch
+s Die Heizung ist seit drei Tagen kaputt. | seit | vor, für | It is still broken, so it is seit.
+s Ich habe Suppe bestellt, keinen Salat. | bestellt | bestellen, gebestellt | Bestellen takes no ge: bestellt.
+s Könnten Sie das bitte heute reparieren? | Könnten | Können zu, Könnte | The polite could you is könnten Sie.
+s Ich möchte dieses Hemd umtauschen. | dieses | dieser, diese | Hemd is a das word, so it is dieses.
+s Leider habe ich den Kassenbon verloren. | verloren | verlieren, verliert | The past form of verlieren is verloren.
+s Der Zug hatte zwei Stunden Verspätung. | hatte | war, hatten | A train has a delay: hatte.
+r Sehr geehrte Damen und Herren, letztes Wochenende habe ich in Ihrem Hotel übernachtet. Leider war ich nicht zufrieden. Die Dusche war kaputt und es gab kein warmes Wasser. Ich habe zweimal an der Rezeption Bescheid gesagt, aber niemand ist gekommen. Das Frühstück war gut und das Personal war freundlich. Trotzdem möchte ich einen Teil meines Geldes zurück. Mit freundlichen Grüßen, Eva Novak
+h Entschuldigung, das habe ich nicht bestellt. Oh, was hatten Sie bestellt? Den Fisch mit Reis. Das tut mir sehr leid, ich bringe ihn sofort. Die Getränke sind natürlich kostenlos.
+o Guten Tag. Wie kann ich Ihnen helfen?
+
+u people | Relative sentences | Der, die and das can join a person or thing to more information: der Mann, der mir geholfen hat. The verb goes to the end, with a comma before the small word. To know a person is kennen.
+w der Charakter/die Charaktere; das Haar/die Haare; die Brille/die Brillen; freundlich; schüchtern; lustig; ehrlich; geduldig; lachen; kennenlernen
+s Meine beste Freundin ist die Frau mit der Brille. | der | die, dem | After mit, a die word takes der.
+s Er sieht aus wie sein Vater. | wie | als, so | To look like is aussehen wie.
+s Sie ist die Person, die mir geholfen hat. | die | der, das | Person is a die word, so who is die.
+s Ich kenne ihn seit zehn Jahren. | kenne | weiß, kennt | To know a person is kennen.
+s Wir haben uns an der Universität kennengelernt. | uns | sich, wir | We met each other: uns.
+s Er ist schüchtern, aber sehr lustig. | aber | oder, denn | But is aber.
+r Ich kenne Lucia seit zehn Jahren. Wir haben uns an der Universität kennengelernt, in einem Kurs, den wir beide schrecklich fanden. Sie hat kurze dunkle Haare und lacht sehr laut. Sie ist ehrlich: Wenn ich einen Fehler mache, sagt sie es mir. Sie ist nicht sehr geduldig und kommt immer zu spät. Aber als ich letztes Jahr krank war, war sie es, die jeden Tag kam.
+h Wie erkenne ich deinen Bruder? Er ist groß und hat einen Bart. Er trägt immer einen grünen Hut. Und wie ist er so? Ein bisschen schüchtern, aber sehr freundlich. Frag ihn nach Fußball, dann redet er stundenlang.
+o Ich hole morgen deinen Freund ab. Wie erkenne ich ihn?
+
+u experience | Before something else: the Plusquamperfekt | For what had happened before something else, use hatte or war and the ge form: ich war schon gegangen. After, before a whole sentence, is nachdem. While is während. Something still going on takes the present: ich lerne seit zwei Jahren.
+w die Erfahrung/die Erfahrungen; das Abenteuer/die Abenteuer; im Ausland; die Entscheidung/die Entscheidungen; die Angst/die Ängste; der Mut; reisen; vermissen; aufgeben; plötzlich
+s Hast du schon einmal im Ausland gelebt? | gelebt | leben, geleben | The past form of leben is gelebt.
+s Ich war schon gegangen, als du angerufen hast. | war | bin, hatte | It happened before, and gehen uses sein: war.
+s Ich lerne seit zwei Jahren. | seit | vor, für | It is still going on, so it is seit.
+s Ich habe noch nie etwas so Gutes gegessen. | nie | nicht, immer | Never, up to now, is noch nie.
+s Während ich wartete, fing es an zu regnen. | Während | Weil, Bis | While is während.
+s Nachdem ich die Schule beendet hatte, reiste ich ein Jahr lang. | hatte | habe, war | It happened before: beendet hatte.
+r Nachdem ich die Schule beendet hatte, wusste ich nicht, was ich machen wollte. Meine Eltern wollten, dass ich studiere, aber ich ging nach Portugal und arbeitete auf einem Bauernhof. Der erste Monat war schwer: Ich verstand niemanden und vermisste meine Freunde. Aber ich gab nicht auf. Im Frühling träumte ich schon auf Portugiesisch. Ich hatte geplant, sechs Monate zu bleiben. Am Ende blieb ich zwei Jahre.
+h Hattest du schon einmal richtig Angst? Ja, einmal in den Bergen. Wir hatten den Weg verloren und es wurde schon dunkel. Was habt ihr gemacht? Wir blieben, wo wir waren, und warteten auf den Morgen. Das war die richtige Entscheidung.
+o Hattest du schon einmal richtig Angst?
+
+u opinion | Obwohl, deshalb, dass | After obwohl (although) and dass (that), the verb goes to the end. After deshalb (therefore), the verb comes straight away: deshalb sind die Straßen leerer. To agree with someone is jemandem zustimmen.
+w die Meinung/die Meinungen; der Grund/die Gründe; der Vorteil/die Vorteile; der Nachteil/die Nachteile; die Gesellschaft/die Gesellschaften; zustimmen; überzeugen; obwohl; deshalb; andererseits
+s Meiner Meinung nach ist die Stadt zu teuer. | Meiner | Meine, Mein | The fixed phrase is meiner Meinung nach.
+s Obwohl es regnete, gingen wir spazieren. | Obwohl | Weil, Deshalb | Although is obwohl.
+s Ich stimme dir zu, aber es gibt noch einen anderen Grund. | dir | dich, du | You agree to a person: dir.
+s Ich glaube nicht, dass das wahr ist. | dass | das, was | That, joining two sentences, is dass.
+s Viele Menschen arbeiten zu Hause; deshalb sind die Straßen leerer. | deshalb | weil, trotzdem | Therefore is deshalb.
+s Einerseits ist es praktisch, andererseits ist es teuer. | andererseits | anderes, anders | The pair is einerseits ... andererseits.
+r Die Stadt will das Zentrum für Autos sperren. Ich finde das richtig. Die Luft wird besser, und Kinder können draußen spielen. Natürlich gibt es Nachteile: Ältere Menschen, die nicht weit laufen können, brauchen eine andere Lösung, und manche Geschäfte haben Angst, Kunden zu verlieren. In anderen Städten verdienten die Geschäfte jedoch mehr, nachdem die Autos weg waren. Deshalb sollten wir es ein Jahr lang ausprobieren und dann entscheiden.
+h Ich arbeite gern zu Hause, weil ich zwei Stunden am Tag spare. Wirklich? Ich vermisse meine Kollegen, obwohl einige ziemlich laut sind. Stimmt, man spricht weniger mit Leuten. Für mich wären zwei Tage zu Hause ideal.
+o Die Stadt will das Zentrum für Autos sperren. Was hältst du davon?
+
+u conditions | Wenn ich hätte, würde ich | For something unreal, use hätte, wäre or würde: wenn ich mehr Zeit hätte, würde ich malen lernen. For something possible, use the present: wenn es regnet, bleiben wir zu Hause.
+w die Bedingung/die Bedingungen; die Chance/die Chancen; die Möglichkeit/die Möglichkeiten; das Risiko/die Risiken; die Versicherung/die Versicherungen; das Glück; abhängen von; passieren; sonst; wahrscheinlich
+s Wenn ich mehr Zeit hätte, würde ich malen lernen. | hätte | habe, hatte | For something unreal, use hätte.
+s Was würdest du an meiner Stelle tun? | würdest | wirst, wurdest | Would do is würdest tun.
+s Wenn es regnet, bleiben wir zu Hause. | regnet | regnete, regnen | A real possibility takes the present.
+s Beeil dich lieber, sonst verpasst du den Zug. | sonst | also, denn | Otherwise is sonst.
+s Es hängt davon ab, wie viel es kostet. | davon | darauf, damit | Abhängen goes with von: davon.
+s Ich würde mich freuen, wenn du kommen würdest. | würdest | wirst, würde | After wenn, for a wish, use würdest.
+r Wir haben Leute auf der Straße gefragt. Teresa, 45, würde sofort aufhören zu arbeiten und ein kleines Haus am Meer kaufen. Amir, 23, würde die Hälfte seinen Eltern geben, denn ohne sie hätte er nie studieren können. Nur der alte Herr Holm war nicht begeistert: Wenn ich eine Million hätte, würde ich wahrscheinlich schlecht schlafen, sagte er. Ich habe einen Garten, einen Hund und gute Nachbarn. Wozu bräuchte ich sie?
+h An deiner Stelle würde ich das Auto verkaufen. Aber was, wenn ich es für die Arbeit brauche? Dann nimm den Zug. Und wenn der Zug nicht fährt? Dann kämst du einmal im Jahr zu spät. Das ist billiger als die Versicherung.
+o Stell dir vor, du hast eine Million gewonnen. Was würdest du zuerst tun?
+
+u media | What others said | To report what someone said, use dass and put the verb at the end. A yes or no question is reported with ob. Was published is wurde veröffentlicht.
+w die Nachrichten; der Artikel/die Artikel; die Quelle/die Quellen; die Schlagzeile/die Schlagzeilen; die Werbung; das Gerücht/die Gerüchte; veröffentlichen; behaupten; überprüfen; zuverlässig
+s Sie sagte, dass sie keine Zeit hatte. | hatte | hatten, haben | At the end of the sentence, for sie, it is hatte.
+s Er fragte mich, ob ich den Artikel gelesen hatte. | ob | dass, wenn | A yes or no question is reported with ob.
+s Der Bericht wurde gestern veröffentlicht. | wurde | wird, war | Was published is wurde veröffentlicht.
+s Jemand hat mir gesagt, dass der Laden schließt. | Jemand | Etwas, Niemand | Someone is jemand.
+s Ich weiß nicht, wer das geschrieben hat. | wer | was, der | Who, in a question, is wer.
+s Das Foto, das du mir geschickt hast, ist alt. | das | die, dass | Foto is a das word, so that is das.
+r Am Montag schrieb jemand im Internet, dass das einzige Kino in unserer Stadt schließt. Bis Dienstag hatten dreihundert Menschen die Nachricht geteilt, und eine Zeitung hatte sie veröffentlicht. Niemand hatte die Besitzerin gefragt. Als eine Reporterin sie endlich anrief, lachte sie. Sie sagte, dass sie nur das Dach repariert und dass das Kino in zwei Wochen wieder öffnet. Die Nachricht steht immer noch im Netz. Die Korrektur wurde elfmal geteilt.
+h Hast du gehört? Das Museum soll ab Mai kostenlos sein. Wer hat das gesagt? Ein Kollege hat es mir erzählt. Ich habe gelesen, dass es nur sonntags kostenlos ist. Wo hast du das gelesen? Auf der Website des Museums.
+o Du siehst überrascht aus. Hast du etwas gehört?
+
+u career | Verbs with their small words | Many verbs need a fixed small word: sich bewerben um, sich interessieren für, verantwortlich für, gewohnt. With a whole sentence, use da before it: ich interessiere mich dafür, mit Kindern zu arbeiten.
+w die Bewerbung/die Bewerbungen; das Vorstellungsgespräch/die Vorstellungsgespräche; das Gehalt/die Gehälter; die Ausbildung/die Ausbildungen; die Fähigkeit/die Fähigkeiten; die Verantwortung; das Team/die Teams; sich bewerben; verdienen; erfolgreich
+s Ich bewerbe mich um die Stelle, die Sie ausgeschrieben haben. | um | für das, von | To apply for is sich bewerben um.
+s Ich interessiere mich für die Arbeit mit Kindern. | für | an, um | To be interested in is sich interessieren für.
+s Sie ist für fünf Mitarbeiter verantwortlich. | für | von, auf | Responsible for is verantwortlich für.
+s Ich würde gern wissen, wie viel ich verdienen würde. | würde | werden, wurde | Would earn is verdienen würde.
+s Ich bin es gewohnt, im Team zu arbeiten. | gewohnt | gewöhnlich, Gewohnheit | Used to is gewohnt.
+s Ich habe meine letzte Stelle verlassen, weil ich mehr lernen wollte. | weil | denn, damit | Because, with the verb at the end, is weil.
+r Sehr geehrte Frau Berg, ich habe Ihre Anzeige gelesen und möchte mich um die Stelle in Ihrer Buchhandlung bewerben. In den letzten drei Jahren habe ich in einer Bibliothek gearbeitet, wo ich für die Kinderbücher verantwortlich war. Ich bin den Umgang mit Menschen gewohnt und spreche drei Sprachen. Ich suche eine neue Stelle, weil die Bibliothek im Herbst schließt. In einem Gespräch erzähle ich Ihnen gern mehr. Mit freundlichen Grüßen, Milan Horak
+h Warum möchten Sie bei uns arbeiten? Weil ich gern mehr Verantwortung übernehmen würde. Was können Sie weniger gut? Es fällt mir manchmal schwer, Nein zu sagen. Das ist ehrlich. Wann könnten Sie anfangen? In der ersten Märzwoche.
+o Guten Tag! Erzählen Sie mir bitte etwas über sich.
+
+u nature | Je mehr, desto mehr; um zu | The more, the more is je mehr ... desto mehr. In order to is um ... zu. Instead of doing is anstatt ... zu. Must be protected is muss geschützt werden.
+w die Umwelt; das Klima; der Wald/die Wälder; der Müll; die Energie/die Energien; schützen; verschwenden; verringern; schädlich; nachhaltig
+s Je mehr wir kaufen, desto mehr werfen wir weg. | desto | je, als | The pair is je ... desto.
+s Der Wald muss geschützt werden. | werden | sein geworden, wird | After muss, use werden at the end.
+s Anstatt Auto zu fahren, nehme ich das Fahrrad. | Anstatt | Ohne, Um | Instead of is anstatt.
+s Wir verbrauchen weniger Wasser, um Geld zu sparen. | um | für, damit | In order to is um ... zu.
+s Der Fluss ist sauberer als früher. | sauberer | sauber, sauberste | Cleaner ends in er.
+s Ohne Bäume wäre die Stadt viel heißer. | wäre | war, würde | Would be is wäre.
+r An jedem ersten Samstag im Monat treffen sich zehn Freiwillige in einer alten Schule. Sie reparieren Dinge, die andere wegwerfen würden: Lampen, Toaster, Hosen. Man bezahlt nichts, aber man muss bleiben und helfen. So lernen die Leute, wie es geht, sagt Olga, die das Café gegründet hat. Letztes Jahr wurden vierhundert Dinge repariert. Das schwierigste war eine Uhr, die seit 1962 nicht mehr gegangen war. Jetzt geht sie nur fünf Minuten nach.
+h Unsere Wasserrechnung war doppelt so hoch wie letztes Jahr. Habt ihr den Grund gefunden? Ja, die Toilette war seit Monaten kaputt. Also war es nicht der Garten? Nein. Wir haben sie selbst repariert, und jetzt verbrauchen wir ein Drittel weniger.
+o In diesem Haus werfen wir zu viel weg. Hast du eine Idee?
+
+u process | The passive | Something is being done: wird and the ge form. It has been done: ist ... worden. Had to be done: musste getestet werden. Lassen sich means can be done.
+w der Prozess/die Prozesse; die Maßnahme/die Maßnahmen; die Forschung/die Forschungen; die Entwicklung/die Entwicklungen; das Ergebnis/die Ergebnisse; der Einfluss/die Einflüsse; herstellen; testen; verbessern; allmählich
+s Die Brücke wird wieder aufgebaut. | wird | ist, wurden | Going on now, the passive takes wird.
+s Die Ergebnisse sind noch nicht veröffentlicht worden. | worden | geworden, werden | In the passive, geworden loses its ge: worden.
+s Das Medikament musste erst getestet werden. | werden | worden, sein zu | After musste, use werden at the end.
+s Es wird angenommen, dass die Preise steigen werden. | angenommen | annehmen, angenehm | The ge form of annehmen is angenommen.
+s Dieser Wein wird von Hand hergestellt. | hergestellt | herstellen, gestellt her | The ge form of herstellen is hergestellt.
+s Man konnte nichts dagegen tun. | nichts | etwas, niemand | Nothing is nichts.
+r Bevor Kaffee getrunken wird, hat er einen langen Weg hinter sich. Die Früchte werden von Hand gepflückt, weil nicht alle gleichzeitig reif werden. Dann werden die Bohnen gewaschen, bis zu zwei Wochen in der Sonne getrocknet und sortiert. Erst nach dem Transport werden sie geröstet, da gerösteter Kaffee innerhalb weniger Wochen sein Aroma verliert. Man schätzt, dass für eine einzige Tasse mehr als hundert Bohnen gebraucht werden. Die Bauern, die sie anbauen, bekommen nur einen kleinen Teil dessen, was dafür bezahlt wird.
+h Das Theater ist jetzt seit einem Jahr geschlossen. Ich habe gehört, es soll abgerissen werden. Nein, es wird renoviert. Es hätte im Frühling fertig sein sollen, aber in den Wänden wurde Asbest gefunden. Also kann nichts gemacht werden, bis er entfernt worden ist.
+o Erklären Sie der Gruppe bitte, wie Ihr Verfahren funktioniert.
+
+u regret | If I had known | For an unreal past, use hätte or wäre and the ge form in both halves: wenn ich das gewusst hätte, wäre ich gekommen. I should have asked is ich hätte fragen sollen. As if is als ob or als.
+w das Bedauern; die Folge/die Folgen; die Gelegenheit/die Gelegenheiten; der Vorwurf/die Vorwürfe; die Schuld; vermeiden; begreifen; sich entschuldigen; verzeihen; im Nachhinein
+s Wenn ich das gewusst hätte, wäre ich früher gekommen. | hätte | hatte, habe | For the unreal past, use hätte.
+s Ich hätte dich zuerst fragen sollen. | sollen | gesollt, sollte | I should have asked is ich hätte fragen sollen.
+s Du hättest es mir sagen können. | können | gekonnt, konntest | You could have said is du hättest sagen können.
+s Er tut so, als ob nichts passiert wäre. | wäre | war, würde | After als ob, use wäre.
+s Ich wünschte, ich hätte mehr Geduld. | hätte | habe, hatte | After ich wünschte, use hätte.
+s Ohne deine Hilfe hätte ich es nicht geschafft. | geschafft | schaffen, geschaffen | The ge form of schaffen, to manage, is geschafft.
+r Zwanzig Jahre lang trug Henrik einen Brief bei sich, den er nie abgeschickt hatte. Darin entschuldigte er sich bei seinem Bruder. Wenn sie sich nicht um das Haus ihres Vaters gestritten hätten, dachte er oft, hätten sie ihre Kinder zusammen aufwachsen sehen. Als er endlich klingelte, öffnete eine junge Frau die Tür. Sie sah ihn an, als hätte sie ihn erwartet. Sie müssen mein Onkel sein, sagte sie. Er hat immer gesagt, dass Sie kommen würden.
+h Wir könnten jetzt schon am Strand sein. Ich weiß, ich hätte zwei Wecker stellen sollen. Es ist nicht nur deine Schuld. Ich hätte die Tickets überprüfen können. Na ja, wenn wir den Flug bekommen hätten, hätten wir die beiden Musiker nie kennengelernt.
+o Gibt es eine Entscheidung, die du heute anders treffen würdest?
+
+u argue | Concede and doubt | Even if is selbst wenn: selbst wenn das wahr wäre. Not only ... but also is nicht nur ... sondern auch. Provided that is vorausgesetzt, dass. I doubt that is ich bezweifle, dass.
+w das Argument/die Argumente; die Behauptung/die Behauptungen; der Beleg/die Belege; der Einwand/die Einwände; der Widerspruch/die Widersprüche; der Kompromiss/die Kompromisse; betonen; bezweifeln; dennoch; vorausgesetzt, dass
+s Selbst wenn das wahr wäre, würde es nichts ändern. | wäre | war, würde | For something unreal, use wäre.
+s Ich bezweifle, dass das Problem dadurch gelöst wird. | dass | ob das, das | After bezweifeln, use dass.
+s Es ist nicht nur billiger, sondern auch sicherer. | sondern | aber, als | The pair is nicht nur ... sondern auch.
+s Es gibt keinen Beleg dafür, dass es funktioniert. | keinen | kein, keine | Beleg is a der word, so it is keinen here.
+s Wir könnten uns einigen, vorausgesetzt, dass alle gleich viel zahlen. | vorausgesetzt | voraussetzen, voraus | Provided that is vorausgesetzt, dass.
+s Die Studie ist neu; dennoch wird sie schon kritisiert. | dennoch | deshalb, denn | Nevertheless is dennoch.
+r Befürworter der Viertagewoche behaupten, dass ausgeruhte Menschen besser arbeiten, und mehrere Versuche scheinen ihnen recht zu geben: Die Leistung blieb gleich, während die Krankheitstage um ein Drittel zurückgingen. Kritiker wenden ein, dass solche Versuche meist in Büros stattfinden. Eine Krankenschwester kann Patienten nicht schneller pflegen, weil sie freitags frei hat. Das stimmt, aber es ist ein Argument dafür, mehr Pflegekräfte einzustellen, nicht gegen kürzere Wochen. Trotzdem sagt jemand, der verspricht, dass die Umstellung nichts kostet, nicht die ganze Wahrheit.
+h Sie sagen, der Tourismus zerstört die Altstadt. Ich sage, der unkontrollierte Tourismus. Aber ohne Besucher würde die Hälfte der Restaurants schließen. Das bestreite ich nicht. Ich bezweifle aber, dass wir zehntausend Besucher am Tag brauchen. Was schlagen Sie dann vor? Eine Obergrenze, vorausgesetzt, dass zuerst die Bewohner gefragt werden.
+
+u negotiate | Formal proposals | Ich schlage vor, dass wir verschieben: the verb goes to the end. As soon as is sobald. Under these conditions is unter diesen Bedingungen. Given is angesichts, with the genitive: angesichts der Frist.
+w die Besprechung/die Besprechungen; der Vorschlag/die Vorschläge; die Frist/die Fristen; der Vertrag/die Verträge; das Budget/die Budgets; die Vereinbarung/die Vereinbarungen; verhandeln; verschieben; vorschlagen; sobald
+s Ich schlage vor, dass wir die Besprechung verschieben. | vor | an, zu | Vorschlagen splits: ich schlage vor.
+s Sobald der Vertrag unterschrieben ist, können wir anfangen. | Sobald | Solange, Sofort | As soon as is sobald.
+s Unter diesen Bedingungen können wir diesen Preis nicht akzeptieren. | Unter | Mit, Bei zu | Conditions take unter.
+s Könnten wir auf den ersten Punkt zurückkommen? | auf | an, in | To come back to is zurückkommen auf.
+s Es wäre hilfreich, wenn Sie uns die Zahlen schicken könnten. | könnten | können, konnten | The polite form is könnten.
+s Angesichts der kurzen Frist brauchen wir mehr Leute. | der | die, den | After angesichts, a die word takes der.
+r Anwesend: Frau Okafor, Herr Lind, Frau Sato. Herr Lind berichtete, dass der Lieferant die vereinbarte Frist nicht einhalten könne und um vier weitere Wochen gebeten habe. Frau Sato wies darauf hin, dass der Kunde dann Anspruch auf eine Erstattung hätte. Es wurde vereinbart, dass Frau Okafor bis zum Zehnten eine Teillieferung aushandelt. Sollte der Lieferant ablehnen, wird eine zweite Firma angefragt. Die Frage des Budgets wurde auf die nächste Besprechung verschoben.
+h Ihr Angebot ist interessant, aber der Preis liegt über unserem Budget. Wie viel könnten Sie ausgeben? Zehn Prozent weniger. Das wäre möglich, wenn Sie für zwei Jahre statt für eins bestellen. Das müsste ich mit meiner Chefin besprechen. Ich gebe Ihnen bis Freitag Bescheid.
+o Konnten Sie sich unser Angebot schon ansehen?
+
+u society | Deren, wer, sondern | Whose, for more than one person, is deren: Menschen, deren Eltern. Whoever is wer, with the verb at the end. Not this but that is nicht ... sondern. More and more is immer mehr.
+w die Generation/die Generationen; die Tradition/die Traditionen; das Vorurteil/die Vorurteile; die Gleichberechtigung; der Freiwillige/die Freiwilligen; die Minderheit/die Minderheiten; gehören zu; sich integrieren; respektieren; zunehmend
+s Immer mehr Menschen leben allein. | Immer | Viel, Sehr | More and more is immer mehr.
+s Menschen, deren Eltern eingewandert sind, sprechen oft zwei Sprachen. | deren | dessen, die | Whose, for more than one person, is deren.
+s Nicht das Geld fehlt, sondern die Zeit. | sondern | aber, oder | After nicht, but is sondern.
+s Wer hierher zieht, sollte die Sprache lernen. | Wer | Der, Was | Whoever is wer.
+s Je älter ich werde, desto weniger stört mich das. | desto | je, als | The pair is je ... desto.
+s Unabhängig vom Alter kann jeder mitmachen. | jeder | jemand, alles | Everyone is jeder.
+r In dem Haus am Ende der Straße wohnen zwölf Rentner neben dreißig Studierenden. Die Miete ist niedrig, unter einer Bedingung: Jeder Student verbringt dreißig Stunden im Monat mit den älteren Bewohnern. Manche kochen, manche erklären Smartphones, einer spielt einfach Schach. Was als Lösung für die Wohnungsnot geplant war, ist etwas anderes geworden. Ich dachte, ich helfe ihnen, sagt Yusuf, dessen eigene Großeltern viertausend Kilometer entfernt leben. Ich habe ein Jahr gebraucht, um zu merken, dass es umgekehrt war.
+h Zu Hause sprechen wir zwei Sprachen, je nachdem, welche zuerst kommt. Verwirrt das die Kinder nicht? Das dachte man früher, aber die Forschung hat das Gegenteil gezeigt. Meine Eltern haben aufgehört, ihre mit mir zu sprechen, weil eine Lehrerin es ihnen geraten hatte. Das ist schade. Ja, heute lerne ich sie in einem Abendkurs.
+o Manchmal denke ich, Jung und Alt leben in verschiedenen Welten. Siehst du das auch so?
+
+u technology | Ohne dass and das Futur II | Without someone doing it is ohne dass: ohne dass es jemand merkt. What will be finished by a date: werden ersetzt worden sein. Hardly ... when is kaum ... da. It is worth it is es lohnt sich.
+w das Gerät/die Geräte; die Daten; die Privatsphäre; die künstliche Intelligenz; die Erfindung/die Erfindungen; der Fortschritt/die Fortschritte; ersetzen; sich verlassen auf; speichern; sogenannt
+s Bis 2050 werden die meisten Autos ersetzt worden sein. | werden | wird, wurden | Autos is more than one: werden.
+s Die Daten werden gespeichert, ohne dass es jemand merkt. | ohne | außer, statt um | Without is ohne.
+s Es lohnt sich, das Kleingedruckte zu lesen. | lohnt | lohnen, Lohn | It is worth it is es lohnt sich.
+s Kaum hatte ich das Handy gekauft, da kam ein neues heraus. | Kaum | Fast, Nie | Hardly is kaum.
+s Wir verlassen uns auf Maschinen, die wir nicht verstehen. | auf | an, in | To rely on is sich verlassen auf.
+s Die Frage ist nicht, ob es passiert, sondern wann. | ob | wenn, dass | Whether is ob.
+r Das Programm hatte sich zwei Millionen Röntgenbilder angesehen, mehr, als ein Arzt in seinem ganzen Leben je sehen wird. Im Test fand es mehr Tumore als die Fachleute. Und doch beschloss das Krankenhaus, es nur als zweite Meinung einzusetzen. Der Grund war eine peinliche Entdeckung: In manchen Fällen hatte das Programm gar nicht die Krankheit erkannt, sondern den Typ des Röntgengeräts, der zufällig für schwere Fälle benutzt wurde. Es hatte recht, aber aus dem falschen Grund. Einen Arzt kann man fragen, warum. Die Maschine konnte nicht antworten.
+h Mein Kühlschrank hat mir gerade gesagt, dass ich zu viel Milch trinke. Du machst Witze. Nein, er speichert alles, was ich kaufe, und schickt die Daten an den Hersteller. Hast du dem zugestimmt? Anscheinend, auf Seite einundvierzig der Bedingungen. Ich würde den Stecker ziehen. Dann wird die Milch schlecht.
+o Ich sage: Lasst die Maschine entscheiden, die weniger Fehler macht. Widersprichst du mir?
+
+u nuance | Careful statements | Soll marks a report you do not vouch for: er soll das Land verlassen haben. Scheinen zu softens a claim. Das mag sein, aber agrees and disagrees at once. Keineswegs means by no means.
+w die Annahme/die Annahmen; die Tendenz/die Tendenzen; ungefähr; angeblich; unterstellen; andeuten; beträchtlich; mehrdeutig; bis zu einem gewissen Grad; soweit ich weiß
+s Er soll das Land verlassen haben. | soll | sollte, hat | Soll marks an unconfirmed report.
+s Das mag durchaus sein, aber es beweist wenig. | mag | möchte, mögen | That may be is das mag sein.
+s Man könnte den Eindruck bekommen, dass niemand gefragt wurde. | niemand | jemand, nichts | Nobody is niemand.
+s Die Zahlen sind mit Vorsicht zu genießen. | genießen | genießt, genossen | The fixed phrase is mit Vorsicht zu genießen.
+s Sie scheint etwas übersehen zu haben. | scheint | scheinen, schien zu | She seems is sie scheint.
+s Es ist keineswegs sicher, dass er zustimmt. | keineswegs | jedenfalls, einigermaßen | By no means is keineswegs.
+r Der Minister ließ wissen, es sei keine Entscheidung gefallen. Wer die Sprache der Ministerien kennt, spitzte die Ohren. Es sei keine Entscheidung gefallen bedeutete nicht, dass es keinen Plan gab; es bedeutete, dass über den Plan noch nicht gesprochen werden sollte. Die Opposition soll schon vor Wochen eine Kopie erhalten haben. Ein Sprecher wollte sich dazu nicht äußern, was bekanntlich auch eine Äußerung ist.
+h Das Projekt war also ein Misserfolg? So würde ich das nicht sagen. Wie würden Sie es sagen? Sagen wir, es hat die Erwartungen nicht ganz erfüllt. Um wie viel? Beträchtlich. Also war es ein Misserfolg. Unter uns gesagt, ja.
+o Man sagt, Ihr Projekt sei gescheitert. Stimmt das?
+
+u academic | Impersonal academic style | Scholarly German avoids ich: es wird untersucht, daraus lässt sich schließen. Neither ... nor is weder ... noch. With regard to is in Bezug auf or hinsichtlich.
+w die Hypothese/die Hypothesen; die These/die Thesen; die Methode/die Methoden; die Stichprobe/die Stichproben; die Korrelation/die Korrelationen; die Ursache/die Ursachen; untersuchen; widerlegen; signifikant; hinsichtlich
+s Die vorliegende Studie untersucht, wie Schlaf das Gedächtnis beeinflusst. | vorliegende | vorliegenden, vorliegt | After die, for one study, it is vorliegende.
+s Daraus lässt sich nicht schließen, dass das eine das andere verursacht. | lässt | lassen, wird | One conclusion can be drawn: lässt sich schließen.
+s Hinsichtlich der Methode sind zwei Einwände zu erheben. | der | die, den | After hinsichtlich, a die word takes der.
+s Die Hypothese wurde weder bestätigt noch widerlegt. | noch | oder, und | The pair is weder ... noch.
+s Wie bereits erwähnt wurde, war die Stichprobe klein. | erwähnt | erwähnen, erwähnte | After wurde, use the form erwähnt.
+s Die Ergebnisse stimmen mit früheren Befunden überein. | überein | ein, über | Übereinstimmen splits: stimmen überein.
+r In Regionen mit vielen Störchen werden mehr Kinder geboren. Die Korrelation ist statistisch signifikant, wie ein viel zitierter Aufsatz augenzwinkernd zeigte. Natürlich bringen Störche keine Babys. Große, ländliche Regionen haben einfach von beidem mehr: mehr Nester und mehr Menschen. So nützlich macht das Beispiel gerade seine Offensichtlichkeit. Sobald es um Ernährung, Bildung oder Bildschirme geht, wird derselbe Fehler leicht übersehen, erst recht, wenn das Ergebnis bestätigt, was wir ohnehin schon glaubten.
+h Ihre Stichprobe bestand aus vierundzwanzig Studierenden. Ist das nicht ziemlich wenig? Doch, und das sage ich auch in der Diskussion. Warum ziehen Sie dann im Titel so allgemeine Schlüsse? Der Titel war die Idee der Zeitschrift. Meiner hatte ein Fragezeichen.
+o Ihre Stichprobe ist ziemlich klein. Wie rechtfertigen Sie Ihr Ergebnis?
+
+u politics | Unreal pasts without wenn | In formal German, wenn can be left out: wäre das Gesetz verabschiedet worden, hätten Tausende ihr Zuhause verloren. However you look at it is wie man es auch betrachtet. To accuse is vorwerfen, with a person in the dative.
+w die Wahl/die Wahlen; die Regierung/die Regierungen; das Gesetz/die Gesetze; die Steuer/die Steuern; die Mehrheit/die Mehrheiten; die Opposition; wählen gehen; abschaffen; fordern; zugunsten von
+s Wäre das Gesetz verabschiedet worden, hätten Tausende ihr Zuhause verloren. | Wäre | War, Hätte | For the unreal past passive, use wäre.
+s Der Regierung wird vorgeworfen, die Warnungen ignoriert zu haben. | Der | Die, Den | You blame somebody in the dative: der Regierung.
+s Wie man es auch betrachtet, jemand muss zahlen. | auch | so, noch | However is wie ... auch.
+s Sie forderten, dass die Steuer abgeschafft wird. | abgeschafft | abschaffen, geschafft | The ge form of abschaffen is abgeschafft.
+s Die Partei gewann, nicht zuletzt wegen der jungen Wähler. | zuletzt | letzte, zuerst | Not least is nicht zuletzt.
+s Es bleibt abzuwarten, ob das Versprechen gehalten wird. | ob | dass, wenn | Whether is ob.
+r Der Rat tagt dienstags um drei, wenn die meisten, über die er entscheidet, bei der Arbeit sind. Jahrelang stand ein leerer Stuhl im Saal, von einem früheren Bürgermeister als Scherz gedacht: ein Platz für den Bürger. Im letzten Frühjahr setzte sich eine Bäckerin darauf und bat um das Wort. Da keine Regel es verbot, durfte sie sprechen. Seitdem ist der Stuhl jeden Dienstag besetzt, die Sitzungen dauern eine Stunde länger, und zwei Beschlüsse wurden zurückgenommen. Ein Antrag, den Stuhl zu entfernen, scheiterte mit einer Stimme.
+h Die Wahlbeteiligung war die niedrigste seit dreißig Jahren. Wer auch immer heute Abend gewinnt, ist von kaum einem Viertel der Bevölkerung gewählt worden. Das ist kein Grund, am Ergebnis zu zweifeln. Am Ergebnis nicht. An der Begeisterung schon.
+o Wenn jeder reden darf, werden wir nie fertig. Überzeugen Sie mich.
+
+u idioms | Fixed expressions | Idioms are learned whole. Es satt haben is to be fed up, um den heißen Brei herumreden (to talk around the hot porridge) is to beat about the bush, davonkommen is to get away with it.
+w die Redewendung/die Redewendungen; die Umgangssprache/die Umgangssprachen; der Witz/die Witze; das Missverständnis/die Missverständnisse; wörtlich; im übertragenen Sinn; necken; übertreiben; das Eis brechen; es liegt an dir
+s Früher oder später kommt es ans Licht. | später | spät, spätestens | Sooner or later is früher oder später.
+s Ich habe das Warten satt. | satt | voll, genug von | To be fed up is satt haben.
+s Red nicht um den heißen Brei herum, sag mir die Wahrheit. | Brei | Tee, Topf | German talks around the hot porridge.
+s Er ist wieder einmal davongekommen. | davongekommen | davonkommen, bekommen | The ge form of davonkommen is davongekommen.
+s Es lohnt sich nicht, so ein Theater darum zu machen. | Theater | Kino, Konzert | German makes a theatre out of it.
+s Wenn man vom Teufel spricht, kommt er! | Teufel | Wolf, Engel | German speaks of the devil, too.
+r Als ich hierherzog, hatte ich jede Prüfung bestanden, die es gab. In meiner ersten Woche sagte ein Kollege etwas von einem Hundewetter, und ich schaute aus dem Fenster nach den Hunden. Lehrbücher bringen dir die Sprache bei, die man schreibt. Niemand sagt dir, dass na, wie geht's keine Frage ist oder dass interessant auch schrecklich heißen kann. Ich führte eine Liste von Sätzen, die nicht bedeuteten, was sie sagten. Nach einem Jahr hatte sie dreihundert Einträge. Nach zwei Jahren fielen sie mir nicht mehr auf, und das war vermutlich die eigentliche Prüfung.
+h Wie war die Feier? Sagen wir, das Eis war schnell gebrochen: Marek hat die Torte fallen lassen. Nein! Auf wen? Auf den Chef. Und? Er hat Tränen gelacht. Dann hat er sich das größte Stück vom Boden genommen.
+o Kennen Sie hier jemanden, oder verstecken Sie sich auch am Buffet?
+
+u formal | Official letters | Official letters open with Sehr geehrte Damen und Herren and use fixed phrases: hiermit bestätige ich, wir bedauern, Ihnen mitteilen zu müssen. Sollten Sie opens a polite if. The close is mit freundlichen Grüßen.
+w der Antrag/die Anträge; die Beschwerde/die Beschwerden; die Anlage/die Anlagen; die Verpflichtung/die Verpflichtungen; die Vorschrift/die Vorschriften; der Antragsteller/die Antragsteller; benachrichtigen; bestätigen; ablehnen; gemäß
+s Hiermit bestätige ich den Erhalt Ihres Schreibens. | Ihres | Ihrem, Ihr | The receipt of your letter takes the genitive: Ihres.
+s Wir bedauern, Ihnen mitteilen zu müssen, dass Ihr Antrag abgelehnt wurde. | Ihnen | Sie, Ihren | You tell something to someone: Ihnen.
+s Bitte zögern Sie nicht, mich zu kontaktieren. | zögern | zögert, warten | The polite command is zögern Sie nicht.
+s Für eine baldige Antwort wäre ich Ihnen dankbar. | dankbar | danke, bedankt | Grateful is dankbar.
+s Die Unterlagen müssen bis spätestens 1. März eingereicht werden. | spätestens | spätesten, später | At the latest is spätestens.
+s Sollten Sie Fragen haben, rufen Sie uns bitte an. | Sollten | Würden, Sollen | A polite if is sollten Sie.
+r Sehr geehrte Damen und Herren, hiermit lege ich Widerspruch gegen Ihren Bescheid vom 4. Mai ein, mit dem mein Antrag auf einen Parkausweis abgelehnt wurde. Als Grund wurde genannt, dass meine Adresse außerhalb der Zone liege. Laut der Karte auf Ihrer eigenen Website gehören jedoch die Hausnummern 1 bis 30 zur Zone; ich wohne in Nummer 28. Ich füge eine Kopie der Karte und meines Mietvertrags bei. Ich bitte Sie, den Bescheid zu überprüfen und mir den Eingang dieses Schreibens schriftlich zu bestätigen. Mit freundlichen Grüßen, Clara Moreau
+h Ihr Antrag ist unvollständig. Was fehlt denn? Formular 12b. Von dem Formular hat niemand etwas gesagt. Das steht in dem Schreiben vom Dritten. Dieses Schreiben habe ich nie bekommen. Deshalb haben wir Ihnen noch eins geschickt. Wann? Übermorgen.
+o Ihr Antrag wurde abgelehnt. Worum geht es denn?
+
+u arts | Judge a work | Was puts a point first: was an dem Film auffällt, ist seine Stille. Alles andere als means anything but. Es gelingt ihm means he succeeds, with the person in the dative. Kaum ein means hardly any.
+w die Ausstellung/die Ausstellungen; der Roman/die Romane; die Handlung/die Handlungen; der Autor/die Autoren; das Publikum; die Bühne/die Bühnen; interpretieren; jemanden berühren; bemerkenswert; oberflächlich
+s Kaum ein anderer Roman hat mich so beeinflusst. | anderer | andere, anderen | Roman is a der word, so it is ein anderer.
+s Bemerkenswert an dem Film ist seine Stille. | seine | ihre, sein | Film is a der word and Stille a die word: seine.
+s Das Stück spielt in einem Hotel am Rande eines Krieges. | eines | einem, einen | On the edge of a war takes the genitive: eines.
+s Die zweite Hälfte ist alles andere als langweilig, sie ist brillant. | als | wie, denn | Anything but is alles andere als.
+s Dem Autor gelingt es, uns über uns selbst lachen zu lassen. | gelingt | gelingen, gelungen | He succeeds is es gelingt ihm.
+s Es bleibt dem Publikum überlassen, wer schuldig ist. | überlassen | überlässt, verlassen | It is left to them is bleibt ihnen überlassen.
+r Neunzig Minuten lang passiert in diesem Film fast nichts: Ein älteres Paar räumt ein Haus aus. Jedem Gegenstand, den sie in die Hand nehmen, werden ein paar Sekunden gegönnt, einer Tasse, einem Schulzeugnis, einem Schlüssel, der in kein Schloss mehr passt. Die Regisseurin traut uns zu, aus dem, was die beiden nicht sagen, die Geschichte eines verlorenen Kindes zusammenzusetzen. Manche wird das langweilen. Wer bereit ist hinzusehen, verlässt das Kino und ruft jemanden an, mit dem er lange nicht gesprochen hat. Ein Fehler sei nicht verschwiegen: Die Musik erklärt, was uns die Bilder längst gesagt haben.
+h Ich habe den Schluss nicht verstanden. Genau das hat mir gefallen. Wer war denn der Mann am Fenster? Vielleicht niemand. Vielleicht waren wir es, die zuschauten. Das ist etwas weit hergeholt. Warum ging dann in dem Moment das Licht über unseren Plätzen an?
+o Ich bin noch ganz sprachlos. Was sagst du zu dem Schluss?
+
+u register | Tone between the lines | Bei allem Respekt announces a disagreement. Gelinde gesagt warns that it was worse. Das ist ja alles schön und gut, aber dismisses an idea. Small words such as ja, doch and wohl change the tone.
+w die Ironie; der Sarkasmus; die Untertreibung/die Untertreibungen; der Euphemismus/die Euphemismen; die Konnotation/die Konnotationen; herablassend; unverblümt; unterschwellig andeuten; ein Blatt vor den Mund nehmen; mit einem Augenzwinkern
+s Bei allem Respekt, das ist Unsinn. | allem | allen, alles | After bei, Respekt takes allem.
+s Dazu kann ich mich unmöglich äußern. | mich | mir, sich | To comment is sich äußern: ich äußere mich.
+s Er war, gelinde gesagt, nicht begeistert. | gelinde | gelinder, linde | The fixed phrase is gelinde gesagt.
+s Das ist ja alles schön und gut, aber wer soll das bezahlen? | gut | besser, gute | The fixed phrase is schön und gut.
+s Diesmal hast du dich wirklich selbst übertroffen. | übertroffen | übertreffen, getroffen | The past form of übertreffen is übertroffen.
+s Es liegt mir fern zu kritisieren, aber das Dach fehlt. | mir | mich, ich | It is far from me takes mir.
+r In unserer Firma wird nie jemand kritisiert. Ein Mitarbeiter, der nichts leistet, hat sich stets bemüht. Wer trinkt, war wegen seiner Geselligkeit beliebt, und wer widerspricht, wusste seine Meinung zu vertreten. Die Sprache der Zeugnisse ist so höflich, dass sie zum Geheimcode geworden ist, und wie jeder Geheimcode wurde auch dieser längst geknackt. Ehrliches Lob ist dadurch unmöglich geworden. Als ich neulich über eine Kollegin schrieb, sie sei einfach gut, rief die Personalabteilung an und fragte, was sie sich habe zuschulden kommen lassen.
+h Was für ein mutiger Hut. Mutig? Die meisten hätten vorher jemanden gefragt. Ich habe jemanden gefragt. Und der hat dich so aus dem Haus gelassen? Das warst du, letzte Woche. Dann muss ich sehr höflich gewesen sein.
+o Was für ein mutiger Hut. Hast du den selbst ausgesucht?
+
+u rhetoric | Figures that persuade | A question can make a point: was nützt die Freiheit? Contrast works in pairs: nicht weil es leicht ist, sondern weil es richtig ist. Wer opens a general truth: wer das sagt, muss auch ...
+w die Rhetorik; die Metapher/die Metaphern; die Prämisse/die Prämissen; der Trugschluss/die Trugschlüsse; die Glaubwürdigkeit; überreden; appellieren an; zugestehen; schlagend; sozusagen
+s Was nützt die Freiheit dem, der nichts zu essen hat? | dem | den, der | It is of use to somebody: dem.
+s Nicht weil es leicht ist, sondern weil es richtig ist. | sondern | aber, denn | After nicht, but is sondern.
+s Zugegeben, der Plan hat Schwächen; nichts zu tun hat mehr. | Zugegeben | Zugeben, Zugabe | Granted is zugegeben.
+s Das Argument steht und fällt mit seiner Prämisse. | fällt | fallen, falle | One argument falls: fällt.
+s Wer das sagt, muss auch sagen, was daraus folgt. | daraus | davon, dazu | To follow from is folgen aus: daraus.
+s Nie zuvor haben so wenige so viel besessen. | besessen | besitzen, gesessen | The past form of besitzen is besessen.
+r Nichts überzeugt so wie ein Beispiel, und nichts täuscht so wie eines. Wer zeigen will, dass Rauchen harmlos ist, braucht uns nur seinen Großvater vorzustellen, vierundneunzig Jahre alt, zwei Schachteln am Tag. Den Großvater gibt es wirklich; sein Husten ist charmant; und gegen ihn stehen nur Zahlen, die nie jemandem einen Stuhl anbieten. Ein guter Redner weiß das und gibt den Zahlen ein Gesicht. Ein ehrlicher fügt hinzu, wie viele Gesichter auf der anderen Seite stehen. Schade, dass der zweite so selten eingeladen wird.
+h Sie beginnen mit danke, dass Sie gekommen sind. Das macht jeder. Eben. Beginnen Sie mit dem Satz, an den man sich morgen erinnern soll. Und der Dank? Am Ende, wenn alle froh sind, dass Sie fertig sind. Und wenn ich meinen Text vergesse? Machen Sie eine Pause. Das Publikum wird sie für Tiefe halten.
+o Bitte. Sie haben dreißig Sekunden, um mich zu überzeugen.
+
+u law | The language of law | Legal German uses fixed forms: Unwissenheit schützt vor Strafe nicht, bis zum Beweis des Gegenteils. Unless is es sei denn. Had he is hätte er. To be liable for is haften für.
+w die Gerechtigkeit; das Urteil/die Urteile; das Beweismittel/die Beweismittel; das Gewissen; das Dilemma/die Dilemmas; der Präzedenzfall/die Präzedenzfälle; verklagen; rechtfertigen; haften für; ungeachtet
+s Unwissenheit schützt vor Strafe nicht. | vor | von, gegen | To protect from is schützen vor.
+s Der Angeklagte gilt als unschuldig, bis seine Schuld bewiesen ist. | gilt | gelten, gibt | He counts as is er gilt als.
+s Hätte er geschwiegen, wäre er freigesprochen worden. | geschwiegen | schweigen, geschweigt | The ge form of schweigen is geschwiegen.
+s Der Zweck heiligt nicht die Mittel. | Mittel | Mitteln, Mitte | Die Mittel, the means, keeps its basic plural here.
+s Der Vermieter haftet für Schäden, es sei denn, er kann das Gegenteil beweisen. | sei | ist, wäre dann | Unless is the fixed phrase es sei denn.
+s Was legal ist, ist nicht unbedingt gerecht. | Was | Das, Wer | What, for an idea, is was.
+r Ein Fährmann weigert sich, einen Fahrgast überzusetzen, weil er ihn erkennt: Vor Jahren hat der Mann seinen Vater denunziert. Die nächste Brücke ist zwei Stunden entfernt; am anderen Ufer bekommt die Frau des Fahrgastes gerade ein Kind. Das Gesetz verpflichtet den Fährmann, jeden zu befördern, der bezahlt. In der Prüfung entscheiden fast alle Studierenden zugunsten des Fahrgastes, und das zu Recht. Dann stellt die Professorin die zweite Frage: Und was würden Sie tun, wenn Sie im Boot säßen? In dreißig Jahren, sagt sie, habe noch nie jemand schnell darauf geantwortet.
+h Sie sagen, Sie haben den Angeklagten deutlich gesehen. Ja. Nachts, aus vierzig Metern? Da war eine Straßenlaterne. Die Laterne ist seit August defekt. Dann schien der Mond. Laut Kalender war Neumond. Dann muss ich ein sehr gutes Gedächtnis haben.
+o Darf man ein Gesetz brechen, um jemandem zu helfen?
+
+u literature | Literary German | Written stories use the Präteritum and place words with care. No sooner ... than is kaum ... da. Nothing but is nichts als. Ohne zu means without doing. The genitive sounds literary: der Geruch des Regens.
+w der Erzähler/die Erzähler; die Strophe/die Strophen; der Rhythmus/die Rhythmen; die Anspielung/die Anspielungen; die Wehmut; die Dämmerung/die Dämmerungen; heraufbeschwören; verblassen; flüchtig; gleichsam
+s Das Haus hatte gewartet, so schien es ihm. | ihm | ihn, er | It seemed to him takes ihm.
+s Kaum war der Schnee gefallen, da war er schon verschwunden. | da | dann als, wenn | After kaum, than is da.
+s Sie sprach vom Krieg, wie andere vom Wetter sprechen. | wie | als, dass | As, in a comparison, is wie.
+s Nichts war geblieben als der Geruch von Regen. | als | wie, denn | Nothing but is nichts als.
+s Er wusste, ohne zu wissen, woher, dass es vorbei war. | ohne | außer, statt dass | Without is ohne.
+s Die Zeit vergeht nicht; wir sind es, die vergehen. | vergehen | vergeht, vergangen | After wir sind es, die, the verb is plural: vergehen.
+r Abends, wenn sich die Straße leerte, zog der Uhrmacher seine Uhren auf, einundvierzig an der Zahl, und keine zwei zeigten dieselbe Zeit. Fremde hielten ihn für nachlässig. In Wahrheit war ihm jede Uhr von jemandem überlassen worden, der nicht zurückgekommen war, um sie zu holen, und er hatte sie angehalten oder verlangsamt oder vorgehen lassen, ganz so, wie er sich an die Menschen erinnerte: die ungeduldige Witwe, den Jungen, der immer zu spät kam. Nur eine Uhr ging genau. Sie hing mit dem Gesicht zur Wand, und wenn man ihn fragte, sagte er, sie gehöre einem Kunden, der erst noch komme.
+h Wie lange haben Sie am ersten Satz gearbeitet? Vier Jahre. Und am Rest des Buches? Einen Sommer. Was war falsch am ersten Satz? Nichts. Es stand nur noch kein Buch dahinter.
+o Sie haben meine Erzählung gelesen. Wem gehört die Uhr, die zur Wand schaut?
+
+u science | Precision and doubt | Sich erweisen als and sich herausstellen als mean to turn out. Je ... desto builds pairs. Gerade and genau stress exactly this: gerade die Ausnahmen. Wäre es anders opens an unreal case.
+w die Unsicherheit/die Unsicherheiten; das Phänomen/die Phänomene; die Theorie/die Theorien; das Experiment/die Experimente; die Fehlerspanne/die Fehlerspannen; der Konsens; verifizieren; widersprechen; kontraintuitiv; insofern als
+s Das Fehlen von Beweisen ist kein Beweis für das Fehlen. | kein | keine, nicht | Beweis is a der word, so it is kein.
+s Die Theorie ist ebenso elegant wie schwer zu überprüfen. | wie | als, so | The pair is ebenso ... wie.
+s Wäre es anders, würden die Planeten nicht auf ihren Bahnen bleiben. | Wäre | War, Würde | For something unreal, use wäre.
+s Je genauer man misst, desto mehr zweifelt man. | misst | messen, maß man | One measures is man misst.
+s Was lange als sicher galt, erwies sich als falsch. | sich | ihm, es | To turn out is sich erweisen.
+s Gerade die Ausnahmen interessieren uns. | interessieren | interessiert, interessant | Exceptions are more than one: interessieren.
+r Ein Museum der gescheiterten Experimente müsste das größte Gebäude der Welt sein. In der Eingangshalle hinge eine Warnung: Hier war nichts vergeblich. Denn wer nur Erfolge veröffentlichte, verurteilte uns andere dazu, alle Misserfolge zu wiederholen. Genau das geschieht jedoch, da kaum eine Zeitschrift ein Ergebnis druckt, das lautet: Es hat nicht funktioniert. So wird dieselbe Sackgasse in zehn Laboren gleichzeitig begangen, und jedes hält sich für allein. Der Zweifel hat in der Wissenschaft einen guten Ruf. Was ihm fehlt, ist eine Adresse.
+h Wann wussten Sie, dass Sie recht hatten? Das weiß ich immer noch nicht. Aber Sie haben den Preis. Der Preis ist für die Frage. Und wenn Sie morgen jemand widerlegt? Dann hoffe ich, dass man mich zur Feier einlädt.
+o Ich habe schon viele Theorien gehört. Was macht Ihre besser?
+
+u wisdom | Say it like a proverb | Proverbs balance two halves: wer rastet, der rostet. So seltsam es auch klingt means strange as it may sound. Wer opens a general truth. What is not done is was nicht ... wird.
+w das Sprichwort/die Sprichwörter; die Weisheit/die Weisheiten; der Brauch/die Bräuche; das Erbe; die Identität/die Identitäten; die Heimat; weitergeben; bewahren; Wurzeln schlagen; seit jeher
+s Jede Sprache sieht die Welt ein bisschen anders. | anders | andere, anderes | Differently is anders.
+s So seltsam es auch klingt, ich träume in beiden Sprachen. | beiden | beide, beides | After in, for more than one, it is beiden.
+s Man kann ein Dorf verlassen, aber das Dorf verlässt einen nicht. | einen | man, einem | The one who is left is einen.
+s Was nicht aufgeschrieben wird, geht leicht verloren. | verloren | verlieren, verliert | To get lost is verloren gehen.
+s Wer mitlachen kann, ist kein Fremder. | Wer | Der, Was | Whoever is wer.
+s Die Reise endet hier nicht; sie wird nur leiser. | leiser | leise, leisesten | Quieter ends in er.
+r Es gibt Wörter, die schlecht reisen. Eines benennt das Licht, das durch Blätter fällt, ein anderes die Sehnsucht nach einem Ort, an dem man nie gewesen ist. Sammler führen sie gern als Beweis dafür an, dass jedes Volk anders fühlt. Ich glaube das Gegenteil. Wer sich das Wort erklären lässt, nickt; er kennt das Gefühl längst, und ihm fehlte nur der Griff, um es aufzuheben. Eine Sprache zu lernen heißt also nicht, in eine andere Welt zu ziehen. Es heißt, im eigenen Haus ein Zimmer zu finden, dessen Tür man immer für eine Wand gehalten hat.
+h Meine Großmutter war die Letzte im Tal, die es sprach. Hast du sie aufgenommen? Drei Sommer lang. Was hat sie gesagt? Meistens Rezepte und Beleidigungen. Und was hast du daraus gelernt? Dass man nur in der Sprache richtig fluchen kann, in der man klein war.
+o Gibt es in deiner Sprache ein Wort, das dir in allen anderen fehlt?
+
+m phone | Kundenservice, guten Tag. Was kann ich für Sie tun?
+m meeting | Wir sind alle da. Fangen Sie an?
