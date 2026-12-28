@@ -522,3 +522,95 @@ s louder | loud, loudest | Both parts compare: the newer, the louder.
 s journalists | journalist, journalism | After one of the best comes a plural.
 s more | most, many | Going up all the time: more and more.
 s well | good, better | With a verb, use well: just as well.
+
+u medicine
+w brain/brains; lung/lungs; stomach/stomachs; kidney/kidneys; muscle/muscles; joint/joints; nerve/nerves; blood pressure; to breathe; to swallow; to digest; physical
+w emergency department/emergency departments; surgeon/surgeons; nursing staff; anaesthetic/anaesthetics; diagnosis/diagnoses; intensive care; X-ray/X-rays; ward/wards; to operate on; to recover from; to bandage; urgent
+w vaccination/vaccinations; virus/viruses; epidemic/epidemics; cure/cures; placebo/placebos; symptom/symptoms; clinical trial/clinical trials; life expectancy; to infect; to prevent; to heal; chronic
+g Before, during, after: with a noun or a verb | Before, after, since and until stand before a noun or a clause. During takes only a noun, while a clause or an ing form. After waking up and while waiting use the ing form. The present perfect with since means that it still goes on.
+s Before | Ago, Until | Earlier than something: before.
+s waking | wake, woke | After after, use the ing form.
+s While | During, Until | Before an ing form: while.
+s During | While, Since | Before a noun: during.
+s since | for, from | A starting point takes since: since Monday.
+s until | by, during | Up to the moment when: until.
+s since | until, before | From that time on: ever since.
+s Take | Eat, Make | Medicine goes with take.
+g Nouns that belong to one verb | Some nouns have their own verb: make a decision, take into account, give advice, play a role, lose hope, have an influence on, pay attention to, ask a question. Learn the pair together.
+s made | done, taken | A decision goes with make.
+s account | attention, count | The fixed phrase is take into account.
+s advice | advise, advices | The noun is advice, and it has no plural.
+s plays | makes, does | A role goes with play.
+s lose | loose, miss | To lose hope. Loose means not tight.
+s on | at, for | Influence takes on.
+s paid | gave, made | Attention goes with pay.
+s ask | make, say | A question goes with ask.
+
+u planet
+w greenhouse effect; atmosphere; water shortage/water shortages; hurricane/hurricanes; glacier/glaciers; sea level/sea levels; carbon dioxide; heatwave/heatwaves; to freeze; to heat up; to threaten; tropical
+w power station/power stations; wind turbine/wind turbines; solar panel/solar panels; coal; nuclear energy; power grid/power grids; battery storage; consumption; to generate; to insulate; to save energy; climate-neutral
+w biodiversity; insect/insects; rainforest/rainforests; bee/bees; pesticide/pesticides; soil/soils; habitat/habitats; ecosystem/ecosystems; to become extinct; to feed; to clear a forest; harmless
+g Cause and effect | Lead to and cause name the result, because of, due to and result from the cause. Thanks to is for something good. As a result and that is why open the result.
+s led | leaded, lead | The past of lead is led.
+s by | from, of | In a passive sentence the cause takes by.
+s Because | Although, Despite | Before of: because of.
+s due | owed, thanks | The fixed phrase is due to.
+s from | in, of | To result from a cause, to result in an effect.
+s Thanks | Because, Despite | A good cause takes thanks to.
+s result | cause, reason | The fixed phrase is as a result.
+s why | because, how | It opens the result: that is why.
+g Looking ahead | Will have disappeared says what will be over by then. Be about to means very soon, be likely to means probably. After before and until use the present for something to come. Is to be finished says what is planned.
+s have | be, had | Over by then: will have disappeared.
+s about | near, going | Very soon: about to.
+s likely | probably, possible | Are likely to rise means will probably rise.
+s before | until, after | It will not be long before something happens.
+s driving | drive, driven | Going on at that time: will be driving.
+s be | been, being | What is planned: is to be finished.
+s doubt | believe, hope | Not to be sure of it: to doubt.
+s later | late, last | The fixed phrase is sooner or later.
+
+u history
+w century/centuries; Middle Ages; empire/empires; emperor/emperors; queen/queens; slave/slaves; nobility; people of a country; to overthrow; to found; to conquer; ancient
+w war/wars; army/armies; soldier/soldiers; enemy/enemies; victory/victories; defeat/defeats; peace treaty/peace treaties; weapon/weapons; to fight; to occupy; to liberate; cruel
+w archaeologist/archaeologists; excavation/excavations; archive/archives; document/documents; monument/monuments; ruin/ruins; eyewitness/eyewitnesses; legend/legends; to dig up; to hand down; to date from; forgotten
+g What had happened before | Had with the past form goes one step further back: had conquered. After hardly at the start, the verb comes before the subject: hardly had the war ended. Having lost everything gives a reason in written English.
+s had | have, were | One step before the past: had conquered.
+s heard | hear, hears | After had never: heard.
+s when | than, then | The pair is hardly ... when.
+s burned | burning, burn | Over before the help came: had burned down.
+s lost | losing, lose | Having is followed by the past form: having lost.
+s While | During, Until | At the same time, before a clause: while.
+s Until | By, Since | Up to that time: until then.
+s lying | laying, laid | To lie somewhere: lying. To lay means to put.
+g Which, whose, what: longer descriptions | Who is for people, which and that for things, whose shows who something belongs to. In which means where. Which after a comma refers to a whole sentence. Those who means the people who, everything that all the things that.
+s which | that, what | After in, use which.
+s whose | who, whom | The portrait of the queen: whose portrait.
+s which | that, what | After a comma, for the whole sentence: which.
+s where | which, that | A place takes where.
+s that | who, what | For things: that or which.
+s Those | These, They | The people who: those who.
+s about | over, on | To write about somebody.
+s that | what, which | After everything, use that.
+
+u cities
+w skyscraper/skyscrapers; facade/facades; foundation of a building; pillar/pillars; dome/domes; basement/basements; courtyard/courtyards; building material/building materials; to design; to demolish; to extend; spacious
+w infrastructure; outskirts; tunnel/tunnels; playground/playgrounds; crane/cranes; residential area/residential areas; city centre/city centres; planning permission; to modernise; to connect with; to attract visitors; densely populated
+w crowd/crowds; rush hour/rush hours; homelessness; nightlife; street vendor/street vendors; anonymity; high cost of living; air pollution; to commute; to get lost; to queue; lively
+g Is being done, had been done, is closed | The passive is a form of be with the past form: is being renovated now, was demolished last year, had been built before that, will be laid out later. Has been closed since May says that the state still goes on.
+s being | been, be | Happening right now: is being renovated.
+s was | is, has | Over, with last year: was demolished.
+s been | being, be | One step before the past: had been built.
+s be | been, being | Still to come: will be laid out.
+s been | being, be | Since May and still so: has been closed.
+s by | with, from | Surrounded by something: by.
+s handed | hand, handing | The passive with must be: must be handed in.
+s awarded | awarding, award | The architect received it: was awarded.
+g Each, most, hardly any | Each takes a singular noun. Most, both and several take a plural. Hardly anyone means almost nobody. None of the takes a plural noun. Quite a few means a fairly large number, the whole all of it.
+s Each | All, Both | One by one, with a singular noun: each.
+s Most | Almost, Mostly | The larger part: most residents.
+s anyone | someone, nobody | After hardly: anyone.
+s Both | Each, Every | Two of them, with a plural: both.
+s Several | Each, Every | More than two, with a plural: several.
+s None | Nobody, No | Not one of them: none of.
+s few | little, much | A fairly large number: quite a few.
+s whole | all, every | After the: the whole district.

@@ -947,3 +947,155 @@ q Why should the slogan be quiet? | Because all the others are loud | Because th
 q Why are the other suggestions shown first? | So that the last one seems better | Because they are cheaper, Because the client asked for them
 t Should advertising aimed at children be banned? Write a comment of about 150 words for an online newspaper: state your opinion, give reasons and an example, and reply to a possible objection.
 x debate
+
+unit medicine | Medicine and the body
+w The body from inside | brain; lung; stomach; kidney; muscle; joint; nerve; blood pressure; to breathe; to swallow; to digest; physical
+w In hospital | emergency department; surgeon; nursing staff; anaesthetic; diagnosis; intensive care; X-ray; ward; to operate on; to recover from; to bandage; urgent
+w Research and prevention | vaccination; virus; epidemic; cure; placebo; symptom; clinical trial; life expectancy; to infect; to prevent; to heal; chronic
+s Before the operation you must not eat anything.
+s After waking up, she felt no pain.
+s While waiting, he read an old magazine.
+s During the examination the phone rang.
+s She has been taking the medicine since Monday.
+s It will take weeks until the wound has healed.
+s Ever since he stopped smoking, he has been sleeping better.
+s Take the tablets with water after meals.
+s The doctors have made a decision.
+s You should take the side effects into account.
+s She gave me good advice.
+s The illness plays an important role in his life.
+s We must not lose hope.
+s The new treatment has no influence on sleep.
+s He paid no attention to the pain.
+s You can ask a question at any time.
+r The pill with nothing in it | Two groups of patients with back pain were each given a tablet. The first group received a real painkiller, the second a pill made of sugar. After three weeks, many people in the second group felt better too. This is called the placebo effect, and doctors have known it for a long time. What is newer is another finding. Some researchers told their patients openly that there was no active substance in the pill. They even wrote it on the box in large letters. To the surprise of everyone involved, it helped all the same. How can that be? A part of the effect seems to lie in the ritual: someone listens to you, takes your complaints seriously and gives you something that you take twice a day at fixed times. The body expects to get better, and the brain releases substances of its own that ease pain. Even the look of a pill matters. Large tablets work better than small ones, two better than one, and an injection better than both. But there are limits. A placebo can make pain more bearable, but it cannot shrink a tumour or heal a broken leg. One patient was so satisfied that he wanted to keep taking the sugar pills after the trial had ended. The doctor explained to him that he could simply buy sweets. That, he replied, was not the same thing at all.
+q What did the second group receive? | A pill without any active substance | A stronger painkiller, Nothing at all
+q What was new about the later study? | The patients knew the truth | The pills were bigger, It lasted longer
+q What cannot be achieved with a placebo? | Healing a broken bone | Easing pain, Raising hopes
+q What did the satisfied patient want? | To go on with the pills | To get his money back, To see another doctor
+r One night in the emergency department | It is a quarter past two in the morning, and all the chairs in the waiting room are taken. Nurse Amira Haddad has been on her feet since eight in the evening. Those who arrive here are not treated in the order in which they come, but according to how urgent their case is. That is difficult to explain to someone who has been sitting there for four hours with a sprained ankle. A man with a pain in his chest is taken in immediately. A child has put a bean up her nose. An old lady has nothing at all, but her flat was so quiet. Amira makes her a cup of tea. In her training, she says, she learned to put on bandages and to take blood. Nobody taught her how to tell a family that they have to wait outside. At half past four it becomes calm for a moment. The surgeon on duty is asleep sitting up, with half a sandwich in his hand. What Amira would wish for? More colleagues, and that people would only come when they really need help. A third of the patients, she estimates, would have been in better hands with their family doctor on Monday. At six the sun rises. The man with the chest pain is out of danger. And the bean? It is lying in a glass on the counter. Someone has watered it.
+q Who is treated first? | The most serious cases | Those who came first, Children
+q Why did the old lady come? | She felt lonely | She had fallen, She needed a prescription
+q What does Amira say about her training? | It did not prepare her for difficult conversations | It was too long, It was mostly about night work
+q What does Amira think about a third of the patients? | They could have gone to another doctor | They should pay more, They are not really insured
+h After the operation | Good morning. How do you feel? As if a lorry had driven over my knee. That is normal. The anaesthetic is wearing off. Did everything go well? Very well. We were able to repair the joint without replacing it. When can I run again? You should learn to stand first. Today? This afternoon. The physiotherapist is coming at three. I have a marathon in ten weeks. You had a marathon in ten weeks. Is there really no chance? If you put weight on the knee too early, you will be back here in no time. And if I am very careful? Mr Berg, you had an accident because you were jogging on ice with new shoes and looking at your watch. That is true. Swimming is possible in about six weeks, cycling in eight. And running? In spring, if you do your exercises every day. Every day? Every day, even at the weekend. May I at least watch the marathon? Of course, from a chair. Then I will hold up a sign. What will it say? Look where you are going.
+q What was done during the operation? | The joint was repaired | The joint was replaced, A bone was removed
+q What will happen in the afternoon? | The patient will try to stand | The patient will go home, There will be a second operation
+q How did the accident happen? | The patient was running carelessly | A lorry was going too fast, The patient fell off a bicycle
+q When may the patient run again? | In spring at the earliest | In six weeks, In ten weeks
+t Should people pay a small fee when they go to the emergency department without a serious reason? Write a letter of about 150 words to a newspaper: state your opinion, give two reasons and suggest another solution.
+x doctor
+
+unit planet | Climate and energy
+w The climate | greenhouse effect; atmosphere; water shortage; hurricane; glacier; sea level; carbon dioxide; heatwave; to freeze; to heat up; to threaten; tropical
+w Energy | power station; wind turbine; solar panel; coal; nuclear energy; power grid; battery storage; consumption; to generate; to insulate; to save energy; climate-neutral
+w Living species | biodiversity; insect; rainforest; bee; pesticide; soil; habitat; ecosystem; to become extinct; to feed; to clear a forest; harmless
+s The heat led to a poor harvest.
+s The flood was caused by heavy rain.
+s Because of the drought, the river has dried up.
+s The damage is due to the storm.
+s Many problems result from our consumption.
+s Thanks to the new wind turbines, the village has its own electricity.
+s The ice is melting, and as a result the sea level is rising.
+s That is why more and more people are travelling by train.
+s By 2050 many glaciers will have disappeared.
+s The government is about to pass a new law.
+s In the next few years prices are likely to rise.
+s It will not be long before the first plants bloom.
+s We will be driving electric cars in ten years.
+s The bridge is to be finished next year.
+s I doubt that this will be enough.
+s Sooner or later we will have to change something.
+r The village that sells the wind | Twenty years ago the shop in Nordhagen closed, then the school, and finally the last bus stopped running. Those who stayed behind had one thing in abundance: wind. When a company wanted to put up five turbines, people first protested. The landscape would be spoilt, and the noise would keep them awake. Then a retired teacher, Berit Aas, asked a simple question at the meeting: who would the turbines belong to? That was the turning point. Instead of leasing the land to the company, the residents founded a cooperative. Everyone could take part, from as little as fifty euros. The bank hesitated for two years. Today seven turbines are turning behind the church. They generate eight times as much electricity as the village uses, and the rest is sold. With the income, the cooperative has reopened the school and bought an electric bus. Not everyone is enthusiastic. One farmer still draws his curtains every evening because the red lights bother him. And in autumn birds have to be watched for, and the turbines are then switched off for hours. Berit admits that there is no form of energy without a price. But you live differently, she says, with something that you decided on yourself. Since then she has been saying good morning to the third turbine from the left. It is a little hers, after all.
+q What was Nordhagen's situation in the past? | More and more facilities had disappeared | It was a rich village, It attracted many tourists
+q What changed the mood in the village? | The question of ownership | A gift from the company, The bank's support
+q What is the money used for? | For the school and transport | For lower taxes, For a new church
+q When are the turbines switched off? | When birds are passing | Every evening, When there is a festival
+r Can one person make a difference? | Leaving the car at home, eating less meat, taking a shorter shower: for years we have been told that we can save the climate this way. Now a counter-movement is growing. The individual can do nothing, some people say; a hundred large companies cause most of the emissions. The term carbon footprint was even made popular by an oil company. It is convenient, they say, to talk about our showers instead of its oil. Who is right? Researchers who have studied the question answer: both. If a single person gives up flying, the atmosphere does not notice. But people do not live on their own. When one house on a street gets solar panels, the probability grows that the neighbours will follow, and it does so measurably. What we do is seen, imitated and at some point considered normal. And what is normal can be turned into law. On the other hand, a bad conscience is a poor adviser. Those who feel guilty about every yoghurt pot often give up altogether at some point. The most effective action, by the way, is also the cheapest: talking about it. Most people greatly underestimate how many others are worried too. In one survey, eighty percent were in favour of more climate protection, but believed that they belonged to a minority. We are, it seems, a silent majority with short showers.
+q Who made the carbon footprint popular? | An oil company | Researchers, The government
+q What happens when a house gets solar panels? | Others nearby do the same | The neighbours complain, The rent rises
+q What is the problem with a bad conscience? | People often give up because of it | It makes them eat more, It costs money
+q What do most people misjudge? | How many people think as they do | How warm it will get, How expensive energy is
+h The energy adviser | So, this is the living room. It is rather fresh in here. We have been wearing two jumpers since October. When was the house built? In 1921. And the windows? I am afraid they are just as old. Hold your hand here. Do you feel that? That is a draught. That is your money flying out into the garden. Then we need new windows? Not at once. The roof comes first, because most of the heat escapes upwards. And what does that cost? Around nine thousand, but the state pays a part of it. How large a part? Up to twenty percent, provided that you apply before the work begins. My husband would rather have solar panels. They look better, I know. But first you should use less, and only then generate your own. That makes sense. He will be disappointed. Tell him that you can still talk about the panels in two years. And what can we do today? Move the sofa. Pardon? It is standing in front of the radiator. You have been heating the sofa for years. That is why the cat never wants to get up.
+q Where does most of the heat escape? | Through the roof | Through the windows, Through the floor
+q What must be done before the work starts? | An application must be sent | The house must be measured, The windows must be replaced
+q What does the husband want? | Solar panels | A new sofa, A second cat
+q What can be changed immediately? | The place of the sofa | The radiator, The curtains
+t Your town has money for one climate project: more trees, free buses or solar panels on schools. Write an email of about 150 words to the mayor: say which project you prefer, give reasons and explain why the others are less convincing.
+x debate
+
+unit history | History
+w Times and rulers | century; Middle Ages; empire; emperor; queen; slave; nobility; people of a country; to overthrow; to found; to conquer; ancient
+w War and peace | war; army; soldier; enemy; victory; defeat; peace treaty; weapon; to fight; to occupy; to liberate; cruel
+w Finding out about the past | archaeologist; excavation; archive; document; monument; ruin; eyewitness; legend; to dig up; to hand down; to date from; forgotten
+s After they had conquered the city, they built a wall.
+s She had never heard of it before she visited the museum.
+s Hardly had the war ended when the rebuilding began.
+s By the time help arrived, the castle had burned down.
+s Having lost everything, the family emigrated.
+s While the men were fighting, the women ran the factories.
+s Until then nobody had asked about the slaves.
+s The letter had been lying in the archive for a hundred years.
+s The house in which the poet was born is a museum today.
+s The queen, whose portrait hangs here, ruled for forty years.
+s They found a coin, which surprised everyone.
+s This is the place where the treaty was signed.
+s There are few documents that survived the fire.
+s Those who could read had power.
+s The soldiers she wrote about were almost children.
+s Everything that we know comes from a single source.
+r The message under the wallpaper | When the Moreau family renovated their old house, they found writing under seven layers of wallpaper. It was in pencil, neat and small: We, Louis and Henri, papered this room on 3 June 1914. It is hot. The lady of the house is stingy, there was only water. If you are reading this, we are long dead. Drink a glass of wine to us. The family was touched and began to search. In the town archive they came across two brothers, craftsmen, twenty and twenty-three years old. Two months after they had finished the room, war broke out. Henri was killed in the first autumn. Louis came back in 1918 with one arm, and he never put up wallpaper again. Instead he opened a small café, two streets away. It had survived three generations and was now run by his great-granddaughter, who had never heard of the message. When she was standing in the room, she read the lines aloud and then said nothing for a while. In the family it had always been said that Louis had been a quiet, serious man. That he had once been twenty and had made jokes about a stingy lady, nobody had known. The Moreaus did not paper over that piece of wall. There is glass in front of it now. And on the third of June there is wine, for everybody who comes by.
+q What did the brothers complain about? | They were given no wine | They were badly paid, The room was cold
+q What happened soon after their work? | A war began | The house burned down, They left the country
+q What did Louis do later? | He ran a café | He worked in an archive, He built houses
+q What was new to the great-granddaughter? | That Louis had been funny when he was young | That he had had a brother, That he had lost an arm
+r Who writes history? | For a long time, history books were full of kings. We knew what an emperor had for breakfast, but not what his cook thought about it. That was no accident. Those who could write worked for those who had power, and what nobody wrote down was considered not to have happened. Only in the twentieth century did historians begin to look elsewhere. They read court records in which maids and thieves had their say. They studied rubbish pits, because rubbish does not lie: what people threw away shows how they really lived. In one medieval village, bones proved that the poor had eaten much more meat than the monks had claimed. Shopping lists, love letters and scratches on prison walls became sources. And today? We leave behind more traces than any generation before us, but on devices that nobody will be able to open in fifty years. A letter from 1850 can be read by anyone who finds it in the attic. A diskette from 1990 is already a riddle. Some archivists therefore give an unusual piece of advice: print out your ten most important photographs, write on the back who is in them, and put them in a shoebox. It could be that the shoebox will one day be the best source on our age. Historians will then wonder why we were all holding up our own telephones.
+q Why were there mostly kings in the old books? | Writers served the powerful | Kings wrote them themselves, Others had no names
+q What did the bones prove? | The poor ate better than people had claimed | The monks were ill, The village was rich
+q What is the problem with modern traces? | They may soon be unreadable | There are too few of them, They are too personal
+q What is the archivists' advice? | To keep printed pictures | To write a diary, To buy better devices
+h A guided tour of the castle | Please stay together. We are now standing in the great hall, which was built in 1382. Did they really eat with their hands here? With their hands and a knife. Forks only came later and were considered ridiculous. And where did the queen sleep? In the tower, and sitting up, by the way. Sitting up? People believed that only the dead lie flat. Is there a ghost? Every castle has a ghost. Ours is an accountant. An accountant? He is said to have cheated the duke, and since then he has been counting coins at night. Have you ever heard him? I have only heard the heating. What is behind this door? The door is locked, unfortunately. For historical reasons? No, for safety reasons. The stairs behind it are rotten. My son has just gone through there. Pardon? He is seven, and he likes doors. Leo! Leo, stay where you are! Mum, there is somebody down here, and he is counting. That is our electrician. He is counting the lamps. Are you sure? To be honest, he was supposed to come tomorrow.
+q What was unusual about sleeping in those days? | People slept sitting up | They slept in the hall, They slept during the day
+q What is said about the ghost? | He cheated his master | He murdered a queen, He lost his son
+q Why is the door closed? | The stairs are dangerous | The room is being painted, The king's treasure is there
+q Why is the ending strange? | The electrician was not expected that day | The boy has disappeared, The lamps are broken
+t Which historical event or person should every child in your country know about? Write an article of about 150 words for a school magazine: say what happened, why it matters and what we can learn from it today.
+x story
+
+unit cities | Cities and architecture
+w Buildings | skyscraper; facade; foundation of a building; pillar; dome; basement; courtyard; building material; to design; to demolish; to extend; spacious
+w City planning | infrastructure; outskirts; tunnel; playground; crane; residential area; city centre; planning permission; to modernise; to connect with; to attract visitors; densely populated
+w City life | crowd; rush hour; homelessness; nightlife; street vendor; anonymity; high cost of living; air pollution; to commute; to get lost; to queue; lively
+s The library is being renovated at the moment.
+s The old station was demolished last year.
+s The tower had been built before the war.
+s A park will be laid out here.
+s The street has been closed since May.
+s The square is surrounded by trees.
+s The keys must be handed in at reception.
+s The architect was awarded a prize.
+s Each flat has its own balcony.
+s Most residents are satisfied with the plan.
+s Hardly anyone uses the car park.
+s Both bridges are closed.
+s Several houses are empty.
+s None of the shops is open on Sunday.
+s Quite a few people have moved away.
+s The whole district was without electricity.
+r The bench that nobody can sleep on | Anyone who walks through a modern city with open eyes discovers strange things. Benches have armrests in the middle. Window sills are full of small metal points. Under bridges, large stones are lying close together as if they had fallen from the sky. In front of a shop for expensive watches, water sprays from the wall at night at irregular intervals. All of this has a purpose, but no sign tells you what it is. Experts speak of hostile architecture: it is meant to keep certain people away without anybody having to forbid them anything. Homeless people cannot lie down, young people cannot skate, nobody stays longer than necessary. Supporters say that a city must be safe and clean for all. Critics reply that the problem is not solved in this way, but only moved three streets further on. Besides, everyone pays the price: the pregnant woman who would like to put her feet up, and the old man who cannot find anywhere to rest. In one city, an artist has begun to sew cushions that fit exactly over the metal points. At night she puts them out, and in the morning they have usually been taken away. One, however, has been there since March. The shop owner, it is said, waters the flowers beside it and claims he has never noticed it.
+q What do the strange things have in common? | They are meant to drive people away | They are works of art, They save energy
+q What do critics say? | The problem is only moved elsewhere | The city is becoming too clean, It is too expensive
+q Who else suffers from it? | Pregnant and old people | Tourists, Shop owners
+q What does the ending suggest? | The shop owner secretly accepts the cushion | The cushion has been stolen, The artist has given up
+r Everything within fifteen minutes | School, doctor, bakery, park and office, all of it no more than a quarter of an hour away on foot or by bicycle: that is the idea of the fifteen-minute city. It is not new. Before there were cars, every city was one. Only in the twentieth century did planners begin to separate things: people were to sleep here, work there and shop somewhere else. In between came the road. Several large cities now want to turn that back. Streets in front of schools are closed to cars, school playgrounds are opened to everybody at the weekend, and offices are built where there used to be only flats. Those who live there are usually pleased. The air is better, and people know each other's names again. But the idea also has a downside. Where it becomes beautiful, it becomes expensive. In one district, rents rose so sharply after the redevelopment that the baker had to move away, and now he drives fifty minutes to his own shop. A city of short distances that only the rich can afford has missed its goal, says the sociologist Ines Prado. She therefore demands that a third of all new flats be kept cheap. The baker has been offered one of them. It is above the bakery. He now needs exactly nineteen seconds, he says, twenty-three with an umbrella.
+q What was different in the twentieth century? | Living and working were separated | Cities became smaller, Cars were forbidden
+q What is the downside of the idea? | Housing becomes more expensive | Shops have to close, There is more noise
+q What does Ines Prado demand? | Affordable flats | More roads, Higher wages
+q How has the baker's life changed? | He lives above his shop | He has closed the shop, He drives a longer way
+h At the residents' meeting | So, a seventeen-storey tower is to be built on the meadow. Seventeen! Then I will never see the sun again. That is not quite right, Mrs Ott. According to the plan, you will have sun until two o'clock. I get up at one. The city needs flats. My daughter has been looking for one for two years. She can have mine if that tower is built. Could we discuss this one at a time? Mr Kaya. I have only one question. What will happen to the football pitch? It will be moved to the roof of the car park. To the roof? And who fetches the ball? There will be a fence. How high? Four metres. You have never seen my son shoot. May I make a suggestion? If the building were only nine storeys high and a bit longer, everyone would have more light. That would mean forty fewer flats. Or a second building on the old car park, which nobody uses anyway. That is actually not a bad idea. Who are you? I am the architect. I drew the seventeen storeys, but nobody ever asked me whether I like them.
+q What is planned on the meadow? | A high building with flats | A car park, A football stadium
+q What worries Mr Kaya? | The new place for playing football | The lack of sun, The rent
+q What is suggested in the end? | Two lower buildings instead of a tower | A larger meadow, A higher fence
+q What is surprising at the end? | The planner is against their own plan | The building has already been started, The meeting was a mistake
+t A piece of land in your neighbourhood is empty. Write a proposal of about 150 words to the city council: describe the situation, say what should be built or created there, who would benefit and how possible problems could be solved.
+x debate
