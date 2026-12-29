@@ -237,7 +237,8 @@ void main() {
         final parts = exam['parts'] as List;
         expect(parts, hasLength(level == 'Pre-A1' ? greaterThan(0) : 3), reason: '$code $level');
         final questions = [for (final p in parts) ...p['activities'] as List];
-        expect(jsonEncode(questions), isNot(contains('"answer"')));
+        // With the colon, because "answer" is also a word to learn.
+        expect(jsonEncode(questions), isNot(contains('"answer":')));
         if (level != 'C1') continue;
         final result = await me.ask('POST', '/exam/answers', {
           'attempts': [
@@ -320,7 +321,7 @@ void main() {
       [('reading', 65, 30), ('listening', 40, 30)],
     );
     final questions = [for (final p in parts) ...p['activities'] as List];
-    expect(jsonEncode(questions), isNot(contains('"answer"')));
+    expect(jsonEncode(questions), isNot(contains('"answer":')));
     // A long recording comes in pieces, so that it starts at once.
     expect(questions.last['body']['sounds'], greaterThan(20));
     final result = await me.ask('POST', '/exam/answers', {
