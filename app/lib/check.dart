@@ -3,13 +3,25 @@ import 'dart:io';
 
 import 'package:http/http.dart' as http;
 
+import 'engine/engine.dart' show KeyRing;
 import 'line.dart';
 import 'server.dart';
 
 typedef _Ask = Future<http.Response> Function(String method, String path, [Object? body]);
 
+/// Keeps nothing on the computer, so that two learners do not share one sign-in.
+class _Pocket implements KeyRing {
+  final _keys = <String, String?>{};
+
+  @override
+  Future<String?> read(String service) async => _keys[service];
+
+  @override
+  Future<void> write(String service, String? key) async => _keys[service] = key;
+}
+
 Future<_Ask> _device(String home) async {
-  final app = OnDevice(http.Client(), home: Directory(home));
+  final app = OnDevice(http.Client(), home: Directory(home), keys: _Pocket());
   await app.find();
   return (method, path, [body]) async {
     final request = http.Request(method, Uri.parse('http://aditok/v1$path'));
@@ -65,8 +77,12 @@ Future<String> _tryCall(String folder) async {
     for (final line in lines) {
       await line.hangUp();
     }
+    // A problem here must not hide the one before it.
     for (final ask in people) {
-      await ask('DELETE', '/me');
+      await ask(
+        'DELETE',
+        '/me',
+      ).then<void>((_) {}, onError: (Object error) => stderr.writeln(error));
     }
   }
 }
