@@ -50,6 +50,32 @@ void main() {
     }
   });
 
+  test('Mara helps with the language exchange, and nothing of it is kept', () async {
+    final me = Learner(
+      ai: scripted({
+        'openers': (system, _) {
+          expect(system, allOf(contains('French'), contains('food, music'), contains('A2')));
+          return {
+            'openers': [
+              {'target': 'Tu aimes cuisiner ?', 'meaning': 'Do you like cooking?'},
+            ],
+          };
+        },
+      }),
+    );
+    await me.join();
+    await me.choose(find('fr'), level: 'A2');
+    final ideas = await me.ask('POST', '/exchange/help/ideas', {
+      'topics': ['food', 'music'],
+    });
+    expect(ideas['openers'].single['target'], 'Tu aimes cuisiner ?');
+    final before = await me.ask('GET', '/writings');
+    // Without enough models nothing is claimed about the text.
+    final checked = await me.ask('POST', '/exchange/help/check', {'text': 'Je aime le pain.'});
+    expect(checked, containsPair('known', false));
+    expect(await me.ask('GET', '/writings'), before);
+  });
+
   test('another word is looked up in its sentence', () async {
     late String asked;
     final me = Learner(
@@ -234,45 +260,47 @@ void main() {
     }
   }, timeout: const Timeout(Duration(minutes: 3))); // It opens all 16 courses.
 
-  test('every language has a whole exam at B1, and it can be taken', () async {
+  test('every language has whole exams from B1 to C2, and they can be taken', () async {
     for (final course in shelf.where((c) => c.languageCode != 'en' || c.file.contains('from-sw'))) {
-      final me = Learner();
-      await me.join();
-      await me.choose(course, level: 'B1');
       final own = await Course.open(course.file, readCourseFile);
-      final info = await me.ask('GET', '/exam'), mock = info['mocks'][0];
-      final kinds = {for (final t in mock['tasks']) t['kind']};
-      expect(kinds, {
-        if (info['writes']) 'write',
-        if (info['speaks']) 'speak',
-      }, reason: course.file);
-      final parts = (await me.ask('POST', '/exam', {'mock': mock['id']}))['parts'] as List;
-      for (final p in parts.where((p) => p['key'] == 'listening')) {
-        for (final q in p['activities']) {
-          final long = own.byVersion[q['version_id']]!.body['speech'].length > 400;
-          if (long) expect(q['body']['sounds'], greaterThan(4), reason: course.file);
+      for (final level in ['B1', 'B2', 'C1', 'C2']) {
+        final me = Learner();
+        await me.join();
+        await me.choose(course, level: level);
+        final info = await me.ask('GET', '/exam'), mock = info['mocks'][0];
+        final kinds = {for (final t in mock['tasks']) t['kind']};
+        expect(kinds, {
+          if (info['writes']) 'write',
+          if (info['speaks']) 'speak',
+        }, reason: '${course.file} $level');
+        final parts = (await me.ask('POST', '/exam', {'mock': mock['id']}))['parts'] as List;
+        for (final p in parts.where((p) => p['key'] == 'listening')) {
+          for (final q in p['activities']) {
+            final long = own.byVersion[q['version_id']]!.body['speech'].length > 400;
+            if (long) expect(q['body']['sounds'], greaterThan(4), reason: '${course.file} $level');
+          }
         }
+        final result = await me.ask('POST', '/exam/answers', {
+          'attempts': [
+            for (final p in parts)
+              for (final q in p['activities'])
+                {
+                  'id': q['version_id'],
+                  'activity_version_id': q['version_id'],
+                  'answer': own.byVersion[q['version_id']]!.body['answer'],
+                  'duration_ms': 1000,
+                  'device_time': DateTime.now().toUtc().toIso8601String(),
+                },
+          ],
+        });
+        expect(
+          [for (final p in result['parts']) (p['title'], p['right'], p['of'])],
+          [for (final p in parts) (p['title'], p['activities'].length, p['activities'].length)],
+          reason: '${course.file} $level',
+        );
       }
-      final result = await me.ask('POST', '/exam/answers', {
-        'attempts': [
-          for (final p in parts)
-            for (final q in p['activities'])
-              {
-                'id': q['version_id'],
-                'activity_version_id': q['version_id'],
-                'answer': own.byVersion[q['version_id']]!.body['answer'],
-                'duration_ms': 1000,
-                'device_time': DateTime.now().toUtc().toIso8601String(),
-              },
-        ],
-      });
-      expect(
-        [for (final p in result['parts']) (p['title'], p['right'], p['of'])],
-        [for (final p in parts) (p['title'], p['activities'].length, p['activities'].length)],
-        reason: course.file,
-      );
     }
-  });
+  }, timeout: const Timeout(Duration(minutes: 10))); // It takes 64 exams.
 
   test('a whole exam has the parts of the real one, and only right answers count', () async {
     final me = Learner(), course = find('de');

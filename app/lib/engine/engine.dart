@@ -171,6 +171,9 @@ class Engine extends http.BaseClient {
       });
     }
     if (asked.path case [_, 'sync' || 'friends', ...]) return _together(asked.path, body);
+    if (asked.path case [_, 'exchange', ...final rest] when rest.firstOrNull != 'help') {
+      return _exchange(asked, body);
+    }
     if (asked.path case ['DELETE', 'me']) await sync.leave(everything: true);
     if (asked.path case [_, 'me', ...] || ['POST', 'reports']) {
       return store.change(() => _record(asked, body, learner));
@@ -221,6 +224,10 @@ class Engine extends http.BaseClient {
         return coach.examTask();
       case ['POST', 'exam', 'scene']:
         return coach.examScene(body['about']);
+      case ['POST', 'exchange', 'help', 'ideas']:
+        return coach.openers((body['topics'] as List).cast());
+      case ['POST', 'exchange', 'help', 'check']:
+        return tutor.checkDraft(body['text']);
       case ['POST', 'photos']:
         return _look(await asked.file(), tutor);
     }
@@ -273,6 +280,42 @@ class Engine extends http.BaseClient {
         return sync.askAsMember('friend_add', {'code': body['code']});
       case ['POST', 'friends', final id]:
         return sync.askAsMember('friend_answer', {'id': int.parse(id), 'yes': body['yes']});
+    }
+    throw const Refusal(404, 'not_found');
+  }
+
+  /// The language exchange. All of it lives where the learners meet, and nothing on the device.
+  Future<Object?> _exchange(_Asked asked, Row body) {
+    switch (asked.path) {
+      case ['GET', _]:
+        return sync.askAsMember('exchange');
+      case ['PUT', _]:
+        return sync.askAsMember('exchange_on', body);
+      case ['DELETE', _]:
+        return sync.askAsMember('exchange_off');
+      case ['GET', _, 'people']:
+        return sync.askAsMember('exchange_find');
+      case ['POST', _, 'people', final id]:
+        return sync.askAsMember('exchange_ask', {'id': int.parse(id)});
+      case ['POST', _, 'chats', final id]:
+        return sync.askAsMember('exchange_answer', {'id': int.parse(id), 'yes': body['yes']});
+      case ['GET', _, 'chats', final id]:
+        return sync.askAsMember('exchange_read', {
+          'id': int.parse(id),
+          'after': int.parse(asked.query['after'] ?? '0'),
+        });
+      case ['POST', _, 'chats', final id, 'messages']:
+        return sync.askAsMember('exchange_send', {
+          'id': int.parse(id),
+          'key': body['key'],
+          'body': body['text'],
+        });
+      case ['POST', _, 'chats', final id, 'report']:
+        return sync.askAsMember('exchange_report', {
+          'id': int.parse(id),
+          'reason': body['reason'],
+          'note': body['note'],
+        });
     }
     throw const Refusal(404, 'not_found');
   }

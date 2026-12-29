@@ -77,7 +77,13 @@ class AditokApp extends StatelessWidget {
                 const Logo(size: 76),
                 if (session.usesOwnKeys) ...[
                   const SizedBox(height: 24),
-                  const Text('Getting your lessons ready. The first time takes longer.'),
+                  const Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 20),
+                    child: Text(
+                      'Getting your lessons ready. The first time takes longer.',
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
                 ],
               ],
             ),

@@ -62,7 +62,7 @@ class _ExamScreenState extends State<ExamScreen> {
     final parts = mock.parts.where((x) => x.key != 'listening' || session.can.speaks);
     final titles = [for (final (n, x) in parts.indexed) n == 0 ? x.title : x.title.toLowerCase()];
     return [
-      const SubHeading('A whole practice exam'),
+      SubHeading('A whole exam: ${mock.name}'),
       Rows([
         IconRow(
           tile: IconTile(Icons.timer_outlined, color: p.sky),
@@ -80,7 +80,7 @@ class _ExamScreenState extends State<ExamScreen> {
                   : IconTile(Icons.record_voice_over_outlined, color: p.rose),
               title: task.title,
               detail: task.writes
-                  ? 'Writing, about ${task.amount} words'
+                  ? 'Writing, about ${task.amount} ${const {'zh', 'ja', 'ko'}.contains(session.study.code) ? 'characters' : 'words'}'
                   : 'Speaking, about ${count(task.amount, 'minute')}, with Mara',
               onTap: _busy
                   ? null

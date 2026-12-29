@@ -559,6 +559,24 @@ class Tutor {
     return {'id': id, ...feedback};
   }
 
+  /// Looks for mistakes in something the learner is about to send to somebody. It is not kept.
+  Future<Row> checkDraft(String text) async {
+    final listed = corrections.sentences(text);
+    final doubtful = <int>{};
+    final found = await corrections.find(
+      _gateway,
+      _tongue,
+      listed,
+      doubtful: doubtful,
+      patience: _patience,
+    );
+    return {
+      'known': found != null,
+      'corrections': found == null ? <Row>[] : await _explain(listed, found, doubtful),
+      'comments': const <String, String>{},
+    };
+  }
+
   List<Row> writings() => _store.rows(
     'select id, task, text, feedback, created_at from writing where enrolment_id = ? '
     'order by created_at desc limit 50',

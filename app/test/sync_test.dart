@@ -29,6 +29,9 @@ class MeetingPlace {
   bool reachable = true, turnsFail = false;
   int turns = 0;
 
+  /// What answers for the language exchange, in the tests that need it.
+  Json Function(String what, int account, Json body)? exchange;
+
   Future<http.Response> answer(http.Request request) async {
     if (!reachable) throw http.ClientException('offline');
     final Json body = jsonDecode(request.body);
@@ -111,6 +114,7 @@ class MeetingPlace {
         _devices.removeWhere((t, a) => t == body['token'] || body['everything'] && a == account);
         return {};
     }
+    if (what.startsWith('exchange')) return exchange!(what, account, body);
     if (what.startsWith('friend')) return _friends(what, account, body);
     turns++;
     final entries = _accounts[account];
@@ -161,14 +165,14 @@ class Device {
   late final Engine engine;
   late final Session session;
 
-  Future<void> begin(String name) async {
+  Future<void> begin(String name, {String study = 'es'}) async {
     await session.start();
     final all = await session.studies();
     await session.join(
       name: name,
       goal: 'Work',
       minutes: 20,
-      study: all.firstWhere((s) => s.code == 'es'),
+      study: all.firstWhere((s) => s.code == study),
       level: 'A1',
     );
   }
