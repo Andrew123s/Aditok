@@ -105,6 +105,8 @@ class MeetingPlace {
       case 'sync_invite':
         _codes['INVITED'] = account;
         return {'code': 'INVITED', 'minutes': 10};
+      case 'sync_recovery':
+        return {'recovery': 'RECOVERY'};
       case 'sync_leave':
         _devices.removeWhere((t, a) => t == body['token'] || body['everything'] && a == account);
         return {};
@@ -386,13 +388,20 @@ void main() {
       await look(tester, 'friends-need-sync-${size.width}');
       await press(tester, 'Turn on sync');
       await look(tester, 'sync-off-${size.width}');
+      place.reachable = false;
       await press(tester, 'Start sync');
-      expect(find.text('Write this down'), findsOneWidget);
+      expect(find.textContaining('Check your internet').hitTestable(), findsOneWidget);
+      place.reachable = true;
+      await press(tester, 'Start sync');
+      expect(find.text('Write this down').hitTestable(), findsOneWidget);
       await look(tester, 'recovery-${size.width}');
       await press(tester, 'I have written it down');
       expect(find.text('Write this down'), findsNothing);
+      await press(tester, 'New recovery code');
+      expect(find.text('Write this down').hitTestable(), findsOneWidget);
+      await press(tester, 'I have written it down');
       await press(tester, 'Add a device');
-      expect(find.text('INVI TED'), findsOneWidget);
+      expect(find.text('INVI TED').hitTestable(), findsOneWidget);
       await look(tester, 'sync-on-${size.width}');
       await back(tester);
 
@@ -413,7 +422,7 @@ void main() {
       await look(tester, 'ranking-${size.width}');
       await tester.enterText(find.byType(TextField), 'nobody');
       await press(tester, 'Ask');
-      expect(find.textContaining('This code does not work'), findsOneWidget);
+      expect(find.textContaining('This code does not work').hitTestable(), findsOneWidget);
       await press(tester, 'Remove Ben');
       expect(find.text('0 points'), findsNothing);
       await press(tester, 'Turn off friends');

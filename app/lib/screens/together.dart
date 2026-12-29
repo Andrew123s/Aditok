@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show SynchronousFuture;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -17,6 +18,7 @@ String inGroups(String code, int size) => [
 mixin _Working<T extends StatefulWidget> on State<T> {
   bool busy = false;
   String? note;
+  final _noted = GlobalKey();
 
   Future<void> run(Future<String?> Function() work) async {
     setState(() {
@@ -30,11 +32,23 @@ mixin _Working<T extends StatefulWidget> on State<T> {
       said = error.message;
     }
     if (mounted) {
-      setState(() {
-        busy = false;
-        note = said;
-      });
+      setState(() => busy = false);
+      say(said);
     }
+  }
+
+  /// Shows [words] and moves the page there, because they may be far from the button.
+  void say(String? words) {
+    setState(() => note = words);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_noted.currentContext case final BuildContext place when place.mounted) {
+        Scrollable.ensureVisible(
+          place,
+          alignment: 0.5,
+          duration: const Duration(milliseconds: 200),
+        );
+      }
+    });
   }
 }
 
@@ -164,7 +178,7 @@ class _JoinScreenState extends State<JoinScreen> with _Working {
       ),
       const SizedBox(height: 18),
       _EnterCode(hint: 'The code', label: 'Bring my progress here', busy: busy, done: _join),
-      if (note != null) Note(note!),
+      if (note != null) Note(key: _noted, note!),
       const SizedBox(height: 18),
       const _WhatIsShared(),
     ],
@@ -190,7 +204,8 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
     try {
       return await work();
     } finally {
-      _status = widget.session.together();
+      // At once, so that what is new is there when the page moves to it.
+      _status = SynchronousFuture(await widget.session.together());
     }
   });
 
@@ -261,7 +276,7 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
           children: status['on'] ? _on(context, status) : _off(context),
         ),
       ),
-      if (note != null) Note(note!),
+      if (note != null) Note(key: _noted, note!),
     ],
   );
 
@@ -281,6 +296,7 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
     return [
       if (_recovery != null) ...[
         Panel(
+          key: note == null ? _noted : null, // or it is out of sight on a small screen
           color: p.rose,
           raised: true,
           child: Column(
@@ -441,7 +457,7 @@ class _FriendsScreenState extends State<FriendsScreen> with _Working {
           },
         ),
       ),
-      if (note != null) Note(note!),
+      if (note != null) Note(key: _noted, note!),
     ],
   );
 
@@ -545,7 +561,7 @@ class _FriendsScreenState extends State<FriendsScreen> with _Working {
               label: 'Copy the code',
               onTap: () async {
                 await Clipboard.setData(ClipboardData(text: friends.code!));
-                if (mounted) setState(() => note = 'Copied.');
+                if (mounted) say('Copied.');
               },
             ),
           ],
