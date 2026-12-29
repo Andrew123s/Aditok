@@ -3075,3 +3075,550 @@ q What does the hotel offer? | A room at somebody's home | A tent in the garden,
 q What can they see from their window? | Animals | The sea, The harbour
 t Write about a holiday or a trip. Say where you were, how you travelled, where you slept, and what was the best thing. Five or six sentences.
 x weekend
+
+level A1
+
+unit introduce | Introduce yourself
+w Countries | 🇩🇪 Germany; 🇫🇷 France; 🇪🇸 Spain; 🇮🇹 Italy; 🇬🇧 Great Britain; 🇵🇱 Poland; 🇹🇷 Turkey; 🇨🇳 China; 🇯🇵 Japan; 🇮🇳 India; 🇷🇺 Russia; 🇧🇷 Brazil
+w Question words and the world | who; where; how; when; why; which; 📸 tourist; nationality; Europe; Africa; Asia; 🗺️ world
+s I am not from Italy.
+s She is from Japan.
+s Are you a tourist?
+s We are in Poland now.
+s They are from India.
+s He is not my friend.
+s Who is that?
+s You are not alone here.
+r At the airport | Good morning! My name is Kenji and I am from Japan. I am not a tourist. I live in Poland now, in Warsaw. I speak Japanese and English, and a little Polish. This is my friend Rosa. She is from Brazil. She is not here on holiday, she is a student. Her city is very big. My city is small. In Warsaw it is cold today. Rosa says: In Brazil it is never this cold! We are not from Europe, but this is our home now.
+q Where does Kenji live now? | In Poland | In Japan, In Brazil
+q Who is Rosa? | A student | A tourist, A teacher
+q What is Rosa's city like? | Very big | Very small, Very cold
+q What do both say about Poland? | It is their home now | It is too expensive, It is always warm
+r A form | Name: Maria Costa. Country: Italy. City: Rome. Age: 28. Languages: Italian, English and a little French. Phone: 555 0142. Why are you here? I am here because I want to learn the language and because my sister lives in this city. How long do you want to stay? One year. Where do you live now? I live with my sister. Her flat is small, but it is near the school. Who can we call? My sister. Her name is Laura.
+q How old is Maria? | Twenty-eight | Eighteen, Thirty-eight
+q Which language does she speak only a little? | French | English, Italian
+q Where does she live? | With her sister | At the school, In a hotel
+q How long does she want to stay? | One year | One month, One week
+h The new neighbour | Hello! Are you new here? Yes, I am Omar. Hello Omar, I am Eva. Where are you from? I am from Turkey. And you? Are you from here? No, I am from Spain, but I live here now. Who is that? That is my son. His name is Leo. How old is he? He is six. My daughter is six too! Really? What is her name? Her name is Ela. Good! Then Leo is not alone here.
+q Where is Eva from? | Spain | Turkey, Great Britain
+q How old is Leo? | Six | Three, Ten
+q Who is Ela? | Omar's daughter | Eva's daughter, Eva's sister
+
+unit family | Talk about your family
+w People close to you | 👫 parents; 👴 grandparents; 🤵 husband; 👰 wife; 👯 twins; 💔 divorced; single; 😍 in love; 🧑‍🤝‍🧑 together; 🧍 alone; ❤️ to love; 👗 stepmother
+w What they are like, and small pets | 🙂 nice; 🌹 beautiful; ugly; fat; 🥰 cute; 🐹 hamster; 🐠 goldfish; 🦜 parrot; 🐢 tortoise; 😌 relaxed; 🗣️ talkative; 🎭 dramatic
+s My wife is from China.
+s Is this your husband?
+s His parents are divorced.
+s Her dog is old and fat.
+s Our grandparents live alone.
+s Their parrot speaks English.
+s My brother loves your sister.
+s Your children are very nice.
+r Twins | Lara and Nora are twins. They are ten years old. Lara is loud, Nora is not. Lara loves football, Nora loves her books. Lara has a hamster. His name is King, and he is very small. Nora has a tortoise. Her name is Rocket, and she is very slow. Their parents are divorced. From Monday to Friday the girls live with their mother, and at the weekend they are with their father. The hamster and the tortoise go too, in two small boxes. Their father says: I have two daughters and a zoo.
+q How old are the girls? | Ten | Two, Six
+q What does Nora love? | Books | Football, Hamsters
+q Which animal is called Rocket? | The tortoise | The hamster, The dog
+q Where are the girls at the weekend? | With their father | With their mother, With their grandparents
+r Grandma is in love | My grandmother is 74 years old and she lives alone. My grandfather is dead. She has a small flat, a parrot and many friends. On Sunday she calls my mother. She says: I am in love! His name is Hugo. He is 76, he is very nice and he cooks well. My mother says nothing. My father says nothing. The parrot says: Hugo! Hugo! Now we all know Hugo. He comes to our house on Sunday, with a big cake. My grandmother is happy, and the parrot too. He loves cake.
+q How old is the grandmother? | Seventy-four | Seventy-six, Forty-seven
+q What can Hugo do well? | Cook | Sing, Dance
+q What does the parrot say? | Hugo | Cake, Hello
+q What does Hugo bring on Sunday? | A cake | A parrot, Coffee
+h A photo of the wedding | Is this your family? Yes, it is the wedding of my sister. She is beautiful! And who is that? That is her husband, Jan. He is nice, but he speaks only Polish. Does your sister speak Polish? Not a word. And how do they talk? With their hands, and with love. And the old man here on the left? That is our grandfather. Is he alone? No, my grandmother has the camera. She is not in one photo.
+q Whose wedding is it? | The sister's | The brother's, The grandfather's
+q Which language does Jan speak? | Polish | English, Italian
+q Why is the grandmother not in the photo? | She takes the photos | She is ill, She is at home
+
+unit home | My home
+w Rooms and furniture | 🛋️ sofa; 👔 wardrobe; 🧊 fridge; 🚿 shower; 🚽 toilet; 📺 television; living room; 🛏️ bedroom; dining room; 🛁 bathtub; 🚗 garage; 🏺 vase
+w Where it is and what it is like | under; above; inside; outside; on top; ✨ modern; 🕯️ cosy; 🔆 bright; 🪴 terrace; attic; furniture; 🧰 practical
+s There is a sofa in the living room.
+s There are two chairs on the terrace.
+s The cat is under the bed.
+s There is no shower here.
+s Is there a fridge in the kitchen?
+s The lamp is above the table.
+s There are many books in the bedroom.
+s Our dog sleeps outside.
+r A small flat | My flat has only one room, but it is modern and bright. There is a bed, a table and two chairs. The bed is also the sofa. The table is also my office. The fridge is under the window, and the television is on top of the fridge. There is a small bathroom with a shower. There is no bathtub. I have no wardrobe, my clothes are under the bed. Where is the kitchen? There is a cooker next to the door. In the morning I sit on my bed, and I am in the kitchen, in the living room and in the office. It is very practical!
+q How many rooms does the flat have? | One | Two, Three
+q Where is the television? | On top of the fridge | Under the window, Next to the door
+q What is not there? | A bathtub | A shower, A fridge
+q Where are the clothes? | Under the bed | In the wardrobe, In the bathroom
+r House for sale | A house for a big family! Downstairs there is a living room, a dining room and a big kitchen with new furniture. Upstairs there are four bedrooms and two bathrooms, one with a shower and one with a bathtub. There is a garage for two cars and a terrace with a garden. The house is old, but the windows are new. It is very quiet here: there are no shops, no bus and no neighbours. In the attic there lives an old man. He is very nice, and he is part of the house.
+q How many bedrooms are there? | Four | Two, Three
+q What is new? | The windows | The house, The garage
+q What is there not near the house? | A shop | A garden, A terrace
+q Who lives in the attic? | An old man | A big family, A cat
+h Where is my phone? | Where is my phone? Is it on the table? No, there is only a cup on the table. Is it under the sofa? No, but there is an old apple under the sofa. Is it in the bathroom? No. Wait, I will call you. Do you hear it? Yes! It is in the kitchen! Where? In the fridge, next to the cheese. In the fridge! And why is the milk on your desk?
+q What is under the sofa? | An apple | A cup, A phone
+q Where is the phone? | In the fridge | In the bathroom, On the table
+q What is on the desk? | The milk | The cheese, The phone
+
+unit food | Food and drink
+w At breakfast | 🍓 jam; 🍬 sugar; 🧂 salt; ☕ cup; 🍽️ plate; 🧃 juice; 🥓 ham; 🌭 sausage; 🍞 toast; 🥣 muesli; 🍫 cocoa; 🍋 lemonade
+w Lunch and dinner | 🍱 lunch; 🌆 dinner; 🐟 fish; 🍝 pasta; 🥔 potato; 🍅 tomato; 🍷 wine; 🍺 beer; 🍴 restaurant; 🥵 thirsty; 🍟 chips; 🍔 hamburger
+s I do not drink beer.
+s She does not eat fish.
+s Would you like some tea?
+s We need potatoes and tomatoes.
+s There is no sugar in my coffee.
+s Do you have orange juice?
+s My son wants chips every day.
+s I would like the pasta, please.
+r What I eat | In the morning I am not hungry. I drink only a cup of coffee, without sugar and without milk. At eleven o'clock I am very hungry, and I eat toast with jam in the office. For lunch I eat a soup or a sandwich. My colleague Ina eats fish every day, and our office knows it. In the evening I cook with my husband. He does not eat meat, and I do not like tomatoes. So we eat pasta with cheese. On Friday we go to a restaurant. There he takes the tomato soup, and I take a hamburger, and we are both happy.
+q What does the writer have in the morning? | Only coffee | Toast with jam, Tea and cake
+q What does Ina eat every day? | Fish | Soup, Meat
+q What does the husband not eat? | Meat | Cheese, Tomatoes
+q When do they go to a restaurant? | On Friday | On Sunday, Every day
+r The menu | Lunch at Paul's. Today: tomato soup with bread, four euros. Fish with potatoes, eleven euros. Pasta with ham and cheese, nine euros. Hamburger with chips, ten euros. For children: a small sausage with chips, five euros. Cake of the day, three euros. To drink: water, two euros. Lemonade or juice, three euros. Beer, four euros. A glass of wine, five euros. We are open from twelve to three o'clock. We have no pizza. Please do not ask Paul for pizza.
+q How much is the fish? | Eleven euros | Nine euros, Ten euros
+q What can children eat? | Sausage with chips | Fish with potatoes, Pasta with ham
+q When does the restaurant close? | At three | At twelve, At five
+q What does Paul not have? | Pizza | Soup, Cake
+h In the restaurant | Good evening. What would you like to drink? A water and a beer, please. And to eat? I would like the fish, please. Sorry, there is no fish today. Then the pasta with ham. There is no ham. Do you have potatoes? Yes, we have potatoes. With what? With potatoes. Good, then potatoes with potatoes for me. And for your wife? She is going home. She has cheese at home.
+q What does the guest want first? | Fish | Pasta, Soup
+q What does the restaurant have today? | Potatoes | Ham, Fish
+q What does the wife do? | She goes home | She eats pasta, She drinks a beer
+
+unit time | My day
+w Every day | 🌄 morning; 🌤️ afternoon; 👀 to wake up; 🚿 to have a shower; 🪥 to brush one's teeth; 💇 to comb one's hair; ▶️ to begin; ⏹️ to end; sometimes; usually; every day; then
+w What time it is | 🕐 hour; ⏱️ minute; second; ⌚ watch; ⏰ alarm clock; 🕧 half past; until; 🐓 early; exactly; about; before; after
+s I always wake up at six.
+s He never eats breakfast.
+s We usually have dinner at seven.
+s Do you often work at the weekend?
+s Sometimes she comes home late.
+s My lesson begins at half past nine.
+s I read before I sleep.
+s The film ends at eleven o'clock.
+r The night nurse | My day begins when your day ends. I am a nurse and I work at night. At nine o'clock in the evening I wake up. I have a shower, I brush my teeth and I eat breakfast. My husband eats dinner at the same time. At ten I go to work. The night is usually quiet, but sometimes I have no break. At six in the morning my work ends. I drive home, and my husband gets up. We drink a coffee together. For me it is the evening, for him it is the morning. Then I go to bed, and I sleep until two in the afternoon.
+q When does the nurse get up? | At nine in the evening | At six in the morning, At two in the afternoon
+q What does she do at ten? | She goes to work | She eats dinner, She sleeps
+q What is the night usually like? | Quiet | Loud, Short
+q What do the two do together in the morning? | They drink coffee | They cook, They have a shower
+r Five alarm clocks | Ben has five alarm clocks. The first is on the table. It is six o'clock, and Ben sleeps. The second is under the bed. It is five past six, and Ben sleeps. The third is in the kitchen, the fourth is in the bathroom and the fifth is outside on the terrace. At half past six all of them are loud, and the whole house wakes up: his neighbours, their children and a dog. Only Ben sleeps. At seven his mother calls. Ben, she says, it is Sunday. Good, says Ben, and sleeps until ten.
+q How many alarm clocks does Ben have? | Five | Two, Six
+q Where is the second one? | Under the bed | In the kitchen, On the table
+q Who wakes up at half past six? | The neighbours | Ben, Ben's mother
+q Which day is it? | Sunday | Monday, Friday
+h When do we meet? | Do you have time tomorrow? What time? At eight in the morning. At eight? I am never awake before nine. Then at nine? At nine I have a shower and brush my teeth. At ten? At ten I eat breakfast. It takes an hour. At eleven? At eleven I am tired. Tired? After breakfast? Yes, always. And at twelve? At twelve is good. We can have lunch together.
+q When does the person wake up? | At nine | At eight, At ten
+q How long does breakfast take? | An hour | Ten minutes, Two hours
+q When do they meet? | At twelve | At eleven, At eight
+
+unit freetime | Free time
+w Things to do | 🚶 to go for a walk; 📺 to watch television; ⛷️ to ski; 🎣 to fish; 🏃 to jog; 🚴 to cycle; 🏕️ to go camping; 🌃 to go out; 🧘 to do yoga; 🎳 bowling; 😂 to tell jokes; 🧖 sauna
+w Music and games | 🎹 piano; 🎻 violin; 🥁 drum; ♟️ chess; 🃏 playing cards; 🏀 basketball; 🏐 volleyball; 🎤 concert; 🎶 song; 📻 radio; 🎲 game; 🎪 circus
+s My sister likes cooking.
+s I want to go out tonight.
+s Can you ski?
+s He would like to play the piano.
+s We do not like watching television.
+s They can play chess very well.
+s Do you want to go for a walk?
+s I like listening to the radio.
+r My brother's hobbies | My brother Finn has a new hobby every week. On Monday he wants to play the violin. On Wednesday he does not like the violin any more, and our neighbours are happy. On Thursday he wants to ski, but it is summer. On Friday he does yoga for ten minutes and sleeps for two hours. At the weekend he goes camping in the garden, with a radio, a pizza and the television. I have only one hobby. I like playing chess. Finn cannot play chess. He says: You have to sit too long.
+q How long does Finn like the violin? | Two days | One week, One year
+q Why can he not ski? | It is summer | He is ill, It is too expensive
+q Where does he go camping? | In the garden | By the sea, In the mountains
+q What does the writer like doing? | Playing chess | Skiing, Baking
+r The club | Do you want to do more in your free time? Come to our club! On Monday we play volleyball. On Tuesday you can learn to dance. On Wednesday evening we play cards and chess. On Thursday there is yoga, but bring warm socks, the room is cold. On Friday we bake together, and then we eat the cake. On Saturday there is a concert: our drum group plays its three songs. The club costs ten euros a month. The first week costs nothing. You cannot sing and you cannot dance? No problem. We cannot do it well either.
+q What can you do on Tuesday? | Dance | Bake, Play cards
+q Why do people need warm socks? | The room is cold | The yoga is outside, They play volleyball
+q How much is the first week? | Nothing | Ten euros, Three euros
+q What do they do on Friday? | They make a cake | They give a concert, They go out
+h The band | Can you play the guitar? Yes, a little. And the piano? No, but my sister can play the piano. Very good! We want to have a band. Who can sing? My brother likes singing. Is he good? He is loud. And what do you play? I play the drum. Can you play it well? No, but I can play it fast. When is the first concert? Tomorrow. Tomorrow? But we have no songs! Then we play one song, for two hours.
+q Who can play the piano? | The sister | The brother, A friend
+q How does the brother sing? | Loudly | Very well, Quietly
+q When is the concert? | Tomorrow | Today, On Sunday
+
+unit city | In the city
+w Places | 🛣️ street; 🛫 airport; 🛍️ shopping centre; 🚓 police station; 🅿️ car park; 🕌 mosque; 🛕 temple; 🏢 building; 🍨 ice cream parlour; 🪩 nightclub; 🥙 snack bar; ℹ️ tourist information
+w Finding the way | 🚕 taxi; there; 🚗 to drive; 📏 metre; kilometre; 🚪 exit; corner; 🚶 way; near; over there; through; 🛗 escalator
+s Take the second street on the left.
+s Go through the park.
+s Do not turn right here.
+s Wait at the corner, please.
+s Is there a car park near here?
+s The exit is over there.
+s Drive to the airport, please.
+s Ask at the tourist information.
+r Come to my party! | Dear all, my party is on Saturday at eight. This is the way to my flat: Take bus 12 from the station and get off at the hospital. Do not go into the hospital! Go straight on and take the second street on the right. There is an ice cream parlour on the corner. Do not eat an ice cream, I have a cake. Go through the park, but be careful: the ducks are hungry. Behind the park there is a yellow building. That is not my house. My house is the small one next to it. My name is on the door. Until Saturday! Mia
+q Which bus do the guests take? | Bus twelve | Bus two, Bus twenty
+q What is on the corner? | An ice cream parlour | A hospital, A school
+q What does Mia have for the guests? | A cake | An ice cream, A duck
+q Where does Mia live? | Next to the yellow building | In the yellow building, Over the ice cream parlour
+r One day in our city | Good morning and welcome! Begin your day at the old bridge. From there you can see the river, the big mosque and the temple. Then go along the river for ten minutes to the market street. Eat something at the snack bar on the corner: it is small, but very good. In the afternoon take a taxi to the park or go on foot, it is only one kilometre. In the evening there is music in the old station. Today it is not a station any more, it is a nightclub. The last bus leaves at eleven. The tourist information is open until six and has maps in nine languages.
+q Where does the day begin? | At the bridge | At the station, At the mosque
+q How far is the park? | One kilometre | Ten kilometres, Six kilometres
+q What is in the old station? | A nightclub | A snack bar, A market
+q Until when is the tourist information open? | Until six | Until nine, Until eleven
+h In the taxi | Good evening, where do you want to go? To the airport, please. Fast! Which airport? Is there more than one? Yes, two. One is near, the other is fifty kilometres away. I do not know. My plane leaves at nine. Look at your ticket. Here. Ah, this is the airport near here. Good! Then drive, please! We do not need a taxi. Why not? It is over there. Do you see it? Go through the car park, it is two hundred metres.
+q When does the plane leave? | At nine | At five, At two
+q How many airports are there? | Two | One, Three
+q How does the person get to the airport? | On foot | By taxi, By bus
+
+unit travel | Travel
+w On the way | 🚢 ship; 🛶 boat; 💺 seat; 🛬 arrival; 🧑‍✈️ pilot; journey; 🗺️ map; to depart; 🛎️ hotel room; 🚌 bus driver; 🛤️ track; 🧍 taxi rank
+w Outside | ☀️ sun; 🔥 hot; 🌡️ warm; 🏞️ lake; river; 🌳 tree; 🌸 flower; ☁️ sky; ⭐ star; 🌛 moon; north; south
+s We are going to the lake by bicycle.
+s The ship comes from Italy.
+s It is hot in the south.
+s How do you get to work?
+s The train departs from track two.
+s I am travelling with my parents.
+s The sun is shining today.
+s They are flying from Berlin to Rome.
+r Four days at the lake | Monday: We are at the lake at last. The journey was long, but the hotel room is beautiful and the sun is shining. Tuesday: It is raining. We play cards. Wednesday: It is raining. We play cards. I do not like cards. Thursday: No rain! We go to the island by boat. The water is warm, the sky is blue, and there are flowers everywhere. In the evening we see the moon and a thousand stars. Friday: We go home by train. The sun is shining, of course. It is hot, and my husband says: Next year we go to the south.
+q How is the weather on Monday? | Good | Bad, Cold
+q What do they do when it rains? | They play cards | They read, They sleep
+q How do they get to the island? | By boat | By train, On foot
+q On which day do they go home? | Friday | Thursday, Monday
+r Important information for passengers | The train to the north departs today from track nine, not from track two. Departure: 10:15. The journey takes three hours. There is a restaurant on the train, but today there is only coffee. The train to the sea departs at eleven from track four. Please take your suitcases with you. There is a taxi rank outside, on the left. The bus to the airport leaves every twenty minutes. The bus driver sells no tickets: please buy them here. The clock at the exit is wrong. We know that. It is right twice a day.
+q From which track does the train to the north leave? | Track nine | Track two, Track four
+q What can you get in the restaurant on the train? | Coffee | Soup, Cake
+q When does the train to the sea leave? | At eleven | At a quarter past ten, At nine
+q What is the problem with the clock? | It is wrong | It is too small, It is new
+h At the ticket counter | Two tickets to the sea, please. Which sea? The north or the south? Where is it warm? In the south. Then to the south! By train or by bus? How long does the train take? Five hours. And the bus? Eleven hours. How much is the train? Ninety euros. And the bus? Thirty. Good, then we take the bus. The bus leaves at six in the morning. In the morning? Then we take the train.
+q Where do they want to go? | To the south | To the north, To the mountains
+q How long does the bus take? | Eleven hours | Five hours, Six hours
+q Why do they not take the bus? | It leaves too early | It is too expensive, It is too small
+
+unit health | Health
+w The body | 👃 nose; 👄 mouth; 🦶 foot; 😐 face; 💋 lip; chin; forehead; cheek; 💅 fingernail; 🩸 blood; ❤️ heart; 🧍 body
+w Ill and well again | 🤧 flu; 🚑 ambulance; 🦷 dentist; 🩹 plaster; to sneeze; 💉 injection; 🤰 pregnant; 👍 better; 🪑 waiting room; 🛌 to lie down; hospital bed; 🌡️ to have a cold
+s My feet hurt.
+s You should drink a lot of water.
+s Do not go to work today.
+s She feels better today.
+s He has a cold and sneezes all day.
+s Open your mouth, please.
+s You should not smoke.
+s I feel very tired.
+r In the waiting room | There are six people in the waiting room. A man has a red nose and sneezes every minute. A woman is pregnant and reads a book about names. A boy has a plaster on his forehead. He is happy, because he does not have to go to school today. An old woman has nothing. She is not ill. She comes every Monday, because the chairs are good and the people are nice. And me? My foot hurts, but I do not want an injection. The doctor opens the door. Who is next? We all look at the man with the red nose. He says: No, no, please, after you!
+q What is wrong with the man? | He has a cold | His foot hurts, His tooth hurts
+q Why is the boy happy? | He has no school today | He has a new book, He likes the doctor
+q Why does the old woman come? | She likes it there | Her heart hurts, She has the flu
+q What does the writer not want? | An injection | A plaster, A chair
+r Advice for a cold | You have a cold? Your nose is red, your head is hot and you feel terrible? Here is my grandmother's advice. Stay in bed, but not all day. Drink a lot of hot tea with lemon. Eat soup, morning, noon and evening. Do not go to work: your colleagues do not want your cold. You should sleep a lot and look at your phone only a little. You should not drink cold beer. Do you have a fever for more than three days? Then call the doctor. Without the doctor a cold takes a week. With the doctor it takes seven days.
+q What should you drink? | Hot tea | Cold beer, Coffee
+q Why should you not go to work? | Because of the colleagues | Because of the soup, Because of the phone
+q When should you call the doctor? | After three days of fever | After one hour, After a week in bed
+q How long does a cold take with a doctor? | Seven days | Three days, One day
+h At the dentist's | Good morning. Open your mouth, please. Aaah. Which tooth hurts? Aah aah. This one? Aah! I see. Since when does it hurt? Aah aah aah. Since yesterday? Aah! Good. Do you eat a lot of sugar? Aah. A little or a lot? A lot, I think. Do you want an injection? Nnn! You do not have to be afraid. Now you can close your mouth. Thank you. It is the other tooth. On the left.
+q What does the dentist ask about food? | About sugar | About meat, About milk
+q Since when does the tooth hurt? | Since yesterday | Since Monday, For a week
+q What does the dentist get wrong? | The tooth | The name, The day
+
+unit work | Work and study
+w At the office | 📧 email; 📁 folder; 💻 laptop; 🖨️ to print; 👷 engineer; 📰 journalist; 🧑‍🎨 painter; 💼 business trip; 🗃️ business card; 📎 paper clip; 🏗️ architect; 🚕 taxi driver
+w Learning | 🧑‍🏫 classroom; 🎒 pupil; 🎓 professor; 📖 to teach; easy; 🔤 word; sentence; 📄 text; ❔ to ask; 💬 answer; 🏫 language school; 📗 grammar
+s Where do you work?
+s Who is the new boss?
+s Why are you learning this language?
+s When does the course begin?
+s What does your father do?
+s How many colleagues do you have?
+s Which word is new?
+s How do you write this word?
+r My first week | I am the new engineer in a small company. On Monday I get a laptop, a chair and a hundred emails. On Tuesday I know four names. On Wednesday I want to print a text, but the printer does not work. A colleague says: It never works on Wednesday. On Thursday I ask my boss: Where is my office? She says: Where is your chair? That is your office. On Friday there is cake, because a colleague has his birthday. I know all the names now, because everybody comes when there is cake. The work is not easy, but I like it here.
+q What does the writer do? | Engineer | Journalist, Boss
+q What does not work on Wednesday? | The printer | The laptop, The phone
+q Why is there cake on Friday? | It is a birthday | It is the first day, A colleague is leaving
+q When does the writer know all the names? | On Friday | On Tuesday, On Thursday
+r The language school | Do you want to learn a new language? Our language school is in the centre, next to the bank. We have courses in the morning, in the afternoon and in the evening. The groups are small: only eight people in a classroom. Our teachers speak slowly, and you may ask everything twice. You learn new words with songs, games and short texts. Grammar? Yes, a little, but it does not hurt. A course takes ten weeks and costs 200 euros. The first lesson is free. Come on Monday at six, ask for Mrs Lind and bring a friend!
+q How many people are in a group? | Eight | Ten, Six
+q How long is a course? | Ten weeks | Eight weeks, Two hundred days
+q What costs nothing? | The first lesson | The books, The coffee
+q Where is the school? | Next to the bank | Next to the station, In a park
+h What do you do? | And what do you do? I am a painter. How interesting! Where do you work? In your kitchen, tomorrow. In my kitchen? Yes, you are Mrs Berg? Yes. I paint your kitchen tomorrow. Oh! You are that kind of painter! Yes. White, not pictures. And what do you do? I teach. I am a professor at the university. What do you teach? The history of painting.
+q What does the painter do tomorrow? | He paints a kitchen | He paints a picture, He teaches
+q Which colour does he use? | White | Red, Blue
+q Where does Mrs Berg work? | At the university | At a language school, At a bank
+
+unit past | What I did
+w What people did | 🚶 to come; 🤲 to give; ✋ to take; 💭 to think; 🧠 to know; 👉 to show; 💬 to say; to get; to put; to become; 👂 to hear; 👋 to leave
+w When and how it was | last year; last month; 🌃 last night; 🌆 yesterday evening; a month ago; ✔️ already; for a long time; 🚌 excursion; 🤩 wonderful; 😖 terrible; 🤔 interesting; 🥳 fun
+s He came home late last night.
+s My grandmother gave me a book.
+s I was in Italy last year.
+s Where were you yesterday evening?
+s She took the last bus.
+s They did not say anything.
+s The excursion was wonderful.
+s We had no money.
+r My first day in the city | Last year I came to this city. I did not know anybody. On my first evening I was hungry, but I did not know the word for bread. I went into a small shop and showed the woman a photo of bread on my phone. She laughed and gave me bread, cheese and an apple. How much is it? I asked. That was the only sentence I knew. She said a number, but I did not understand it. So I gave her all my coins. She took two of them and gave me the others back. Now I know the word for bread, and I buy it there every day. Her name is Irina.
+q When did the writer come to the city? | Last year | Last week, Yesterday
+q What did the writer show the woman? | A photo | A book, A map
+q How many coins did the woman take? | Two | All of them, Three
+q What does the writer do now? | He buys bread there every day | He works in the shop, He lives in another city
+r A bad day | Yesterday was a terrible day. I got up late, because my alarm clock did not work. There was no coffee at home. I went to the bus, but the bus was already gone. So I took a taxi. The taxi driver was very nice, but he did not know the way. I was in the office at ten o'clock, and nobody was there. No colleagues, no boss. Then I saw it on my computer: It was Saturday. I went to a café, drank a big coffee and ate two pieces of cake. In the end the day was wonderful.
+q Why did the writer get up late? | The alarm clock was broken | It was cold, He was ill
+q How did he get to the office? | By taxi | By bus, On foot
+q Why was nobody in the office? | It was Saturday | It was too early, There was a party
+q Where did he go then? | To a café | Home, To the cinema
+h The excursion | How was the excursion yesterday? Wonderful! We were at a lake. Was it warm? No, it was very cold. Did you swim? No, but Karl did. He fell out of the boat. Oh no! And what did you do? I took a photo. And then? Then I gave him my coat. Did he say thank you? No, he said: Show me the photo. And? It is a very good photo. He showed it to everybody.
+q How was the weather? | Cold | Warm, Hot
+q Why was Karl in the water? | He fell | He wanted to swim, It was a game
+q What did Karl get? | A coat | A photo, A boat
+
+unit dates | Months and birthdays
+w The months | ❄️ January; ⛸️ February; 🌱 March; 🌦️ April; 🌷 May; 🍓 June; 🏖️ July; 🌻 August; 🍇 September; 🍂 October; 🌫️ November; 🎄 December
+w Special days | 🎉 birthday; 🎂 birthday cake; 💌 birthday card; 👶 to be born; happy birthday; 🎆 New Year; 🎅 Christmas; 🐣 Easter; 🌙 Ramadan; 🎭 carnival; 📅 date of birth; 🎇 New Year's Eve
+w When? | this week; this month; this year; next week; next month; at the beginning; in the middle; at the end; how long; how often; once; twice
+s My birthday is in May.
+s We are on holiday in August.
+s The course begins on Monday.
+s In winter it is dark at five.
+s I was born in March.
+s The party is on Friday evening.
+s It often rains in November.
+s They got married in June.
+s When is your birthday?
+s How often do you visit your parents?
+s How long is the holiday?
+s I go swimming twice a week.
+s Next month I am going to Spain.
+s He calls once a year.
+s What are you doing next week?
+s Our son will be ten this year.
+r Twelve months, one family | In January we are all tired. In February my sister has her birthday, and in March my father. In April nobody has a birthday, and we all save money. In May there are three birthdays in one week: my mother's, my uncle's and the dog's. The summer is quiet. In June we go to the sea, in July we are at home, and in August it is too hot for cake. In September my brother has his birthday, in October my grandmother. In November we need no cake, only tea. And in December there is so much cake that we are tired again in January.
+q When is the father's birthday? | In March | In February, In May
+q In which month are there three birthdays? | In May | In April, In September
+q When does the family go to the sea? | In June | In July, In August
+q Why are they tired in January? | They ate a lot in December | It is too cold, They work too much
+r The man with one birthday every four years | Mr Holm was born on 29 February. This day comes only once every four years. In the other years he has no birthday. What does he do then? Some friends call him on 28 February, other friends call him on 1 March. His children say: No birthday, no cake. But his wife bakes a cake every year, and she bakes it at midnight, exactly between the two days. Mr Holm is 60 years old now, but he has had only fifteen real birthdays. My daughter is older than I am, he says, and he puts fifteen candles on the cake.
+q When was Mr Holm born? | In February | In March, In April
+q What does his wife do every year? | She bakes a cake | She calls his friends, She goes away
+q How old is Mr Holm really? | Sixty | Fifteen, Fifty
+q How many candles are on the cake? | Fifteen | Sixty, Four
+h A birthday call | Happy birthday, Grandpa! Thank you, but my birthday is tomorrow. Tomorrow? Today is the third of May. No, my dear, today is the second. Oh! Then I will call again tomorrow. No, no, talk to me today too. How old will you be? Eighty. Eighty! And what would you like as a present? A drum. A drum, Grandpa? Yes. Your uncle gave you one when you were six. I lived next door. Now it is my turn.
+q When is the birthday? | On 3 May | On 2 May, On 6 May
+q How old will the grandfather be? | Eighty | Sixty, Eighteen
+q What does he want? | A drum | A book, A cake
+t Write when your birthday is and what you do on that day. Which month do you like best, and why? Four sentences.
+x plan
+
+unit cash | Numbers and money
+w Big and small numbers | 💯 hundred; thousand; million; 🔢 number; ➕ more; ➖ less; plus; minus; equals; nothing; only; everything
+w Money | 💶 euro; 💵 dollar; 🪙 cent; 👛 purse; 🏧 cash machine; 🛒 cash desk; poor; 🤑 rich; altogether; many; a few; how many
+w In a small shop | 🏪 shop; 🍬 chewing gum; to want; to need; something; something else; 🔑 key ring; 🔥 lighter; 🧴 shampoo; 🪥 toothbrush; 🧻 toilet paper; 🌸 perfume
+s The bag costs a hundred euros.
+s Three plus four is seven.
+s I have only twenty euros.
+s Two tickets cost thirty dollars.
+s How many people live here?
+s The city has a million people.
+s We need two toothbrushes.
+s She has many friends.
+s How much is this shampoo?
+s This perfume is too expensive.
+s These shoes are cheap.
+s That man is very rich.
+s I would like something else.
+s Do you need a bag?
+s Which key ring would you like?
+s I will take both, please.
+r The shop that has everything | At the corner there is a small shop. The door is small, the owner is small, and the shop is full. Mr Aziz has shampoo, toilet paper, perfume, lighters and three hundred key rings. Do you have bread? people ask. Of course. Do you have a birthday card? Of course. Yesterday a man came in and asked: Do you have a left shoe, only the left one? Mr Aziz thought for a minute. Then he went to the back and came back with a left shoe. How much is it? the man asked. Ten euros. And the right one? Mr Aziz smiled. That one costs a hundred.
+q Where is the shop? | At the corner | At the station, In the shopping centre
+q How many key rings are there? | Three hundred | A hundred, Ten
+q What did the man want? | One shoe | Two shoes, A key ring
+q How much is the right shoe? | A hundred euros | Ten euros, Nothing
+r How much is a day? | On Monday I wrote down how much money I spent. The coffee in the morning: three euros. The bus ticket: two euros fifty. Lunch: nine euros. A coffee with my colleague: three euros, and one more for him, because he had no money. In the afternoon a gift for my sister: twenty euros. Then I needed only toilet paper, but the shop also had a beautiful lamp. Toilet paper: four euros. Lamp: thirty-five euros. Altogether that is almost eighty euros. On Tuesday I stayed in bed. It cost nothing.
+q How much was lunch? | Nine euros | Three euros, Four euros
+q Why did the writer pay for two coffees? | The colleague had no money | The coffee was cheap, It was a birthday
+q What did the writer not need? | The lamp | The toilet paper, The bus ticket
+q What was cheap about Tuesday? | The writer stayed in bed | The shops were closed, The food was a gift
+h At the cash desk | Good morning. The shampoo is three euros, the toothbrush is two euros, and the bread is four. That is nine euros altogether, please. Here you are, ten euros. Thank you. Oh, and this key ring, please. Three euros. Then it is twelve euros. Here are two more euros. Thank you. Oh, and a lighter! Two euros. Do you need anything else? No, that is everything. Oh! Yes? Do you have a bag? For everything together, or only for the key ring?
+q How much is the shampoo? | Three euros | Two euros, Four euros
+q What does the customer take last? | The lighter | The bread, The toothbrush
+q What does the customer ask for at the end? | A bag | More money, A gift
+t What do you buy every week, and how much does it cost? Write four sentences with numbers.
+x cafe
+
+unit wearing | Clothes
+w Clothes | 👖 trousers; 👔 shirt; 👕 T-shirt; skirt; 👗 dress; 👞 shoe; 👖 jeans; 👚 blouse; tie; 🩳 shorts; 🧢 cap; 🧦 tights
+w Bags, rings and more | necklace; earring; bracelet; 👜 handbag; 👙 bikini; 👟 trainers; 👡 sandals; 🥿 slippers; 🤵 men's suit; 🌧️ raincoat; underwear; nightdress
+w Talking about clothes | to wear; 🧺 clothes; 🕶️ fashion; 🌈 colourful; checked; spotted; ⚽ sporty; casual; dark blue; light blue; long-sleeved; 💧 waterproof
+s I need a new shirt.
+s She is wearing a red dress.
+s The black shoes are very nice.
+s He has a green cap.
+s These trousers are too long.
+s Where is my white blouse?
+s The blue skirt is new.
+s We do not wear old clothes.
+s The jacket is nice, I will take it.
+s I like the shoes, but I do not need them.
+s Do you see the man? I know him.
+s Where are my slippers? I cannot find them.
+s The dress is beautiful, she wants to buy it.
+s This is my sister. Do you know her?
+s Can you help me?
+s He is calling us.
+r The black jacket | I have one black jacket and I wear it every day. I wear it to work, to the cinema and to the supermarket. My friend Zoe has forty jackets, and she never knows which one she wants to wear. On Saturday she came to me with a big bag. In it there were ten jackets: a yellow one, a spotted one, a very small one. They are for you, she said. I put on the yellow one and looked in the mirror. I looked like a banana. Zoe laughed. Then she put on my old black jacket. It is perfect! she said. Now she wears it every day, and I have ten new ones.
+q How many jackets did the writer have at first? | One | Ten, Forty
+q What was in the bag? | Jackets | Shoes, Bananas
+q What did the writer look like in yellow? | A banana | A lemon, A duck
+q What does Zoe wear now? | The black jacket | The yellow jacket, A new dress
+r What do people wear to the office? | We asked four people. Ada, 29: I wear a blouse and jeans, and trainers, because I cycle to work. Mr Koch, 51: A suit and a tie, every day. At home I wear shorts. Nobody at the office knows that. Yusuf, 35: I work at home. Above the table I wear a shirt, under the table I wear pyjamas. My boss sees only the shirt. Greta, 44: I am the boss. I know what Yusuf wears. Last week he stood up, because the doorbell rang. The trousers were light blue, with little ducks. I wrote to him: Nice trousers! Where did you buy them?
+q Why does Ada wear trainers? | She cycles to work | They are cheap, She works at home
+q What does Mr Koch wear at home? | Shorts | A suit, Pyjamas
+q What does Yusuf wear under the table? | Pyjamas | Jeans, Shorts
+q What does the boss think of the trousers? | She likes them | They are too short, She is angry
+h In the changing room | How are the trousers? Too short. And the other ones, the black ones? Too long. We also have them in blue. I do not like blue. What about this dress? It is beautiful, but how much is it? Two hundred euros. Two hundred! For a dress? It is a very good dress. And that one over there, the green one? That is mine. I work here. Oh, sorry! It looks very good on you. Thank you. I bought it at the market. For ten euros.
+q What is wrong with the black trousers? | They are too long | They are too short, They are too expensive
+q How much is the dress? | Two hundred euros | Ten euros, A hundred euros
+q Whose dress is the green one? | The shop assistant's | The customer's, The friend's
+t What are you wearing today? What do you like to wear at the weekend? Write four sentences with colours.
+x clothes
+
+unit fruit | Fruit and vegetables
+w Fruit | 🍌 banana; 🍐 pear; 🍇 grape; 🍋 lemon; 🍓 strawberry; 🍒 cherry; 🍑 peach; 🍈 melon; 🍊 orange; plum; 🍍 pineapple; 🥭 mango
+w Vegetables | 🥕 carrot; 🥒 cucumber; 🥬 lettuce; 🍄 mushroom; 🫘 bean; 🫛 pea; spinach; cabbage; 🌽 maize; 🥦 broccoli; 🎃 pumpkin; 🍆 aubergine
+w At the stall | 💧 juicy; 🤢 rotten; 😖 bitter; 😋 delicious; 🥥 coconut; raspberry; apricot; 🫒 olive; 🌰 nut; ✋ a handful; anything else; that's all
+s I would like a kilo of carrots.
+s We still have a little rice.
+s There are too many pears here.
+s Buy three lemons, please.
+s I need half a melon.
+s She eats an orange every day.
+s There is no spinach today.
+s How many bananas do you want?
+s I like strawberries.
+s He does not like mushrooms.
+s My children love grapes.
+s Do you like olives?
+s I prefer peaches to plums.
+s What do you like best?
+s We like the red apples.
+s Nobody here likes cabbage.
+r The biggest pumpkin | My neighbour Mr Pohl has a small garden and a very big pumpkin. Every morning he gives it water, and every evening he talks to it. In June the pumpkin was as small as an apple. In August it was as big as a chair. In October four men had to carry it. They took it to the market, and it weighed 210 kilos. Mr Pohl won first prize: a basket with fruit. In it there were bananas, grapes, a pineapple and a small pumpkin. Now he talks to the small one. And we? We eat pumpkin soup, every day, the whole street.
+q What does Mr Pohl do in the evening? | He talks to the pumpkin | He cooks soup, He goes to the market
+q How big was the pumpkin in June? | Like an apple | Like a chair, Like a melon
+q What did he win? | Fruit | Money, A garden
+q What does the street eat now? | Pumpkin soup | Fruit salad, Apple cake
+r Five colours a day | Do you eat enough fruit and vegetables? This is easy: eat five colours a day. Red is for tomatoes, strawberries and cherries. Orange is for carrots, pumpkins and, of course, oranges. Yellow is for bananas, lemons and maize. Green is for cucumbers, peas, beans, spinach and broccoli. Purple is for plums, grapes and aubergines. You do not like vegetables? Make a soup, then you do not see them. You do not like fruit? Then drink it. And no: red wine is not a colour, and strawberry cake is not fruit.
+q How many colours should you eat? | Five | Three, Seven
+q Which vegetable is purple? | The aubergine | The cucumber, The pea
+q What can you do if you do not like vegetables? | Make a soup | Eat cake, Drink wine
+q What does not count as fruit? | Strawberry cake | Grapes, Lemons
+h At the vegetable stall | Good morning! What would you like? A kilo of tomatoes, please. Here you are. Anything else? Yes, two cucumbers and a lettuce. The strawberries are very good today. Are they sweet? Try one! Mm, delicious. How much are they? Four euros. Then I will take them too. Would you like some mushrooms? No, thank you, my son does not like mushrooms. And cherries? He loves cherries. A kilo? Two kilos. He is two metres tall.
+q What does the customer try? | A strawberry | A cherry, A tomato
+q How much are the strawberries? | Four euros | Two euros, Three euros
+q What does the son not like? | Mushrooms | Cherries, Cucumbers
+t Which fruit and vegetables do you like, and which do you not like? What do you eat every day? Four sentences.
+x cafe
+
+unit moods | How I feel
+w Feelings | 😀 happy; 😢 sad; 😠 angry; 🥱 bored; 😮 surprised; 🤩 excited; 😨 afraid; lonely; satisfied; 😟 worried; stressed; 🤪 crazy
+w From the heart | 👍 to like; 👎 to hate; 🤗 to hug; 😘 to kiss; 📢 to shout; to talk; 💧 tear; to comfort; to enjoy; to miss someone; 🤝 to shake hands; 👏 to clap
+w Little phrases | what a pity; I'm sorry; really; of course; luckily; all right; so-so; not at all; oh dear; have fun; the same to you; enjoy your meal
+s I am happy because the sun is shining.
+s She is sad because her cat is ill.
+s Are you angry?
+s We are tired, but satisfied.
+s He is afraid of dogs.
+s Why are you so stressed?
+s The children are bored.
+s I am not worried.
+s I love you.
+s She misses me.
+s Do you like him?
+s He does not understand her.
+s Our grandparents often visit us.
+s Can I help you?
+s Tell them the truth.
+s I will give you my number.
+r My week in seven faces | On Monday I am tired and I talk to nobody. On Tuesday I am stressed, because everybody wants something from me. On Wednesday I am angry: somebody ate my cheese in the office. On Thursday I am sad, because it is not Friday. On Friday I am so happy that I hug my neighbour. He is surprised, but he hugs me too. On Saturday I am excited, because I am going dancing. And on Sunday? On Sunday I am at home alone, I drink tea, I look out of the window, and I am simply satisfied. In the evening I think of Monday. Oh dear.
+q Why is the writer angry on Wednesday? | The cheese is gone | The boss shouts, It is raining
+q What does the writer do on Friday? | Hug the neighbour | Drink tea, Go to the office
+q Why is the writer excited on Saturday? | Because of the dancing | Because of a birthday, Because of a trip
+q How does the writer feel on Sunday? | Satisfied | Bored, Stressed
+r A letter to Aunt Rosa | Dear Aunt Rosa, I am in love, but I am so afraid. She works in the bakery in our street. Every day I buy bread from her, and every day I want to tell her: I like you. But then I only say: one bread, please. Now I have forty breads at home. I cannot sleep, and I cannot eat, and certainly not bread. What should I do? Your Tim. Dear Tim, ask her name. That is not difficult. Then tell her your name. Then give her a flower and not money. And take the breads to the park. The ducks will love you, and that is a beginning too. Your Aunt Rosa
+q Where does the woman work? | In a bakery | In a park, In a flower shop
+q How many breads does Tim have? | Forty | Four, Fourteen
+q What should Tim ask first? | Her name | Her number, The price
+q What should he give her? | A flower | A bread, A letter
+h What is the matter? | What is the matter? You look sad. I am not sad, I am hungry. Really? But there are tears in your eyes. I was cutting onions. Oh! I thought you were sad because of Paul. Paul? No. Why? Oh, nothing. What about Paul? He is moving to Spain. To Spain? When? Next week. Oh dear. Now I am sad. I am sorry. Come here, I will give you a hug. And then we will eat your onion soup.
+q Why does the person have tears at first? | Because of the onions | Because of Paul, Because of a film
+q Where is Paul going? | To Spain | To France, To Italy
+q What will they eat? | Onion soup | Cake, Bread
+t How do you feel today, and why? What makes you happy? Write four sentences.
+x smalltalk
+
+unit visitors | Visitors at home
+w What you say to guests | come in; 🪑 have a seat; make yourself at home; 🍪 help yourself; 🥂 cheers; with pleasure; just a moment; thank you very much; don't worry; no problem; come back soon; 🤫 quiet, please
+w On the coffee table | jug; 🫖 teapot; saucer; tray; tablecloth; 🥤 straw; 🧊 ice cube; bottle opener; 🍿 popcorn; crisps; 🍪 biscuit; 🥞 pancake
+w What guests do | 🪑 to sit; 🧍 to stand; 🔔 to ring the bell; to serve; 🌙 to stay the night; to come over; 👋 to say goodbye; 🏠 to go home; 👀 to look at; to turn on; 🚪 doorbell; coat hook
+s Come in and sit down!
+s Please take your shoes off.
+s Give me your coat, please.
+s Can I use your toilet?
+s Could you open the window?
+s Do not be shy!
+s Can we sit here?
+s Turn on the light, please.
+s Let's have a coffee.
+s Would you like a biscuit?
+s Shall I make some tea?
+s Let's sit on the terrace.
+s Do you want to stay the night?
+s Who wants more cake?
+s I will bring you a glass.
+s We have to go home now.
+r Too early | We told our guests: Come at seven. At six the doorbell rings. I am in the shower, and my husband is standing in the kitchen in his underwear. He looks through the window. It is my boss with his wife and a big plant. Just a moment! my husband calls. He puts on my coat, because his trousers are upstairs, and opens the door. Come in, have a seat, make yourselves at home! My boss looks at the coat. It is red, with flowers. A beautiful coat, he says. Thank you, says my husband. Would you like a biscuit? It was a wonderful evening. They stayed until two in the morning.
+q When should the guests come? | At seven | At six, At two
+q Who comes too early? | The boss | The neighbour, The grandparents
+q What does the husband put on? | His wife's coat | His trousers, His boss's coat
+q How was the evening? | Very good | Short, Boring
+r Rules for our guests | Welcome to our house! We have a few small rules. Please take off your shoes: there are slippers next to the door. The big ones are for you, the small ones are for the children. The cat may sit on the sofa. Your dog may not, and the cat knows it. Help yourself to coffee and biscuits, they are on the tray in the kitchen. The good chocolate is behind the rice. We did not write that. The shower needs three minutes, then it is warm. Do you want to stay the night? With pleasure! The sofa becomes a bed. Breakfast is at nine, and you may bring the bread rolls.
+q Where are the slippers? | Next to the door | In the kitchen, Under the sofa
+q Who may sit on the sofa? | The cat | The dog, Nobody
+q What is behind the rice? | Chocolate | Coffee, Biscuits
+q What can the guests bring for breakfast? | Bread rolls | Milk, Jam
+h At the door | Hello! Come in, come in! Hello! Are we too late? Not at all, you are the first. Here, this is for you. A plant! Thank you very much! Give me your coats. Would you like something to drink? A tea, please. And for you? Do you have a cold beer? Of course. Sit down, make yourselves at home. Mm, what smells so good? The pizza. Did you make it yourself? Of course! At that moment the doorbell rings. Good evening, two big pizzas, twenty-two euros, please.
+q What do the guests bring? | A plant | A pizza, A cake
+q What do they drink? | Tea and beer | Coffee and wine, Water and juice
+q Who made the pizza? | A pizzeria | The host, The guests
+t Friends are coming to your home on Saturday. Write them a message: when, where, and what there is to eat and drink.
+x invite
+
+unit country | In the countryside
+w On the farm | 🐔 hen; 🫏 donkey; 🚜 tractor; barn; 🌾 field; 🌿 grass; 🪨 stone; fence; gate; hay; 🐥 chick; 🐂 bull
+w Nature | path; ⛰️ hill; stream; pond; valley; bush; root; 🌬️ air; 🌍 earth; 🔥 fire; 🦋 butterfly; 🐌 snail
+w Outside in the country | deep; high; low; 🌅 east; 🌇 west; 💐 to pick flowers; 🧺 picnic; to make a fire; 🌲 nature; 🥾 walking boots; 🐺 wolf; 🦌 deer
+s This is our farm.
+s These are our hens.
+s That is an old barn.
+s There are no cars here.
+s There is a pond behind the house.
+s The hills are not very high.
+s Is that a donkey?
+s Those are my walking boots.
+s The donkey is eating my hat.
+s The children are playing outside.
+s We are having a picnic.
+s What are you doing there?
+s I am looking for the path.
+s The farmer is driving his tractor.
+s The bull is not sleeping!
+s She is picking flowers.
+r A weekend in the country | We live in a big city, on the ninth floor. Last weekend we were on a farm for the first time. My daughter saw a hen and asked: Where is the egg? She waited next to the hen for one hour. My son sat on the tractor and did not want to get off. I wanted to sleep, but at four in the morning the cock began to shout. At five the donkey answered. At six we were all in the kitchen, and there were fresh eggs, warm bread and butter. It was the best breakfast of my life. On Sunday evening we were at home again. It was so quiet that nobody could sleep. Only cars.
+q Where does the family live? | In a city | On a farm, In a village
+q What did the daughter wait for? | An egg | Breakfast, The tractor
+q Which animal was loud first? | The cock | The donkey, The bull
+q What was wonderful? | The breakfast | The bed, The weather
+r The way to the pond | The walk to the pond is easy and takes one hour. It begins at the church. Take the small path between the two fields and go up the hill. At the top there is an old tree and a beautiful view. Do not sit under the tree: the donkey thinks it is his. Then go down into the valley and over the small bridge. Here you can see deer in the evening. After ten minutes you are at the pond. The water is cold, but not deep, and children can play in it. You may have a picnic, but please do not make a fire. And close the gate! The bull likes to go for walks too.
+q Where does the walk begin? | At the church | At the bridge, At the pond
+q Why should you not sit under the tree? | Because of the donkey | Because of the bull, Because of the rain
+q What can you see in the evening? | Deer | Wolves, Butterflies
+q What is not allowed? | A fire | A picnic, Swimming
+h What is that? | Dad, what is that? That is a donkey. And what is he doing? He is eating grass. And what is that? That is a bull. Is he eating grass too? No, he is looking at us. Why is he looking at us? I do not know. He is coming! Yes. Dad, is the gate closed? I think so. You think so? Come, we are going home. Are we walking? No. We are running!
+q What is the donkey doing? | Eating | Sleeping, Running
+q What is the bull doing at first? | He is looking at them | He is eating, He is lying down
+q What do the father and the child do in the end? | They run | They have a picnic, They close the gate
+t You are spending a day in the countryside. Write what you see, what you hear and what you are doing. Four or five sentences.
+x describe

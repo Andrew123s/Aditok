@@ -2037,3 +2037,361 @@ s Llovió todos los días, pero fue divertido. | Llovió | Llueve, Llover | Over
 r Mi hermano había comprado una tienda de campaña y estaba muy orgulloso de ella. Se monta en cinco minutos, dijo. Necesitamos dos horas, y al final sobró una pieza que no podíamos explicar. La primera noche llovió. Descubrimos para qué era la pieza. La segunda noche no llovió, pero había vacas. Una de ellas se comió el sombrero de mi hermano y nos miró como si nosotros fuéramos los visitantes, y tenía razón. La tercera noche hicimos un fuego, quemamos las salchichas y vimos más estrellas de las que yo había visto nunca. Mi hermano no dijo nada durante una hora entera, y eso no había pasado nunca. En el camino a casa dormimos una noche en un buen hotel, con ducha y una cama blanda. Ninguno de los dos podía dormir. Hay demasiado silencio, dijo mi hermano. ¿Dónde están las vacas?
 r Queridos huéspedes, ¡bienvenidos a nuestro pequeño hotel junto al mar! El desayuno es de siete a diez en la sala de la ventana grande. Si quieren ver salir el sol, pidan en recepción un termo de café, es gratis. La playa está a tres minutos. Lávense la arena de los pies antes de entrar, por favor; al lado de la puerta hay un grifo. Les prestamos tumbonas y bicicletas. El ferry a la isla sale a las nueve y a las dos, y el último vuelve a las seis. Si lo pierden, tendrán que pasar la noche con los pájaros. No den de comer a nuestra gaviota Óscar, por favor, aunque parezca triste. Ya ha comido, como siempre. El último día necesitamos la llave de la habitación antes de las once. Sus maletas pueden quedarse más tiempo, y ustedes también, si nos ayudan en la cocina.
 h Buenas noches. Hemos reservado una habitación. ¿A qué nombre? Bauer. Un momento. No los encuentro. Bauer, con B. ¿Para hoy? Sí, dos noches, una habitación doble con vistas al mar. Lo siento, aquí no hay nada. ¡Pero tengo un correo! ¿Puedo verlo? Aquí tiene. Ah. Esto es para el Hotel Sol. Sí. Nosotros somos el Hotel Luna. Oh. ¿Y dónde está el Hotel Sol? En España. ¿En España? ¡Pero estamos en Portugal! Sí. ¡Tom! ¡Tú hiciste la reserva! ¡Tú conducías! ¿Le queda quizás alguna habitación? Estamos completos. Oh, no. Pero mi madre vive al lado. Tiene una habitación con vistas. ¿Al mar? A sus gallinas. Nos la quedamos. ¿El desayuno está incluido? Los huevos no podrían ser más frescos.
+
+u introduce
+w Alemania; Francia; España; Italia; Gran Bretaña; Polonia; Turquía; China; Japón; la India; Rusia; Brasil
+w quién; dónde; cómo; cuándo; por qué; cuál; el turista/los turistas; la ciudadanía/las ciudadanías; Europa; África; Asia; el mundo/los mundos
+g Ser, and saying no | Ser says who you are and where you are from: soy, eres, es, somos, son. Estar says where you are: estamos en Polonia. Put no before the verb to say no: no soy de Italia.
+s No soy de Italia. | soy | estoy, eres | Where you are from takes ser: soy.
+s Ella es de Japón. | es | está, eres | Where she is from takes ser: es.
+s ¿Eres turista? | Eres | Estás, Es | You are, who you are: eres.
+s Ahora estamos en Polonia. | estamos | somos, están | Where you are now takes estar: estamos.
+s Ellos son de la India. | son | están, es | More than one: son.
+s Él no es mi amigo. | no | nada, nunca | To say no, before the verb: no.
+s ¿Quién es ese? | Quién | Qué, Dónde | A question about a person: quién.
+s No estás solo aquí. | estás | eres, está | How somebody is at the moment: estás.
+r ¡Buenos días! Me llamo Kenji y soy de Japón. No soy turista. Ahora vivo en Polonia, en Varsovia. Hablo japonés e inglés, y un poco de polaco. Esta es mi amiga Rosa. Es de Brasil. No está aquí de vacaciones, es estudiante. Su ciudad es muy grande. Mi ciudad es pequeña. Hoy hace frío en Varsovia. Rosa dice: ¡En Brasil nunca hace tanto frío! No somos de Europa, pero ahora esta es nuestra casa.
+r Nombre: Maria Costa. País: Italia. Ciudad: Roma. Edad: 28. Idiomas: italiano, inglés y un poco de francés. Teléfono: 555 0142. ¿Por qué está usted aquí? Estoy aquí porque quiero aprender el idioma y porque mi hermana vive en esta ciudad. ¿Cuánto tiempo quiere quedarse? Un año. ¿Dónde vive ahora? Vivo con mi hermana. Su piso es pequeño, pero está cerca de la escuela. ¿A quién podemos llamar? A mi hermana. Se llama Laura.
+h ¡Hola! ¿Es nuevo aquí? Sí, soy Omar. Hola, Omar, soy Eva. ¿De dónde es? Soy de Turquía. ¿Y usted? ¿Es de aquí? No, soy de España, pero ahora vivo aquí. ¿Quién es ese? Es mi hijo. Se llama Leo. ¿Cuántos años tiene? Tiene seis años. ¡Mi hija también tiene seis años! ¿De verdad? ¿Cómo se llama? Se llama Ela. ¡Qué bien! Entonces Leo no está solo aquí.
+
+u family
+w los padres; los abuelos; el marido/los maridos; la esposa/las esposas; los gemelos; divorciado; soltero; enamorado; juntos; solo; amar; la madrastra/las madrastras
+w simpático; hermoso; feo; gordo; mono; el hámster/los hámsteres; el pez de colores/los peces de colores; el loro/los loros; la tortuga/las tortugas; relajado; hablador; dramático
+g My, your, his, her | Mi, tu and su stay the same for a man and a woman and take s for more than one: mis padres, tus hijos. Su is his, her, their and your with usted. Nuestro changes to nuestra, nuestros, nuestras.
+s Mi mujer es de China. | Mi | Mis, Me | One person, before the noun: mi.
+s ¿Es este tu marido? | tu | tus, tú | Before one noun: tu.
+s Sus padres están divorciados. | Sus | Su, Se | More than one: sus padres.
+s Su perro es viejo y gordo. | Su | Sus, Suyo | One dog: su.
+s Nuestros abuelos viven solos. | Nuestros | Nuestro, Nuestras | Los abuelos: nuestros.
+s Su loro habla inglés. | habla | hablo, hablan | One parrot: habla.
+s Mi hermano ama a tu hermana. | a | de, en | Before a person as the object: a.
+s Vuestros hijos son muy simpáticos. | Vuestros | Vuestro, Vuestras | Los hijos, talking to several friends: vuestros.
+r Lara y Nora son gemelas. Tienen diez años. Lara es ruidosa, Nora no. A Lara le encanta el fútbol, a Nora le encantan sus libros. Lara tiene un hámster. Se llama Rey, y es muy pequeño. Nora tiene una tortuga. Se llama Cohete, y es muy lenta. Sus padres están divorciados. De lunes a viernes las niñas viven con su madre, y el fin de semana están con su padre. El hámster y la tortuga van también, en dos cajas pequeñas. Su padre dice: Tengo dos hijas y un zoo.
+r Mi abuela tiene 74 años y vive sola. Mi abuelo está muerto. Ella tiene un piso pequeño, un loro y muchos amigos. El domingo llama a mi madre. Dice: ¡Estoy enamorada! Se llama Hugo. Tiene 76 años, es muy simpático y cocina bien. Mi madre no dice nada. Mi padre no dice nada. El loro dice: ¡Hugo! ¡Hugo! Ahora todos conocemos a Hugo. Viene a nuestra casa el domingo, con una tarta grande. Mi abuela está feliz, y el loro también. Le encanta la tarta.
+h ¿Es esta tu familia? Sí, es la boda de mi hermana. ¡Qué guapa! ¿Y quién es ese? Es su marido, Jan. Es simpático, pero solo habla polaco. ¿Tu hermana habla polaco? Ni una palabra. ¿Y cómo hablan? Con las manos y con amor. ¿Y el hombre mayor de aquí a la izquierda? Es nuestro abuelo. ¿Está solo? No, mi abuela tiene la cámara. No sale en ninguna foto.
+
+u home
+w el sofá/los sofás; el armario/los armarios; la nevera/las neveras; la ducha/las duchas; el inodoro/los inodoros; el televisor/los televisores; la sala de estar/las salas de estar; el dormitorio/los dormitorios; el comedor/los comedores; la bañera/las bañeras; el garaje/los garajes; el jarrón/los jarrones
+w debajo; encima; dentro; fuera; arriba del todo; moderno; acogedor; luminoso; la terraza/las terrazas; el desván/los desvanes; los muebles; práctico
+g There is, and where | Hay means there is and there are: hay un sofá, hay dos sillas. Está and están say where a known thing is: la lámpara está encima de la mesa. No hay means there is none.
+s Hay un sofá en la sala de estar. | Hay | Es, Está | There is: hay.
+s Hay dos sillas en la terraza. | en | a, de | Where something is: en.
+s El gato está debajo de la cama. | está | es, hay | Where it is: está.
+s Aquí no hay ducha. | hay | es, está | There is none: no hay.
+s ¿Hay una nevera en la cocina? | una | un, la | La nevera: una.
+s La lámpara está encima de la mesa. | de | a, en | Above something: encima de.
+s Hay muchos libros en el dormitorio. | muchos | mucho, muy | More than one book: muchos.
+s Nuestro perro duerme fuera. | duerme | duermo, duermen | He sleeps: duerme.
+r Mi piso tiene solo una habitación, pero es moderno y luminoso. Hay una cama, una mesa y dos sillas. La cama es también el sofá. La mesa es también mi oficina. La nevera está debajo de la ventana, y el televisor está encima de la nevera. Hay un baño pequeño con ducha. No hay bañera. No tengo armario, mi ropa está debajo de la cama. ¿Dónde está la cocina? Hay una cocina de gas al lado de la puerta. Por la mañana me siento en mi cama, y estoy en la cocina, en la sala de estar y en la oficina. ¡Es muy práctico!
+r ¡Una casa para una familia grande! Abajo hay una sala de estar, un comedor y una cocina grande con muebles nuevos. Arriba hay cuatro dormitorios y dos baños, uno con ducha y uno con bañera. Hay un garaje para dos coches y una terraza con jardín. La casa es vieja, pero las ventanas son nuevas. Aquí hay mucha tranquilidad: no hay tiendas, no hay autobús y no hay vecinos. En el desván vive un hombre mayor. Es muy simpático, y viene con la casa.
+h ¿Dónde está mi móvil? ¿Está en la mesa? No, en la mesa solo hay una taza. ¿Está debajo del sofá? No, pero hay una manzana vieja debajo del sofá. ¿Está en el baño? No. Espera, te llamo. ¿Lo oyes? ¡Sí! ¡Está en la cocina! ¿Dónde? En la nevera, al lado del queso. ¡En la nevera! ¿Y por qué está la leche en tu escritorio?
+
+u food
+w la mermelada/las mermeladas; el azúcar; la sal; la taza/las tazas; el platito/los platitos; el zumo/los zumos; el jamón/los jamones; la salchicha/las salchichas; el pan tostado; el muesli; el cacao; la limonada/las limonadas
+w el almuerzo/los almuerzos; la cena/las cenas; el pescado/los pescados; la pasta; la patata/las patatas; el tomate/los tomates; el vino/los vinos; la cerveza/las cervezas; el restaurante/los restaurantes; sediento; las patatas fritas; la hamburguesa/las hamburguesas
+g No beer, no fish | Spanish has no word for some or any: bebo té, no como pescado. Quisiera and me gustaría are polite ways to order. Necesitar needs no other word: necesitamos patatas.
+s No bebo cerveza. | bebo | bebe, beber | I drink: bebo.
+s Ella no come pescado. | come | como, comen | She eats: come.
+s ¿Quiere un poco de té? | Quiere | Quieres, Quiero | Polite, with usted: quiere.
+s Necesitamos patatas y tomates. | Necesitamos | Necesitan, Necesito | We need: necesitamos.
+s No hay azúcar en mi café. | en | a, de | Inside the coffee: en.
+s ¿Tiene zumo de naranja? | de | con, en | What the juice is made of: de.
+s Mi hijo quiere patatas fritas todos los días. | quiere | quiero, quieren | He wants: quiere.
+s Quisiera la pasta, por favor. | Quisiera | Quiso, Querer | The polite way to order: quisiera.
+r Por la mañana no tengo hambre. Bebo solo una taza de café, sin azúcar y sin leche. A las once tengo mucha hambre, y como pan tostado con mermelada en la oficina. Para el almuerzo como una sopa o un bocadillo. Mi compañera Ina come pescado todos los días, y nuestra oficina lo sabe. Por la noche cocino con mi marido. Él no come carne, y a mí no me gustan los tomates. Así que comemos pasta con queso. El viernes vamos a un restaurante. Allí él toma la sopa de tomate, y yo tomo una hamburguesa, y los dos estamos felices.
+r Almuerzo en casa de Paul. Hoy: sopa de tomate con pan, cuatro euros. Pescado con patatas, once euros. Pasta con jamón y queso, nueve euros. Hamburguesa con patatas fritas, diez euros. Para niños: una salchicha pequeña con patatas fritas, cinco euros. Tarta del día, tres euros. Para beber: agua, dos euros. Limonada o zumo, tres euros. Cerveza, cuatro euros. Una copa de vino, cinco euros. Abrimos de doce a tres. No tenemos pizza. Por favor, no le pidan pizza a Paul.
+h Buenas noches. ¿Qué quieren beber? Un agua y una cerveza, por favor. ¿Y para comer? Quisiera el pescado, por favor. Lo siento, hoy no hay pescado. Entonces la pasta con jamón. No hay jamón. ¿Tiene patatas? Sí, patatas tenemos. ¿Con qué? Con patatas. Bueno, entonces patatas con patatas para mí. ¿Y para su mujer? Ella se va a casa. En casa tiene queso.
+
+u time
+w la mañana/las mañanas; las primeras horas de la tarde; despertarse; ducharse; cepillarse los dientes; peinarse; comenzar; terminar; a veces; normalmente; todos los días; luego
+w la hora/las horas; el minuto/los minutos; el segundo/los segundos; el reloj de pulsera/los relojes de pulsera; el despertador/los despertadores; y media; hasta; temprano; exactamente; más o menos; antes de; después de
+g Me, te, se with daily verbs | Many daily verbs need a small word: me despierto, te despiertas, se despierta. A las goes with the clock: a las seis. Only one o'clock is a la una. Nunca can stand before the verb.
+s Siempre me despierto a las seis. | me | te, se | I wake up: me despierto.
+s Él nunca desayuna. | desayuna | desayuno, desayunan | He has breakfast: desayuna.
+s Normalmente cenamos a las siete. | las | la, los | The clock, more than one: a las.
+s ¿Trabajas a menudo el fin de semana? | Trabajas | Trabaja, Trabajo | You work: trabajas.
+s A veces ella llega tarde a casa. | llega | llego, llegan | She arrives: llega.
+s Mi clase empieza a las nueve y media. | media | medio, mitad | Half past: y media.
+s Leo antes de dormir. | de | que, a | Before doing something: antes de.
+s La película termina a las once. | termina | termino, terminan | It ends: termina.
+r Mi día empieza cuando vuestro día termina. Soy enfermera y trabajo por la noche. A las nueve de la noche me despierto. Me ducho, me cepillo los dientes y desayuno. Mi marido cena a la misma hora. A las diez voy al trabajo. Normalmente la noche es tranquila, pero a veces no tengo descanso. A las seis de la mañana termina mi trabajo. Voy a casa en coche, y mi marido se levanta. Tomamos un café juntos. Para mí es de noche, para él es de mañana. Luego me voy a la cama y duermo hasta las dos de la tarde.
+r Ben tiene cinco despertadores. El primero está en la mesa. Son las seis, y Ben duerme. El segundo está debajo de la cama. Son las seis y cinco, y Ben duerme. El tercero está en la cocina, el cuarto está en el baño y el quinto está fuera, en la terraza. A las seis y media suenan todos, y toda la casa se despierta: sus vecinos, los hijos de los vecinos y un perro. Solo Ben duerme. A las siete llama su madre. Ben, dice, es domingo. Bien, dice Ben, y duerme hasta las diez.
+h ¿Tienes tiempo mañana? ¿A qué hora? A las ocho de la mañana. ¿A las ocho? Nunca estoy despierto antes de las nueve. ¿Entonces a las nueve? A las nueve me ducho y me cepillo los dientes. ¿A las diez? A las diez desayuno. Dura una hora. ¿A las once? A las once estoy cansado. ¿Cansado? ¿Después del desayuno? Sí, siempre. ¿Y a las doce? A las doce está bien. Podemos almorzar juntos.
+
+u freetime
+w dar un paseo; ver la televisión; esquiar; pescar; hacer footing; pasear en bici; ir de camping; salir; hacer yoga; los bolos; contar chistes; la sauna/las saunas
+w el piano/los pianos; el violín/los violines; el tambor/los tambores; el ajedrez; las cartas; el baloncesto; el voleibol; el concierto/los conciertos; la canción/las canciones; la radio/las radios; el juego/los juegos; el circo/los circos
+g Gustar, querer, poder | Me gusta means it pleases me: me gusta cocinar, a mi hermana le gusta cocinar. After querer, poder and saber the second verb keeps its basic form. Saber is for what you have learned.
+s A mi hermana le gusta cocinar. | le | la, se | It pleases her: le gusta.
+s Quiero salir esta noche. | salir | salgo, sale | After quiero, the basic form.
+s ¿Sabes esquiar? | Sabes | Conoces, Sabe | You know how to: sabes.
+s Le gustaría tocar el piano. | tocar | jugar, toca | To play an instrument: tocar.
+s No nos gusta ver la televisión. | nos | nuestro, les | It does not please us: no nos gusta.
+s Saben jugar muy bien al ajedrez. | al | el, a | A game, el ajedrez: jugar al.
+s ¿Quieres dar un paseo? | dar | hacer, das | To go for a walk: dar un paseo.
+s Me gusta escuchar la radio. | escuchar | escucho, escucha | After me gusta, the basic form.
+r Mi hermano Finn tiene una afición nueva cada semana. El lunes quiere tocar el violín. El miércoles ya no le gusta el violín, y nuestros vecinos están felices. El jueves quiere esquiar, pero es verano. El viernes hace yoga diez minutos y duerme dos horas. El fin de semana va de camping al jardín, con una radio, una pizza y el televisor. Yo solo tengo una afición. Me gusta jugar al ajedrez. Finn no sabe jugar al ajedrez. Dice: Hay que estar sentado demasiado tiempo.
+r ¿Quiere hacer más cosas en su tiempo libre? ¡Venga a nuestro club! El lunes jugamos al voleibol. El martes puede aprender a bailar. El miércoles por la noche jugamos a las cartas y al ajedrez. El jueves hay yoga, pero traiga calcetines calientes, la sala está fría. El viernes hacemos una tarta juntos, y luego nos la comemos. El sábado hay un concierto: nuestro grupo de tambores toca sus tres canciones. El club cuesta diez euros al mes. La primera semana no cuesta nada. ¿No sabe cantar y no sabe bailar? No hay problema. Nosotros tampoco.
+h ¿Sabes tocar la guitarra? Sí, un poco. ¿Y el piano? No, pero mi hermana sabe tocar el piano. ¡Muy bien! Queremos formar un grupo. ¿Quién sabe cantar? A mi hermano le gusta cantar. ¿Canta bien? Canta fuerte. ¿Y tú qué tocas? Toco el tambor. ¿Lo tocas bien? No, pero lo toco rápido. ¿Cuándo es el primer concierto? Mañana. ¿Mañana? ¡Pero no tenemos canciones! Entonces tocamos una canción, durante dos horas.
+
+u city
+w la calle/las calles; el aeropuerto/los aeropuertos; el centro comercial/los centros comerciales; la comisaría/las comisarías; el aparcamiento/los aparcamientos; la mezquita/las mezquitas; el templo/los templos; el edificio/los edificios; la heladería/las heladerías; la discoteca/las discotecas; el bar de tapas/los bares de tapas; la oficina de turismo/las oficinas de turismo
+w el taxi/los taxis; allí; conducir; el metro de distancia/los metros de distancia; el kilómetro/los kilómetros; la puerta de salida/las puertas de salida; la esquina de la calle/las esquinas de la calle; el camino/los caminos; cerca; allá enfrente; a través de; la escalera mecánica/las escaleras mecánicas
+g Telling the way | To a stranger, use the usted form: tome, vaya, espere. To say no: no gire. Por goes through a place, a goes to it. A and el become al: al aeropuerto.
+s Tome la segunda calle a la izquierda. | Tome | Tomas, Tomar | To a stranger: tome.
+s Vaya por el parque. | por | para, en | Through it: por.
+s No gire a la derecha aquí. | gire | gira, girar | Do not, to a stranger: no gire.
+s Espere en la esquina, por favor. | en | a, de | Where you wait: en.
+s ¿Hay un aparcamiento cerca de aquí? | Hay | Está, Es | Is there: hay.
+s La salida está allí. | está | es, hay | Where it is: está.
+s Al aeropuerto, por favor. | Al | El, A | A and el become al.
+s Pregunte en la oficina de turismo. | Pregunte | Pregunta, Preguntar | To a stranger: pregunte.
+r Queridos amigos: mi fiesta es el sábado a las ocho. Este es el camino a mi piso: Tomad el autobús 12 en la estación y bajad en el hospital. ¡No entréis en el hospital! Seguid todo recto y tomad la segunda calle a la derecha. Hay una heladería en la esquina. No comáis helado, tengo tarta. Id por el parque, pero con cuidado: los patos tienen hambre. Detrás del parque hay un edificio amarillo. No es mi casa. Mi casa es la pequeña de al lado. Mi nombre está en la puerta. ¡Hasta el sábado! Mia
+r ¡Buenos días y bienvenidos! Empiecen el día en el puente viejo. Desde allí pueden ver el río, la gran mezquita y el templo. Luego sigan el río durante diez minutos hasta la calle del Mercado. Coman algo en el bar de la esquina: es pequeño, pero muy bueno. Por la tarde tomen un taxi al parque o vayan a pie, solo es un kilómetro. Por la noche hay música en la vieja estación. Hoy ya no es una estación, es una discoteca. El último autobús sale a las once. La oficina de turismo está abierta hasta las seis y tiene planos en nueve idiomas.
+h Buenas noches, ¿adónde quiere ir? Al aeropuerto, por favor. ¡Rápido! ¿A qué aeropuerto? ¿Hay más de uno? Sí, dos. Uno está cerca, el otro está a cincuenta kilómetros. No lo sé. Mi avión sale a las nueve. Mire su billete. Aquí está. Ah, este es el aeropuerto que está cerca. ¡Bien! ¡Entonces conduzca, por favor! No necesitamos un taxi. ¿Por qué no? Está allí. ¿Lo ve? Vaya por el aparcamiento, son doscientos metros.
+
+u travel
+w el buque/los buques; la barca/las barcas; el asiento/los asientos; la llegada/las llegadas; el piloto/los pilotos; el viaje/los viajes; el mapa/los mapas; partir; la habitación de hotel/las habitaciones de hotel; el conductor de autobús/los conductores de autobús; la vía/las vías; la parada de taxis/las paradas de taxis
+w el sol; caluroso; templado; el lago/los lagos; el río/los ríos; el árbol/los árboles; la flor/las flores; el cielo/los cielos; la estrella/las estrellas; la luna; el norte; el sur
+g How you travel and where to | En names the vehicle: en tren, en bicicleta. A says where to, de where from. Ir a with another verb is a plan: vamos a viajar. The weather takes hace: hace calor.
+s Vamos al lago en bicicleta. | en | por, con | The vehicle: en bicicleta.
+s El barco viene de Italia. | viene | vengo, vienen | It comes: viene.
+s En el sur hace calor. | hace | es, está | The weather: hace calor.
+s ¿Cómo vas al trabajo? | vas | va, vamos | You go: vas.
+s El tren sale de la vía dos. | sale | salgo, salen | It leaves: sale.
+s Viajo con mis padres. | mis | mi, mí | More than one: mis padres.
+s Hoy brilla el sol. | brilla | brillo, brillan | It shines: brilla.
+s Vuelan de Berlín a Roma. | a | en, por | Where they are going: a.
+r Lunes: Por fin estamos en el lago. El viaje ha sido largo, pero la habitación del hotel es bonita y brilla el sol. Martes: Llueve. Jugamos a las cartas. Miércoles: Llueve. Jugamos a las cartas. No me gustan las cartas. Jueves: ¡No llueve! Vamos a la isla en barco. El agua está caliente, el cielo es azul y hay flores por todas partes. Por la noche vemos la luna y mil estrellas. Viernes: Volvemos a casa en tren. Brilla el sol, claro. Hace mucho calor, y mi marido dice: El año que viene vamos al sur.
+r El tren al norte sale hoy de la vía nueve, no de la vía dos. Salida: 10:15. El viaje dura tres horas. En el tren hay un restaurante, pero hoy solo hay café. El tren a la costa sale a las once de la vía cuatro. Por favor, lleven sus maletas con ustedes. Fuera, a la izquierda, hay una parada de taxis. El autobús al aeropuerto sale cada veinte minutos. El conductor del autobús no vende billetes: cómprenlos aquí, por favor. El reloj de la salida va mal. Lo sabemos. Dos veces al día va bien.
+h Dos billetes a la costa, por favor. ¿A qué costa? ¿Al norte o al sur? ¿Dónde hace calor? En el sur. ¡Entonces al sur! ¿En tren o en autobús? ¿Cuánto tarda el tren? Cinco horas. ¿Y el autobús? Once horas. ¿Cuánto cuesta el tren? Noventa euros. ¿Y el autobús? Treinta. Bueno, entonces tomamos el autobús. El autobús sale a las seis de la mañana. ¿De la mañana? Entonces tomamos el tren.
+
+u health
+w la nariz/las narices; la boca/las bocas; el pie/los pies; la cara/las caras; el labio/los labios; la barbilla/las barbillas; la frente/las frentes; la mejilla/las mejillas; la uña/las uñas; la sangre; el corazón/los corazones; el cuerpo/los cuerpos
+w la gripe; la ambulancia/las ambulancias; el dentista/los dentistas; la tirita/las tiritas; estornudar; la inyección/las inyecciones; embarazada; mejor; la sala de espera/las salas de espera; acostarse; la cama de hospital/las camas de hospital; estar resfriado
+g What hurts, and good advice | Me duele means it hurts me: me duele el pie, me duelen los pies. Deberías gives advice. To a friend: ve, bebe; no: no vayas. To a stranger: vaya, abra.
+s Me duelen los pies. | duelen | duele, duelo | More than one foot: duelen.
+s Deberías beber mucha agua. | beber | bebes, bebe | After deberías, the basic form.
+s No vayas hoy al trabajo. | vayas | vas, ve | Do not, to a friend: no vayas.
+s Hoy se siente mejor. | mejor | bien, bueno | More than well: mejor.
+s Está resfriado y estornuda todo el día. | todo | toda, todos | El día: todo el día.
+s Abra la boca, por favor. | Abra | Abres, Abrir | To a stranger: abra.
+s No deberías fumar. | fumar | fumas, fuma | After deberías, the basic form.
+s Me siento muy cansado. | siento | siente, sentir | I feel: me siento.
+r Hay seis personas en la sala de espera. Un hombre tiene la nariz roja y estornuda cada minuto. Una mujer está embarazada y lee un libro sobre nombres. Un niño tiene una tirita en la frente. Está feliz, porque hoy no tiene que ir a la escuela. Una mujer mayor no tiene nada. No está enferma. Viene todos los lunes, porque las sillas son buenas y la gente es simpática. ¿Y yo? Me duele el pie, pero no quiero una inyección. La doctora abre la puerta. ¿Quién es el siguiente? Todos miramos al hombre de la nariz roja. Él dice: ¡No, no, por favor, después de usted!
+r ¿Está resfriado? ¿Tiene la nariz roja y la cabeza caliente, y se siente fatal? Estos son los consejos de mi abuela. Quédese en la cama, pero no todo el día. Beba mucho té caliente con limón. Coma sopa por la mañana, al mediodía y por la noche. No vaya al trabajo: sus compañeros no quieren su resfriado. Debería dormir mucho y mirar poco el móvil. No debería beber cerveza fría. ¿Tiene fiebre desde hace más de tres días? Entonces llame al médico. Sin médico, un resfriado dura una semana. Con médico, dura siete días.
+h Buenos días. Abra la boca, por favor. Aaah. ¿Qué diente le duele? Aah aah. ¿Este? ¡Aah! Ya veo. ¿Desde cuándo le duele? Aah aah aah. ¿Desde ayer? ¡Aah! Bien. ¿Come mucho azúcar? Aah. ¿Poco o mucho? Mucho, creo. ¿Quiere una inyección? ¡Nnn! No tenga miedo. Ahora puede cerrar la boca. Gracias. Es el otro diente. A la izquierda.
+
+u work
+w el correo electrónico/los correos electrónicos; la carpeta/las carpetas; el ordenador portátil/los ordenadores portátiles; imprimir; el ingeniero/los ingenieros; el periodista/los periodistas; el pintor/los pintores; el viaje de negocios/los viajes de negocios; la tarjeta de visita/las tarjetas de visita; el clip/los clips; el arquitecto/los arquitectos; el taxista/los taxistas
+w el aula/los aulas; el alumno/los alumnos; el catedrático/los catedráticos; enseñar; fácil; la palabra/las palabras; la frase/las frases; el texto/los textos; preguntar; la respuesta/las respuestas; la escuela de idiomas/las escuelas de idiomas; la gramática/las gramáticas
+g Question words | A question word always has an accent: dónde, quién, qué, cuándo, cómo. Cuánto changes with its noun: cuántos compañeros, cuántas palabras. The verb follows straight after it.
+s ¿Dónde trabaja usted? | Dónde | Quién, Donde | A question about a place, with an accent: dónde.
+s ¿Quién es el nuevo jefe? | Quién | Qué, Cuál | A question about a person: quién.
+s ¿Por qué aprendes este idioma? | qué | que, quién | Asking for the reason: por qué.
+s ¿Cuándo empieza el curso? | Cuándo | Cuánto, Cuando | A question about the time: cuándo.
+s ¿Qué hace tu padre? | hace | hago, haces | He does: hace.
+s ¿Cuántos compañeros tienes? | Cuántos | Cuánto, Cuántas | Los compañeros: cuántos.
+s ¿Qué palabra es nueva? | nueva | nuevo, nuevas | La palabra: nueva.
+s ¿Cómo se escribe esta palabra? | se | te, lo | How people write it: se escribe.
+r Soy la nueva ingeniera de una empresa pequeña. El lunes recibo un ordenador portátil, una silla y cien correos electrónicos. El martes conozco cuatro nombres. El miércoles quiero imprimir un texto, pero la impresora no funciona. Un compañero dice: Los miércoles nunca funciona. El jueves le pregunto a mi jefa: ¿Dónde está mi oficina? Ella dice: ¿Dónde está su silla? Esa es su oficina. El viernes hay tarta, porque es el cumpleaños de un compañero. Ahora conozco todos los nombres, porque todos vienen cuando hay tarta. El trabajo no es fácil, pero me gusta estar aquí.
+r ¿Quiere aprender un idioma nuevo? Nuestra escuela de idiomas está en el centro, al lado del banco. Tenemos cursos por la mañana, por la tarde y por la noche. Los grupos son pequeños: solo ocho personas en un aula. Nuestros profesores hablan despacio, y usted puede preguntarlo todo dos veces. Aprende palabras nuevas con canciones, juegos y textos cortos. ¿Gramática? Sí, un poco, pero no duele. Un curso dura diez semanas y cuesta 200 euros. La primera clase es gratis. ¡Venga el lunes a las seis, pregunte por la señora Lind y traiga a un amigo!
+h ¿Y usted a qué se dedica? Soy pintor. ¡Qué interesante! ¿Dónde trabaja? Mañana, en su cocina. ¿En mi cocina? Sí, usted es la señora Berg, ¿no? Sí. Mañana pinto su cocina. ¡Ah! ¡Es ese tipo de pintor! Sí. De blanco, no cuadros. ¿Y usted a qué se dedica? Enseño. Soy profesora en la universidad. ¿Qué enseña? Historia de la pintura.
+
+u past
+w venir; dar; tomar; pensar; saber; mostrar; decir; conseguir; poner; convertirse en; oír; irse
+w el año pasado; el mes pasado; anoche; ayer por la noche; hace un mes; ya; mucho tiempo; la excursión/las excursiones; maravilloso; terrible; interesante; la diversión
+g The past of some busy verbs | Some verbs change completely in the past: ser and ir are fui, fue; estar is estuve, tener tuve, decir dije. Era, tenía and había describe how things were.
+s Anoche él llegó tarde a casa. | llegó | llega, llegar | Over and done: llegó.
+s Mi abuela me dio un libro. | dio | da, dar | Over and done: dio.
+s El año pasado estuve en Italia. | estuve | estoy, estuvo | I was in a place: estuve.
+s ¿Dónde estabas ayer por la noche? | estabas | estaba, estás | You were: estabas.
+s Ella tomó el último autobús. | tomó | tomo, toma | She, over and done: tomó.
+s No dijeron nada. | nada | algo, nunca | Not anything: no and nada.
+s La excursión fue maravillosa. | fue | es, fui | Over and done: fue.
+s No teníamos dinero. | teníamos | tenemos, tenían | We had: teníamos.
+r El año pasado llegué a esta ciudad. No conocía a nadie. La primera noche tenía hambre, pero no sabía la palabra para pan. Entré en una tienda pequeña y le mostré a la mujer una foto de pan en mi móvil. Ella se rio y me dio pan, queso y una manzana. ¿Cuánto es?, pregunté. Era la única frase que sabía. Ella dijo un número, pero no lo entendí. Así que le di todas mis monedas. Tomó dos y me devolvió las otras. Ahora sé la palabra para pan, y lo compro allí todos los días. Se llama Irina.
+r Ayer fue un día terrible. Me levanté tarde, porque mi despertador no funcionó. En casa no había café. Fui al autobús, pero el autobús ya no estaba. Así que tomé un taxi. El taxista era muy simpático, pero no sabía el camino. A las diez llegué a la oficina, y no había nadie. Ni compañeros, ni jefe. Entonces lo vi en mi ordenador: era sábado. Fui a una cafetería, bebí un café grande y comí dos trozos de tarta. Al final, el día fue maravilloso.
+h ¿Qué tal la excursión de ayer? ¡Maravillosa! Estuvimos en un lago. ¿Hacía calor? No, hacía mucho frío. ¿Nadasteis? No, pero Karl sí. Se cayó de la barca. ¡Oh, no! ¿Y tú qué hiciste? Hice una foto. ¿Y luego? Luego le di mi abrigo. ¿Dijo gracias? No, dijo: Enséñame la foto. ¿Y? Es una foto muy buena. Se la enseñó a todo el mundo.
+
+u dates
+w enero; febrero; marzo; abril; mayo; junio; julio; agosto; septiembre; octubre; noviembre; diciembre
+w el cumpleaños/los cumpleaños; la tarta de cumpleaños/las tartas de cumpleaños; la tarjeta de cumpleaños/las tarjetas de cumpleaños; nacer; feliz cumpleaños; el Año Nuevo; la Navidad; la Pascua; el Ramadán; el carnaval/los carnavales; la fecha de nacimiento/las fechas de nacimiento; la Nochevieja
+w esta semana; este mes; este año; la próxima semana; el próximo mes; al principio; en el medio; al final; cuánto tiempo; con qué frecuencia; una vez; dos veces
+g In May, on Monday, at five | En goes with months and seasons: en mayo, en invierno. A day takes el: el lunes, el viernes por la noche. A las goes with the clock. Months and days have no capital letter.
+s Mi cumpleaños es en mayo. | en | el, a | A month: en.
+s En agosto estamos de vacaciones. | de | en, por | On holiday: de vacaciones.
+s El curso empieza el lunes. | el | en, al | A day: el lunes.
+s En invierno anochece a las cinco. | las | la, los | The clock: a las cinco.
+s Nací en marzo. | Nací | Nació, Nacer | I was born: nací.
+s La fiesta es el viernes por la noche. | por | en, a | A part of the day: por la noche.
+s En noviembre llueve a menudo. | llueve | llover, lluvia | It rains: llueve.
+s Se casaron en junio. | casaron | casan, casó | They, over and done: se casaron.
+g When, how long, how often | Cuándo asks for a point in time, cuánto tiempo for a length and cuántas veces for a number of times. Voy a with the basic form is a plan: voy a viajar.
+s ¿Cuándo es tu cumpleaños? | Cuándo | Cuánto, Dónde | A question about the time: cuándo.
+s ¿Con qué frecuencia visitas a tus padres? | a | de, en | Before a person as the object: a.
+s ¿Cuánto tiempo duran las vacaciones? | tiempo | hora, vez | A length of time: cuánto tiempo.
+s Voy a nadar dos veces por semana. | veces | vez, tiempos | More than one time: veces.
+s El próximo mes voy a España. | próximo | próxima, pasado | The one after this, el mes: próximo.
+s Él llama una vez al año. | al | el, en | In each year: al año.
+s ¿Qué haces la próxima semana? | próxima | próximo, pasada | La semana: próxima.
+s Nuestro hijo cumple diez años este año. | cumple | cumplo, cumplen | He turns ten: cumple diez años.
+r En enero todos estamos cansados. En febrero es el cumpleaños de mi hermana, y en marzo el de mi padre. En abril nadie cumple años, y todos ahorramos dinero. En mayo hay tres cumpleaños en una semana: el de mi madre, el de mi tío y el del perro. El verano es tranquilo. En junio vamos a la playa, en julio estamos en casa, y en agosto hace demasiado calor para una tarta. En septiembre es el cumpleaños de mi hermano, en octubre el de mi abuela. En noviembre no necesitamos tarta, solo té. Y en diciembre hay tanta tarta que en enero estamos cansados otra vez.
+r El señor Holm nació el 29 de febrero. Ese día existe solo una vez cada cuatro años. Los otros años no tiene cumpleaños. ¿Qué hace entonces? Algunos amigos lo llaman el 28 de febrero, otros amigos lo llaman el 1 de marzo. Sus hijos dicen: Sin cumpleaños no hay tarta. Pero su mujer hace una tarta todos los años, y la hace a medianoche, exactamente entre los dos días. El señor Holm tiene ahora 60 años, pero solo ha tenido quince cumpleaños de verdad. Mi hija es mayor que yo, dice, y pone quince velas en la tarta.
+h ¡Feliz cumpleaños, abuelo! Gracias, pero mi cumpleaños es mañana. ¿Mañana? Hoy es tres de mayo. No, cariño, hoy es dos. ¡Oh! Entonces te llamo otra vez mañana. No, no, habla conmigo hoy también. ¿Cuántos años vas a cumplir? Ochenta. ¡Ochenta! ¿Y qué quieres de regalo? Un tambor. ¿Un tambor, abuelo? Sí. Tu tío te regaló uno cuando tenías seis años. Yo vivía al lado. Ahora me toca a mí.
+
+u cash
+w cien; mil; el millón/los millones; el número/los números; más que; menos que; más; menos; son; nada; solamente; todo
+w el euro/los euros; el dólar/los dólares; el céntimo/los céntimos; el monedero/los monederos; el cajero automático/los cajeros automáticos; la caja de la tienda/las cajas de la tienda; pobre; adinerado; en total; muchos; unos pocos; cuántos
+w la tienda/las tiendas; el chicle/los chicles; querer; necesitar; algo; otra cosa; el llavero/los llaveros; el mechero/los mecheros; el champú/los champús; el cepillo de dientes/los cepillos de dientes; el papel higiénico; el perfume/los perfumes
+g Numbers and more than one | More than one takes s or es: dos billetes, dos ciudades. Cien stays cien before a noun: cien euros. After un millón comes de. One thing cuesta, two things cuestan.
+s El bolso cuesta cien euros. | cuesta | cuestan, cuesto | One bag: cuesta.
+s Tres más cuatro son siete. | son | es, están | A sum: son.
+s Solo tengo veinte euros. | tengo | tiene, tener | I have: tengo.
+s Dos entradas cuestan treinta dólares. | cuestan | cuesta, costar | Two tickets: cuestan.
+s ¿Cuántas personas viven aquí? | Cuántas | Cuántos, Cuánta | Las personas: cuántas.
+s La ciudad tiene un millón de habitantes. | de | en, a | After un millón: de.
+s Necesitamos dos cepillos de dientes. | cepillos | cepillo, cepilla | More than one: cepillos.
+s Ella tiene muchos amigos. | muchos | mucho, muy | Los amigos: muchos.
+g This one, that one, which one | Este and esta are near you, ese and esa a little further, aquel and aquella far away. For more than one: estos, estas. Qué before a noun asks which one.
+s ¿Cuánto cuesta este champú? | este | esta, estos | El champú: este.
+s Este perfume es demasiado caro. | demasiado | mucho, muy | More than is good: demasiado.
+s Estos zapatos son baratos. | Estos | Este, Estas | Los zapatos: estos.
+s Aquel hombre es muy rico. | Aquel | Aquella, Aquello | Far away, el hombre: aquel.
+s Quisiera otra cosa. | otra | otro, una | La cosa, a different one: otra.
+s ¿Necesita una bolsa? | Necesita | Necesitas, Necesito | Polite, with usted: necesita.
+s ¿Qué llavero quiere? | Qué | Quién, Cómo | Which one, before a noun: qué.
+s Me llevo los dos, por favor. | los | las, unos | The one and the other: los dos.
+r En la esquina hay una tienda pequeña. La puerta es pequeña, el dueño es pequeño, y la tienda está llena. El señor Aziz tiene champú, papel higiénico, perfume, mecheros y trescientos llaveros. ¿Tiene pan?, pregunta la gente. Claro. ¿Tiene una tarjeta de cumpleaños? Claro. Ayer entró un hombre y preguntó: ¿Tiene un zapato izquierdo, solo el izquierdo? El señor Aziz pensó un minuto. Luego fue a la parte de atrás y volvió con un zapato izquierdo. ¿Cuánto cuesta?, preguntó el hombre. Diez euros. ¿Y el derecho? El señor Aziz sonrió. Ese cuesta cien.
+r El lunes escribí cuánto dinero gasté. El café de la mañana: tres euros. El billete de autobús: dos euros cincuenta. El almuerzo: nueve euros. Un café con mi compañero: tres euros, y otro para él, porque no tenía dinero. Por la tarde, un regalo para mi hermana: veinte euros. Luego solo necesitaba papel higiénico, pero la tienda tenía también una lámpara bonita. Papel higiénico: cuatro euros. Lámpara: treinta y cinco euros. En total son casi ochenta euros. El martes me quedé en la cama. No costó nada.
+h Buenos días. El champú cuesta tres euros, el cepillo de dientes cuesta dos euros y el pan cuatro. Son nueve euros en total, por favor. Aquí tiene, diez euros. Gracias. Ah, y este llavero, por favor. Tres euros. Entonces son doce euros. Aquí tiene dos euros más. Gracias. ¡Ah, y un mechero! Dos euros. ¿Necesita algo más? No, eso es todo. ¡Ah! ¿Sí? ¿Tiene una bolsa? ¿Para todo, o solo para el llavero?
+
+u wearing
+w los pantalones; la camisa/las camisas; la camiseta/las camisetas; la falda/las faldas; el vestido/los vestidos; el zapato/los zapatos; los vaqueros; la blusa/las blusas; la corbata/las corbatas; los pantalones cortos; la gorra/las gorras; las medias
+w el collar/los collares; el pendiente/los pendientes; la pulsera/las pulseras; el bolso de mano/los bolsos de mano; el bikini/los bikinis; las zapatillas de deporte; las sandalias; las zapatillas de casa; el traje/los trajes; el impermeable/los impermeables; la ropa interior; el camisón/los camisones
+w llevar puesto; la ropa; la moda/las modas; colorido; de cuadros; de lunares; deportivo; informal; azul oscuro; azul claro; de manga larga; a prueba de agua
+g Colours follow the noun | A colour stands after the noun and changes with it: un vestido rojo, los zapatos negros, mi blusa blanca. Verde and azul only take an ending for more than one: verdes, azules.
+s Necesito una camisa nueva. | nueva | nuevo, nuevas | La camisa: nueva.
+s Ella lleva un vestido rojo. | rojo | roja, rojos | El vestido: rojo.
+s Los zapatos negros son muy bonitos. | negros | negro, negras | Los zapatos: negros.
+s Él tiene una gorra verde. | verde | verdes, verdo | One cap: verde.
+s Estos pantalones son demasiado largos. | largos | largo, largas | Los pantalones: largos.
+s ¿Dónde está mi blusa blanca? | blanca | blanco, blancas | La blusa: blanca.
+s La falda azul es nueva. | azul | azules, azula | One skirt: azul.
+s No llevamos ropa vieja. | vieja | viejo, viejas | La ropa is one word in Spanish: vieja.
+g It, him, her, them | Lo, la, los and las stand before the verb: la compro, no los necesito. With a basic form they can hang on the end: quiere comprarlo. Me and nos mean me and us.
+s La chaqueta es bonita, me la llevo. | la | lo, las | La chaqueta: la.
+s Me gustan los zapatos, pero no los necesito. | los | lo, las | Los zapatos: los.
+s ¿Ves al hombre? Yo lo conozco. | lo | la, le | A man as the object: lo.
+s ¿Dónde están mis zapatillas? No las encuentro. | las | los, la | Las zapatillas: las.
+s El vestido es bonito, ella lo quiere comprar. | lo | la, los | El vestido: lo.
+s Esta es mi hermana. ¿La conoces? | La | Lo, Le | A woman as the object: la.
+s ¿Puedes ayudarme? | Puedes | Puede, Poder | You can: puedes.
+s Él nos llama. | nos | nosotros, os | We as the object: nos.
+r Tengo una chaqueta negra, y la llevo todos los días. La llevo al trabajo, al cine y al supermercado. Mi amiga Zoe tiene cuarenta chaquetas, y nunca sabe cuál quiere llevar. El sábado vino a mi casa con una bolsa grande. Dentro había diez chaquetas: una amarilla, una de lunares, una muy pequeña. Son para ti, dijo. Me puse la amarilla y me miré en el espejo. Parecía un plátano. Zoe se rio. Luego se puso mi vieja chaqueta negra. ¡Es perfecta!, dijo. Ahora ella la lleva todos los días, y yo tengo diez nuevas.
+r Hemos preguntado a cuatro personas. Ada, 29 años: Llevo una blusa y vaqueros, y zapatillas de deporte, porque voy al trabajo en bicicleta. El señor Koch, 51 años: Traje y corbata, todos los días. En casa llevo pantalones cortos. En la oficina nadie lo sabe. Yusuf, 35 años: Trabajo en casa. Encima de la mesa llevo una camisa, debajo de la mesa llevo un pijama. Mi jefa solo ve la camisa. Greta, 44 años: Yo soy la jefa. Sé lo que lleva Yusuf. La semana pasada se levantó, porque llamaron a la puerta. Los pantalones eran de color azul claro, con patitos. Le escribí: ¡Bonitos pantalones! ¿Dónde los ha comprado?
+h ¿Qué tal los pantalones? Demasiado cortos. ¿Y los otros, los negros? Demasiado largos. También los tenemos en azul. No me gusta el azul. ¿Y este vestido? Es bonito, pero ¿cuánto cuesta? Doscientos euros. ¡Doscientos! ¿Por un vestido? Es un vestido muy bueno. ¿Y ese de allí, el verde? Ese es mío. Trabajo aquí. ¡Oh, perdón! Le queda muy bien. Gracias. Lo compré en el mercado. Por diez euros.
+
+u fruit
+w el plátano/los plátanos; la pera/las peras; la uva/las uvas; el limón/los limones; la fresa/las fresas; la cereza/las cerezas; el melocotón/los melocotones; el melón/los melones; la naranja/las naranjas; la ciruela/las ciruelas; la piña/las piñas; el mango/los mangos
+w la zanahoria/las zanahorias; el pepino/los pepinos; la lechuga/las lechugas; el champiñón/los champiñones; la judía/las judías; el guisante/los guisantes; la espinaca/las espinacas; el repollo/los repollos; el maíz; el brócoli; la calabaza/las calabazas; la berenjena/las berenjenas
+w jugoso; podrido; amargo; delicioso; el coco/los cocos; la frambuesa/las frambuesas; el albaricoque/los albaricoques; la aceituna/las aceitunas; la nuez/las nueces; un puñado; algo más; eso es todo
+g How much | After a measure comes de: un kilo de zanahorias, un poco de arroz. Demasiado changes with its noun: demasiadas peras, demasiado arroz. Medio needs no word for a: medio melón.
+s Quisiera un kilo de zanahorias. | de | con, a | After a measure: de.
+s Todavía tenemos un poco de arroz. | poco | pocos, pequeño | A little of something: un poco de.
+s Hay demasiadas peras aquí. | demasiadas | demasiados, demasiado | Las peras: demasiadas.
+s Compra tres limones, por favor. | Compra | Compras, Comprar | Telling a friend: compra.
+s Necesito medio melón. | medio | media, mitad | El melón: medio.
+s Ella come una naranja todos los días. | come | como, comen | She eats: come.
+s Hoy no hay espinacas. | hay | son, están | There is none: no hay.
+s ¿Cuántos plátanos quieres? | Cuántos | Cuántas, Cuánto | Los plátanos: cuántos.
+g Like and prefer | One thing gusta, more than one gustan: me gustan las fresas. The article stays: no me gustan los champiñones. Prefiero las peras a las ciruelas says which of two you like better.
+s Me gustan las fresas. | gustan | gusta, gusto | More than one: gustan.
+s No le gustan los champiñones. | le | lo, se | They do not please him: no le gustan.
+s A mis hijos les encantan las uvas. | les | le, los | They please my children: les.
+s ¿Te gustan las aceitunas? | Te | Tú, Tu | They please you: te gustan.
+s Prefiero los melocotones a las ciruelas. | a | que, de | This to that: a.
+s ¿Qué te gusta más? | más | mucho, muy | The most: más.
+s Nos gustan las manzanas rojas. | rojas | roja, rojos | Las manzanas: rojas.
+s Aquí a nadie le gusta el repollo. | nadie | nada, alguien | Not one person: nadie.
+r Mi vecino el señor Pohl tiene un jardín pequeño y una calabaza muy grande. Todas las mañanas le da agua, y todas las noches habla con ella. En junio la calabaza era tan pequeña como una manzana. En agosto era tan grande como una silla. En octubre cuatro hombres tuvieron que llevarla. La llevaron al mercado, y pesaba 210 kilos. El señor Pohl ganó el primer premio: una cesta de fruta. Había plátanos, uvas, una piña y una calabaza pequeña. Ahora habla con la pequeña. ¿Y nosotros? Nosotros comemos sopa de calabaza, todos los días, toda la calle.
+r ¿Come usted suficiente fruta y verdura? Es fácil: coma cinco colores al día. El rojo es para los tomates, las fresas y las cerezas. El naranja es para las zanahorias, las calabazas y, claro, las naranjas. El amarillo es para los plátanos, los limones y el maíz. El verde es para los pepinos, los guisantes, las judías, las espinacas y el brócoli. El morado es para las ciruelas, las uvas y las berenjenas. ¿No le gusta la verdura? Haga una sopa, así no la ve. ¿No le gusta la fruta? Entonces bébala. Y no: el vino tinto no es un color, y la tarta de fresas no es fruta.
+h ¡Buenos días! ¿Qué desea? Un kilo de tomates, por favor. Aquí tiene. ¿Algo más? Sí, dos pepinos y una lechuga. Las fresas están muy buenas hoy. ¿Son dulces? ¡Pruebe una! Mm, deliciosa. ¿Cuánto cuestan? Cuatro euros. Entonces me las llevo también. ¿Quiere champiñones? No, gracias, a mi hijo no le gustan los champiñones. ¿Y cerezas? Le encantan las cerezas. ¿Un kilo? Dos kilos. Mide dos metros.
+
+u moods
+w feliz; triste; enfadado; muerto de aburrimiento; sorprendido; emocionado; asustado; solitario; satisfecho; preocupado; estresado; loco
+w gustar; odiar; abrazar; besar; gritar; conversar; la lágrima/las lágrimas; consolar; disfrutar; echar de menos a alguien; darse la mano; dar palmadas
+w qué pena; lo siento; de verdad; por supuesto; menos mal; de acuerdo; así así; en absoluto; ay, madre; que te diviertas; igualmente; buen provecho
+g Why you feel that way | Estar goes with feelings: estoy feliz, está triste. Porque gives the reason and is one word; por qué, two words, asks for it. Some feelings take tener: tiene miedo, tengo sueño.
+s Estoy feliz porque brilla el sol. | porque | pero, para | The reason, one word: porque.
+s Ella está triste porque su gato está enfermo. | está | es, estoy | A feeling takes estar: está.
+s ¿Estás enfadado? | Estás | Eres, Está | A feeling takes estar: estás.
+s Estamos cansados, pero satisfechos. | pero | porque, o | The other side of it: pero.
+s Él tiene miedo a los perros. | tiene | es, está | To be afraid: tener miedo.
+s ¿Por qué estás tan estresado? | tan | tanto, muy | To such a degree: tan.
+s Los niños están aburridos. | aburridos | aburrido, aburridas | Los niños: aburridos.
+s No estoy preocupado. | estoy | soy, estás | How I feel: estoy.
+g Me, you, him, her | Me, te, lo, la, nos and os stand before the verb. To him, to her is le, to them les: les digo. On a command they hang on the end: diles, dame.
+s Te quiero. | Te | Tú, Ti | You as the object: te.
+s Ella me echa de menos. | me | mí, yo | Me as the object: me.
+s ¿Te cae bien? | cae | caes, caer | Do you like him, in everyday Spanish: te cae bien.
+s Él no la entiende. | la | lo, ella | Her as the object: la.
+s Nuestros abuelos nos visitan a menudo. | nos | nosotros, les | Us as the object: nos.
+s ¿Puedo ayudarle? | Puedo | Puede, Puedes | I can: puedo.
+s Diles la verdad. | Diles | Dile, Dices | Tell them: diles.
+s Te voy a dar mi número. | dar | doy, dando | After voy a, the basic form.
+r El lunes estoy cansado y no hablo con nadie. El martes estoy estresado, porque todo el mundo quiere algo de mí. El miércoles estoy enfadado: alguien se ha comido mi queso en la oficina. El jueves estoy triste, porque no es viernes. El viernes estoy tan feliz que abrazo a mi vecino. Él está sorprendido, pero me abraza también. El sábado estoy emocionado, porque voy a bailar. ¿Y el domingo? El domingo estoy solo en casa, bebo té, miro por la ventana y simplemente estoy satisfecho. Por la noche pienso en el lunes. Ay, madre.
+r Querida tía Rosa: estoy enamorado, pero tengo mucho miedo. Ella trabaja en la panadería de nuestra calle. Todos los días le compro pan, y todos los días quiero decirle: me gustas. Pero luego solo digo: un pan, por favor. Ahora tengo cuarenta panes en casa. No puedo dormir y no puedo comer, y desde luego pan no. ¿Qué hago? Tu Tim. Querido Tim: pregúntale su nombre. No es difícil. Luego dile tu nombre. Luego dale una flor, y no dinero. Y lleva los panes al parque. Los patos te van a querer, y eso también es un comienzo. Tu tía Rosa
+h ¿Qué te pasa? Pareces triste. No estoy triste, tengo hambre. ¿De verdad? Pero tienes lágrimas en los ojos. Estaba cortando cebollas. ¡Ah! Pensaba que estabas triste por Paul. ¿Por Paul? No. ¿Por qué? Oh, por nada. ¿Qué pasa con Paul? Se va a vivir a España. ¿A España? ¿Cuándo? La próxima semana. Ay, madre. Ahora estoy triste. Lo siento. Ven aquí, te doy un abrazo. Y luego nos comemos tu sopa de cebolla.
+
+u visitors
+w pasa; toma asiento; estás en tu casa; sírvete; salud; con mucho gusto; un momento; muchas gracias; no te preocupes; no hay problema; vuelve pronto; silencio, por favor
+w la jarra/las jarras; la tetera/las teteras; el plato de taza/los platos de taza; la bandeja/las bandejas; el mantel/los manteles; la pajita/las pajitas; el cubito de hielo/los cubitos de hielo; el abrebotellas/los abrebotellas; las palomitas; las patatas de bolsa; la galleta/las galletas; la tortita/las tortitas
+w estar sentado; estar de pie; llamar al timbre; servir la mesa; quedarse a dormir; pasarse por casa; decir adiós; volver a casa; mirar con atención; encender la luz; el timbre/los timbres; el perchero/los percheros
+g Asking politely | To a friend: pasa, dame. To a stranger: pase, deme. Small words hang on the end: siéntate, quítate. Puedo asks if it is all right, podría asks very politely.
+s ¡Pasa y siéntate! | siéntate | sientas, sentarse | Telling a friend: siéntate.
+s Quitaos los zapatos, por favor. | los | sus, vuestro | In Spanish you take off the shoes: los zapatos.
+s Dame tu abrigo, por favor. | Dame | Me, Das | Give me: dame.
+s ¿Puedo usar tu baño? | usar | uso, usas | After puedo, the basic form.
+s ¿Podría abrir la ventana? | Podría | Puedo, Poder | A very polite request: podría.
+s ¡No seas tímido! | seas | eres, sé | Do not be: no seas.
+s ¿Podemos sentarnos aquí? | Podemos | Pueden, Puede | We can: podemos.
+s Enciende la luz, por favor. | Enciende | Enciendes, Encender | Telling a friend: enciende.
+g Offers and plans | Vamos a with the basic form invites others: vamos a tomar un café. Quiere and quieres offer something. A question with I offers to do it: ¿hago té?
+s Vamos a tomar un café. | Vamos | Vais, Voy | Let us: vamos a.
+s ¿Quiere una galleta? | una | un, unas | La galleta: una.
+s ¿Hago un poco de té? | Hago | Hace, Haces | Offering to do it: hago.
+s Vamos a sentarnos en la terraza. | en | a, de | Where you sit: en.
+s ¿Quieres quedarte a dormir? | quedarte | quedarse, quedas | You stay, after quieres: quedarte.
+s ¿Quién quiere más tarta? | más | muy, mucho | Some more: más.
+s Te traigo un vaso. | traigo | trae, traes | I bring: traigo.
+s Tenemos que irnos a casa ahora. | que | de, a | To have to: tener que.
+r Les dijimos a nuestros invitados: Venid a las siete. A las seis llaman al timbre. Yo estoy en la ducha, y mi marido está en la cocina en ropa interior. Mira por la ventana. Es mi jefe con su mujer y una planta grande. ¡Un momento!, grita mi marido. Se pone mi abrigo, porque sus pantalones están arriba, y abre la puerta. ¡Pasen, tomen asiento, están en su casa! Mi jefe mira el abrigo. Es rojo, con flores. Un abrigo muy bonito, dice. Gracias, dice mi marido. ¿Quiere una galleta? Fue una noche maravillosa. Se quedaron hasta las dos de la mañana.
+r ¡Bienvenidos a nuestra casa! Tenemos algunas reglas pequeñas. Por favor, quitaos los zapatos: hay zapatillas al lado de la puerta. Las grandes son para vosotros, las pequeñas son para los niños. El gato puede sentarse en el sofá. Vuestro perro no, y el gato lo sabe. Tomad café y galletas, están en la bandeja de la cocina. El chocolate bueno está detrás del arroz. Eso no lo hemos escrito nosotros. La ducha necesita tres minutos, luego sale caliente. ¿Queréis quedaros a dormir? ¡Con mucho gusto! El sofá se convierte en cama. El desayuno es a las nueve, y podéis traer los panecillos.
+h ¡Hola! ¡Pasad, pasad! ¡Hola! ¿Llegamos tarde? En absoluto, sois los primeros. Toma, esto es para ti. ¡Una planta! ¡Muchas gracias! Dadme los abrigos. ¿Queréis beber algo? Un té, por favor. ¿Y tú? ¿Tienes una cerveza fría? Por supuesto. Sentaos, estáis en vuestra casa. Mm, ¿qué huele tan bien? La pizza. ¿La has hecho tú? ¡Por supuesto! En ese momento llaman al timbre. Buenas noches, dos pizzas grandes, veintidós euros, por favor.
+
+u country
+w la gallina ponedora/las gallinas ponedoras; el burro/los burros; el tractor/los tractores; el granero/los graneros; el campo/los campos; la hierba/las hierbas; la piedra/las piedras; la valla/las vallas; el portón/los portones; el heno; el pollito/los pollitos; el toro/los toros
+w el caminito/los caminitos; la colina/las colinas; el arroyo/los arroyos; el estanque/los estanques; el valle/los valles; el arbusto/los arbustos; la raíz/las raíces; el aire; la tierra; el fuego/los fuegos; la mariposa/las mariposas; el caracol/los caracoles
+w profundo; elevado; bajo; el este; el oeste; recoger flores; el picnic/los picnics; hacer fuego; la naturaleza; la bota de montaña/las botas de montaña; el lobo/los lobos; el ciervo/los ciervos
+g This is, these are | Este, esta, estos and estas are near you, ese, esa, esos and esas a little further: esas son mis botas. Hay is for what exists. Detrás de is behind.
+s Esta es nuestra granja. | Esta | Este, Estos | La granja: esta.
+s Estas son nuestras gallinas. | nuestras | nuestros, nuestra | Las gallinas: nuestras.
+s Ese es un granero viejo. | Ese | Esa, Esos | El granero: ese.
+s Aquí no hay coches. | hay | son, están | There are none: no hay.
+s Hay un estanque detrás de la casa. | detrás | delante, debajo | At the back of it: detrás de.
+s Las colinas no son muy altas. | altas | altos, alta | Las colinas: altas.
+s ¿Es eso un burro? | eso | esa, esos | Something you do not know yet: eso.
+s Esas son mis botas de montaña. | mis | mi, mías | More than one: mis.
+g What is happening now | Estar with a form in ando or iendo says what is going on now: está comiendo, estamos jugando. For a question the order can stay the same: ¿qué estás haciendo?
+s El burro se está comiendo mi sombrero. | comiendo | comer, come | Going on now: está comiendo.
+s Los niños están jugando fuera. | están | son, está | More than one, going on now: están.
+s Estamos haciendo un picnic. | haciendo | hacer, hacemos | Going on now: haciendo.
+s ¿Qué estás haciendo ahí? | estás | eres, está | You, going on now: estás.
+s Estoy buscando el sendero. | buscando | buscar, busco | Going on now: estoy buscando.
+s El granjero está conduciendo su tractor. | conduciendo | conducir, conduce | Going on now: conduciendo.
+s ¡El toro no está durmiendo! | durmiendo | dormir, duerme | Going on now: durmiendo.
+s Ella está recogiendo flores. | está | es, están | Going on now: está.
+r Vivimos en una ciudad grande, en el noveno piso. El fin de semana pasado estuvimos por primera vez en una granja. Mi hija vio una gallina y preguntó: ¿Dónde está el huevo? Esperó una hora al lado de la gallina. Mi hijo se sentó en el tractor y no quería bajar. Yo quería dormir, pero a las cuatro de la mañana el gallo empezó a gritar. A las cinco contestó el burro. A las seis estábamos todos en la cocina, y había huevos frescos, pan caliente y mantequilla. Fue el mejor desayuno de mi vida. El domingo por la noche estábamos otra vez en casa. Había tanto silencio que nadie podía dormir. Solo coches.
+r El paseo al estanque es fácil y dura una hora. Empieza en la iglesia. Tome el pequeño sendero entre los dos campos y suba la colina. Arriba hay un árbol viejo y una vista preciosa. No se siente debajo del árbol: el burro piensa que es suyo. Luego baje al valle y cruce el puente pequeño. Aquí se pueden ver ciervos por la noche. Después de diez minutos está en el estanque. El agua está fría, pero no es profunda, y los niños pueden jugar en ella. Puede hacer un picnic, pero por favor no haga fuego. ¡Y cierre el portón! Al toro también le gusta pasear.
+h Papá, ¿qué es eso? Es un burro. ¿Y qué está haciendo? Está comiendo hierba. ¿Y eso qué es? Es un toro. ¿También está comiendo hierba? No, nos está mirando. ¿Por qué nos está mirando? No lo sé. ¡Viene hacia aquí! Sí. Papá, ¿está cerrado el portón? Creo que sí. ¿Crees que sí? Ven, nos vamos a casa. ¿Vamos andando? No. ¡Vamos corriendo!

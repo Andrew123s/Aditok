@@ -2037,3 +2037,361 @@ s Es hat jeden Tag geregnet, aber es hat Spaß gemacht. | jeden | jeder, jedem |
 r Mein Bruder hatte ein Zelt gekauft und war sehr stolz darauf. Das baut man in fünf Minuten auf, sagte er. Wir brauchten zwei Stunden, und am Ende war ein Teil übrig, das wir uns nicht erklären konnten. In der ersten Nacht regnete es. Da fanden wir heraus, wofür das Teil war. Die zweite Nacht war trocken, aber es gab Kühe. Eine von ihnen fraß den Hut von meinem Bruder und sah uns an, als wären wir die Besucher, und sie hatte recht. Am dritten Abend machten wir Feuer, verbrannten die Würstchen und sahen mehr Sterne, als ich je gesehen hatte. Mein Bruder sagte eine ganze Stunde lang nichts, und das war noch nie passiert. Auf dem Heimweg schliefen wir eine Nacht in einem guten Hotel mit Dusche und weichem Bett. Wir konnten beide nicht einschlafen. Es ist zu still, sagte mein Bruder. Wo sind die Kühe?
 r Liebe Gäste, willkommen in unserem kleinen Hotel am Meer! Frühstück gibt es von sieben bis zehn im Raum mit dem großen Fenster. Wenn Sie sehen möchten, wie die Sonne aufgeht, fragen Sie an der Rezeption nach einer Kanne Kaffee, kostenlos. Der Strand ist drei Minuten entfernt. Bitte waschen Sie sich den Sand von den Füßen, bevor Sie hereinkommen; neben der Tür ist ein Wasserhahn. Liegestühle und Fahrräder können Sie bei uns leihen. Die Fähre zur Insel fährt um neun und um zwei, und die letzte kommt um sechs zurück. Wenn Sie sie verpassen, müssen Sie bei den Vögeln übernachten. Bitte füttern Sie unsere Möwe Oskar nicht, auch wenn sie traurig schaut. Sie hat schon gegessen, das hat sie immer. An Ihrem letzten Tag brauchen wir den Zimmerschlüssel bis elf Uhr. Ihre Koffer dürfen länger bleiben, und Sie auch, wenn Sie uns in der Küche helfen.
 h Guten Abend. Wir haben ein Zimmer reserviert. Auf welchen Namen? Bauer. Einen Moment. Ich kann Sie nicht finden. Bauer, mit B. Für heute? Ja, zwei Nächte, ein Doppelzimmer mit Blick aufs Meer. Es tut mir leid, hier steht nichts. Aber ich habe eine E-Mail! Darf ich mal sehen? Hier. Ah. Die ist für das Hotel Sonne. Ja. Wir sind das Hotel Mond. Oh. Und wo ist das Hotel Sonne? In Spanien. In Spanien? Aber wir sind in Portugal! Ja. Tom! Du hast gebucht! Du bist gefahren! Haben Sie vielleicht noch ein Zimmer? Wir sind ausgebucht. Oh nein. Aber meine Mutter wohnt nebenan. Sie hat ein Zimmer mit Blick. Aufs Meer? Auf ihre Hühner. Wir nehmen es. Ist Frühstück inbegriffen? Die Eier könnten nicht frischer sein.
+
+u introduce
+w Deutschland; Frankreich; Spanien; Italien; Großbritannien; Polen; die Türkei; China; Japan; Indien; Russland; Brasilien
+w wer; wo; wie; wann; warum; welcher; der Tourist/Touristen; die Nationalität/Nationalitäten; Europa; Afrika; Asien; die Welt/Welten
+g Not and to be | Nicht comes before the thing you deny: ich bin nicht aus Italien. Before a noun without der or mein, use kein: ich bin kein Tourist. The verb sein: ich bin, du bist, sie ist, wir sind, sie sind.
+s Ich bin nicht aus Italien. | nicht | kein, nichts | To deny where you are from: nicht.
+s Sie kommt aus Japan. | aus | von, in | The country you come from: aus.
+s Bist du Tourist? | Bist | Ist, Sind | You are: du bist.
+s Wir sind jetzt in Polen. | sind | seid, bin | We are: wir sind.
+s Sie kommen aus Indien. | kommen | kommt, kommst | More than one person: sie kommen.
+s Er ist nicht mein Freund. | ist | bist, bin | He is: er ist.
+s Wer ist das? | Wer | Wo, Wie | A question about a person: wer.
+s Du bist hier nicht allein. | nicht | kein, nein | Before allein: nicht.
+r Guten Morgen! Ich heiße Kenji und ich komme aus Japan. Ich bin kein Tourist. Ich wohne jetzt in Polen, in Warschau. Ich spreche Japanisch und Englisch und ein bisschen Polnisch. Das ist meine Freundin Rosa. Sie kommt aus Brasilien. Sie macht hier keinen Urlaub, sie ist Studentin. Ihre Stadt ist sehr groß. Meine Stadt ist klein. In Warschau ist es heute kalt. Rosa sagt: In Brasilien ist es nie so kalt! Wir sind nicht aus Europa, aber hier ist jetzt unser Zuhause.
+r Name: Maria Costa. Land: Italien. Stadt: Rom. Alter: 28. Sprachen: Italienisch, Englisch und ein bisschen Französisch. Telefon: 555 0142. Warum sind Sie hier? Ich bin hier, weil ich die Sprache lernen möchte und weil meine Schwester in dieser Stadt wohnt. Wie lange möchten Sie bleiben? Ein Jahr. Wo wohnen Sie jetzt? Ich wohne bei meiner Schwester. Ihre Wohnung ist klein, aber sie ist in der Nähe der Schule. Wen können wir anrufen? Meine Schwester. Sie heißt Laura.
+h Hallo! Sind Sie neu hier? Ja, ich bin Omar. Hallo Omar, ich bin Eva. Woher kommen Sie? Ich komme aus der Türkei. Und Sie? Sind Sie von hier? Nein, ich komme aus Spanien, aber ich wohne jetzt hier. Wer ist das? Das ist mein Sohn. Er heißt Leo. Wie alt ist er? Er ist sechs. Meine Tochter ist auch sechs! Wirklich? Wie heißt sie? Sie heißt Ela. Gut! Dann ist Leo hier nicht allein.
+
+u family
+w die Eltern; die Großeltern; der Ehemann/Ehemänner; die Ehefrau/Ehefrauen; die Zwillinge; geschieden; ledig; verliebt; zusammen; allein; lieben; die Stiefmutter/Stiefmütter
+w sympathisch; schön; hässlich; fett; niedlich; der Hamster/Hamster; der Goldfisch/Goldfische; der Papagei/Papageien; die Schildkröte/Schildkröten; entspannt; gesprächig; dramatisch
+g My, your, his, her | Mein, dein, sein, ihr, unser and euer name the owner. They end in e before a die word and before more than one: meine Frau, unsere Kinder. Sein is his, ihr is her and also their.
+s Meine Frau kommt aus China. | Meine | Mein, Meinen | Die Frau: meine Frau.
+s Ist das dein Mann? | dein | deine, deinen | Der Mann: dein Mann.
+s Seine Eltern sind geschieden. | Seine | Sein, Seinen | More than one: seine Eltern.
+s Ihr Hund ist alt und dick. | Ihr | Ihre, Ihren | The dog of a woman, der Hund: ihr Hund.
+s Unsere Großeltern wohnen allein. | Unsere | Unser, Unseren | More than one: unsere Großeltern.
+s Ihr Papagei spricht Englisch. | spricht | sprichst, spreche | One parrot: er spricht.
+s Mein Bruder liebt deine Schwester. | deine | dein, deiner | Die Schwester: deine Schwester.
+s Eure Kinder sind sehr nett. | Eure | Euer, Euren | More than one: eure Kinder.
+r Lara und Nora sind Zwillinge. Sie sind zehn Jahre alt. Lara ist laut, Nora nicht. Lara liebt Fußball, Nora liebt ihre Bücher. Lara hat einen Hamster. Er heißt König, und er ist sehr klein. Nora hat eine Schildkröte. Sie heißt Rakete, und sie ist sehr langsam. Ihre Eltern sind geschieden. Von Montag bis Freitag wohnen die Mädchen bei ihrer Mutter, und am Wochenende sind sie bei ihrem Vater. Der Hamster und die Schildkröte kommen mit, in zwei kleinen Kisten. Ihr Vater sagt: Ich habe zwei Töchter und einen Zoo.
+r Meine Großmutter ist 74 Jahre alt, und sie wohnt allein. Mein Großvater ist tot. Sie hat eine kleine Wohnung, einen Papagei und viele Freunde. Am Sonntag ruft sie meine Mutter an. Sie sagt: Ich bin verliebt! Er heißt Hugo. Er ist 76, er ist sehr nett, und er kocht gut. Meine Mutter sagt nichts. Mein Vater sagt nichts. Der Papagei sagt: Hugo! Hugo! Jetzt kennen wir alle Hugo. Er kommt am Sonntag zu uns, mit einem großen Kuchen. Meine Großmutter ist glücklich, und der Papagei auch. Er liebt Kuchen.
+h Ist das deine Familie? Ja, das ist die Hochzeit von meiner Schwester. Sie ist schön! Und wer ist das? Das ist ihr Mann, Jan. Er ist nett, aber er spricht nur Polnisch. Spricht deine Schwester Polnisch? Kein Wort. Und wie sprechen sie zusammen? Mit den Händen und mit Liebe. Und der alte Mann hier links? Das ist unser Großvater. Ist er allein? Nein, meine Großmutter hat die Kamera. Sie ist auf keinem Foto.
+
+u home
+w das Sofa/Sofas; der Kleiderschrank/Kleiderschränke; der Kühlschrank/Kühlschränke; die Dusche/Duschen; die Toilette/Toiletten; der Fernseher/Fernseher; das Wohnzimmer/Wohnzimmer; das Schlafzimmer/Schlafzimmer; das Esszimmer/Esszimmer; die Badewanne/Badewannen; die Garage/Garagen; die Vase/Vasen
+w unter; über; drinnen; draußen; oben drauf; modern; gemütlich; hell; die Terrasse/Terrassen; der Dachboden/Dachböden; die Möbel; praktisch
+g There is, and where | Es gibt means there is and there are: es gibt ein Sofa, es gibt zwei Stühle. For where something is, der and das become dem, and die becomes der: unter dem Bett, in der Küche. In dem becomes im.
+s Im Wohnzimmer gibt es ein Sofa. | gibt | geben, gib | There is and there are: es gibt.
+s Auf der Terrasse gibt es zwei Stühle. | der | die, den | Where, die Terrasse: auf der Terrasse.
+s Die Katze ist unter dem Bett. | dem | das, den | Where, das Bett: unter dem Bett.
+s Hier gibt es keine Dusche. | keine | kein, nicht | Not a shower, die Dusche: keine.
+s Gibt es in der Küche einen Kühlschrank? | einen | ein, eine | Der Kühlschrank after es gibt: einen.
+s Die Lampe hängt über dem Tisch. | dem | den, der | Where, der Tisch: über dem Tisch.
+s Im Schlafzimmer gibt es viele Bücher. | Im | In, Am | In dem becomes im.
+s Unser Hund schläft draußen. | schläft | schlafe, schlafen | He sleeps: er schläft.
+r Meine Wohnung hat nur ein Zimmer, aber sie ist modern und hell. Es gibt ein Bett, einen Tisch und zwei Stühle. Das Bett ist auch das Sofa. Der Tisch ist auch mein Büro. Der Kühlschrank steht unter dem Fenster, und der Fernseher steht oben auf dem Kühlschrank. Es gibt ein kleines Bad mit einer Dusche. Eine Badewanne gibt es nicht. Ich habe keinen Kleiderschrank, meine Kleidung liegt unter dem Bett. Wo ist die Küche? Neben der Tür steht ein Herd. Am Morgen sitze ich auf meinem Bett, und ich bin in der Küche, im Wohnzimmer und im Büro. Das ist sehr praktisch!
+r Ein Haus für eine große Familie! Unten gibt es ein Wohnzimmer, ein Esszimmer und eine große Küche mit neuen Möbeln. Oben gibt es vier Schlafzimmer und zwei Bäder, eins mit Dusche und eins mit Badewanne. Es gibt eine Garage für zwei Autos und eine Terrasse mit Garten. Das Haus ist alt, aber die Fenster sind neu. Hier ist es sehr ruhig: Es gibt keine Geschäfte, keinen Bus und keine Nachbarn. Auf dem Dachboden wohnt ein alter Mann. Er ist sehr nett, und er gehört zum Haus.
+h Wo ist mein Handy? Liegt es auf dem Tisch? Nein, auf dem Tisch steht nur eine Tasse. Liegt es unter dem Sofa? Nein, aber unter dem Sofa liegt ein alter Apfel. Ist es im Bad? Nein. Warte, ich rufe dich an. Hörst du es? Ja! Es ist in der Küche! Wo? Im Kühlschrank, neben dem Käse. Im Kühlschrank! Und warum steht die Milch auf deinem Schreibtisch?
+
+u food
+w die Marmelade/Marmeladen; der Zucker; das Salz; die Tasse/Tassen; der Teller/Teller; der Saft/Säfte; der Schinken; die Wurst/Würste; der Toast; das Müsli; der Kakao; die Limonade/Limonaden
+w das Mittagessen/Mittagessen; das Abendessen/Abendessen; der Fisch/Fische; die Nudeln; die Kartoffel/Kartoffeln; die Tomate/Tomaten; der Wein/Weine; das Bier/Biere; das Restaurant/Restaurants; durstig; die Pommes; der Hamburger/Hamburger
+g No beer, no fish | Kein says not a and not any: kein Bier, keine Milch. A der word as the object takes en: keinen Fisch. Food you cannot count needs no word for some: ich trinke Tee.
+s Ich trinke kein Bier. | kein | keinen, nicht | Das Bier: kein Bier.
+s Sie isst keinen Fisch. | keinen | kein, keine | Der Fisch as the object: keinen.
+s Möchten Sie Tee? | Möchten | Möchte, Möchtest | Polite, with Sie: möchten.
+s Wir brauchen Kartoffeln und Tomaten. | brauchen | braucht, brauche | We need: wir brauchen.
+s In meinem Kaffee ist kein Zucker. | kein | keinen, keine | Der Zucker as the subject: kein.
+s Haben Sie Orangensaft? | Haben | Hat, Habt | Polite, with Sie: haben.
+s Mein Sohn will jeden Tag Pommes. | will | wollen, willst | He wants: er will.
+s Ich hätte gern die Nudeln, bitte. | gern | gut, viel | Ordering politely: ich hätte gern.
+r Am Morgen habe ich keinen Hunger. Ich trinke nur eine Tasse Kaffee, ohne Zucker und ohne Milch. Um elf Uhr habe ich großen Hunger, und ich esse im Büro Toast mit Marmelade. Mittags esse ich eine Suppe oder ein belegtes Brot. Meine Kollegin Ina isst jeden Tag Fisch, und unser Büro weiß es. Am Abend koche ich mit meinem Mann. Er isst kein Fleisch, und ich mag keine Tomaten. Also essen wir Nudeln mit Käse. Am Freitag gehen wir ins Restaurant. Da nimmt er die Tomatensuppe, und ich nehme einen Hamburger, und wir sind beide glücklich.
+r Mittagessen bei Paul. Heute: Tomatensuppe mit Brot, vier Euro. Fisch mit Kartoffeln, elf Euro. Nudeln mit Schinken und Käse, neun Euro. Hamburger mit Pommes, zehn Euro. Für Kinder: eine kleine Wurst mit Pommes, fünf Euro. Kuchen des Tages, drei Euro. Getränke: Wasser, zwei Euro. Limonade oder Saft, drei Euro. Bier, vier Euro. Ein Glas Wein, fünf Euro. Wir haben von zwölf bis drei Uhr geöffnet. Wir haben keine Pizza. Bitte fragen Sie Paul nicht nach Pizza.
+h Guten Abend. Was möchten Sie trinken? Ein Wasser und ein Bier, bitte. Und zu essen? Ich hätte gern den Fisch, bitte. Tut mir leid, heute gibt es keinen Fisch. Dann die Nudeln mit Schinken. Es gibt keinen Schinken. Haben Sie Kartoffeln? Ja, Kartoffeln haben wir. Womit? Mit Kartoffeln. Gut, dann für mich Kartoffeln mit Kartoffeln. Und für Ihre Frau? Sie geht nach Hause. Zu Hause hat sie Käse.
+
+u time
+w der Vormittag/Vormittage; der Nachmittag/Nachmittage; aufwachen; duschen; sich die Zähne putzen; sich kämmen; beginnen; enden; manchmal; normalerweise; jeden Tag; dann
+w die Stunde/Stunden; die Minute/Minuten; die Sekunde/Sekunden; die Armbanduhr/Armbanduhren; der Wecker/Wecker; halb; bis; früh; exakt; circa; vorher; nachher
+g The verb comes second | The verb is always the second part of the sentence: Manchmal kommt sie spät. Some verbs split, and the first part goes to the end: ich wache um sechs auf. Halb zehn is half past nine.
+s Ich wache immer um sechs auf. | auf | an, aus | To wake up: aufwachen, it splits.
+s Er frühstückt nie. | frühstückt | frühstücken, frühstücke | He has breakfast: er frühstückt.
+s Wir essen normalerweise um sieben zu Abend. | essen | esst, isst | We eat: wir essen.
+s Arbeitest du oft am Wochenende? | am | im, um | A day or the weekend: am.
+s Manchmal kommt sie spät nach Hause. | kommt | kommen, komme | She comes: sie kommt.
+s Meine Stunde beginnt um halb zehn. | um | am, im | A time on the clock: um.
+s Ich lese, bevor ich schlafe. | bevor | vor, vorher | Before you do something: bevor.
+s Der Film endet um elf Uhr. | endet | enden, endest | The film ends: er endet.
+r Mein Tag beginnt, wenn euer Tag endet. Ich bin Krankenschwester und arbeite in der Nacht. Um neun Uhr abends wache ich auf. Ich dusche, putze mir die Zähne und frühstücke. Mein Mann isst zur gleichen Zeit zu Abend. Um zehn gehe ich zur Arbeit. Die Nacht ist normalerweise ruhig, aber manchmal habe ich keine Pause. Um sechs Uhr morgens endet meine Arbeit. Ich fahre nach Hause, und mein Mann steht auf. Wir trinken zusammen einen Kaffee. Für mich ist es Abend, für ihn ist es Morgen. Dann gehe ich ins Bett und schlafe bis zwei Uhr nachmittags.
+r Ben hat fünf Wecker. Der erste steht auf dem Tisch. Es ist sechs Uhr, und Ben schläft. Der zweite steht unter dem Bett. Es ist fünf nach sechs, und Ben schläft. Der dritte steht in der Küche, der vierte im Bad und der fünfte draußen auf der Terrasse. Um halb sieben sind alle laut, und das ganze Haus wacht auf: seine Nachbarn, ihre Kinder und ein Hund. Nur Ben schläft. Um sieben ruft seine Mutter an. Ben, sagt sie, heute ist Sonntag. Gut, sagt Ben und schläft bis zehn.
+h Hast du morgen Zeit? Um wie viel Uhr? Um acht Uhr morgens. Um acht? Vor neun bin ich nie wach. Dann um neun? Um neun dusche ich und putze mir die Zähne. Um zehn? Um zehn frühstücke ich. Das dauert eine Stunde. Um elf? Um elf bin ich müde. Müde? Nach dem Frühstück? Ja, immer. Und um zwölf? Um zwölf ist gut. Dann können wir zusammen zu Mittag essen.
+
+u freetime
+w einen Spaziergang machen; fernsehen; Ski fahren; angeln; joggen; Rad fahren; zelten; ausgehen; Yoga machen; das Bowling; Witze erzählen; die Sauna/Saunen
+w das Klavier/Klaviere; die Geige/Geigen; die Trommel/Trommeln; das Schach; die Spielkarten; der Basketball/Basketbälle; der Volleyball/Volleybälle; das Konzert/Konzerte; das Lied/Lieder; das Radio/Radios; das Spiel/Spiele; der Zirkus/Zirkusse
+g Gern, können and wollen | Gern after the verb says that you like doing it: ich koche gern. After können, wollen and möchten the second verb goes to the end in its basic form: ich will heute Abend ausgehen.
+s Meine Schwester kocht gern. | gern | gut, viel | She likes doing it: gern.
+s Ich will heute Abend ausgehen. | ausgehen | ausgehe, gehe | After will, the basic form at the end.
+s Kannst du Ski fahren? | Kannst | Könnt, Kann | You can: du kannst.
+s Er möchte Klavier spielen. | spielen | spielt, spiele | After möchte, the basic form.
+s Wir sehen nicht gern fern. | fern | an, weit | To watch television: fernsehen, it splits.
+s Sie können sehr gut Schach spielen. | können | kann, könnt | More than one: sie können.
+s Willst du spazieren gehen? | Willst | Will, Wollt | You want: du willst.
+s Ich höre gern Radio. | höre | hörst, hört | I hear: ich höre.
+r Mein Bruder Finn hat jede Woche ein neues Hobby. Am Montag will er Geige spielen. Am Mittwoch mag er die Geige nicht mehr, und unsere Nachbarn sind glücklich. Am Donnerstag will er Ski fahren, aber es ist Sommer. Am Freitag macht er zehn Minuten Yoga und schläft zwei Stunden. Am Wochenende zeltet er im Garten, mit einem Radio, einer Pizza und dem Fernseher. Ich habe nur ein Hobby. Ich spiele gern Schach. Finn kann nicht Schach spielen. Er sagt: Da muss man zu lange sitzen.
+r Möchten Sie in Ihrer Freizeit mehr machen? Kommen Sie in unseren Klub! Am Montag spielen wir Volleyball. Am Dienstag können Sie tanzen lernen. Am Mittwochabend spielen wir Karten und Schach. Am Donnerstag gibt es Yoga, aber bringen Sie warme Socken mit, der Raum ist kalt. Am Freitag backen wir zusammen, und dann essen wir den Kuchen. Am Samstag gibt es ein Konzert: Unsere Trommelgruppe spielt ihre drei Lieder. Der Klub kostet zehn Euro im Monat. Die erste Woche kostet nichts. Sie können nicht singen und nicht tanzen? Kein Problem. Wir können es auch nicht gut.
+h Kannst du Gitarre spielen? Ja, ein bisschen. Und Klavier? Nein, aber meine Schwester kann Klavier spielen. Sehr gut! Wir wollen eine Band gründen. Wer kann singen? Mein Bruder singt gern. Ist er gut? Er ist laut. Und was spielst du? Ich spiele Trommel. Kannst du das gut? Nein, aber ich kann es schnell. Wann ist das erste Konzert? Morgen. Morgen? Aber wir haben keine Lieder! Dann spielen wir ein Lied, zwei Stunden lang.
+
+u city
+w die Straße/Straßen; der Flughafen/Flughäfen; das Einkaufszentrum/Einkaufszentren; die Polizeiwache/Polizeiwachen; der Parkplatz/Parkplätze; die Moschee/Moscheen; der Tempel/Tempel; das Gebäude/Gebäude; die Eisdiele/Eisdielen; der Nachtklub/Nachtklubs; der Imbiss/Imbisse; die Touristeninformation/Touristeninformationen
+w das Taxi/Taxis; da; mit dem Auto fahren; der Meter/Meter; der Kilometer/Kilometer; die Ausfahrt/Ausfahrten; die Ecke/Ecken; der Weg/Wege; nah; da drüben; durch; die Rolltreppe/Rolltreppen
+g Telling the way | To a stranger, put Sie after the verb: Gehen Sie. After durch comes the accusative: durch den Park. Zum is zu dem, zur is zu der.
+s Nehmen Sie die zweite Straße links. | Nehmen | Nimm, Nehmt | To a stranger: nehmen Sie.
+s Gehen Sie durch den Park. | den | dem, der | After durch, der Park: den.
+s Biegen Sie hier nicht rechts ab. | ab | an, auf | To turn: abbiegen, it splits.
+s Warten Sie bitte an der Ecke. | der | die, den | Where, die Ecke: an der Ecke.
+s Gibt es hier in der Nähe einen Parkplatz? | einen | ein, eine | Der Parkplatz after es gibt: einen.
+s Die Ausfahrt ist da drüben. | drüben | dort, hinüber | Over there: da drüben.
+s Fahren Sie bitte zum Flughafen. | zum | zur, nach | Der Flughafen: zum.
+s Fragen Sie in der Touristeninformation. | Fragen | Frag, Fragt | To a stranger: fragen Sie.
+r Ihr Lieben, meine Party ist am Samstag um acht. So kommt ihr zu meiner Wohnung: Nehmt am Bahnhof den Bus 12 und steigt am Krankenhaus aus. Geht nicht ins Krankenhaus! Geht geradeaus und nehmt die zweite Straße rechts. An der Ecke ist eine Eisdiele. Esst kein Eis, ich habe Kuchen. Geht durch den Park, aber seid vorsichtig: Die Enten haben Hunger. Hinter dem Park steht ein gelbes Gebäude. Das ist nicht mein Haus. Mein Haus ist das kleine daneben. Mein Name steht an der Tür. Bis Samstag! Mia
+r Guten Morgen und willkommen! Beginnen Sie Ihren Tag an der alten Brücke. Von dort sehen Sie den Fluss, die große Moschee und den Tempel. Gehen Sie dann zehn Minuten am Fluss entlang bis zur Marktstraße. Essen Sie etwas im Imbiss an der Ecke: Er ist klein, aber sehr gut. Am Nachmittag nehmen Sie ein Taxi zum Park oder gehen zu Fuß, es ist nur ein Kilometer. Am Abend gibt es Musik im alten Bahnhof. Heute ist er kein Bahnhof mehr, er ist ein Nachtklub. Der letzte Bus fährt um elf. Die Touristeninformation ist bis sechs geöffnet und hat Stadtpläne in neun Sprachen.
+h Guten Abend, wohin möchten Sie? Zum Flughafen, bitte. Schnell! Zu welchem Flughafen? Gibt es mehr als einen? Ja, zwei. Einer ist nah, der andere ist fünfzig Kilometer entfernt. Ich weiß es nicht. Mein Flugzeug fliegt um neun. Schauen Sie auf Ihr Ticket. Hier. Ah, das ist der Flughafen hier in der Nähe. Gut! Dann fahren Sie bitte! Wir brauchen kein Taxi. Warum nicht? Er ist da drüben. Sehen Sie ihn? Gehen Sie über den Parkplatz, es sind zweihundert Meter.
+
+u travel
+w das Schiff/Schiffe; das Boot/Boote; der Sitzplatz/Sitzplätze; die Ankunft/Ankünfte; der Pilot/Piloten; die Fahrt/Fahrten; die Landkarte/Landkarten; abfahren; das Hotelzimmer/Hotelzimmer; der Busfahrer/Busfahrer; die Schiene/Schienen; der Taxistand/Taxistände
+w die Sonne; heiß; warm; der See/Seen; der Fluss/Flüsse; der Baum/Bäume; die Blume/Blumen; der Himmel; der Stern/Sterne; der Mond; der Norden; der Süden
+g How you travel and where to | Mit names the vehicle and takes the dative: mit dem Zug, mit der Fähre. To a city or most countries use nach: nach Rom. To a lake or the sea use an: an den See, ans Meer.
+s Wir fahren mit dem Fahrrad an den See. | dem | das, den | After mit, das Fahrrad: dem.
+s Das Schiff kommt aus Italien. | aus | nach, mit | Where it comes from: aus.
+s Im Süden ist es heiß. | Im | Am, In | In the south: im Süden.
+s Wie kommst du zur Arbeit? | zur | zum, nach | Die Arbeit: zur Arbeit.
+s Der Zug fährt von Gleis zwei ab. | ab | an, aus | To depart: abfahren, it splits.
+s Ich reise mit meinen Eltern. | meinen | meine, meiner | After mit, more than one: meinen.
+s Heute scheint die Sonne. | scheint | scheinen, scheine | One sun: sie scheint.
+s Sie fliegen von Berlin nach Rom. | nach | zu, in | To a city: nach.
+r Montag: Wir sind endlich am See. Die Reise war lang, aber das Hotelzimmer ist schön, und die Sonne scheint. Dienstag: Es regnet. Wir spielen Karten. Mittwoch: Es regnet. Wir spielen Karten. Ich mag keine Karten. Donnerstag: Kein Regen! Wir fahren mit dem Boot zur Insel. Das Wasser ist warm, der Himmel ist blau, und überall sind Blumen. Am Abend sehen wir den Mond und tausend Sterne. Freitag: Wir fahren mit dem Zug nach Hause. Natürlich scheint die Sonne. Es ist heiß, und mein Mann sagt: Nächstes Jahr fahren wir in den Süden.
+r Der Zug in den Norden fährt heute von Gleis neun ab, nicht von Gleis zwei. Abfahrt: 10:15 Uhr. Die Reise dauert drei Stunden. Im Zug gibt es ein Restaurant, aber heute gibt es dort nur Kaffee. Der Zug ans Meer fährt um elf von Gleis vier ab. Bitte nehmen Sie Ihre Koffer mit. Der Taxistand ist draußen auf der linken Seite. Der Bus zum Flughafen fährt alle zwanzig Minuten. Der Busfahrer verkauft keine Fahrkarten: Bitte kaufen Sie sie hier. Die Uhr am Ausgang geht falsch. Das wissen wir. Zweimal am Tag geht sie richtig.
+h Zwei Fahrkarten ans Meer, bitte. An welches Meer? Im Norden oder im Süden? Wo ist es warm? Im Süden. Dann in den Süden! Mit dem Zug oder mit dem Bus? Wie lange braucht der Zug? Fünf Stunden. Und der Bus? Elf Stunden. Was kostet der Zug? Neunzig Euro. Und der Bus? Dreißig. Gut, dann nehmen wir den Bus. Der Bus fährt um sechs Uhr morgens. Morgens? Dann nehmen wir den Zug.
+
+u health
+w die Nase/Nasen; der Mund/Münder; der Fuß/Füße; das Gesicht/Gesichter; die Lippe/Lippen; das Kinn; die Stirn; die Wange/Wangen; der Fingernagel/Fingernägel; das Blut; das Herz/Herzen; der Körper/Körper
+w die Grippe; der Krankenwagen/Krankenwagen; der Zahnarzt/Zahnärzte; das Pflaster/Pflaster; niesen; die Spritze/Spritzen; schwanger; besser; das Wartezimmer/Wartezimmer; sich hinlegen; das Klinikbett/Klinikbetten; erkältet sein
+g Should, and telling people | Sollten gives advice: du solltest viel trinken. The second verb goes to the end. To one friend, use the verb without st: geh, trink, öffne. To a stranger: öffnen Sie.
+s Meine Füße tun weh. | tun | tut, tust | More than one foot: sie tun weh.
+s Du solltest viel Wasser trinken. | trinken | trinkst, trink | After solltest, the basic form at the end.
+s Geh heute nicht zur Arbeit. | Geh | Gehst, Geht | Telling a friend: geh.
+s Heute fühlt sie sich besser. | besser | gut, beste | More than good: besser.
+s Er ist erkältet und niest den ganzen Tag. | niest | niesen, niese | He sneezes: er niest.
+s Öffnen Sie bitte den Mund. | den | der, dem | Der Mund as the object: den.
+s Du solltest nicht rauchen. | solltest | sollte, solltet | You should: du solltest.
+s Ich fühle mich sehr müde. | mich | mir, sich | To feel: ich fühle mich.
+r Im Wartezimmer sind sechs Personen. Ein Mann hat eine rote Nase und niest jede Minute. Eine Frau ist schwanger und liest ein Buch über Namen. Ein Junge hat ein Pflaster auf der Stirn. Er ist froh, denn er muss heute nicht in die Schule. Eine alte Frau hat nichts. Sie ist nicht krank. Sie kommt jeden Montag, denn die Stühle sind gut und die Leute sind nett. Und ich? Mein Fuß tut weh, aber ich will keine Spritze. Die Ärztin öffnet die Tür. Wer ist der Nächste? Wir schauen alle den Mann mit der roten Nase an. Er sagt: Nein, nein, bitte nach Ihnen!
+r Sie sind erkältet? Ihre Nase ist rot, Ihr Kopf ist heiß, und Sie fühlen sich schrecklich? Hier ist der Rat von meiner Großmutter. Bleiben Sie im Bett, aber nicht den ganzen Tag. Trinken Sie viel heißen Tee mit Zitrone. Essen Sie Suppe, morgens, mittags und abends. Gehen Sie nicht zur Arbeit: Ihre Kollegen wollen Ihre Erkältung nicht. Sie sollten viel schlafen und nur wenig auf Ihr Handy schauen. Sie sollten kein kaltes Bier trinken. Haben Sie länger als drei Tage Fieber? Dann rufen Sie den Arzt an. Ohne Arzt dauert eine Erkältung eine Woche. Mit Arzt dauert sie sieben Tage.
+h Guten Morgen. Öffnen Sie bitte den Mund. Aaah. Welcher Zahn tut weh? Aah aah. Dieser hier? Aah! Ich verstehe. Seit wann tut er weh? Aah aah aah. Seit gestern? Aah! Gut. Essen Sie viel Zucker? Aah. Wenig oder viel? Viel, glaube ich. Möchten Sie eine Spritze? Nnn! Sie müssen keine Angst haben. Jetzt können Sie den Mund schließen. Danke. Es ist der andere Zahn. Links.
+
+u work
+w die Mail/Mails; der Ordner/Ordner; der Laptop/Laptops; drucken; der Ingenieur/Ingenieure; der Journalist/Journalisten; der Maler/Maler; die Geschäftsreise/Geschäftsreisen; die Visitenkarte/Visitenkarten; die Büroklammer/Büroklammern; der Architekt/Architekten; der Taxifahrer/Taxifahrer
+w das Klassenzimmer/Klassenzimmer; der Schüler/Schüler; der Professor/Professoren; unterrichten; einfach; das Wort/Wörter; der Satz/Sätze; der Text/Texte; fragen; die Antwort/Antworten; die Sprachschule/Sprachschulen; die Grammatik
+g Question words | The question word comes first and the verb second: Wo arbeitest du? Wann beginnt der Kurs? Welcher changes like der, die, das: welcher Kurs, welche Schule, welches Wort.
+s Wo arbeiten Sie? | Wo | Wer, Wohin | A question about a place: wo.
+s Wer ist der neue Chef? | Wer | Wen, Was | A question about a person: wer.
+s Warum lernst du diese Sprache? | Warum | Wann, Wie | A question about the reason: warum.
+s Wann beginnt der Kurs? | Wann | Wenn, Wo | A question about the time: wann.
+s Was macht dein Vater? | macht | machst, machen | Your father does: er macht.
+s Wie viele Kollegen hast du? | viele | viel, vielen | You can count colleagues: wie viele.
+s Welches Wort ist neu? | Welches | Welcher, Welche | Das Wort: welches.
+s Wie schreibt man dieses Wort? | man | Mann, einer | People in general: man.
+r Ich bin die neue Ingenieurin in einer kleinen Firma. Am Montag bekomme ich einen Laptop, einen Stuhl und hundert E-Mails. Am Dienstag kenne ich vier Namen. Am Mittwoch will ich einen Text drucken, aber der Drucker funktioniert nicht. Ein Kollege sagt: Mittwochs funktioniert er nie. Am Donnerstag frage ich meine Chefin: Wo ist mein Büro? Sie sagt: Wo steht Ihr Stuhl? Das ist Ihr Büro. Am Freitag gibt es Kuchen, denn ein Kollege hat Geburtstag. Jetzt kenne ich alle Namen, denn alle kommen, wenn es Kuchen gibt. Die Arbeit ist nicht leicht, aber es gefällt mir hier.
+r Möchten Sie eine neue Sprache lernen? Unsere Sprachschule ist im Zentrum, neben der Bank. Wir haben Kurse am Morgen, am Nachmittag und am Abend. Die Gruppen sind klein: nur acht Personen in einem Klassenzimmer. Unsere Lehrer sprechen langsam, und Sie dürfen alles zweimal fragen. Sie lernen neue Wörter mit Liedern, Spielen und kurzen Texten. Grammatik? Ja, ein bisschen, aber sie tut nicht weh. Ein Kurs dauert zehn Wochen und kostet 200 Euro. Die erste Stunde ist kostenlos. Kommen Sie am Montag um sechs, fragen Sie nach Frau Lind und bringen Sie einen Freund mit!
+h Und was machen Sie beruflich? Ich bin Maler. Wie interessant! Wo arbeiten Sie? Morgen in Ihrer Küche. In meiner Küche? Ja, Sie sind doch Frau Berg? Ja. Ich streiche morgen Ihre Küche. Ach! So ein Maler sind Sie! Ja. Weiß, keine Bilder. Und was machen Sie? Ich unterrichte. Ich bin Professorin an der Universität. Was unterrichten Sie? Die Geschichte der Malerei.
+
+u past
+w kommen; geben; nehmen; denken; wissen; zeigen; sagen; kriegen; hinstellen; werden; hören; weggehen
+w letztes Jahr; letzten Monat; letzte Nacht; gestern Abend; vor einem Monat; schon; lange; der Ausflug/Ausflüge; wunderbar; schrecklich; interessant; der Spaß
+g War, hatte and the past with sein | For sein and haben use the short past: ich war, ich hatte. Most verbs take haben: sie hat genommen. Verbs of going and coming take sein: er ist gekommen.
+s Er ist gestern spät nach Hause gekommen. | ist | hat, war | Coming and going: ist gekommen.
+s Meine Großmutter hat mir ein Buch gegeben. | gegeben | geben, gab | After hat: gegeben.
+s Letztes Jahr war ich in Italien. | war | bin, hatte | To be in the past: ich war.
+s Wo warst du gestern Abend? | warst | war, bist | You were: du warst.
+s Sie hat den letzten Bus genommen. | genommen | nehmen, nimmt | After hat: genommen.
+s Sie haben nichts gesagt. | gesagt | sagen, sagten | After haben: gesagt.
+s Der Ausflug war wunderbar. | war | waren, warst | One trip: er war.
+s Wir hatten kein Geld. | hatten | haben, hatte | We had: wir hatten.
+r Letztes Jahr bin ich in diese Stadt gekommen. Ich habe niemanden gekannt. An meinem ersten Abend hatte ich Hunger, aber ich wusste das Wort für Brot nicht. Ich bin in ein kleines Geschäft gegangen und habe der Frau auf meinem Handy ein Foto von Brot gezeigt. Sie hat gelacht und mir Brot, Käse und einen Apfel gegeben. Was kostet das?, habe ich gefragt. Das war mein einziger Satz. Sie hat eine Zahl gesagt, aber ich habe sie nicht verstanden. Also habe ich ihr alle meine Münzen gegeben. Sie hat zwei genommen und mir die anderen zurückgegeben. Jetzt weiß ich das Wort für Brot, und ich kaufe es jeden Tag dort. Sie heißt Irina.
+r Gestern war ein schrecklicher Tag. Ich bin spät aufgestanden, denn mein Wecker hat nicht funktioniert. Zu Hause gab es keinen Kaffee. Ich bin zum Bus gegangen, aber der Bus war schon weg. Also habe ich ein Taxi genommen. Der Taxifahrer war sehr nett, aber er hat den Weg nicht gekannt. Um zehn Uhr war ich im Büro, und niemand war da. Keine Kollegen, kein Chef. Dann habe ich es auf meinem Computer gesehen: Es war Samstag. Ich bin in ein Café gegangen, habe einen großen Kaffee getrunken und zwei Stück Kuchen gegessen. Am Ende war der Tag wunderbar.
+h Wie war der Ausflug gestern? Wunderbar! Wir waren an einem See. War es warm? Nein, es war sehr kalt. Seid ihr geschwommen? Nein, aber Karl. Er ist aus dem Boot gefallen. Oh nein! Und was hast du gemacht? Ich habe ein Foto gemacht. Und dann? Dann habe ich ihm meinen Mantel gegeben. Hat er danke gesagt? Nein, er hat gesagt: Zeig mir das Foto. Und? Es ist ein sehr gutes Foto. Er hat es allen gezeigt.
+
+u dates
+w der Januar; der Februar; der März; der April; der Mai; der Juni; der Juli; der August; der September; der Oktober; der November; der Dezember
+w der Geburtstag/Geburtstage; der Geburtstagskuchen/Geburtstagskuchen; die Geburtstagskarte/Geburtstagskarten; geboren werden; alles Gute zum Geburtstag; das Neujahr; das Weihnachten; das Ostern; der Ramadan; der Karneval; das Geburtsdatum/Geburtsdaten; das Silvester
+w diese Woche; diesen Monat; dieses Jahr; nächste Woche; nächsten Monat; am Anfang; in der Mitte; am Ende; wie lange; wie oft; einmal; zweimal
+g In May, on Monday, at five | Use im for months and seasons: im Mai, im Winter. Use am for days and parts of the day: am Montag, am Abend. Use um for the clock: um fünf.
+s Mein Geburtstag ist im Mai. | im | am, um | A month: im.
+s Im August haben wir Urlaub. | haben | hat, habt | We have: wir haben.
+s Der Kurs beginnt am Montag. | am | im, um | A day: am.
+s Im Winter ist es um fünf dunkel. | um | am, im | A time on the clock: um.
+s Ich bin im März geboren. | geboren | gebären, geburt | To say when you were born: ich bin geboren.
+s Die Party ist am Freitagabend. | am | im, um | A day and its evening: am.
+s Im November regnet es oft. | regnet | regnen, regnest | It rains: es regnet.
+s Sie haben im Juni geheiratet. | geheiratet | heiraten, heiratet | After haben: geheiratet.
+g When, how long, how often | Wann asks for a point in time, wie lange for a length and wie oft for a number of times. For times to come, German mostly uses the present: nächsten Monat fahre ich nach Spanien.
+s Wann hast du Geburtstag? | Wann | Wenn, Wie | A question about the time: wann.
+s Wie oft besuchst du deine Eltern? | oft | lange, viel | How many times: wie oft.
+s Wie lange dauert der Urlaub? | lange | lang, oft | A length of time: wie lange.
+s Ich gehe zweimal in der Woche schwimmen. | in | an, auf | Times per week: zweimal in der Woche.
+s Nächsten Monat fahre ich nach Spanien. | Nächsten | Nächster, Nächste | Der Monat, saying when: nächsten Monat.
+s Er ruft einmal im Jahr an. | an | auf, aus | To call: anrufen, it splits.
+s Was machst du nächste Woche? | nächste | nächsten, nächster | Die Woche: nächste Woche.
+s Unser Sohn wird dieses Jahr zehn. | wird | wirst, werden | He becomes: er wird.
+r Im Januar sind wir alle müde. Im Februar hat meine Schwester Geburtstag, und im März mein Vater. Im April hat niemand Geburtstag, und wir sparen alle Geld. Im Mai gibt es drei Geburtstage in einer Woche: den von meiner Mutter, den von meinem Onkel und den vom Hund. Der Sommer ist ruhig. Im Juni fahren wir ans Meer, im Juli sind wir zu Hause, und im August ist es zu heiß für Kuchen. Im September hat mein Bruder Geburtstag, im Oktober meine Großmutter. Im November brauchen wir keinen Kuchen, nur Tee. Und im Dezember gibt es so viel Kuchen, dass wir im Januar wieder müde sind.
+r Herr Holm ist am 29. Februar geboren. Diesen Tag gibt es nur alle vier Jahre. In den anderen Jahren hat er keinen Geburtstag. Was macht er dann? Manche Freunde rufen ihn am 28. Februar an, andere Freunde rufen ihn am 1. März an. Seine Kinder sagen: Kein Geburtstag, kein Kuchen. Aber seine Frau backt jedes Jahr einen Kuchen, und sie backt ihn um Mitternacht, genau zwischen den zwei Tagen. Herr Holm ist jetzt 60 Jahre alt, aber er hatte nur fünfzehn richtige Geburtstage. Meine Tochter ist älter als ich, sagt er und stellt fünfzehn Kerzen auf den Kuchen.
+h Alles Gute zum Geburtstag, Opa! Danke, aber mein Geburtstag ist morgen. Morgen? Heute ist der dritte Mai. Nein, mein Schatz, heute ist der zweite. Oh! Dann rufe ich morgen noch einmal an. Nein, nein, sprich auch heute mit mir. Wie alt wirst du? Achtzig. Achtzig! Und was wünschst du dir? Eine Trommel. Eine Trommel, Opa? Ja. Dein Onkel hat dir eine geschenkt, als du sechs warst. Ich habe nebenan gewohnt. Jetzt bin ich dran.
+
+u cash
+w hundert; tausend; die Million/Millionen; die Zahl/Zahlen; mehr; weniger; plus; minus; ist gleich; nichts; nur; alles
+w der Euro/Euro; der Dollar/Dollar; der Cent/Cent; der Geldbeutel/Geldbeutel; der Geldautomat/Geldautomaten; die Supermarktkasse/Supermarktkassen; arm; reich; insgesamt; viele; ein paar; wie viele
+w der Laden/Läden; der Kaugummi/Kaugummis; wollen; brauchen; etwas; etwas anderes; der Schlüsselanhänger/Schlüsselanhänger; das Feuerzeug/Feuerzeuge; das Shampoo/Shampoos; die Zahnbürste/Zahnbürsten; das Toilettenpapier; das Parfüm/Parfüms
+g Numbers and more than one | Euro and Dollar keep their form after a number: hundert Euro. Other nouns change: zwei Fahrkarten, drei Zahnbürsten. One thing costs: sie kostet. Two things cost: sie kosten.
+s Die Tasche kostet hundert Euro. | kostet | kosten, kostest | One bag: sie kostet.
+s Drei plus vier ist sieben. | ist | sind, hat | A sum: drei plus vier ist.
+s Ich habe nur zwanzig Euro. | nur | noch, schon | Not more than that: nur.
+s Zwei Karten kosten dreißig Dollar. | kosten | kostet, kostest | Two tickets: sie kosten.
+s Wie viele Menschen wohnen hier? | viele | viel, vielen | You can count people: wie viele.
+s Die Stadt hat eine Million Einwohner. | eine | ein, einen | Die Million: eine Million.
+s Wir brauchen zwei Zahnbürsten. | Zahnbürsten | Zahnbürste, Zahnbürstes | More than one: Zahnbürsten.
+s Sie hat viele Freunde. | Freunde | Freund, Freunden | More than one: Freunde.
+g This one, that one, which one | Dieser changes like der, die, das: dieses Shampoo, diese Schuhe. Welcher asks which one of several. As the object, der words take en: diesen Anhänger.
+s Wie viel kostet dieses Shampoo? | dieses | dieser, diese | Das Shampoo: dieses.
+s Dieses Parfüm ist zu teuer. | zu | sehr, so | More than is good: zu.
+s Diese Schuhe sind billig. | Diese | Dieser, Dieses | More than one: diese.
+s Der Mann dort ist sehr reich. | dort | dorthin, hier | Over in that place: dort.
+s Ich möchte etwas anderes. | anderes | andere, anderer | After etwas: anderes.
+s Brauchen Sie eine Tüte? | eine | ein, einen | Die Tüte: eine.
+s Welchen Schlüsselanhänger möchten Sie? | Welchen | Welcher, Welches | Der Anhänger as the object: welchen.
+s Ich nehme beide, bitte. | beide | beiden, zwei | The one and the other: beide.
+r An der Ecke gibt es einen kleinen Laden. Die Tür ist klein, der Besitzer ist klein, und der Laden ist voll. Herr Aziz hat Shampoo, Toilettenpapier, Parfüm, Feuerzeuge und dreihundert Schlüsselanhänger. Haben Sie Brot?, fragen die Leute. Natürlich. Haben Sie eine Geburtstagskarte? Natürlich. Gestern kam ein Mann herein und fragte: Haben Sie einen linken Schuh, nur den linken? Herr Aziz dachte eine Minute nach. Dann ging er nach hinten und kam mit einem linken Schuh zurück. Was kostet er?, fragte der Mann. Zehn Euro. Und der rechte? Herr Aziz lächelte. Der kostet hundert.
+r Am Montag habe ich aufgeschrieben, wie viel Geld ich ausgebe. Der Kaffee am Morgen: drei Euro. Die Busfahrkarte: zwei Euro fünfzig. Das Mittagessen: neun Euro. Ein Kaffee mit meinem Kollegen: drei Euro, und noch einer für ihn, denn er hatte kein Geld. Am Nachmittag ein Geschenk für meine Schwester: zwanzig Euro. Dann brauchte ich nur Toilettenpapier, aber der Laden hatte auch eine schöne Lampe. Toilettenpapier: vier Euro. Lampe: fünfunddreißig Euro. Das sind insgesamt fast achtzig Euro. Am Dienstag bin ich im Bett geblieben. Das hat nichts gekostet.
+h Guten Morgen. Das Shampoo kostet drei Euro, die Zahnbürste zwei Euro und das Brot vier. Das macht zusammen neun Euro, bitte. Hier bitte, zehn Euro. Danke. Ach, und diesen Schlüsselanhänger, bitte. Drei Euro. Dann sind es zwölf Euro. Hier sind noch zwei Euro. Danke. Ach, und ein Feuerzeug! Zwei Euro. Brauchen Sie noch etwas? Nein, das ist alles. Ach! Ja? Haben Sie eine Tüte? Für alles zusammen oder nur für den Schlüsselanhänger?
+
+u wearing
+w die Hose/Hosen; das Hemd/Hemden; das T-Shirt/T-Shirts; der Rock/Röcke; das Kleid/Kleider; der Schuh/Schuhe; die Jeans/Jeans; die Bluse/Blusen; die Krawatte/Krawatten; die kurze Hose/kurzen Hosen; die Mütze/Mützen; die Strumpfhose/Strumpfhosen
+w die Halskette/Halsketten; der Ohrring/Ohrringe; das Armband/Armbänder; die Handtasche/Handtaschen; der Bikini/Bikinis; der Turnschuh/Turnschuhe; die Sandale/Sandalen; der Hausschuh/Hausschuhe; der Anzug/Anzüge; der Regenmantel/Regenmäntel; die Unterwäsche; das Nachthemd/Nachthemden
+w anhaben; die Kleidung; die Mode/Moden; bunt; kariert; gepunktet; sportlich; lässig; dunkelblau; hellblau; langärmelig; wasserdicht
+g Endings before a noun | A word like rot takes an ending before its noun: ein neues Hemd, eine weiße Bluse. As the object, der words take en: einen grünen Hut. After the verb sein there is no ending: der Rock ist neu.
+s Ich brauche ein neues Hemd. | neues | neue, neuer | Ein Hemd, das Hemd: neues.
+s Sie trägt ein rotes Kleid. | rotes | rote, roter | Ein Kleid, das Kleid: rotes.
+s Die schwarzen Schuhe sind sehr schön. | schwarzen | schwarze, schwarzer | After die, more than one: schwarzen.
+s Er hat eine grüne Mütze. | grüne | grünen, grünes | Eine Mütze: grüne.
+s Diese Hose ist zu lang. | ist | sind, bist | In German one pair of trousers is one thing: sie ist.
+s Wo ist meine weiße Bluse? | weiße | weißen, weißer | Meine Bluse: weiße.
+s Der blaue Rock ist neu. | blaue | blauer, blauen | After der, the subject: blaue.
+s Wir tragen keine alten Sachen. | alten | alte, alter | After keine, more than one: alten.
+g It, him, her, them | Say ihn for a der word, sie for a die word and for more than one, es for a das word: Ich kaufe ihn, I buy it, the coat. Helfen takes mir, dir, ihm and ihr.
+s Die Jacke ist schön, ich nehme sie. | sie | ihn, es | Die Jacke: sie.
+s Ich mag die Schuhe, aber ich brauche sie nicht. | sie | ihn, ihnen | More than one: sie.
+s Siehst du den Mann? Ich kenne ihn. | ihn | er, ihm | Der Mann as the object: ihn.
+s Wo sind meine Hausschuhe? Ich finde sie nicht. | finde | findet, findest | I find: ich finde.
+s Das Kleid ist schön, sie will es kaufen. | es | sie, ihn | Das Kleid: es.
+s Das ist meine Schwester. Kennst du sie? | sie | ihr, ihn | Die Schwester as the object: sie.
+s Kannst du mir helfen? | mir | mich, ich | Helfen takes mir.
+s Er ruft uns. | uns | wir, unser | We, as the object: uns.
+r Ich habe eine schwarze Jacke, und ich trage sie jeden Tag. Ich trage sie bei der Arbeit, im Kino und im Supermarkt. Meine Freundin Zoe hat vierzig Jacken, und sie weiß nie, welche sie tragen will. Am Samstag kam sie mit einer großen Tasche zu mir. Darin waren zehn Jacken: eine gelbe, eine gepunktete, eine sehr kleine. Die sind für dich, sagte sie. Ich zog die gelbe an und schaute in den Spiegel. Ich sah aus wie eine Banane. Zoe lachte. Dann zog sie meine alte schwarze Jacke an. Sie ist perfekt!, sagte sie. Jetzt trägt sie sie jeden Tag, und ich habe zehn neue.
+r Wir haben vier Leute gefragt. Ada, 29: Ich trage eine Bluse und Jeans und dazu Turnschuhe, denn ich fahre mit dem Rad zur Arbeit. Herr Koch, 51: Anzug und Krawatte, jeden Tag. Zu Hause trage ich eine kurze Hose. Im Büro weiß das niemand. Yusuf, 35: Ich arbeite zu Hause. Über dem Tisch trage ich ein Hemd, unter dem Tisch einen Schlafanzug. Meine Chefin sieht nur das Hemd. Greta, 44: Ich bin die Chefin. Ich weiß, was Yusuf trägt. Letzte Woche stand er auf, denn es klingelte an der Tür. Die Hose war hellblau, mit kleinen Enten. Ich schrieb ihm: Schöne Hose! Wo haben Sie die gekauft?
+h Wie ist die Hose? Zu kurz. Und die andere, die schwarze? Zu lang. Wir haben sie auch in Blau. Ich mag kein Blau. Und dieses Kleid? Es ist schön, aber was kostet es? Zweihundert Euro. Zweihundert! Für ein Kleid? Es ist ein sehr gutes Kleid. Und das da drüben, das grüne? Das gehört mir. Ich arbeite hier. Oh, Entschuldigung! Es steht Ihnen sehr gut. Danke. Ich habe es auf dem Markt gekauft. Für zehn Euro.
+
+u fruit
+w die Banane/Bananen; die Birne/Birnen; die Traube/Trauben; die Zitrone/Zitronen; die Erdbeere/Erdbeeren; die Kirsche/Kirschen; der Pfirsich/Pfirsiche; die Melone/Melonen; die Orange/Orangen; die Pflaume/Pflaumen; die Ananas/Ananas; die Mango/Mangos
+w die Karotte/Karotten; die Gurke/Gurken; der Kopfsalat/Kopfsalate; der Champignon/Champignons; die Bohne/Bohnen; die Erbse/Erbsen; der Spinat; der Kohl; der Mais; der Brokkoli; der Kürbis/Kürbisse; die Aubergine/Auberginen
+w saftig; verfault; bitter; köstlich; die Kokosnuss/Kokosnüsse; die Himbeere/Himbeeren; die Aprikose/Aprikosen; die Olive/Oliven; die Nuss/Nüsse; eine Handvoll; sonst noch etwas; das ist alles
+g How much | After a weight or a measure the food follows directly: ein Kilo Karotten. Zu viele goes with things you can count, zu viel with the others. Ein halbes Kilo, eine halbe Melone: halb takes an ending.
+s Ich hätte gern ein Kilo Karotten. | Kilo | Kilos, Kiloe | After ein: Kilo.
+s Wir haben noch ein bisschen Reis. | bisschen | wenige, paar | A little of something: ein bisschen.
+s Hier sind zu viele Birnen. | viele | viel, vielen | You can count pears: zu viele.
+s Kauf bitte drei Zitronen. | Kauf | Kaufst, Kaufen | Telling a friend: kauf.
+s Ich brauche eine halbe Melone. | halbe | halb, halben | Eine Melone: eine halbe.
+s Sie isst jeden Tag eine Orange. | isst | esse, essen | She eats: sie isst.
+s Heute gibt es keinen Spinat. | keinen | kein, keine | Der Spinat after es gibt: keinen.
+s Wie viele Bananen möchtest du? | möchtest | möchte, möchtet | You would like: du möchtest.
+g Like and prefer | Ich mag names what you like. Lieber says which of two you like better: ich esse lieber Pfirsiche als Pflaumen. Am liebsten is what you like best of all.
+s Ich mag Erdbeeren. | mag | magst, mögen | I like: ich mag.
+s Er mag keine Pilze. | keine | nicht, kein | Not any, more than one: keine.
+s Meine Kinder lieben Trauben. | lieben | liebt, liebe | More than one child: sie lieben.
+s Magst du Oliven? | Magst | Mag, Mögt | You like: du magst.
+s Ich esse lieber Pfirsiche als Pflaumen. | lieber | gern, liebsten | The one of two you like better: lieber.
+s Was magst du am liebsten? | liebsten | lieber, liebste | Best of all: am liebsten.
+s Wir mögen die roten Äpfel. | roten | rote, roter | After die, more than one: roten.
+s Niemand mag hier Kohl. | mag | mögen, magst | Nobody is one: niemand mag.
+r Mein Nachbar Herr Pohl hat einen kleinen Garten und einen sehr großen Kürbis. Jeden Morgen gibt er ihm Wasser, und jeden Abend spricht er mit ihm. Im Juni war der Kürbis so klein wie ein Apfel. Im August war er so groß wie ein Stuhl. Im Oktober mussten vier Männer ihn tragen. Sie brachten ihn auf den Markt, und er wog 210 Kilo. Herr Pohl gewann den ersten Preis: einen Korb mit Obst. Darin waren Bananen, Trauben, eine Ananas und ein kleiner Kürbis. Jetzt spricht er mit dem kleinen. Und wir? Wir essen Kürbissuppe, jeden Tag, die ganze Straße.
+r Essen Sie genug Obst und Gemüse? Das ist einfach: Essen Sie fünf Farben am Tag. Rot sind Tomaten, Erdbeeren und Kirschen. Orange sind Karotten, Kürbisse und natürlich Orangen. Gelb sind Bananen, Zitronen und Mais. Grün sind Gurken, Erbsen, Bohnen, Spinat und Brokkoli. Lila sind Pflaumen, Trauben und Auberginen. Sie mögen kein Gemüse? Kochen Sie eine Suppe, dann sehen Sie es nicht. Sie mögen kein Obst? Dann trinken Sie es. Und nein: Rotwein ist keine Farbe, und Erdbeerkuchen ist kein Obst.
+h Guten Morgen! Was darf es sein? Ein Kilo Tomaten, bitte. Hier bitte. Sonst noch etwas? Ja, zwei Gurken und einen Kopfsalat. Die Erdbeeren sind heute sehr gut. Sind sie süß? Probieren Sie eine! Mm, köstlich. Was kosten sie? Vier Euro. Dann nehme ich sie auch. Möchten Sie Champignons? Nein, danke, mein Sohn mag keine Pilze. Und Kirschen? Kirschen liebt er. Ein Kilo? Zwei Kilo. Er ist zwei Meter groß.
+
+u moods
+w glücklich; traurig; wütend; gelangweilt; überrascht; aufgeregt; ängstlich; einsam; zufrieden; besorgt; gestresst; verrückt
+w mögen; hassen; umarmen; küssen; schreien; reden; die Träne/Tränen; trösten; genießen; jemanden vermissen; sich die Hand geben; applaudieren
+w wie schade; es tut mir leid; wirklich; natürlich; glücklicherweise; in Ordnung; geht so; überhaupt nicht; oje; viel Spaß; gleichfalls; guten Appetit
+g Why you feel that way | Weil gives the reason and sends the verb to the end: weil die Sonne scheint. Angst haben vor names what you are afraid of: vor Hunden.
+s Ich bin glücklich, weil die Sonne scheint. | scheint | scheinen, scheine | The sun shines, at the end after weil: scheint.
+s Sie ist traurig, weil ihre Katze krank ist. | weil | denn, dass | The reason, with the verb at the end: weil.
+s Bist du wütend? | Bist | Ist, Hast | You are: du bist.
+s Wir sind müde, aber zufrieden. | aber | oder, denn | The other side of it: aber.
+s Er hat Angst vor Hunden. | vor | von, für | Afraid of: Angst vor.
+s Warum bist du so gestresst? | so | zu, sehr | To such a degree: so.
+s Die Kinder langweilen sich. | langweilen | langweilt, langweile | More than one: sie langweilen sich.
+s Ich mache mir keine Sorgen. | mir | mich, ich | To worry: ich mache mir Sorgen.
+g Me, you, him, her | As the object: mich, dich, ihn, sie, uns. With helfen, geben and sagen: mir, dir, ihm, ihr, ihnen. Mögen changes: ich mag, du magst, er mag.
+s Ich liebe dich. | dich | dir, du | You as the object: dich.
+s Sie vermisst mich. | mich | mir, ich | Me as the object: mich.
+s Magst du ihn? | ihn | ihm, er | Him as the object: ihn.
+s Er versteht sie nicht. | versteht | verstehen, verstehst | He understands: er versteht.
+s Unsere Großeltern besuchen uns oft. | uns | wir, unser | Us as the object: uns.
+s Kann ich Ihnen helfen? | Ihnen | Sie, Ihr | Polite, with helfen: Ihnen.
+s Sag ihnen die Wahrheit. | ihnen | sie, ihr | To them, with sagen: ihnen.
+s Ich gebe dir meine Nummer. | dir | dich, du | To you, with geben: dir.
+r Am Montag bin ich müde und rede mit niemandem. Am Dienstag bin ich gestresst, denn alle wollen etwas von mir. Am Mittwoch bin ich wütend: Jemand hat im Büro meinen Käse gegessen. Am Donnerstag bin ich traurig, denn es ist nicht Freitag. Am Freitag bin ich so glücklich, dass ich meinen Nachbarn umarme. Er ist überrascht, aber er umarmt mich auch. Am Samstag bin ich aufgeregt, denn ich gehe tanzen. Und am Sonntag? Am Sonntag bin ich allein zu Hause, trinke Tee, schaue aus dem Fenster und bin einfach zufrieden. Am Abend denke ich an den Montag. Oje.
+r Liebe Tante Rosa, ich bin verliebt, aber ich habe solche Angst. Sie arbeitet in der Bäckerei in unserer Straße. Jeden Tag kaufe ich Brot bei ihr, und jeden Tag will ich ihr sagen: Ich mag dich. Aber dann sage ich nur: ein Brot, bitte. Jetzt habe ich vierzig Brote zu Hause. Ich kann nicht schlafen, und ich kann nicht essen, und schon gar kein Brot. Was soll ich tun? Dein Tim. Lieber Tim, frag sie nach ihrem Namen. Das ist nicht schwer. Dann sag ihr deinen Namen. Dann gib ihr eine Blume und kein Geld. Und bring die Brote in den Park. Die Enten werden dich lieben, und das ist auch ein Anfang. Deine Tante Rosa
+h Was ist los? Du siehst traurig aus. Ich bin nicht traurig, ich habe Hunger. Wirklich? Aber du hast Tränen in den Augen. Ich habe Zwiebeln geschnitten. Ach so! Ich dachte, du bist traurig wegen Paul. Paul? Nein. Warum? Ach, nichts. Was ist mit Paul? Er zieht nach Spanien. Nach Spanien? Wann? Nächste Woche. Oje. Jetzt bin ich traurig. Es tut mir leid. Komm her, ich umarme dich. Und dann essen wir deine Zwiebelsuppe.
+
+u visitors
+w komm herein; nimm Platz; fühl dich wie zu Hause; bedien dich; prost; mit Vergnügen; einen Moment; vielen Dank; keine Sorge; kein Problem; komm bald wieder; Ruhe, bitte
+w der Krug/Krüge; die Teekanne/Teekannen; die Untertasse/Untertassen; das Tablett/Tabletts; die Tischdecke/Tischdecken; der Strohhalm/Strohhalme; der Eiswürfel/Eiswürfel; der Flaschenöffner/Flaschenöffner; das Popcorn; die Chips; der Keks/Kekse; der Pfannkuchen/Pfannkuchen
+w sitzen; stehen; klingeln; servieren; über Nacht bleiben; vorbeikommen; tschüss sagen; nach Hause gehen; ansehen; anmachen; die Türklingel/Türklingeln; der Kleiderhaken/Kleiderhaken
+g Asking politely | To one friend: komm, gib, mach. To several: kommt, gebt. Polite with a stranger: kommen Sie. Könnten Sie and kann ich sound friendlier than an order.
+s Komm herein und setz dich! | setz | setzt, setzen | Telling a friend: setz dich.
+s Zieht bitte die Schuhe aus. | aus | an, ab | To take off clothes: ausziehen.
+s Gib mir bitte deinen Mantel. | Gib | Gibst, Geb | Telling a friend: gib.
+s Kann ich deine Toilette benutzen? | benutzen | benutze, benutzt | After kann, the basic form.
+s Könnten Sie das Fenster öffnen? | Könnten | Konnten, Könnt | A polite request: könnten Sie.
+s Sei nicht schüchtern! | Sei | Bist, Ist | Telling a friend to be something: sei.
+s Können wir hier sitzen? | Können | Kann, Könnt | We can: wir können.
+s Mach bitte das Licht an. | an | aus, auf | To turn on: anmachen.
+g Offers and plans | Lass uns invites one friend to do something together. Soll ich offers to do it. Möchtest du asks what your guest would like.
+s Lass uns einen Kaffee trinken. | uns | wir, euch | Let us: lass uns.
+s Möchten Sie einen Keks? | einen | ein, eine | Der Keks as the object: einen.
+s Soll ich Tee machen? | Soll | Sollst, Sollen | An offer: soll ich.
+s Lass uns auf der Terrasse sitzen. | der | die, den | Where, die Terrasse: auf der Terrasse.
+s Willst du über Nacht bleiben? | bleiben | bleibst, bleibe | After willst, the basic form at the end.
+s Wer will noch Kuchen? | noch | schon, nur | Some more: noch.
+s Ich bringe dir ein Glas. | dir | dich, du | To you: dir.
+s Wir müssen jetzt nach Hause gehen. | nach | zu, in | Going home: nach Hause.
+r Wir haben unseren Gästen gesagt: Kommt um sieben. Um sechs klingelt es. Ich bin unter der Dusche, und mein Mann steht in Unterwäsche in der Küche. Er schaut durch das Fenster. Es ist mein Chef mit seiner Frau und einer großen Pflanze. Einen Moment!, ruft mein Mann. Er zieht meinen Mantel an, denn seine Hose ist oben, und öffnet die Tür. Kommen Sie herein, nehmen Sie Platz, fühlen Sie sich wie zu Hause! Mein Chef sieht den Mantel an. Er ist rot, mit Blumen. Ein schöner Mantel, sagt er. Danke, sagt mein Mann. Möchten Sie einen Keks? Es war ein wunderbarer Abend. Sie sind bis zwei Uhr morgens geblieben.
+r Willkommen in unserem Haus! Wir haben ein paar kleine Regeln. Bitte zieht die Schuhe aus: Neben der Tür stehen Hausschuhe. Die großen sind für euch, die kleinen sind für die Kinder. Die Katze darf auf dem Sofa sitzen. Euer Hund darf das nicht, und die Katze weiß das. Nehmt euch Kaffee und Kekse, sie stehen auf dem Tablett in der Küche. Die gute Schokolade ist hinter dem Reis. Das haben wir nicht geschrieben. Die Dusche braucht drei Minuten, dann ist sie warm. Wollt ihr über Nacht bleiben? Mit Vergnügen! Aus dem Sofa wird ein Bett. Frühstück gibt es um neun, und ihr dürft die Brötchen mitbringen.
+h Hallo! Kommt herein, kommt herein! Hallo! Sind wir zu spät? Überhaupt nicht, ihr seid die Ersten. Hier, das ist für dich. Eine Pflanze! Vielen Dank! Gebt mir eure Mäntel. Möchtet ihr etwas trinken? Einen Tee, bitte. Und du? Hast du ein kaltes Bier? Natürlich. Setzt euch, fühlt euch wie zu Hause. Mm, was riecht hier so gut? Die Pizza. Hast du sie selbst gemacht? Natürlich! In diesem Moment klingelt es. Guten Abend, zwei große Pizzen, zweiundzwanzig Euro, bitte.
+
+u country
+w die Henne/Hennen; der Esel/Esel; der Traktor/Traktoren; die Scheune/Scheunen; das Feld/Felder; das Gras/Gräser; der Stein/Steine; der Zaun/Zäune; das Tor/Tore; das Heu; das Küken/Küken; der Stier/Stiere
+w der Pfad/Pfade; der Hügel/Hügel; der Bach/Bäche; der Teich/Teiche; das Tal/Täler; der Busch/Büsche; die Wurzel/Wurzeln; die Luft; die Erde; das Feuer/Feuer; der Schmetterling/Schmetterlinge; die Schnecke/Schnecken
+w tief; hoch; niedrig; der Osten; der Westen; Blumen pflücken; das Picknick/Picknicks; Feuer machen; die Natur; der Wanderschuh/Wanderschuhe; der Wolf/Wölfe; das Reh/Rehe
+g This is, these are | Das points at one thing or many: das ist ein Esel, das sind unsere Hühner. Es gibt says what exists in a place. Kein says that there is none.
+s Das ist unser Hof. | unser | unsere, unseren | Der Hof: unser Hof.
+s Das sind unsere Hühner. | sind | ist, seid | More than one: das sind.
+s Das ist eine alte Scheune. | alte | alter, altes | Eine Scheune: alte.
+s Hier gibt es keine Autos. | keine | kein, nicht | Not any, more than one: keine.
+s Hinter dem Haus gibt es einen Teich. | dem | das, den | Where, das Haus: hinter dem Haus.
+s Die Hügel sind nicht sehr hoch. | hoch | hohe, höher | After sind, no ending: hoch.
+s Ist das ein Esel? | ein | eine, einen | Der Esel as the subject: ein.
+s Das sind meine Wanderschuhe. | meine | mein, meinen | More than one: meine.
+g What is happening now | German has one present: ich suche is I look for and I am looking for. Gerade makes clear that it is happening now. Fressen is what animals do, essen what people do.
+s Der Esel frisst meinen Hut. | frisst | fressen, friss | The donkey eats: er frisst.
+s Die Kinder spielen draußen. | spielen | spielt, spiele | More than one: sie spielen.
+s Wir machen gerade ein Picknick. | gerade | gerne, genau | Right now: gerade.
+s Was machst du da? | machst | macht, mache | You do: du machst.
+s Ich suche den Weg. | den | der, dem | Der Weg as the object: den.
+s Der Bauer fährt seinen Traktor. | fährt | fahrt, fahren | He drives: er fährt.
+s Der Stier schläft nicht! | schläft | schlaft, schlafen | He sleeps: er schläft.
+s Sie pflückt Blumen. | pflückt | pflücken, pflücke | She picks: sie pflückt.
+r Wir wohnen in einer großen Stadt, im neunten Stock. Letztes Wochenende waren wir zum ersten Mal auf einem Bauernhof. Meine Tochter sah ein Huhn und fragte: Wo ist das Ei? Sie wartete eine Stunde neben dem Huhn. Mein Sohn saß auf dem Traktor und wollte nicht mehr herunter. Ich wollte schlafen, aber um vier Uhr morgens begann der Hahn zu schreien. Um fünf antwortete der Esel. Um sechs waren wir alle in der Küche, und es gab frische Eier, warmes Brot und Butter. Es war das beste Frühstück meines Lebens. Am Sonntagabend waren wir wieder zu Hause. Es war so ruhig, dass niemand schlafen konnte. Nur Autos.
+r Der Weg zum Teich ist leicht und dauert eine Stunde. Er beginnt an der Kirche. Nehmen Sie den kleinen Pfad zwischen den zwei Feldern und gehen Sie den Hügel hinauf. Oben gibt es einen alten Baum und eine schöne Aussicht. Setzen Sie sich nicht unter den Baum: Der Esel denkt, es ist seiner. Gehen Sie dann hinunter ins Tal und über die kleine Brücke. Hier sehen Sie abends Rehe. Nach zehn Minuten sind Sie am Teich. Das Wasser ist kalt, aber nicht tief, und Kinder können darin spielen. Sie dürfen ein Picknick machen, aber machen Sie bitte kein Feuer. Und schließen Sie das Tor! Der Stier geht auch gern spazieren.
+h Papa, was ist das? Das ist ein Esel. Und was macht er? Er frisst Gras. Und was ist das? Das ist ein Stier. Frisst er auch Gras? Nein, er schaut uns an. Warum schaut er uns an? Ich weiß es nicht. Er kommt! Ja. Papa, ist das Tor zu? Ich glaube schon. Du glaubst? Komm, wir gehen nach Hause. Gehen wir? Nein. Wir rennen!

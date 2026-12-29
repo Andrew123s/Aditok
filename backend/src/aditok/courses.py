@@ -331,8 +331,11 @@ def joined_more(plan: Part, own: Part, code: str, base: Part | None = None) -> P
     }
 
 
-def deepen(units: list[Part], items: list[Part], code: str, base: str | None = None) -> None:
-    """Adds the lessons of `courses/more/` to a course: to its units, or as new ones after them."""
+def deepen(
+    units: list[Part], items: list[Part], code: str, base: str | None = None, level: str = ""
+) -> None:
+    """Adds the lessons of `courses/more/` to a course: to its units, or as new ones after them.
+    With a `level`, only those of that level."""
     meanings = read_more(base) if base else {}
     own, how = read_more(code), tongue(code)
     planned = read_more("plan")
@@ -341,7 +344,7 @@ def deepen(units: list[Part], items: list[Part], code: str, base: str | None = N
         raise ValueError(f"more/{code}.txt: not in the plan: {', '.join(sorted(unknown))}")
     by_key = {unit["key"]: unit for unit in units}
     for key, plan in planned.items():
-        if key not in own or (base and key not in meanings):
+        if key not in own or (base and key not in meanings) or level not in ("", plan["level"]):
             continue
         if base:  # it stops here if the base lacks a word, a sentence or a text
             joined_more(plan, meanings[key], base)
@@ -511,6 +514,7 @@ def german() -> Part:
     a1, rest = courses()[0], build("de")
     for part in ("units", "items"):  # de.txt has A1 only to give the English course its meanings
         rest[part] = [x for x in rest[part] if x["cefr"] != "A1"]
+    deepen(a1["units"], a1["items"], "de", level="A1")
     by_level = sorted([*a1["units"], *rest["units"]], key=lambda u: LEVELS.index(u["cefr"]))
     items = a1["items"] + rest["items"]
     return {**a1, "items": items, "units": by_level, "mocks": rest["mocks"]}

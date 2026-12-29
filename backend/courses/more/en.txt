@@ -1768,3 +1768,307 @@ s late | later, lately | Not on time: late.
 s from | of, out | Where you look: from our window.
 s back | again, behind | To the same place: go back.
 s but | because, so | The other side of it: but.
+
+u introduce
+w Germany; France; Spain; Italy; Great Britain; Poland; Turkey; China; Japan; India; Russia; Brazil
+w who; where; how; when; why; which; tourist/tourists; nationality/nationalities; Europe; Africa; Asia; world/worlds
+g To be, yes and no | I am, you are, he is, she is, we are, they are. Put not after it to say no: I am not from Italy. For a question, the verb comes first: Are you a tourist?
+s not | no, don't | To say no after am: not.
+s is | are, am | She takes: is.
+s Are | Is, Am | You takes: are.
+s are | is, am | We takes: are.
+s are | is, be | They takes: are.
+s is | are, am | He takes: is.
+s Who | What, Where | A question about a person: who.
+s are | is, am | You takes: are.
+
+u family
+w parents; grandparents; husband/husbands; wife/wives; twins; divorced; single; in love; together; alone; to love; stepmother/stepmothers
+w nice; beautiful; ugly; fat; cute; hamster/hamsters; goldfish; parrot/parrots; tortoise/tortoises; relaxed; talkative; dramatic
+g My, your, his, her | My, your, his, her, our and their name the owner. His belongs to a man, her to a woman. They never change, for one thing or for many.
+s My | I, Me | It belongs to me: my.
+s your | you, yours | It belongs to you: your.
+s His | He, Him | It belongs to him: his.
+s Her | She, Hers | It belongs to a woman: her.
+s Our | We, Us | It belongs to us: our.
+s Their | They, Them | It belongs to them: their.
+s your | you, yours | It belongs to you: your.
+s are | is, am | Children are more than one: are.
+
+u home
+w sofa/sofas; wardrobe/wardrobes; fridge/fridges; shower/showers; toilet/toilets; television/televisions; living room/living rooms; bedroom/bedrooms; dining room/dining rooms; bathtub/bathtubs; garage/garages; vase/vases
+w under; above; inside; outside; on top; modern; cosy; bright; terrace/terraces; attic/attics; furniture; practical
+g There is, there are | There is goes with one thing, there are with more than one. For a question, turn it round: Is there a fridge? In, on, under and above say where.
+s is | are, has | One sofa: there is.
+s are | is, have | Two chairs: there are.
+s under | on, over | Below the bed: under.
+s no | not, none | Before a noun: there is no shower.
+s Is | Are, Has | One fridge, a question: is there.
+s above | under, in | Higher than the table: above.
+s many | much, any | You can count books: many.
+s sleeps | sleep, sleeping | One dog takes an s: sleeps.
+
+u food
+w jam/jams; sugar; salt; cup/cups; plate/plates; juice/juices; ham; sausage/sausages; toast; muesli; cocoa; lemonade/lemonades
+w lunch/lunches; dinner/dinners; fish; pasta; potato/potatoes; tomato/tomatoes; wine/wines; beer/beers; restaurant/restaurants; thirsty; chips; hamburger/hamburgers
+g I do not, she does not | To say no, use do not with I, you, we and they, and does not with he, she and it. The verb after it has no s: she does not eat. Would like is the polite way to order.
+s do | does, am | I takes: do not.
+s does | do, is | She takes: does not.
+s like | likes, liking | After would, the bare verb: like.
+s and | or, but | One thing plus another: and.
+s no | not, none | Before a noun: no sugar.
+s have | has, having | After do, the bare verb: have.
+s wants | want, wanting | My son takes an s: wants.
+s like | want, likes | Polite ordering: I would like.
+
+u time
+w morning/mornings; afternoon/afternoons; to wake up; to have a shower; to brush one's teeth; to comb one's hair; to begin; to end; sometimes; usually; every day; then
+w hour/hours; minute/minutes; second/seconds; watch/watches; alarm clock/alarm clocks; half past; until; early; exactly; about; before; after
+g What you do every day | He, she and it take an s: he eats, the film ends. Always, usually, often and never stand before the verb: I always wake up at six.
+s wake | wakes, waking | I takes no s: wake.
+s eats | eat, eating | He takes an s: eats.
+s at | in, on | A time on the clock: at.
+s often | always, soon | Many times: often.
+s comes | come, coming | She takes an s: comes.
+s begins | begin, beginning | My lesson takes an s: begins.
+s before | after, until | First this, then that: before.
+s ends | end, ending | The film takes an s: ends.
+
+u freetime
+w to go for a walk; to watch television; to ski; to fish; to jog; to cycle; to go camping; to go out; to do yoga; bowling; to tell jokes; sauna/saunas
+w piano/pianos; violin/violins; drum/drums; chess; playing cards; basketball/basketballs; volleyball/volleyballs; concert/concerts; song/songs; radio/radios; game/games; circus/circuses
+g Like doing, want to do | After like, the verb takes ing: she likes cooking. After want and would like, use to: I want to go. After can, the bare verb: can you ski.
+s cooking | cook, cooks | After likes: cooking.
+s go | going, goes | After want to, the bare verb: go.
+s ski | skiing, skis | After can, the bare verb: ski.
+s like | likes, liking | After would, the bare verb: like.
+s watching | watch, watches | After like: watching.
+s play | playing, plays | After can, the bare verb: play.
+s go | going, goes | After want to, the bare verb: go.
+s listening | listen, listens | After like: listening.
+
+u city
+w street/streets; airport/airports; shopping centre/shopping centres; police station/police stations; car park/car parks; mosque/mosques; temple/temples; building/buildings; ice cream parlour/ice cream parlours; nightclub/nightclubs; snack bar/snack bars; tourist information
+w taxi/taxis; there; to drive; metre/metres; kilometre/kilometres; exit/exits; corner/corners; way/ways; near; over there; through; escalator/escalators
+g Telling the way | To tell somebody what to do, use the bare verb: go, take, turn. To say no, put do not before it: do not turn right. Through is from one side to the other.
+s Take | Takes, Taking | Telling somebody: take.
+s through | on, at | From one side to the other: through.
+s turn | turns, turning | After do not, the bare verb: turn.
+s at | in, to | A point where you wait: at the corner.
+s near | next, far | Not far: near.
+s is | are, be | One exit: is.
+s to | at, in | Where you are going: to.
+s Ask | Asks, Asking | Telling somebody: ask.
+
+u travel
+w ship/ships; boat/boats; seat/seats; arrival/arrivals; pilot/pilots; journey/journeys; map/maps; to depart; hotel room/hotel rooms; bus driver/bus drivers; track/tracks; taxi rank/taxi ranks
+w sun; hot; warm; lake/lakes; river/rivers; tree/trees; flower/flowers; sky/skies; star/stars; moon; north; south
+g By train, from here to there | By names the vehicle: by train, by bicycle. From says where you start, to where you go. Use am, is or are with ing for what happens now: they are flying.
+s by | with, on | How you travel: by bicycle.
+s from | of, to | Where it starts: from.
+s in | on, at | In a part of the country: in the south.
+s get | gets, getting | After do, the bare verb: get.
+s departs | depart, departing | The train takes an s: departs.
+s with | by, from | Together: with.
+s shining | shine, shines | Happening now: is shining.
+s from | of, at | Where they start: from.
+
+u health
+w nose/noses; mouth/mouths; foot/feet; face/faces; lip/lips; chin/chins; forehead/foreheads; cheek/cheeks; fingernail/fingernails; blood; heart/hearts; body/bodies
+w flu; ambulance/ambulances; dentist/dentists; plaster/plasters; to sneeze; injection/injections; pregnant; better; waiting room/waiting rooms; to lie down; hospital bed/hospital beds; to have a cold
+g Should and should not | Should gives good advice and takes the bare verb: you should drink. To tell somebody not to do something, say do not: do not go to work.
+s hurt | hurts, hurting | Two feet take no s: hurt.
+s should | shoulds, are | Good advice: should.
+s go | goes, going | After do not, the bare verb: go.
+s better | good, best | More than yesterday: better.
+s sneezes | sneeze, sneezing | He takes an s: sneezes.
+s Open | Opens, Opening | Telling somebody: open.
+s smoke | smokes, smoking | After should not, the bare verb: smoke.
+s feel | feels, feeling | I takes no s: feel.
+
+u work
+w email/emails; folder/folders; laptop/laptops; to print; engineer/engineers; journalist/journalists; painter/painters; business trip/business trips; business card/business cards; paper clip/paper clips; architect/architects; taxi driver/taxi drivers
+w classroom/classrooms; pupil/pupils; professor/professors; to teach; easy; word/words; sentence/sentences; text/texts; to ask; answer/answers; language school/language schools; grammar
+g Question words | The question word comes first, then do, does or is, then the person: Where do you work? Which asks about one of several, how many about a number.
+s Where | Who, When | A question about a place: where.
+s Who | What, Which | A question about a person: who.
+s Why | How, Who | A question about the reason: why.
+s does | do, is | The course is one thing: does.
+s does | do, is | Your father is one person: does.
+s many | much, any | You can count colleagues: how many.
+s Which | Who, Where | One of several: which.
+s How | What, Who | In what way: how.
+
+u past
+w to come; to give; to take; to think; to know; to show; to say; to get; to put; to become; to hear; to leave
+w last year; last month; last night; yesterday evening; a month ago; already; for a long time; excursion/excursions; wonderful; terrible; interesting; fun
+g Was, had, came | Many verbs have a past form of their own: come, came; give, gave; take, took. I, he and she take was, you, we and they take were. For no, use did not and the bare verb.
+s came | come, comes | Over and done: came.
+s gave | give, given | Over and done: gave.
+s was | were, am | I takes: was.
+s were | was, are | You takes: were.
+s took | take, taken | Over and done: took.
+s say | said, says | After did not, the bare verb: say.
+s was | were, is | The excursion is one thing: was.
+s had | have, has | Over and done: had.
+
+u dates
+w January; February; March; April; May; June; July; August; September; October; November; December
+w birthday/birthdays; birthday cake/birthday cakes; birthday card/birthday cards; to be born; happy birthday; New Year; Christmas; Easter; Ramadan; carnival/carnivals; date of birth/dates of birth; New Year's Eve
+w this week; this month; this year; next week; next month; at the beginning; in the middle; at the end; how long; how often; once; twice
+g In May, on Monday, at five | Use in for months, years and seasons: in May, in winter. Use on for days: on Monday, on Friday evening. Use at for the clock: at five.
+s in | on, at | A month: in.
+s are | is, am | We takes: are.
+s on | in, at | A day: on.
+s at | in, on | A time on the clock: at.
+s born | bear, birth | To say when your life began: I was born.
+s on | in, at | A day and its evening: on.
+s rains | rain, raining | It takes an s: rains.
+s got | get, gets | Over and done: got married.
+g When, how long, how often | When asks for a point in time, how long for a length and how often for a number of times. Am going to and will talk about later.
+s When | Where, Who | A question about the time: when.
+s often | long, many | How many times: how often.
+s long | often, much | A length of time: how long.
+s twice | two, second | Two times: twice.
+s going | go, goes | A plan: I am going.
+s once | one, first | One time: once.
+s doing | do, does | A plan for next week: are you doing.
+s be | is, been | After will, the bare verb: be.
+
+u cash
+w hundred/hundreds; thousand/thousands; million/millions; number/numbers; more; less; plus; minus; equals; nothing; only; everything
+w euro/euros; dollar/dollars; cent/cents; purse/purses; cash machine/cash machines; cash desk/cash desks; poor; rich; altogether; many; a few; how many
+w shop/shops; chewing gum; to want; to need; something; something else; key ring/key rings; lighter/lighters; shampoo/shampoos; toothbrush/toothbrushes; toilet paper; perfume/perfumes
+g Numbers and more than one | More than one takes an s: two tickets, a hundred euros. Some words have a form of their own: one person, two people. After a number, hundred and million have no s.
+s costs | cost, costing | One bag takes an s: costs.
+s is | are, has | A sum: three plus four is.
+s only | just, more | Not more than that: only twenty.
+s cost | costs, costing | Two tickets take no s: cost.
+s people | person, peoples | More than one person: people.
+s million | millions, thousands | After a: million.
+s need | needs, needing | We takes no s: need.
+s friends | friend, friend's | More than one: friends.
+g This and these, that and which | This points at one thing near you, these at more than one. That points at one thing over there. Which asks about one of several.
+s much | many, more | A question about the price: how much.
+s too | very, so | More than is good: too.
+s These | This, That | More than one shoe: these.
+s That | Those, These | One man over there: that.
+s else | other, more | Not this one: something else.
+s need | needs, needing | After do, the bare verb: need.
+s Which | Who, How | One of several: which.
+s both | two, all | The one and the other: both.
+
+u wearing
+w trousers; shirt/shirts; T-shirt/T-shirts; skirt/skirts; dress/dresses; shoe/shoes; jeans; blouse/blouses; tie/ties; shorts; cap/caps; tights
+w necklace/necklaces; earring/earrings; bracelet/bracelets; handbag/handbags; bikini/bikinis; trainers; sandals; slippers; men's suit/men's suits; raincoat/raincoats; underwear; nightdress/nightdresses
+w to wear; clothes; fashion/fashions; colourful; checked; spotted; sporty; casual; dark blue; light blue; long-sleeved; waterproof
+g A red dress, black shoes | The colour stands before the noun and never changes: a red dress, red dresses. Trousers, jeans and shorts are always more than one: these trousers are.
+s new | news, newly | It never changes: a new shirt.
+s wearing | wear, wears | Happening now: is wearing.
+s are | is, am | Shoes are more than one: are.
+s green | greens, greener | It never changes: a green cap.
+s These | This, That | Trousers are more than one: these.
+s my | me, mine | Before a noun: my.
+s is | are, be | One skirt: is.
+s wear | wears, wearing | After do not, the bare verb: wear.
+g It, him, her, them | As the object, he becomes him, she becomes her, they becomes them. One thing is it, more than one is them: I will take it.
+s it | him, them | One jacket: it.
+s them | it, they | More than one shoe: them.
+s him | he, his | A man as the object: him.
+s them | it, they | Slippers are more than one: them.
+s it | them, she | One dress: it.
+s her | she, him | A woman as the object: her.
+s me | I, my | I as the object: me.
+s us | we, our | We as the object: us.
+
+u fruit
+w banana/bananas; pear/pears; grape/grapes; lemon/lemons; strawberry/strawberries; cherry/cherries; peach/peaches; melon/melons; orange/oranges; plum/plums; pineapple/pineapples; mango/mangoes
+w carrot/carrots; cucumber/cucumbers; lettuce/lettuces; mushroom/mushrooms; bean/beans; pea/peas; spinach; cabbage/cabbages; maize; broccoli; pumpkin/pumpkins; aubergine/aubergines
+w juicy; rotten; bitter; delicious; coconut/coconuts; raspberry/raspberries; apricot/apricots; olive/olives; nut/nuts; a handful; anything else; that's all
+g How much, how many | Many goes with things you can count: too many pears. Much and a little go with things you cannot count: a little rice. A kilo of carrots needs the word of.
+s of | from, with | After a measure: a kilo of.
+s little | few, many | You cannot count rice: a little.
+s many | much, little | You can count pears: too many.
+s lemons | lemon, lemon's | More than one: lemons.
+s half | halves, middle | One of two equal parts: half.
+s eats | eat, eating | She takes an s: eats.
+s no | not, none | Before a noun: no spinach.
+s many | much, more | You can count bananas: how many.
+g Like and prefer | I like, but he likes and nobody likes. For no: he does not like. To choose between two, say I prefer this to that. Best is the top of the list.
+s like | likes, liking | I takes no s: like.
+s does | do, is | He takes: does not.
+s love | loves, loving | Children are more than one: love.
+s Do | Does, Are | You takes: do.
+s to | than, from | After prefer: to.
+s best | good, better | More than all the others: best.
+s apples | apple, apple's | More than one: apples.
+s likes | like, liking | Nobody is one: likes.
+
+u moods
+w happy; sad; angry; bored; surprised; excited; afraid; lonely; satisfied; worried; stressed; crazy
+w to like; to hate; to hug; to kiss; to shout; to talk; tear/tears; to comfort; to enjoy; to miss someone; to shake hands; to clap
+w what a pity; I'm sorry; really; of course; luckily; all right; so-so; not at all; oh dear; have fun; the same to you; enjoy your meal
+g Why you feel that way | Because gives the reason: I am happy because the sun is shining. But shows the other side. Afraid goes with of: afraid of dogs.
+s because | but, or | The reason: because.
+s her | she, his | The cat of a woman: her.
+s Are | Is, Do | With angry, use to be: are you.
+s but | because, so | The other side of it: but.
+s of | from, with | Afraid goes with: of.
+s so | such, very | To such a degree: so.
+s bored | boring, bore | How they feel: bored.
+s worried | worry, worrying | How I feel: worried.
+g Me, you, him, her | As the object, I becomes me, he him, she her, we us and they them. You stays you: I love you.
+s you | your, yours | The one I love: you.
+s me | I, my | I as the object: me.
+s him | he, his | He as the object: him.
+s her | she, hers | She as the object: her.
+s us | we, our | We as the object: us.
+s you | your, yours | The one I help: you.
+s them | they, their | They as the object: them.
+s give | gives, gave | After will, the bare verb: give.
+
+u visitors
+w come in; have a seat; make yourself at home; help yourself; cheers; with pleasure; just a moment; thank you very much; don't worry; no problem; come back soon; quiet, please
+w jug/jugs; teapot/teapots; saucer/saucers; tray/trays; tablecloth/tablecloths; straw/straws; ice cube/ice cubes; bottle opener/bottle openers; popcorn; crisps; biscuit/biscuits; pancake/pancakes
+w to sit; to stand; to ring the bell; to serve; to stay the night; to come over; to say goodbye; to go home; to look at; to turn on; doorbell/doorbells; coat hook/coat hooks
+g Asking politely | The bare verb with please asks somebody to do something. Can I asks if it is all right. Could you is more polite than can you.
+s sit | sits, sitting | Telling somebody: sit down.
+s off | out, away | To remove clothes: take off.
+s Give | Gives, Giving | Telling somebody: give.
+s use | uses, using | After can, the bare verb: use.
+s Could | Do, Are | A polite request: could you.
+s be | are, being | After do not, the bare verb: be.
+s sit | sits, sitting | After can, the bare verb: sit.
+s on | off, in | To make it light: turn on.
+g Offers and plans | Let's invites others to do something together. Shall I offers to do it. Would you like asks what your guest wants.
+s have | has, having | After let's, the bare verb: have.
+s Would | Do, Are | A polite offer: would you like.
+s Shall | Am, Do | An offer to do it: shall I.
+s sit | sits, sitting | After let's, the bare verb: sit.
+s stay | stays, staying | After want to, the bare verb: stay.
+s wants | want, wanting | Who takes an s: wants.
+s bring | brings, brought | After will, the bare verb: bring.
+s have | has, having | We takes: have to.
+
+u country
+w hen/hens; donkey/donkeys; tractor/tractors; barn/barns; field/fields; grass/grasses; stone/stones; fence/fences; gate/gates; hay; chick/chicks; bull/bulls
+w path/paths; hill/hills; stream/streams; pond/ponds; valley/valleys; bush/bushes; root/roots; air; earth; fire/fires; butterfly/butterflies; snail/snails
+w deep; high; low; east; west; to pick flowers; picnic/picnics; to make a fire; nature; walking boots; wolf/wolves; deer
+g This is, these are | This and these point at what is near, that and those at what is further away. This and that go with one, these and those with more than one.
+s our | us, we | The farm belongs to us: our.
+s These | This, That | More than one hen, near: these.
+s That | Those, These | One barn over there: that.
+s are | is, has | No cars, more than one: there are.
+s behind | under, between | At the back of the house: behind.
+s high | highly, highs | After very: high.
+s Is | Are, Does | One donkey, a question: is.
+s Those | That, This | Two boots over there: those.
+g What is happening now | Use am, is or are with the ing form for what is going on at this moment: the donkey is eating. For a question, turn it round: what are you doing.
+s eating | eat, eats | Happening now: is eating.
+s are | is, am | Children are more than one: are.
+s having | have, has | Happening now: are having.
+s doing | do, does | Happening now: are you doing.
+s am | is, are | I takes: am.
+s driving | drive, drives | Happening now: is driving.
+s sleeping | sleep, sleeps | Happening now: is not sleeping.
+s picking | pick, picks | Happening now: is picking.

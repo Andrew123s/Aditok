@@ -2037,3 +2037,361 @@ s Ha piovuto ogni giorno, ma è stato divertente. | piovuto | piove, piovere | A
 r Mio fratello aveva comprato una tenda e ne era molto orgoglioso. Si monta in cinque minuti, ha detto. Ci sono volute due ore, e alla fine era avanzato un pezzo che non sapevamo spiegare. La prima notte ha piovuto. Abbiamo scoperto a che cosa serviva il pezzo. La seconda notte era asciutta, ma c'erano le mucche. Una di loro ha mangiato il cappello di mio fratello e ci ha guardato come se i visitatori fossimo noi, e aveva ragione. La terza sera abbiamo acceso un fuoco, bruciato le salsicce e visto più stelle di quante ne avessi mai viste. Mio fratello non ha detto niente per un'ora intera, e questo non era mai successo. Sulla via di casa abbiamo dormito una notte in un buon albergo, con la doccia e un letto morbido. Nessuno dei due riusciva ad addormentarsi. C'è troppo silenzio, ha detto mio fratello. Dove sono le mucche?
 r Cari ospiti, benvenuti nel nostro piccolo albergo sul mare! La colazione è dalle sette alle dieci nella sala con la grande finestra. Se volete vedere il sole che sorge, chiedete alla reception un thermos di caffè, è gratis. La spiaggia è a tre minuti. Per favore, lavatevi la sabbia dai piedi prima di entrare; accanto alla porta c'è un rubinetto. Da noi potete prendere in prestito sedie a sdraio e biciclette. Il traghetto per l'isola parte alle nove e alle due, e l'ultimo torna alle sei. Se lo perdete, dovrete passare la notte con gli uccelli. Per favore, non date da mangiare al nostro gabbiano Oscar, anche se sembra triste. Ha già mangiato, come sempre. L'ultimo giorno ci serve la chiave della camera entro le undici. Le vostre valigie possono restare più a lungo, e anche voi, se ci aiutate in cucina.
 h Buonasera. Abbiamo prenotato una camera. A che nome? Bauer. Un momento. Non vi trovo. Bauer, con la B. Per oggi? Sì, due notti, una camera doppia con vista sul mare. Mi dispiace, qui non c'è niente. Ma ho una mail! Posso vedere? Ecco. Ah. Questa è per l'Hotel Sole. Sì. Noi siamo l'Hotel Luna. Oh. E dov'è l'Hotel Sole? In Spagna. In Spagna? Ma noi siamo in Portogallo! Sì. Tom! Hai prenotato tu! Hai guidato tu! Ha forse ancora una camera? È tutto prenotato. Oh no. Ma mia madre abita qui accanto. Ha una camera con vista. Sul mare? Sulle sue galline. La prendiamo. La colazione è compresa? Le uova non potrebbero essere più fresche.
+
+u introduce
+w Germania; Francia; Spagna; Italia; Gran Bretagna; Polonia; Turchia; Cina; Giappone; India; Russia; Brasile
+w chi; dove; come; quando; perché; quale; il turista/i turisti; il paese di origine/i paesi di origine; Europa; Africa; Asia; il mondo/i mondi
+g Essere, and saying no | Essere changes with the person: sono, sei, è, siamo, siete, sono. Put non before the verb to say no: non sono italiano. Countries take an article: vengo dalla Turchia, but in Italia, in Polonia.
+s Non sono italiano. | sono | sei, è | I am: sono.
+s Lei è giapponese. | è | e, sei | She is, with an accent: è.
+s Sei un turista? | Sei | È, Sono | You are: sei.
+s Adesso siamo in Polonia. | siamo | siete, sono | We are: siamo.
+s Loro vengono dalla Cina. | vengono | viene, veniamo | They come: vengono.
+s Lui non è il mio amico. | non | no, niente | To say no, before the verb: non.
+s Chi è quello? | Chi | Che, Dove | A question about a person: chi.
+s Non siete soli qui. | siete | siamo, sono | You, several people: siete.
+r Buongiorno! Mi chiamo Kenji e vengo dal Giappone. Non sono un turista. Adesso abito in Polonia, a Varsavia. Parlo giapponese e inglese, e un po' di polacco. Questa è la mia amica Rosa. Viene dal Brasile. Non è qui in vacanza, è una studentessa. La sua città è molto grande. La mia città è piccola. Oggi a Varsavia fa freddo. Rosa dice: In Brasile non fa mai così freddo! Non veniamo dall'Europa, ma adesso questa è la nostra casa.
+r Nome: Maria Costa. Paese: Portogallo. Città: Lisbona. Età: 28. Lingue: portoghese, inglese e un po' di francese. Telefono: 555 0142. Perché è qui? Sono qui perché voglio imparare la lingua e perché mia sorella abita in questa città. Quanto tempo vuole restare? Un anno. Dove abita adesso? Abito da mia sorella. Il suo appartamento è piccolo, ma è vicino alla scuola. Chi possiamo chiamare? Mia sorella. Si chiama Laura.
+h Ciao! Lei è nuovo qui? Sì, sono Omar. Piacere, Omar, sono Eva. Da dove viene? Vengo dalla Turchia. E Lei? È di qui? No, vengo dalla Spagna, ma adesso abito qui. Chi è quello? È mio figlio. Si chiama Leo. Quanti anni ha? Ha sei anni. Anche mia figlia ha sei anni! Davvero? Come si chiama? Si chiama Ela. Che bello! Allora Leo non è solo qui.
+
+u family
+w i genitori; i nonni; lo sposo/gli sposi; la sposa/le spose; i gemelli; divorziato; celibe; innamorato; assieme; da solo; amare; la matrigna/le matrigne
+w simpatico; bello; brutto; grasso; adorabile; il criceto/i criceti; il pesce rosso/i pesci rossi; il pappagallo/i pappagalli; la tartaruga/le tartarughe; rilassato; chiacchierone; teatrale
+g My, your, his, her | These words usually take an article: il mio cane, le mie scarpe. One relative takes none: mia moglie, tuo marito. More than one relative takes it again: i miei figli. Loro never changes.
+s Mia moglie viene dalla Cina. | Mia | Mio, Mie | One woman of the family, no article: mia.
+s È tuo marito? | tuo | tua, tuoi | One man of the family, no article: tuo.
+s I suoi genitori sono divorziati. | suoi | suo, sue | More than one: i suoi genitori.
+s Il loro cane è vecchio e grasso. | loro | suo, lui | Of those people: loro.
+s I nostri nonni abitano da soli. | nostri | nostro, nostre | I nonni: nostri.
+s Il suo pappagallo parla inglese. | parla | parlo, parlano | One parrot: parla.
+s Mio fratello ama tua sorella. | ama | amo, amano | He loves: ama.
+s I vostri figli sono molto simpatici. | vostri | vostro, vostre | I figli, of several of you: vostri.
+r Lara e Nora sono gemelle. Hanno dieci anni. Lara è rumorosa, Nora no. Lara ama il calcio, Nora ama i suoi libri. Lara ha un criceto. Si chiama Re, ed è molto piccolo. Nora ha una tartaruga. Si chiama Razzo, ed è molto lenta. I loro genitori sono divorziati. Dal lunedì al venerdì le bambine abitano con la mamma, e il fine settimana sono dal papà. Vengono anche il criceto e la tartaruga, in due piccole scatole. Il papà dice: Ho due figlie e uno zoo.
+r Mia nonna ha 74 anni e abita da sola. Mio nonno è morto. Lei ha un piccolo appartamento, un pappagallo e molti amici. La domenica chiama mia madre. Dice: Sono innamorata! Si chiama Hugo. Ha 76 anni, è molto simpatico e cucina bene. Mia madre non dice niente. Mio padre non dice niente. Il pappagallo dice: Hugo! Hugo! Adesso conosciamo tutti Hugo. Viene da noi la domenica, con una grande torta. Mia nonna è felice, e anche il pappagallo. Ama la torta.
+h È questa la tua famiglia? Sì, è il matrimonio di mia sorella. Che bella! E chi è quello? È suo marito, Jan. È simpatico, ma parla solo polacco. Tua sorella parla polacco? Neanche una parola. E come parlano? Con le mani e con l'amore. E il signore anziano qui a sinistra? È nostro nonno. È da solo? No, mia nonna ha la macchina fotografica. Non è mai nelle foto.
+
+u home
+w il divano/i divani; l'armadio/gli armadi; il frigorifero/i frigoriferi; la doccia/le docce; il water/i water; il televisore/i televisori; il salotto/i salotti; la camera da letto/le camere da letto; la sala da pranzo/le sale da pranzo; la vasca da bagno/le vasche da bagno; il garage/i garage; il vaso/i vasi
+w sotto; sopra; dentro; fuori; in cima; moderno; accogliente; luminoso; la terrazza/le terrazze; la soffitta/le soffitte; i mobili; pratico
+g There is, and where | C'è means there is, ci sono there are. Non c'è means there is none. Small words join the article: in + il is nel, su + il is sul, accanto a + il is accanto al.
+s C'è un divano nel soggiorno. | nel | nella, in | Il soggiorno: nel.
+s Ci sono due sedie sulla terrazza. | sono | è, siamo | More than one: ci sono.
+s Il gatto è sotto il letto. | è | e, sono | Where one thing is: è.
+s Qui non c'è la doccia. | doccia | docce, bagno | There is only one: la doccia.
+s Il frigorifero è in cucina? | in | a, su | Inside the room: in cucina.
+s La lampada è sopra il tavolo. | il | lo, la | Il tavolo: sopra il tavolo.
+s Ci sono molti libri in camera da letto. | molti | molto, molte | I libri: molti.
+s Il nostro cane dorme fuori. | dorme | dormo, dormono | He sleeps: dorme.
+r Il mio appartamento ha solo una stanza, ma è moderno e luminoso. Ci sono un letto, un tavolo e due sedie. Il letto è anche il divano. Il tavolo è anche il mio ufficio. Il frigorifero è sotto la finestra, e il televisore è sul frigorifero. C'è un piccolo bagno con la doccia. Non c'è la vasca da bagno. Non ho un armadio, i miei vestiti sono sotto il letto. Dov'è la cucina? C'è un fornello accanto alla porta. La mattina mi siedo sul letto, e sono in cucina, in soggiorno e in ufficio. È molto pratico!
+r Una casa per una famiglia grande! Al piano di sotto ci sono un soggiorno, una sala da pranzo e una grande cucina con mobili nuovi. Al piano di sopra ci sono quattro camere da letto e due bagni, uno con la doccia e uno con la vasca. C'è un garage per due macchine e una terrazza con giardino. La casa è vecchia, ma le finestre sono nuove. Qui è molto tranquillo: non ci sono negozi, non ci sono autobus e non ci sono vicini. In soffitta abita un signore anziano. È molto simpatico, ed è compreso nella casa.
+h Dov'è il mio telefono? È sul tavolo? No, sul tavolo c'è solo una tazza. È sotto il divano? No, ma c'è una vecchia mela sotto il divano. È in bagno? No. Aspetta, ti chiamo. Lo senti? Sì! È in cucina! Dove? Nel frigorifero, accanto al formaggio. Nel frigorifero! E perché il latte è sulla tua scrivania?
+
+u food
+w la marmellata/le marmellate; lo zucchero; il sale; la tazza/le tazze; il piattino/i piattini; il succo/i succhi; il prosciutto/i prosciutti; la salsiccia/le salsicce; il pane tostato; il muesli; il cacao; la limonata/le limonate
+w il pranzo/i pranzi; la cena/le cene; il pesce/i pesci; la pasta; la patata/le patate; il pomodoro/i pomodori; il vino/i vini; la birra/le birre; il ristorante/i ristoranti; assetato; le patatine fritte; l'hamburger/gli hamburger
+g No beer, no fish | After non there is no word for any: non bevo birra. A few things take dello, della, dei: del pane, delle patate. Vorrei is a polite way to order. Abbiamo bisogno di means we need.
+s Non bevo birra. | bevo | beve, bere | I drink: bevo.
+s Lei non mangia pesce. | mangia | mangio, mangiano | She eats: mangia.
+s Vuole un po' di tè? | Vuole | Vuoi, Voglio | Polite, with Lei: vuole.
+s Abbiamo bisogno di patate e pomodori. | bisogno | bisogna, voglia | To need: avere bisogno di.
+s Non c'è zucchero nel mio caffè. | nel | nella, in | Il caffè: nel.
+s Avete del succo d'arancia? | del | della, un | Some juice, il succo: del.
+s Mio figlio vuole le patatine ogni giorno. | vuole | voglio, vogliono | He wants: vuole.
+s Vorrei la pasta, per favore. | Vorrei | Volevi, Volere | The polite way to order: vorrei.
+r La mattina non ho fame. Bevo solo una tazza di caffè, senza zucchero e senza latte. Alle undici ho molta fame, e mangio pane tostato con la marmellata in ufficio. A pranzo mangio una zuppa o un panino. La mia collega Ina mangia pesce ogni giorno, e tutto l'ufficio lo sa. La sera cucino con mio marito. Lui non mangia carne, e a me non piacciono i pomodori. Così mangiamo la pasta con il formaggio. Il venerdì andiamo al ristorante. Lì lui prende la zuppa di pomodoro, e io prendo un hamburger, e siamo tutti e due felici.
+r Pranzo da Paul. Oggi: zuppa di pomodoro con pane, quattro euro. Pesce con patate, undici euro. Pasta con prosciutto e formaggio, nove euro. Hamburger con patatine, dieci euro. Per i bambini: una piccola salsiccia con patatine, cinque euro. Torta del giorno, tre euro. Da bere: acqua, due euro. Limonata o succo, tre euro. Birra, quattro euro. Un bicchiere di vino, cinque euro. Siamo aperti da mezzogiorno alle tre. Non abbiamo la pizza. Per favore, non chiedete la pizza a Paul.
+h Buonasera. Che cosa volete bere? Un'acqua e una birra, per favore. E da mangiare? Vorrei il pesce, per favore. Mi dispiace, oggi non c'è pesce. Allora la pasta con il prosciutto. Non c'è prosciutto. Ha delle patate? Sì, le patate le abbiamo. Con che cosa? Con le patate. Va bene, allora patate con patate per me. E per Sua moglie? Lei va a casa. A casa ha del formaggio.
+
+u time
+w la mattina/le mattine; il primo pomeriggio; svegliarsi; farsi la doccia; lavarsi i denti; pettinarsi; cominciare; smettere; qualche volta; di solito; ogni giorno; poi
+w l'ora/le ore; il minuto/i minuti; il secondo/i secondi; l'orologio da polso/gli orologi da polso; la sveglia/le sveglie; mezza; fino a; di buon'ora; esattamente; circa; prima di; dopo di
+g Mi, ti, si with daily verbs | Many daily verbs need a small word: mi sveglio, ti svegli, si sveglia. Alle goes with the clock: alle sei. Mai needs non before the verb: non fa mai colazione. Sempre stands after the verb.
+s Mi sveglio sempre alle sei. | sveglio | sveglia, svegli | I wake up: mi sveglio.
+s Lui non fa mai colazione. | mai | sempre, niente | Not once: non and mai.
+s Di solito ceniamo alle sette. | alle | alla, le | The clock, more than one: alle.
+s Lavori spesso il fine settimana? | Lavori | Lavora, Lavoro | You work: lavori.
+s Qualche volta lei torna tardi a casa. | torna | torno, tornano | She comes back: torna.
+s La mia lezione comincia alle nove e mezza. | mezza | metà, mezzi | Half past: e mezza.
+s Leggo prima di dormire. | di | che, a | Before doing something: prima di.
+s Il film finisce alle undici. | finisce | finisco, finiscono | It ends: finisce.
+r La mia giornata comincia quando la vostra finisce. Sono infermiera e lavoro di notte. Alle nove di sera mi sveglio. Mi faccio la doccia, mi lavo i denti e faccio colazione. Mio marito cena alla stessa ora. Alle dieci vado al lavoro. Di solito la notte è tranquilla, ma qualche volta non ho una pausa. Alle sei di mattina il mio lavoro finisce. Vado a casa in macchina, e mio marito si alza. Beviamo un caffè insieme. Per me è sera, per lui è mattina. Poi vado a letto e dormo fino alle due del pomeriggio.
+r Ben ha cinque sveglie. La prima è sul tavolo. Sono le sei, e Ben dorme. La seconda è sotto il letto. Sono le sei e cinque, e Ben dorme. La terza è in cucina, la quarta è in bagno e la quinta è fuori, sulla terrazza. Alle sei e mezza suonano tutte, e tutto il palazzo si sveglia: i suoi vicini, i figli dei vicini e un cane. Solo Ben dorme. Alle sette chiama sua madre. Ben, dice, è domenica. Bene, dice Ben, e dorme fino alle dieci.
+h Hai tempo domani? A che ora? Alle otto di mattina. Alle otto? Non sono mai sveglio prima delle nove. Allora alle nove? Alle nove mi faccio la doccia e mi lavo i denti. Alle dieci? Alle dieci faccio colazione. Dura un'ora. Alle undici? Alle undici sono stanco. Stanco? Dopo la colazione? Sì, sempre. E a mezzogiorno? A mezzogiorno va bene. Possiamo pranzare insieme.
+
+u freetime
+w fare due passi; guardare la TV; sciare; pescare; fare jogging; fare un giro in bici; andare in campeggio; uscire; fare yoga; il bowling; raccontare barzellette; la sauna/le saune
+w il pianoforte/i pianoforti; il violino/i violini; il tamburo/i tamburi; gli scacchi; le carte da gioco; la pallacanestro; la pallavolo; il concerto/i concerti; la canzone/le canzoni; la radio/le radio; il gioco/i giochi; il circo/i circhi
+g Piacere, volere, sapere | Mi piace means it pleases me: mi piace leggere. To my sister: a mia sorella piace. After voglio, posso and so the second verb keeps its basic form. So is for what you have learned.
+s A mia sorella piace cucinare. | piace | piaccio, piacciono | One thing pleases her: piace.
+s Stasera voglio uscire. | uscire | esco, esce | After voglio, the basic form.
+s Sai sciare? | Sai | Conosci, Sa | You know how to: sai.
+s Gli piacerebbe suonare il piano. | suonare | giocare, suona | To play an instrument: suonare.
+s Non ci piace guardare la TV. | ci | noi, ne | It does not please us: non ci piace.
+s Sanno giocare molto bene a scacchi. | a | gli, con | To play a game: giocare a.
+s Vuoi fare due passi? | fare | fai, andare | To go for a walk: fare due passi.
+s Mi piace ascoltare la radio. | ascoltare | ascolto, ascolta | After mi piace, the basic form.
+r Mio fratello Finn ha un hobby nuovo ogni settimana. Il lunedì vuole suonare il violino. Il mercoledì il violino non gli piace più, e i nostri vicini sono felici. Il giovedì vuole sciare, ma è estate. Il venerdì fa yoga per dieci minuti e dorme per due ore. Il fine settimana va in campeggio in giardino, con una radio, una pizza e il televisore. Io ho solo un hobby. Mi piace giocare a scacchi. Finn non sa giocare a scacchi. Dice: Bisogna stare seduti troppo a lungo.
+r Vuole fare di più nel tempo libero? Venga nel nostro circolo! Il lunedì giochiamo a pallavolo. Il martedì può imparare a ballare. Il mercoledì sera giochiamo a carte e a scacchi. Il giovedì c'è yoga, ma porti calzini caldi, la sala è fredda. Il venerdì facciamo una torta insieme, e poi la mangiamo. Il sabato c'è un concerto: il nostro gruppo di tamburi suona le sue tre canzoni. Il circolo costa dieci euro al mese. La prima settimana non costa niente. Non sa cantare e non sa ballare? Nessun problema. Neanche noi.
+h Sai suonare la chitarra? Sì, un po'. E il pianoforte? No, ma mia sorella sa suonare il pianoforte. Benissimo! Vogliamo fare un gruppo. Chi sa cantare? A mio fratello piace cantare. Canta bene? Canta forte. E tu che cosa suoni? Suono il tamburo. Lo suoni bene? No, ma lo suono veloce. Quand'è il primo concerto? Domani. Domani? Ma non abbiamo canzoni! Allora suoniamo una canzone, per due ore.
+
+u city
+w la strada di città/le strade di città; l'aeroporto/gli aeroporti; il centro commerciale/i centri commerciali; la stazione di polizia/le stazioni di polizia; il parcheggio/i parcheggi; la moschea/le moschee; il tempio/i templi; l'edificio/gli edifici; la gelateria/le gelaterie; la discoteca/le discoteche; la paninoteca/le paninoteche; l'ufficio turistico/gli uffici turistici
+w il taxi/i taxi; là; guidare; il metro/i metri; il chilometro/i chilometri; la via d'uscita/le vie d'uscita; l'angolo/gli angoli; la strada/le strade; vicino; di fronte; attraverso; la scala mobile/le scale mobili
+g Telling the way | To a stranger, use the Lei form: prenda, vada, aspetti. To say no: non giri. Small words join the article: in + il is nel, a + l' is all'. C'è asks if there is one.
+s Prenda la seconda strada a sinistra. | Prenda | Prendi, Prendere | To a stranger: prenda.
+s Attraversi il parco. | Attraversi | Attraversa, Attraversare | To a stranger: attraversi.
+s Non giri a destra qui. | giri | gira, girare | Do not, to a stranger: non giri.
+s Aspetti all'angolo, per favore. | Aspetti | Aspetta, Aspettare | To a stranger: aspetti.
+s C'è un parcheggio qui vicino? | un | una, il | Il parcheggio: un.
+s La via d'uscita è là. | è | e, sono | Where it is: è.
+s Vada sempre dritto fino al ponte. | al | il, alla | Il ponte, as far as: fino al.
+s Chieda all'ufficio turistico. | Chieda | Chiede, Chiedere | To a stranger: chieda.
+r Cari amici, la mia festa è sabato alle otto. Ecco la strada per casa mia: Prendete l'autobus 12 alla stazione e scendete all'ospedale. Non entrate nell'ospedale! Andate dritto e prendete la seconda strada a destra. C'è una gelateria all'angolo. Non mangiate il gelato, ho una torta. Attraversate il parco, ma fate attenzione: le anatre hanno fame. Dietro il parco c'è un edificio giallo. Non è casa mia. Casa mia è quella piccola accanto. Il mio nome è sulla porta. A sabato! Mia
+r Buongiorno e benvenuti! Cominciate la giornata sul vecchio ponte. Da lì potete vedere il fiume, la grande moschea e il tempio. Poi seguite il fiume per dieci minuti fino a via del Mercato. Mangiate qualcosa nella paninoteca all'angolo: è piccola, ma molto buona. Nel pomeriggio prendete un taxi per il parco o andate a piedi, è solo un chilometro. La sera c'è musica nella vecchia stazione. Oggi non è più una stazione, è una discoteca. L'ultimo autobus parte alle undici. L'ufficio turistico è aperto fino alle sei e ha piantine in nove lingue.
+h Buonasera, dove vuole andare? All'aeroporto, per favore. Presto! Quale aeroporto? Ce n'è più di uno? Sì, due. Uno è vicino, l'altro è a cinquanta chilometri. Non lo so. Il mio aereo parte alle nove. Guardi il biglietto. Eccolo. Ah, è l'aeroporto qui vicino. Bene! Allora guidi, per favore! Non abbiamo bisogno del taxi. Perché no? È là. Lo vede? Attraversi il parcheggio, sono duecento metri.
+
+u travel
+w la nave/le navi; la barca/le barche; il posto a sedere/i posti a sedere; l'arrivo/gli arrivi; il pilota/i piloti; il viaggio/i viaggi; la carta geografica/le carte geografiche; partire in treno; la camera d'albergo/le camere d'albergo; l'autista di autobus/gli autisti di autobus; il marciapiede dei treni/i marciapiedi dei treni; la stazione dei taxi/le stazioni dei taxi
+w il sole; caldissimo; caldo; il lago/i laghi; il fiume/i fiumi; l'albero/gli alberi; il fiore/i fiori; il cielo/i cieli; la stella/le stelle; la luna; il nord; il sud
+g How you travel and where to | In names the vehicle: in treno, in bicicletta. A goes with towns: a Roma. In goes with countries: in Italia. Al lago is to the lake. The weather takes fa: fa caldo.
+s Andiamo al lago in bicicletta. | in | con, per | The vehicle: in bicicletta.
+s La nave viene dall'Italia. | viene | vengo, vengono | It comes: viene.
+s Al sud fa molto caldo. | fa | è, ha | The weather: fa caldo.
+s Come vai al lavoro? | vai | va, andate | You go: vai.
+s Il treno parte dal binario due. | dal | del, al | From the platform: dal.
+s Viaggio con i miei genitori. | miei | mio, mie | More than one: i miei genitori.
+s Oggi splende il sole. | splende | splendo, splendono | It shines: splende.
+s Volano da Berlino a Roma. | a | in, per | A town they are going to: a.
+r Lunedì: Siamo finalmente al lago. Il viaggio è stato lungo, ma la camera d'albergo è bella e splende il sole. Martedì: Piove. Giochiamo a carte. Mercoledì: Piove. Giochiamo a carte. Non mi piacciono le carte. Giovedì: Non piove! Andiamo sull'isola in barca. L'acqua è calda, il cielo è azzurro e ci sono fiori dappertutto. La sera vediamo la luna e mille stelle. Venerdì: Torniamo a casa in treno. Splende il sole, naturalmente. Fa molto caldo, e mio marito dice: L'anno prossimo andiamo al sud.
+r Il treno per il nord parte oggi dal binario nove, non dal binario due. Partenza: 10:15. Il viaggio dura tre ore. Sul treno c'è un ristorante, ma oggi c'è solo il caffè. Il treno per la costa parte alle undici dal binario quattro. Per favore, tenete le valigie con voi. Fuori, a sinistra, c'è una stazione dei taxi. L'autobus per l'aeroporto parte ogni venti minuti. L'autista non vende biglietti: comprateli qui, per favore. L'orologio vicino all'uscita è sbagliato. Lo sappiamo. Due volte al giorno è giusto.
+h Due biglietti per la costa, per favore. Quale costa? Al nord o al sud? Dove fa caldo? Al sud. Allora al sud! In treno o in autobus? Quanto ci mette il treno? Cinque ore. E l'autobus? Undici ore. Quanto costa il treno? Novanta euro. E l'autobus? Trenta. Bene, allora prendiamo l'autobus. L'autobus parte alle sei di mattina. Di mattina? Allora prendiamo il treno.
+
+u health
+w il naso/i nasi; la bocca/le bocche; il piede/i piedi; la faccia/le facce; il labbro/i labbra; il mento/i menti; la fronte/le fronti; la guancia/le guance; l'unghia/le unghie; il sangue; il cuore/i cuori; il corpo/i corpi
+w la febbre influenzale; l'ambulanza/le ambulanze; il dentista/i dentisti; il cerotto/i cerotti; starnutire; l'iniezione/le iniezioni; incinta; meglio; la sala d'attesa/le sale d'attesa; mettersi a letto; il letto d'ospedale/i letti d'ospedale; essere raffreddato
+g What hurts, and good advice | Mi fa male il piede, mi fanno male i piedi: one thing fa, more than one fanno. Dovresti gives advice. To a friend: vai, non andare. To a stranger: vada, apra.
+s Mi fanno male i piedi. | fanno | fa, faccio | More than one foot: fanno.
+s Dovresti bere molta acqua. | bere | bevi, beve | After dovresti, the basic form.
+s Non andare al lavoro oggi. | andare | vai, vada | Do not, to a friend: non and the basic form.
+s Oggi si sente meglio. | meglio | bene, buono | More than well: meglio.
+s È raffreddato e starnutisce tutto il giorno. | tutto | tutta, tutti | Il giorno: tutto il giorno.
+s Apra la bocca, per favore. | Apra | Apre, Aprire | To a stranger: apra.
+s Non dovresti fumare. | fumare | fumi, fuma | After dovresti, the basic form.
+s Mi sento molto stanco. | sento | sente, sentire | I feel: mi sento.
+r In sala d'attesa ci sono sei persone. Un uomo ha il naso rosso e starnutisce ogni minuto. Una donna è incinta e legge un libro sui nomi. Un bambino ha un cerotto sulla fronte. È felice, perché oggi non deve andare a scuola. Una signora anziana non ha niente. Non è malata. Viene ogni lunedì, perché le sedie sono buone e la gente è simpatica. E io? Mi fa male il piede, ma non voglio un'iniezione. La dottoressa apre la porta. Chi è il prossimo? Guardiamo tutti l'uomo con il naso rosso. Lui dice: No, no, prego, dopo di Lei!
+r È raffreddato? Ha il naso rosso, la testa calda, e si sente malissimo? Ecco i consigli di mia nonna. Resti a letto, ma non tutto il giorno. Beva molto tè caldo con limone. Mangi la zuppa la mattina, a mezzogiorno e la sera. Non vada al lavoro: i Suoi colleghi non vogliono il Suo raffreddore. Dovrebbe dormire molto e guardare poco il telefono. Non dovrebbe bere birra fredda. Ha la febbre da più di tre giorni? Allora chiami il medico. Senza medico, un raffreddore dura una settimana. Con il medico, dura sette giorni.
+h Buongiorno. Apra la bocca, per favore. Aaah. Quale dente Le fa male? Aah aah. Questo? Aah! Capisco. Da quando Le fa male? Aah aah aah. Da ieri? Aah! Bene. Mangia molto zucchero? Aah. Poco o molto? Molto, credo. Vuole un'iniezione? Nnn! Non abbia paura. Adesso può chiudere la bocca. Grazie. È l'altro dente. A sinistra.
+
+u work
+w l'e-mail/le e-mail; la cartella/le cartelle; il computer portatile/i computer portatili; stampare; l'ingegnere/gli ingegneri; il giornalista/i giornalisti; il pittore/i pittori; il viaggio di lavoro/i viaggi di lavoro; il biglietto da visita/i biglietti da visita; la graffetta/le graffette; l'architetto/gli architetti; il tassista/i tassisti
+w l'aula/le aule; l'alunno/gli alunni; il docente universitario/i docenti universitari; insegnare; facile; la parola/le parole; la frase/le frasi; il testo/i testi; chiedere qualcosa; la risposta/le risposte; la scuola di lingue/le scuole di lingue; la grammatica/le grammatiche
+g Question words | Dove, chi, che cosa, quando, perché and come do not change. Quanto changes with its noun: quanti colleghi, quante parole. Quale has quali for more than one. The verb follows straight after.
+s Dove lavora Lei? | Dove | Chi, Quando | A question about a place: dove.
+s Chi è il nuovo capo? | Chi | Che, Quale | A question about a person: chi.
+s Perché impari questa lingua? | Perché | Come, Chi | Asking for the reason: perché.
+s Quando comincia il corso? | Quando | Quanto, Quale | A question about the time: quando.
+s Che cosa fa tuo padre? | fa | faccio, fai | He does: fa.
+s Quanti colleghi hai? | Quanti | Quanto, Quante | I colleghi: quanti.
+s Quale parola è nuova? | nuova | nuovo, nuove | La parola: nuova.
+s Come si scrive questa parola? | si | ti, lo | How people write it: si scrive.
+r Sono il nuovo ingegnere di una piccola azienda. Il lunedì ricevo un computer portatile, una sedia e cento e-mail. Il martedì conosco quattro nomi. Il mercoledì voglio stampare un testo, ma la stampante non funziona. Un collega dice: Il mercoledì non funziona mai. Il giovedì chiedo alla mia capa: Dov'è il mio ufficio? Lei dice: Dov'è la Sua sedia? Quello è il Suo ufficio. Il venerdì c'è una torta, perché è il compleanno di un collega. Adesso conosco tutti i nomi, perché vengono tutti quando c'è una torta. Il lavoro non è facile, ma mi piace stare qui.
+r Vuole imparare una lingua nuova? La nostra scuola di lingue è in centro, accanto alla banca. Abbiamo corsi la mattina, il pomeriggio e la sera. I gruppi sono piccoli: solo otto persone in un'aula. I nostri insegnanti parlano lentamente, e Lei può chiedere tutto due volte. Impara parole nuove con canzoni, giochi e testi brevi. Grammatica? Sì, un po', ma non fa male. Un corso dura dieci settimane e costa 200 euro. La prima lezione è gratis. Venga lunedì alle sei, chieda della signora Lind e porti un amico!
+h E Lei che lavoro fa? Sono pittore. Interessante! Dove lavora? Domani, nella Sua cucina. Nella mia cucina? Sì, Lei è la signora Berg, no? Sì. Domani dipingo la Sua cucina. Ah! Quel tipo di pittore! Sì. Bianco, niente quadri. E Lei che lavoro fa? Insegno. Sono docente all'università. Che cosa insegna? Storia della pittura.
+
+u past
+w venire; dare; prendere; pensare; sapere; mostrare; dire; avere in regalo; mettere; diventare; sentire; andarsene
+w l'anno scorso; il mese scorso; la notte scorsa; ieri sera; un mese fa; già; a lungo; la gita/le gite; meraviglioso; terribile; interessante; il divertimento
+g The past of some busy verbs | The past has two parts: ho dato, ha detto, abbiamo preso. Verbs of moving, and essere, take essere: è venuto, sono stato. Era and avevamo describe how things were.
+s Ieri sera lui è venuto a casa tardi. | è | ha, sono | Venire takes essere: è venuto.
+s Mia nonna mi ha dato un libro. | dato | dare, dava | Second part of dare: dato.
+s L'anno scorso sono stato in Italia. | stato | essere, avuto | Second part of essere: stato.
+s Dov'eri ieri sera? Io ero a casa. | ero | era, eri | I was: ero.
+s Lei ha preso l'ultimo autobus. | preso | prendere, prende | Second part of prendere: preso.
+s Non hanno detto niente. | niente | mai, qualcosa | Not anything: non and niente.
+s La gita è stata meravigliosa. | stata | stato, state | La gita: è stata.
+s Non avevamo soldi. | avevamo | abbiamo, avevano | We had: avevamo.
+r L'anno scorso sono venuto in questa città. Non conoscevo nessuno. La prima sera avevo fame, ma non sapevo la parola per pane. Sono andato in un piccolo negozio e ho mostrato alla donna una foto del pane sul mio telefono. Lei ha riso e mi ha dato pane, formaggio e una mela. Quanto costa?, ho chiesto. Era l'unica frase che sapevo. Lei ha detto un numero, ma non l'ho capito. Così le ho dato tutte le mie monete. Ne ha prese due e mi ha ridato le altre. Adesso so la parola per pane, e lo compro lì ogni giorno. Lei si chiama Irina.
+r Ieri è stata una giornata terribile. Mi sono alzato tardi, perché la mia sveglia non ha suonato. A casa non c'era caffè. Sono andato all'autobus, ma l'autobus non c'era più. Così ho preso un taxi. Il tassista era molto simpatico, ma non sapeva la strada. Alle dieci sono arrivato in ufficio, e non c'era nessuno. Niente colleghi, niente capo. Poi l'ho visto sul mio computer: era sabato. Sono andato in un bar, ho bevuto un caffè grande e ho mangiato due fette di torta. Alla fine è stata una giornata meravigliosa.
+h Com'è stata la gita di ieri? Meravigliosa! Siamo stati a un lago. Faceva caldo? No, faceva molto freddo. Avete nuotato? No, ma Karl sì. È caduto dalla barca. Oh no! E tu che cosa hai fatto? Ho fatto una foto. E poi? Poi gli ho dato il mio cappotto. Ha detto grazie? No, ha detto: Fammi vedere la foto. E? È una foto molto bella. L'ha mostrata a tutti.
+
+u dates
+w gennaio; febbraio; marzo; aprile; maggio; giugno; luglio; agosto; settembre; ottobre; novembre; dicembre
+w il compleanno/i compleanni; la torta di compleanno/le torte di compleanno; il biglietto di auguri/i biglietti di auguri; nascere; buon compleanno; il Capodanno; il Natale; la Pasqua; il Ramadan; il carnevale/i carnevali; la data di nascita/le date di nascita; la notte di San Silvestro
+w questa settimana; questo mese; quest'anno; la prossima settimana; il prossimo mese; per cominciare; a metà; alla fine; quanto tempo; quanto spesso; una volta sola; due volte
+g In May, on Monday, at five | A or in goes with months: a maggio. In goes with seasons: in inverno. A day has no small word for one time: lunedì, venerdì sera. Il lunedì means every Monday. Alle goes with the clock.
+s Il mio compleanno è a maggio. | a | di, da | A month: a.
+s Ad agosto siamo in vacanza. | in | di, a | On holiday: in vacanza.
+s Il corso comincia lunedì. | comincia | comincio, cominciano | It begins: comincia.
+s In inverno fa buio alle cinque. | alle | alla, le | The clock: alle cinque.
+s Sono nato a marzo. | nato | nascere, nascita | I was born: sono nato.
+s La festa è venerdì sera. | è | e, ha | It is, with an accent: è.
+s A novembre piove spesso. | piove | piovere, pioggia | It rains: piove.
+s Si sono sposati a giugno. | sposati | sposato, sposare | Two people: sposati.
+g When, how long, how often | Quando asks for a point in time, quanto tempo for a length, quante volte for a number of times. The present is enough for a plan: il prossimo mese vado in Spagna.
+s Quando è il tuo compleanno? | Quando | Quanto, Dove | A question about the time: quando.
+s Quante volte al mese vedi i tuoi genitori? | volte | volta, tempi | More than one time: volte.
+s Quanto tempo durano le vacanze? | tempo | ora, volta | A length of time: quanto tempo.
+s Vado in piscina due volte alla settimana. | alla | la, nella | In each week: alla settimana.
+s Il prossimo mese vado in Spagna. | prossimo | prossima, scorso | The one after this, il mese: prossimo.
+s Lui chiama una volta all'anno. | una | un, due | La volta: una volta.
+s Che cosa fai la prossima settimana? | prossima | prossimo, scorsa | La settimana: prossima.
+s Nostro figlio compie dieci anni quest'anno. | compie | compio, compiono | He turns ten: compie dieci anni.
+r A gennaio siamo tutti stanchi. A febbraio mia sorella compie gli anni, e a marzo mio padre. Ad aprile non c'è nessun compleanno, e tutti risparmiano. A maggio ci sono tre compleanni in una settimana: mia madre, mio zio e il cane. L'estate è tranquilla. A giugno andiamo al mare, a luglio siamo a casa, e ad agosto fa troppo caldo per una torta. A settembre è il compleanno di mio fratello, a ottobre quello di mia nonna. A novembre non abbiamo bisogno di torte, solo di tè. E a dicembre c'è così tanta torta che a gennaio siamo di nuovo stanchi.
+r Il signor Holm è nato il 29 febbraio. Questo giorno c'è solo una volta ogni quattro anni. Negli altri anni non ha un compleanno. Che cosa fa allora? Alcuni amici lo chiamano il 28 febbraio, altri amici lo chiamano il primo marzo. I suoi figli dicono: Niente compleanno, niente torta. Ma sua moglie fa una torta ogni anno, e la fa a mezzanotte, esattamente tra i due giorni. Il signor Holm ha adesso 60 anni, ma ha avuto solo quindici compleanni veri. Mia figlia è più vecchia di me, dice, e mette quindici candele sulla torta.
+h Buon compleanno, nonno! Grazie, ma il mio compleanno è domani. Domani? Oggi è il tre maggio. No, tesoro, oggi è il due. Oh! Allora ti chiamo di nuovo domani. No, no, parla con me anche oggi. Quanti anni compi? Ottanta. Ottanta! E che regalo vuoi? Un tamburo. Un tamburo, nonno? Sì. Tuo zio te ne ha regalato uno quando avevi sei anni. Io abitavo accanto. Adesso tocca a me.
+
+u cash
+w cento; mille; il milione/i milioni; il numero/i numeri; più di; meno di; più; meno; fa; niente; soltanto; tutto
+w l'euro/gli euro; il dollaro/i dollari; il centesimo/i centesimi; il portamonete/i portamonete; il bancomat/i bancomat; la cassa del negozio/le casse del negozio; povero; ricco; in tutto; molti; pochi; quanti
+w il negozio/i negozi; la gomma da masticare/le gomme da masticare; volere; avere bisogno di; qualcosa; qualcos'altro; il portachiavi/i portachiavi; l'accendino/gli accendini; lo shampoo/gli shampoo; lo spazzolino da denti/gli spazzolini da denti; la carta igienica; il profumo/i profumi
+g Numbers and more than one | Nouns change the last letter: un biglietto, due biglietti; una borsa, due borse. Euro never changes: cento euro. After un milione comes di. One thing costa, two things costano.
+s La borsa costa cento euro. | costa | costano, costo | One bag: costa.
+s Tre più quattro fa sette. | fa | è, fai | A sum: fa.
+s Ho solo venti euro. | Ho | Ha, Hai | I have: ho.
+s Due biglietti costano trenta dollari. | costano | costa, costare | Two tickets: costano.
+s Quante persone abitano qui? | Quante | Quanti, Quanto | Le persone: quante.
+s La città ha un milione di abitanti. | di | in, a | After un milione: di.
+s Abbiamo bisogno di due spazzolini da denti. | spazzolini | spazzolino, spazzola | More than one: spazzolini.
+s Lei ha molti amici. | molti | molto, molte | Gli amici: molti.
+g This one, that one, which one | Questo is near you, quello further away. Quello changes like the article: quel profumo, quell'uomo, quella borsa. Quale asks which one and has quali for more than one.
+s Quanto costa questo shampoo? | questo | questa, questi | Lo shampoo: questo.
+s Quel profumo è troppo caro. | troppo | molti, tanta | More than is good: troppo.
+s Queste scarpe costano poco. | Queste | Questa, Questi | Le scarpe: queste.
+s Quell'uomo è molto ricco. | molto | molti, tanti | Before a word like ricco it never changes: molto.
+s Vorrei qualcos'altro. | Vorrei | Vuole, Volere | The polite way to ask: vorrei.
+s Ha bisogno di un sacchetto? | di | a, con | To need: avere bisogno di.
+s Quale portachiavi vuole? | Quale | Quali, Chi | Which one: quale.
+s Prendo tutti e due, per favore. | due | uno, doppio | The one and the other: tutti e due.
+r All'angolo c'è un piccolo negozio. La porta è piccola, il proprietario è piccolo, e il negozio è pieno. Il signor Aziz ha shampoo, carta igienica, profumo, accendini e trecento portachiavi. Ha del pane?, chiede la gente. Certo. Ha un biglietto di auguri? Certo. Ieri un uomo è entrato e ha chiesto: Ha una scarpa sinistra, solo quella sinistra? Il signor Aziz ha pensato un minuto. Poi è andato nel retro ed è tornato con una scarpa sinistra. Quanto costa?, ha chiesto l'uomo. Dieci euro. E quella destra? Il signor Aziz ha sorriso. Quella costa cento.
+r Lunedì ho scritto quanti soldi ho speso. Caffè della mattina: tre euro. Biglietto dell'autobus: due euro e cinquanta. Pranzo: nove euro. Un caffè con il mio collega: tre euro, e un altro per lui, perché non aveva soldi. La sera, un regalo per mia sorella: venti euro. Poi avevo bisogno solo della carta igienica, ma il negozio aveva anche una bella lampada. Carta igienica: quattro euro. Lampada: trentacinque euro. In tutto sono quasi ottanta euro. Martedì sono rimasto a letto. Non è costato niente.
+h Buongiorno. Lo shampoo costa tre euro, lo spazzolino costa due euro e il pane quattro. Sono nove euro in tutto, per favore. Ecco dieci euro. Grazie. Ah, e questo portachiavi, per favore. Tre euro. Allora sono dodici euro. Ecco altri due euro. Grazie. Ah, e un accendino! Due euro. Ha bisogno di altro? No, è tutto. Ah! Sì? Ha un sacchetto? Per tutto, o solo per il portachiavi?
+
+u wearing
+w i pantaloni; la camicia/le camicie; la maglietta/le magliette; la gonna/le gonne; il vestito/i vestiti; la scarpa/le scarpe; i jeans; la camicetta/le camicette; la cravatta/le cravatte; i pantaloncini; il cappellino/i cappellini; i collant
+w la collana/le collane; l'orecchino/gli orecchini; il braccialetto/i braccialetti; la borsetta/le borsette; il bikini/i bikini; le scarpe da ginnastica; i sandali; le pantofole; il completo/i completi; l'impermeabile/gli impermeabili; la biancheria intima; la camicia da notte/le camicie da notte
+w indossare; l'abbigliamento; la moda/le mode; colorato; a quadri; a pois; sportivo; informale; blu scuro; azzurro chiaro; a maniche lunghe; che non fa passare l'acqua
+g Colours follow the noun | A colour stands after the noun and changes with it: un vestito rosso, le scarpe nere, la mia camicetta bianca. Verde changes only for more than one: verdi. Blu, rosa and viola never change.
+s Ho bisogno di una camicia nuova. | nuova | nuovo, nuove | La camicia: nuova.
+s Lei porta un vestito rosso. | rosso | rossa, rossi | Il vestito: rosso.
+s Le scarpe nere sono molto belle. | nere | nero, neri | Le scarpe: nere.
+s Lui ha un cappellino verde. | verde | verdi, verdo | One cap: verde.
+s Questi pantaloni sono troppo lunghi. | lunghi | lungo, lunghe | I pantaloni: lunghi.
+s Dov'è la mia camicetta bianca? | bianca | bianco, bianche | La camicetta: bianca.
+s La gonna blu è nuova. | blu | bla, blue | Blu never changes.
+s Non portiamo vestiti vecchi. | vecchi | vecchio, vecchie | I vestiti: vecchi.
+g It, him, her, them | Lo, la, li and le stand before the verb: la prendo, non le trovo. With a basic form they hang on the end: vuole comprarlo. Mi and ci mean me and us.
+s La giacca è bella, la prendo. | la | lo, le | La giacca: la.
+s Le scarpe mi piacciono, ma non le compro. | le | li, la | Le scarpe: le.
+s Vedi quell'uomo? Io lo conosco. | lo | la, gli | A man as the object: lo.
+s Dove sono i miei sandali? Non li trovo. | li | le, lo | I sandali: li.
+s Il vestito è bello, vuole comprarlo. | comprarlo | comprarla, comprarli | Il vestito: comprarlo.
+s Questa è mia sorella. La conosci? | La | Lo, Le | A woman as the object: la.
+s Puoi aiutarmi? | Puoi | Può, Potere | You can: puoi.
+s Lui ci chiama. | ci | noi, vi | We as the object: ci.
+r Ho una giacca nera, e la porto ogni giorno. La porto al lavoro, al cinema e al supermercato. La mia amica Zoe ha quaranta giacche, e non sa mai quale vuole mettere. Sabato è venuta da me con una grande borsa. Dentro c'erano dieci giacche: una gialla, una a pois, una molto piccola. Sono per te, ha detto. Ho messo quella gialla e mi sono guardata allo specchio. Sembravo una banana. Zoe ha riso. Poi si è messa la mia vecchia giacca nera. È perfetta!, ha detto. Adesso lei la porta ogni giorno, e io ne ho dieci nuove.
+r Abbiamo chiesto a quattro persone. Ada, 29 anni: Porto una camicetta e i jeans, e le scarpe da ginnastica, perché vado al lavoro in bicicletta. Il signor Koch, 51 anni: Completo e cravatta, ogni giorno. A casa porto i pantaloncini. In ufficio non lo sa nessuno. Yusuf, 35 anni: Lavoro da casa. Sopra il tavolo porto una camicia, sotto il tavolo porto il pigiama. La mia capa vede solo la camicia. Greta, 44 anni: Sono io la capa. So che cosa porta Yusuf. La settimana scorsa si è alzato, perché hanno suonato alla porta. I pantaloni erano azzurro chiaro, con piccole anatre. Gli ho scritto: Bei pantaloni! Dove li ha comprati?
+h Come vanno i pantaloni? Troppo corti. E gli altri, quelli neri? Troppo lunghi. Li abbiamo anche in blu. Il blu non mi piace. E questo vestito? È bello, ma quanto costa? Duecento euro. Duecento! Per un vestito? È un vestito molto buono. E quello là, quello verde? Quello è mio. Io lavoro qui. Oh, scusi! Le sta molto bene. Grazie. L'ho comprato al mercato. Per dieci euro.
+
+u fruit
+w la banana/le banane; la pera/le pere; l'uva; il limone/i limoni; la fragola/le fragole; la ciliegia/le ciliegie; la pesca/le pesche; il melone/i meloni; l'arancia/le arance; la prugna/le prugne; l'ananas/gli ananas; il mango/i manghi
+w la carota/le carote; il cetriolo/i cetrioli; l'insalata verde/le insalate verdi; il fungo/i funghi; il fagiolo/i fagioli; il pisello/i piselli; gli spinaci; il cavolo/i cavoli; il mais; i broccoli; la zucca/le zucche; la melanzana/le melanzane
+w succoso; marcio; amaro; squisito; il cocco/i cocchi; il lampone/i lamponi; l'albicocca/le albicocche; l'oliva/le olive; la noce/le noci; una manciata; altro; è tutto
+g How much | After a measure comes di: un chilo di carote, un po' di riso. Troppo changes with its noun: troppe pere, troppo riso. Mezzo needs no word for a: mezzo melone.
+s Vorrei un chilo di carote. | di | con, da | After a measure: di.
+s Abbiamo ancora un po' di riso. | di | del, da | After un po': di.
+s Ci sono troppe pere qui. | troppe | troppi, troppo | Le pere: troppe.
+s Compra tre limoni, per favore. | Compra | Compri, Comprare | Telling a friend: compra.
+s Ho bisogno di mezzo melone. | mezzo | mezza, metà | Il melone: mezzo.
+s Lei mangia un'arancia ogni giorno. | mangia | mangio, mangiano | She eats: mangia.
+s Oggi non ci sono spinaci. | sono | è, siamo | Gli spinaci, more than one: ci sono.
+s Quante banane vuoi? | Quante | Quanti, Quanto | Le banane: quante.
+g Like and prefer | One thing piace, more than one piacciono: mi piacciono le fragole. To him is gli, to her le. Preferisco le pesche alle prugne says which of two you like better.
+s Mi piacciono le fragole. | piacciono | piace, piaccio | More than one: piacciono.
+s Non gli piacciono i funghi. | gli | lui, lo | They do not please him: non gli piacciono.
+s I miei figli adorano l'uva. | adorano | adora, adoro | They love it: adorano.
+s Ti piacciono le olive? | Ti | Tu, Te | They please you: ti piacciono.
+s Preferisco le pesche alle prugne. | alle | delle, che | This to that: alle.
+s Che cosa ti piace di più? | più | molto, meglio | The most: di più.
+s Ci piacciono le mele rosse. | rosse | rossa, rossi | Le mele: rosse.
+s Qui il cavolo non piace a nessuno. | nessuno | niente, qualcuno | Not one person: nessuno.
+r Il mio vicino, il signor Pohl, ha un piccolo giardino e una zucca molto grande. Ogni mattina le dà l'acqua, e ogni sera parla con lei. A giugno la zucca era piccola come una mela. Ad agosto era grande come una sedia. A ottobre quattro uomini hanno dovuto portarla. L'hanno portata al mercato, e pesava 210 chili. Il signor Pohl ha vinto il primo premio: un cesto di frutta. Dentro c'erano banane, uva, un ananas e una piccola zucca. Adesso parla con quella piccola. E noi? Noi mangiamo zuppa di zucca, ogni giorno, tutta la strada.
+r Mangia abbastanza frutta e verdura? È facile: mangi cinque colori al giorno. Il rosso è per i pomodori, le fragole e le ciliegie. L'arancione è per le carote, le zucche e, certo, le arance. Il giallo è per le banane, i limoni e il mais. Il verde è per i cetrioli, i piselli, i fagioli, gli spinaci e i broccoli. Il viola è per le prugne, l'uva e le melanzane. Non Le piace la verdura? Faccia una zuppa, così non la vede. Non Le piace la frutta? Allora la beva. E no: il vino rosso non è un colore, e la torta di fragole non è frutta.
+h Buongiorno! Che cosa desidera? Un chilo di pomodori, per favore. Ecco. Altro? Sì, due cetrioli e un'insalata verde. Le fragole oggi sono molto buone. Sono dolci? Ne provi una! Mm, squisita. Quanto costano? Quattro euro. Allora prendo anche quelle. Vuole dei funghi? No, grazie, a mio figlio non piacciono i funghi. E le ciliegie? Adora le ciliegie. Un chilo? Due chili. È alto due metri.
+
+u moods
+w felice; triste; arrabbiato; annoiato; sorpreso; emozionato; impaurito; solitario; soddisfatto; preoccupato; stressato; pazzo
+w piacere; odiare; abbracciare; baciare; urlare; parlare con gli amici; la lacrima/le lacrime; consolare; godersi; sentire la mancanza di qualcuno; stringersi la mano; battere le mani
+w che peccato; mi dispiace; davvero; naturalmente; meno male; d'accordo; così così; per niente; oh cielo; divertiti; altrettanto; buon appetito
+g Why you feel that way | Essere goes with feelings: sono felice, lei è triste. Perché asks why and also gives the reason. Some feelings take avere: ha paura, ho sonno. Così before a word means to such a degree.
+s Sono felice perché splende il sole. | perché | ma, o | The reason: perché.
+s Lei è triste perché il suo gatto è malato. | triste | tristi, tristo | One person: triste.
+s Sei arrabbiato? | Sei | Hai, È | You are: sei.
+s Siamo stanchi, ma soddisfatti. | ma | perché, o | The other side of it: ma.
+s Lui ha paura dei cani. | ha | è, sta | To be afraid: avere paura.
+s Perché sei così stressato? | così | tanti, quanto | To such a degree: così.
+s I bambini sono annoiati. | annoiati | annoiato, annoiate | I bambini: annoiati.
+s Non sono preoccupato. | sono | è, ho | I am: sono.
+g Me, you, him, her | Mi, ti, lo, la, ci and vi stand before the verb. To him is gli, to her le. After a small word they are strong: con me, senza di te. On a command they hang on the end: dimmi.
+s Ti voglio bene. | Ti | Tu, Te | You, before the verb: ti.
+s Lei sente la mia mancanza. | mia | mio, me | La mancanza: mia.
+s Ti è simpatico? | simpatico | simpatica, simpatici | He, one man: simpatico.
+s Lui non la capisce. | la | lei, lo | Her as the object: la.
+s I nostri nonni vengono spesso a trovarci. | trovarci | trovarmi, trovare | To visit us: trovarci.
+s Posso aiutarla? | Posso | Può, Puoi | I can: posso.
+s Di' loro la verità. | loro | lui, essi | To those people: loro.
+s Ti do il mio numero. | do | dà, dare | I give: do.
+r Lunedì sono stanco e non parlo con nessuno. Martedì sono stressato, perché tutti vogliono qualcosa da me. Mercoledì sono arrabbiato: qualcuno ha mangiato il mio formaggio in ufficio. Giovedì sono triste, perché non è venerdì. Venerdì sono così felice che abbraccio il mio vicino. Lui è sorpreso, ma mi abbraccia anche lui. Sabato sono emozionato, perché vado a ballare. E domenica? Domenica sono solo a casa, bevo il tè, guardo dalla finestra e sono semplicemente soddisfatto. La sera penso a lunedì. Oh cielo.
+r Cara zia Rosa, sono innamorato, ma ho molta paura. Lei lavora nella panetteria della nostra strada. Ogni giorno compro il pane da lei, e ogni giorno voglio dire: Lei mi piace. Ma poi dico solo: un pane, per favore. Adesso ho quaranta pani a casa. Non riesco a dormire e non riesco a mangiare, di certo non il pane. Che cosa faccio? Tuo Tim. Caro Tim, chiedile come si chiama. Non è difficile. Poi dille il tuo nome. Poi dalle un fiore, e non i soldi. E porta i pani al parco. Le anatre ti ameranno, e anche questo è un inizio. Tua zia Rosa
+h Che cos'hai? Sembri triste. Non sono triste, ho fame. Davvero? Ma hai le lacrime agli occhi. Stavo tagliando le cipolle. Ah! Pensavo che eri triste per Paul. Per Paul? No. Perché? Oh, per niente. Che cosa c'è con Paul? Va a vivere in Spagna. In Spagna? Quando? La prossima settimana. Oh cielo. Adesso sono triste. Mi dispiace. Vieni qui, ti abbraccio. E poi mangiamo la tua zuppa di cipolle.
+
+u visitors
+w vieni dentro; siediti; fai come a casa tua; serviti; cin cin; volentieri; un attimo; grazie mille; non preoccuparti; nessun problema; torna presto; silenzio, per favore
+w la caraffa/le caraffe; la teiera/le teiere; il piatto da tè/i piatti da tè; il vassoio/i vassoi; la tovaglia/le tovaglie; la cannuccia/le cannucce; il cubetto di ghiaccio/i cubetti di ghiaccio; l'apribottiglie/gli apribottiglie; i popcorn; le patatine in busta; il biscotto/i biscotti; la frittella/le frittelle
+w stare seduto; stare in piedi; suonare il campanello; servire a tavola; fermarsi a dormire; fare un salto da qualcuno; salutare; tornare a casa; guardare bene; accendere la luce; il campanello/i campanelli; l'appendiabiti/gli appendiabiti
+g Asking politely | To a friend: vieni, dammi, siediti. To a stranger: venga, mi dia, si sieda. Posso asks if it is all right, potrebbe asks very politely. To say no to a friend: non and the basic form.
+s Vieni dentro e siediti! | siediti | siedi, sedersi | Telling a friend: siediti.
+s Toglietevi le scarpe, per favore. | le | vostre, sue | In Italian you take off the shoes: le scarpe.
+s Dammi il cappotto, per favore. | Dammi | Dai, Mi | Give me: dammi.
+s Posso usare il bagno? | usare | uso, usi | After posso, the basic form.
+s Potrebbe aprire la finestra? | Potrebbe | Posso, Potere | A very polite request: potrebbe.
+s Non essere timido! | essere | sei, sii | Do not, to a friend: the basic form.
+s Possiamo sederci qui? | Possiamo | Possono, Può | We can: possiamo.
+s Accendi la luce, per favore. | Accendi | Accende, Accendere | Telling a friend: accendi.
+g Offers and plans | The we form invites others: prendiamo un caffè, sediamoci. Vuole and vuoi offer something. A question with I offers to do it: preparo un tè? Dobbiamo means we have to.
+s Prendiamo un caffè. | Prendiamo | Prendete, Prendono | Let us: the we form.
+s Vuole un biscotto? | un | uno, una | Il biscotto: un.
+s Preparo un tè? | Preparo | Prepara, Prepari | Offering to do it: preparo.
+s Sediamoci sulla terrazza. | sulla | nella, su | La terrazza: sulla.
+s Vuoi fermarti a dormire? | fermarti | fermarsi, fermi | You stay, after vuoi: fermarti.
+s Chi vuole ancora un po' di torta? | ancora | mai, già | Some more: ancora un po'.
+s Ti porto un bicchiere. | porto | porta, porti | I bring: porto.
+s Adesso dobbiamo andare a casa. | dobbiamo | devono, devo | We have to: dobbiamo.
+r Abbiamo detto ai nostri ospiti: Venite alle sette. Alle sei suonano il campanello. Io sono sotto la doccia, e mio marito è in cucina in mutande. Guarda dalla finestra. È il mio capo con sua moglie e una grande pianta. Un attimo!, urla mio marito. Si mette il mio cappotto, perché i suoi pantaloni sono al piano di sopra, e apre la porta. Venite dentro, sedetevi, fate come a casa vostra! Il mio capo guarda il cappotto. È rosso, con i fiori. Un cappotto molto bello, dice. Grazie, dice mio marito. Vuole un biscotto? È stata una serata meravigliosa. Sono rimasti fino alle due di notte.
+r Benvenuti a casa nostra! Abbiamo alcune piccole regole. Per favore, toglietevi le scarpe: ci sono le pantofole accanto alla porta. Quelle grandi sono per voi, quelle piccole sono per i bambini. Il gatto può stare sul divano. Il vostro cane no, e il gatto lo sa. Prendete caffè e biscotti, sono sul vassoio in cucina. Il cioccolato buono è dietro il riso. Questo non l'abbiamo scritto noi. La doccia ha bisogno di tre minuti, poi diventa calda. Volete fermarvi a dormire? Volentieri! Il divano diventa un letto. La colazione è alle nove, e potete portare i panini.
+h Ciao! Venite dentro, venite dentro! Ciao! Siamo in ritardo? Per niente, siete i primi. Tieni, è per te. Una pianta! Grazie mille! Datemi i cappotti. Volete bere qualcosa? Un tè, per favore. E tu? Hai una birra fredda? Certo. Sedetevi, fate come a casa vostra. Mm, che cos'è questo buon profumo? La pizza. L'hai fatta tu? Certo! In quel momento suona il campanello. Buonasera, due pizze grandi, ventidue euro, per favore.
+
+u country
+w la gallina da uova/le galline da uova; l'asino/gli asini; il trattore/i trattori; il fienile/i fienili; il campo/i campi; l'erba/le erbe; la pietra/le pietre; il recinto/i recinti; il cancello/i cancelli; il fieno; il pulcino/i pulcini; il toro/i tori
+w la stradina/le stradine; la collina/le colline; il ruscello/i ruscelli; lo stagno/gli stagni; la valle/le valli; il cespuglio/i cespugli; la radice/le radici; l'aria; la terra; il fuoco/i fuochi; la farfalla/le farfalle; la lumaca/le lumache
+w profondo; elevato; basso; l'est; l'ovest; raccogliere fiori; il picnic/i picnic; accendere un fuoco; la natura; lo scarpone/gli scarponi; il lupo/i lupi; il cervo/i cervi
+g This is, these are | Questo, questa, questi and queste are near you. Quello is further away and changes like the article: quel fienile, quelle colline. C'è and ci sono say what exists. Dietro is behind.
+s Questa è la nostra fattoria. | Questa | Questo, Queste | La fattoria: questa.
+s Queste sono le nostre galline. | nostre | nostri, nostra | Le galline: nostre.
+s Quello è un vecchio fienile. | Quello | Quella, Quelli | Il fienile: quello.
+s Qui non ci sono macchine. | sono | è, siamo | More than one: ci sono.
+s C'è uno stagno dietro la casa. | uno | un, una | Lo stagno: uno.
+s Le colline non sono molto alte. | alte | alti, alta | Le colline: alte.
+s Quello è un asino? | un | uno, una | L'asino, one male animal: un.
+s Quelli sono i miei scarponi. | miei | mio, mie | More than one, gli scarponi: miei.
+g What is happening now | Stare with a form in ando or endo says what is going on now: sta mangiando, stanno giocando, sto cercando. Mi, lo and the others go before stare or on the end.
+s L'asino sta mangiando il mio cappello. | mangiando | mangiare, mangia | Going on now: sta mangiando.
+s I bambini stanno giocando fuori. | stanno | sono, sta | More than one, going on now: stanno.
+s Stiamo facendo un picnic. | facendo | fare, facciamo | Going on now: facendo.
+s Che cosa stai facendo lì? | stai | sei, sta | You, going on now: stai.
+s Sto cercando il sentiero. | cercando | cercare, cerco | Going on now: sto cercando.
+s Il contadino sta guidando il trattore. | guidando | guidare, guida | Going on now: guidando.
+s Il toro non sta dormendo! | dormendo | dormire, dorme | Going on now: dormendo.
+s Lei sta raccogliendo fiori. | sta | è, stanno | Going on now: sta.
+r Abitiamo in una grande città, al nono piano. Lo scorso fine settimana siamo stati per la prima volta in una fattoria. Mia figlia ha visto una gallina e ha chiesto: Dov'è l'uovo? Ha aspettato un'ora accanto alla gallina. Mio figlio si è seduto sul trattore e non voleva scendere. Io volevo dormire, ma alle quattro di mattina il gallo ha cominciato a gridare. Alle cinque ha risposto l'asino. Alle sei eravamo tutti in cucina, e c'erano uova fresche, pane caldo e burro. È stata la colazione più buona della mia vita. Domenica sera eravamo di nuovo a casa. C'era così tanto silenzio che nessuno poteva dormire. Solo macchine.
+r La passeggiata allo stagno è facile e dura un'ora. Comincia alla chiesa. Prenda il piccolo sentiero tra i due campi e salga sulla collina. In cima c'è un vecchio albero e una bellissima vista. Non si sieda sotto l'albero: l'asino pensa che è suo. Poi scenda nella valle e passi il piccolo ponte. Qui la sera si possono vedere i cervi. Dopo dieci minuti è allo stagno. L'acqua è fredda, ma non è profonda, e i bambini possono giocarci dentro. Può fare un picnic, ma per favore non accenda un fuoco. E chiuda il cancello! Anche al toro piace passeggiare.
+h Papà, che cos'è quello? È un asino. E che cosa sta facendo? Sta mangiando l'erba. E quello che cos'è? È un toro. Anche lui sta mangiando l'erba? No, ci sta guardando. Perché ci sta guardando? Non lo so. Viene qui! Sì. Papà, il cancello è chiuso? Credo di sì. Credi di sì? Vieni, andiamo a casa. Andiamo a piedi? No. Corriamo!

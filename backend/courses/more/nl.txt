@@ -2037,3 +2037,361 @@ s Het regende elke dag, maar het was leuk. | regende | regent, geregend | Over a
 r Mijn broer had een tent gekocht en hij was er heel trots op. Die zet je in vijf minuten op, zei hij. We hadden twee uur nodig, en aan het eind was er een stuk over dat we niet konden verklaren. De eerste nacht regende het. We ontdekten waar het stuk voor was. De tweede nacht was droog, maar er waren koeien. Een ervan at de hoed van mijn broer op en keek naar ons alsof wij de bezoekers waren, en ze had gelijk. Op de derde avond maakten we een vuur, lieten we de worstjes aanbranden en zagen we meer sterren dan ik ooit had gezien. Mijn broer zei een heel uur niets, en dat was nog nooit gebeurd. Op weg naar huis sliepen we één nacht in een goed hotel, met een douche en een zacht bed. We konden allebei niet in slaap komen. Het is te stil, zei mijn broer. Waar zijn de koeien?
 r Beste gasten, welkom in ons kleine hotel aan zee! Het ontbijt is van zeven tot tien in de kamer met het grote raam. Als u de zon wilt zien opkomen, vraag dan bij de receptie om een thermosfles koffie, gratis. Het strand is drie minuten lopen. Was alstublieft het zand van uw voeten voordat u binnenkomt; naast de deur is een kraan. U kunt bij ons ligstoelen en fietsen lenen. De veerboot naar het eiland vertrekt om negen uur en om twee uur, en de laatste komt om zes uur terug. Als u die mist, moet u bij de vogels overnachten. Geef onze meeuw Oskar alstublieft geen eten, ook niet als hij verdrietig kijkt. Hij heeft al gegeten, dat heeft hij altijd. Op uw laatste dag hebben we de kamersleutel vóór elf uur nodig. Uw koffers mogen langer blijven, en u ook, als u ons in de keuken helpt.
 h Goedenavond. We hebben een kamer gereserveerd. Op welke naam? Bauer. Een ogenblik. Ik kan u niet vinden. Bauer, met een B. Voor vandaag? Ja, twee nachten, een tweepersoonskamer met uitzicht op zee. Het spijt me, hier staat niets. Maar ik heb een e-mail! Mag ik eens zien? Hier. Ah. Die is voor Hotel Zon. Ja. Wij zijn Hotel Maan. O. En waar is Hotel Zon? In Spanje. In Spanje? Maar we zijn in Portugal! Ja. Tom! Jij hebt gereserveerd! Jij hebt gereden! Hebt u misschien nog een kamer? We zijn volgeboekt. O nee. Maar mijn moeder woont hiernaast. Ze heeft een kamer met uitzicht. Op zee? Op haar kippen. We nemen hem. Is het ontbijt inbegrepen? De eieren kunnen niet verser zijn.
+
+u introduce
+w Duitsland; Frankrijk; Spanje; Italië; Groot-Brittannië; Polen; Turkije; China; Japan; India; Rusland; Brazilië
+w wie; waar; hoe; wanneer; waarom; welke; de toerist/de toeristen; de nationaliteit/de nationaliteiten; Europa; Afrika; Azië; de wereld/de werelden
+g Not and to be | Niet comes before the thing you deny: ik kom niet uit Italië. Before a noun without de or het, use geen: ik ben geen toerist. The verb zijn: ik ben, jij bent, zij is, wij zijn.
+s Ik kom niet uit Italië. | niet | geen, niets | To deny where you are from: niet.
+s Zij komt uit Japan. | uit | van, in | The country you come from: uit.
+s Ben je een toerist? | Ben | Bent, Is | Before je, bent loses its t: ben je.
+s We zijn nu in Polen. | zijn | is, bent | We are: we zijn.
+s Ze komen uit India. | komen | komt, kom | More than one person: ze komen.
+s Hij is niet mijn vriend. | is | ben, bent | He is: hij is.
+s Wie is dat? | Wie | Waar, Hoe | A question about a person: wie.
+s Je bent hier niet alleen. | niet | geen, nee | Before alleen: niet.
+r Goedemorgen! Ik heet Kenji en ik kom uit Japan. Ik ben geen toerist. Ik woon nu in Polen, in Warschau. Ik spreek Japans en Engels en een beetje Pools. Dit is mijn vriendin Rosa. Zij komt uit Brazilië. Ze is hier niet op vakantie, ze is student. Haar stad is heel groot. Mijn stad is klein. In Warschau is het vandaag koud. Rosa zegt: In Brazilië is het nooit zo koud! We komen niet uit Europa, maar dit is nu ons thuis.
+r Naam: Maria Costa. Land: Italië. Stad: Rome. Leeftijd: 28. Talen: Italiaans, Engels en een beetje Frans. Telefoon: 555 0142. Waarom bent u hier? Ik ben hier omdat ik de taal wil leren en omdat mijn zus in deze stad woont. Hoe lang wilt u blijven? Eén jaar. Waar woont u nu? Ik woon bij mijn zus. Haar flat is klein, maar hij is dicht bij de school. Wie kunnen we bellen? Mijn zus. Ze heet Laura.
+h Hallo! Bent u nieuw hier? Ja, ik ben Omar. Hallo Omar, ik ben Eva. Waar komt u vandaan? Ik kom uit Turkije. En u? Komt u van hier? Nee, ik kom uit Spanje, maar ik woon nu hier. Wie is dat? Dat is mijn zoon. Hij heet Leo. Hoe oud is hij? Hij is zes. Mijn dochter is ook zes! Echt? Hoe heet ze? Ze heet Ela. Mooi! Dan is Leo hier niet alleen.
+
+u family
+w de ouders; de grootouders; de echtgenoot/de echtgenoten; de echtgenote/de echtgenotes; de tweelingen; gescheiden; vrijgezel; verliefd; samen; alleen; houden van; de stiefmoeder/de stiefmoeders
+w sympathiek; mooi; lelijk; mollig; schattig; de hamster/de hamsters; de goudvis/de goudvissen; de papegaai/de papegaaien; de schildpad/de schildpadden; ontspannen; spraakzaam; dramatisch
+g My, your, his, her | Mijn, jouw, zijn, haar, hun and jullie never change. Only ons does: ons huis with a het word, onze hond with a de word and with more than one.
+s Mijn vrouw komt uit China. | Mijn | Mij, Ik | It belongs to me: mijn.
+s Is dit jouw man? | jouw | jou, jij | It belongs to you: jouw.
+s Zijn ouders zijn gescheiden. | Zijn | Hij, Hem | It belongs to him: zijn.
+s Haar hond is oud en dik. | Haar | Zij, Hun | It belongs to a woman: haar.
+s Onze grootouders wonen alleen. | Onze | Ons, Wij | More than one: onze grootouders.
+s Hun papegaai spreekt Engels. | Hun | Zij, Hen | It belongs to several people: hun.
+s Mijn broer houdt van jouw zus. | houdt | houd, houden | He loves: hij houdt van.
+s Jullie kinderen zijn heel aardig. | Jullie | Jij, Jou | It belongs to several of you: jullie.
+r Lara en Nora zijn een tweeling. Ze zijn tien jaar oud. Lara is luid, Nora niet. Lara houdt van voetbal, Nora houdt van haar boeken. Lara heeft een hamster. Hij heet Koning en hij is heel klein. Nora heeft een schildpad. Ze heet Raket en ze is heel langzaam. Hun ouders zijn gescheiden. Van maandag tot vrijdag wonen de meisjes bij hun moeder, en in het weekend zijn ze bij hun vader. De hamster en de schildpad gaan mee, in twee kleine dozen. Hun vader zegt: Ik heb twee dochters en een dierentuin.
+r Mijn oma is 74 jaar oud en ze woont alleen. Mijn opa is dood. Ze heeft een kleine flat, een papegaai en veel vrienden. Op zondag belt ze mijn moeder. Ze zegt: Ik ben verliefd! Hij heet Hugo. Hij is 76, hij is heel aardig en hij kookt goed. Mijn moeder zegt niets. Mijn vader zegt niets. De papegaai zegt: Hugo! Hugo! Nu kennen we allemaal Hugo. Hij komt zondag naar ons huis, met een grote taart. Mijn oma is blij, en de papegaai ook. Hij houdt van taart.
+h Is dit jouw familie? Ja, dit is de bruiloft van mijn zus. Ze is mooi! En wie is dat? Dat is haar man, Jan. Hij is aardig, maar hij spreekt alleen Pools. Spreekt je zus Pools? Geen woord. En hoe praten ze? Met hun handen en met liefde. En de oude man hier links? Dat is onze opa. Is hij alleen? Nee, mijn oma heeft de camera. Ze staat op geen enkele foto.
+
+u home
+w de sofa/de sofa's; de kleerkast/de kleerkasten; de koelkast/de koelkasten; de douche/de douches; het toilet/de toiletten; de televisie/de televisies; de woonkamer/de woonkamers; de slaapkamer/de slaapkamers; de eetkamer/de eetkamers; de badkuip/de badkuipen; de garage/de garages; de vaas/de vazen
+w onder; erboven; binnen; buiten; bovenop; modern; gezellig; helder; het terras/de terrassen; de zolder/de zolders; de meubels; praktisch
+g There is, and where | Er is means there is, er zijn means there are. Dutch often says how a thing stands or lies: de lamp hangt, de kat ligt. In, op, onder and boven say where.
+s Er is een bank in de woonkamer. | is | zijn, ben | One sofa: er is.
+s Er zijn twee stoelen op het terras. | zijn | is, bent | More than one: er zijn.
+s De kat ligt onder het bed. | het | de, een | Bed is a het word: het bed.
+s Er is hier geen douche. | geen | niet, niets | Not a shower: geen.
+s Is er een koelkast in de keuken? | er | hier, het | There is, as a question: is er.
+s De lamp hangt boven de tafel. | hangt | hang, hangen | One lamp: ze hangt.
+s Er zijn veel boeken in de slaapkamer. | veel | vele, veels | A lot of books: veel boeken.
+s Onze hond slaapt buiten. | slaapt | slaap, slapen | He sleeps: hij slaapt.
+r Mijn flat heeft maar één kamer, maar hij is modern en licht. Er is een bed, een tafel en twee stoelen. Het bed is ook de bank. De tafel is ook mijn kantoor. De koelkast staat onder het raam en de televisie staat boven op de koelkast. Er is een kleine badkamer met een douche. Er is geen badkuip. Ik heb geen kleerkast, mijn kleren liggen onder het bed. Waar is de keuken? Er staat een fornuis naast de deur. 's Morgens zit ik op mijn bed, en ik ben in de keuken, in de woonkamer en op kantoor. Het is heel praktisch!
+r Een huis voor een grote familie! Beneden is er een woonkamer, een eetkamer en een grote keuken met nieuwe meubels. Boven zijn er vier slaapkamers en twee badkamers, één met een douche en één met een badkuip. Er is een garage voor twee auto's en een terras met een tuin. Het huis is oud, maar de ramen zijn nieuw. Het is hier heel rustig: er zijn geen winkels, geen bus en geen buren. Op zolder woont een oude man. Hij is heel aardig en hij hoort bij het huis.
+h Waar is mijn telefoon? Ligt hij op tafel? Nee, er staat alleen een kopje op tafel. Ligt hij onder de bank? Nee, maar er ligt een oude appel onder de bank. Is hij in de badkamer? Nee. Wacht, ik bel je. Hoor je hem? Ja! Hij is in de keuken! Waar? In de koelkast, naast de kaas. In de koelkast! En waarom staat de melk op jouw bureau?
+
+u food
+w de jam/de jams; de suiker; het zout; het kopje/de kopjes; het bord/de borden; het sap/de sappen; de ham; de worst/de worsten; de toast; de muesli; de warme chocolademelk; de limonade/de limonades
+w de lunch/de lunches; het avondeten; de vis/de vissen; de pasta; de aardappel/de aardappels; de tomaat/de tomaten; de wijn/de wijnen; het bier/de bieren; het restaurant/de restaurants; dorstig; de friet; de hamburger/de hamburgers
+g No beer, no fish | Geen says not a and not any: geen bier, geen vis. Niet denies a verb or a thing with de or het. Graag makes an order polite: ik wil graag de pasta.
+s Ik drink geen bier. | geen | niet, nee | Not any beer: geen.
+s Zij eet geen vis. | eet | eten, eets | She eats: zij eet.
+s Wilt u thee? | Wilt | Willen, Wil | Polite, with u: wilt u.
+s We hebben aardappels en tomaten nodig. | nodig | moeten, noden | To need: nodig hebben.
+s Er zit geen suiker in mijn koffie. | in | op, aan | Inside the coffee: in.
+s Hebt u sinaasappelsap? | Hebt | Heb, Hebben | Polite, with u: hebt u.
+s Mijn zoon wil elke dag friet. | elke | elk, alle | Day is a de word: elke dag.
+s Ik wil graag de pasta, alstublieft. | graag | goed, veel | Ordering politely: ik wil graag.
+r 's Morgens heb ik geen honger. Ik drink alleen een kop koffie, zonder suiker en zonder melk. Om elf uur heb ik veel honger, en dan eet ik toast met jam op kantoor. Als lunch eet ik soep of een boterham. Mijn collega Ina eet elke dag vis, en ons kantoor weet het. 's Avonds kook ik met mijn man. Hij eet geen vlees, en ik hou niet van tomaten. Dus eten we pasta met kaas. Op vrijdag gaan we naar een restaurant. Daar neemt hij de tomatensoep en ik neem een hamburger, en we zijn allebei blij.
+r Lunch bij Paul. Vandaag: tomatensoep met brood, vier euro. Vis met aardappels, elf euro. Pasta met ham en kaas, negen euro. Hamburger met friet, tien euro. Voor kinderen: een kleine worst met friet, vijf euro. Taart van de dag, drie euro. Te drinken: water, twee euro. Limonade of sap, drie euro. Bier, vier euro. Een glas wijn, vijf euro. We zijn open van twaalf tot drie uur. We hebben geen pizza. Vraag Paul alstublieft niet om pizza.
+h Goedenavond. Wat wilt u drinken? Een water en een bier, alstublieft. En om te eten? Ik wil graag de vis, alstublieft. Sorry, er is vandaag geen vis. Dan de pasta met ham. Er is geen ham. Hebt u aardappels? Ja, aardappels hebben we. Met wat? Met aardappels. Goed, dan voor mij aardappels met aardappels. En voor uw vrouw? Zij gaat naar huis. Thuis heeft ze kaas.
+
+u time
+w de ochtend/de ochtenden; de namiddag/de namiddagen; wakker worden; douchen; je tanden poetsen; je haar kammen; beginnen; eindigen; soms; meestal; elke dag; dan
+w het uur/de uren; de minuut/de minuten; de seconde/de seconden; het horloge/de horloges; de wekker/de wekkers; half; tot; vroeg; precies; circa; ervoor; erna
+g The verb comes second | The verb is always the second part of the sentence: Soms komt ze laat thuis. Half tien is half past nine, so it is halfway to ten. Om goes with a time on the clock.
+s Ik word altijd om zes uur wakker. | word | wordt, worden | I wake up: ik word wakker.
+s Hij ontbijt nooit. | nooit | geen, niets | At no time: nooit.
+s We eten meestal om zeven uur. | om | op, in | A time on the clock: om.
+s Werk je vaak in het weekend? | Werk | Werkt, Werken | Before je, the t goes: werk je.
+s Soms komt ze laat thuis. | komt | kom, komen | She comes: ze komt.
+s Mijn les begint om half tien. | half | halve, helft | Half past nine: half tien.
+s Ik lees voordat ik ga slapen. | voordat | voor, omdat | Before you do something: voordat.
+s De film eindigt om elf uur. | eindigt | eindig, eindigen | The film ends: hij eindigt.
+r Mijn dag begint als jullie dag eindigt. Ik ben verpleegkundige en ik werk 's nachts. Om negen uur 's avonds word ik wakker. Ik douche, poets mijn tanden en eet mijn ontbijt. Mijn man eet op dezelfde tijd zijn avondeten. Om tien uur ga ik naar mijn werk. De nacht is meestal rustig, maar soms heb ik geen pauze. Om zes uur 's morgens eindigt mijn werk. Ik rijd naar huis en mijn man staat op. We drinken samen koffie. Voor mij is het avond, voor hem is het ochtend. Dan ga ik naar bed en ik slaap tot twee uur 's middags.
+r Ben heeft vijf wekkers. De eerste staat op tafel. Het is zes uur en Ben slaapt. De tweede staat onder het bed. Het is vijf over zes en Ben slaapt. De derde staat in de keuken, de vierde in de badkamer en de vijfde buiten op het terras. Om half zeven maken ze allemaal lawaai en het hele huis wordt wakker: zijn buren, hun kinderen en een hond. Alleen Ben slaapt. Om zeven uur belt zijn moeder. Ben, zegt ze, het is zondag. Goed, zegt Ben, en hij slaapt tot tien uur.
+h Heb je morgen tijd? Hoe laat? Om acht uur 's morgens. Om acht uur? Ik ben nooit wakker voor negen uur. Dan om negen uur? Om negen uur ga ik douchen en poets ik mijn tanden. Om tien uur? Om tien uur eet ik mijn ontbijt. Dat duurt een uur. Om elf uur? Om elf uur ben ik moe. Moe? Na het ontbijt? Ja, altijd. En om twaalf uur? Twaalf uur is goed. Dan kunnen we samen lunchen.
+
+u freetime
+w een wandeling maken; tv kijken; skiën; vissen; joggen; fietsen; kamperen; uitgaan; yoga doen; het bowlen; moppen vertellen; de sauna/de sauna's
+w de piano/de piano's; de viool/de violen; de trommel/de trommels; het schaken; de speelkaarten; het basketbal; het volleybal; het concert/de concerten; het lied/de liederen; de radio/de radio's; het spel/de spellen; het circus/de circussen
+g Graag, kunnen and willen | Graag says that you like doing something: ik kook graag. After kunnen and willen the second verb goes to the end in its basic form: ik wil vanavond uitgaan.
+s Mijn zus kookt graag. | graag | goed, veel | She likes doing it: graag.
+s Ik wil vanavond uitgaan. | uitgaan | uitga, gegaan | After wil, the basic form at the end.
+s Kun je skiën? | Kun | Kunt, Kunnen | Before je, the t goes: kun je.
+s Hij wil graag piano spelen. | spelen | speelt, speel | After wil, the basic form.
+s We kijken niet graag tv. | kijken | kijkt, kijk | We watch: we kijken.
+s Ze kunnen heel goed schaken. | kunnen | kan, kunt | More than one: ze kunnen.
+s Wil je een wandeling maken? | maken | maakt, maak | After wil je, the basic form at the end.
+s Ik luister graag naar de radio. | naar | op, aan | To listen to: luisteren naar.
+r Mijn broer Finn heeft elke week een nieuwe hobby. Op maandag wil hij viool spelen. Op woensdag vindt hij de viool niet leuk meer, en onze buren zijn blij. Op donderdag wil hij skiën, maar het is zomer. Op vrijdag doet hij tien minuten yoga en slaapt hij twee uur. In het weekend kampeert hij in de tuin, met een radio, een pizza en de televisie. Ik heb maar één hobby. Ik schaak graag. Finn kan niet schaken. Hij zegt: Je moet te lang zitten.
+r Wilt u meer doen in uw vrije tijd? Kom naar onze club! Op maandag spelen we volleybal. Op dinsdag kunt u leren dansen. Op woensdagavond kaarten en schaken we. Op donderdag is er yoga, maar neem warme sokken mee, de zaal is koud. Op vrijdag bakken we samen, en daarna eten we de taart op. Op zaterdag is er een concert: onze trommelgroep speelt zijn drie liedjes. De club kost tien euro per maand. De eerste week kost niets. U kunt niet zingen en niet dansen? Geen probleem. Wij kunnen het ook niet goed.
+h Kun je gitaar spelen? Ja, een beetje. En piano? Nee, maar mijn zus kan piano spelen. Heel goed! We willen een band beginnen. Wie kan er zingen? Mijn broer zingt graag. Is hij goed? Hij is luid. En wat speel jij? Ik speel trommel. Kun je dat goed? Nee, maar ik kan het snel. Wanneer is het eerste concert? Morgen. Morgen? Maar we hebben geen liedjes! Dan spelen we één liedje, twee uur lang.
+
+u city
+w de straat/de straten; de luchthaven/de luchthavens; het winkelcentrum/de winkelcentra; het politiebureau/de politiebureaus; de parkeerplaats/de parkeerplaatsen; de moskee/de moskeeën; de tempel/de tempels; het gebouw/de gebouwen; de ijssalon/de ijssalons; de nachtclub/de nachtclubs; de snackbar/de snackbars; de toeristeninformatie
+w de taxi/de taxi's; daar; met de auto rijden; de meter/de meters; de kilometer/de kilometers; de uitgang/de uitgangen; de hoek/de hoeken; de weg/de wegen; dichtbij; daarginds; door; de roltrap/de roltrappen
+g Telling the way | To tell somebody what to do, use the short verb: ga, neem, wacht. It is the same for one person and for several. Door means through: door het park.
+s Neem de tweede straat links. | Neem | Neemt, Nemen | Telling somebody: neem.
+s Ga door het park. | door | voor, langs | From one side to the other: door.
+s Sla hier niet rechtsaf. | Sla | Slaat, Slaan | Telling somebody: sla af.
+s Wacht op de hoek, alstublieft. | op | in, aan | At the corner: op de hoek.
+s Is er een parkeerplaats in de buurt? | buurt | dichtbij, buur | Near here: in de buurt.
+s De uitgang is daarginds. | is | zijn, ben | One exit: hij is.
+s Rijd naar de luchthaven, alstublieft. | naar | tot, aan | Where you want to go: naar.
+s Vraag het bij de toeristeninformatie. | Vraag | Vraagt, Vragen | Telling somebody: vraag.
+r Lieve allemaal, mijn feest is op zaterdag om acht uur. Zo kom je bij mijn flat: Neem bus 12 vanaf het station en stap uit bij het ziekenhuis. Ga niet het ziekenhuis in! Ga rechtdoor en neem de tweede straat rechts. Op de hoek is een ijssalon. Eet geen ijs, ik heb taart. Ga door het park, maar wees voorzichtig: de eenden hebben honger. Achter het park staat een geel gebouw. Dat is niet mijn huis. Mijn huis is het kleine ernaast. Mijn naam staat op de deur. Tot zaterdag! Mia
+r Goedemorgen en welkom! Begin uw dag bij de oude brug. Daar ziet u de rivier, de grote moskee en de tempel. Loop dan tien minuten langs de rivier naar de Marktstraat. Eet iets in de snackbar op de hoek: hij is klein, maar heel goed. Neem 's middags een taxi naar het park of ga te voet, het is maar één kilometer. 's Avonds is er muziek in het oude station. Vandaag is het geen station meer, het is een nachtclub. De laatste bus vertrekt om elf uur. De toeristeninformatie is open tot zes uur en heeft plattegronden in negen talen.
+h Goedenavond, waar wilt u naartoe? Naar de luchthaven, alstublieft. Snel! Welke luchthaven? Is er meer dan één? Ja, twee. De ene is dichtbij, de andere is vijftig kilometer ver. Ik weet het niet. Mijn vliegtuig vertrekt om negen uur. Kijk eens op uw ticket. Hier. Ah, dit is de luchthaven hier in de buurt. Mooi! Rijd dan maar! We hebben geen taxi nodig. Waarom niet? Het is daarginds. Ziet u het? Loop over de parkeerplaats, het is tweehonderd meter.
+
+u travel
+w het schip/de schepen; de boot/de boten; de zitplaats/de zitplaatsen; de aankomst/de aankomsten; de piloot/de piloten; de reis/de reizen; de landkaart/de landkaarten; wegrijden; de hotelkamer/de hotelkamers; de buschauffeur/de buschauffeurs; het treinspoor/de treinsporen; de taxistandplaats/de taxistandplaatsen
+w de zon; heet; warm; het meer/de meren; de rivier/de rivieren; de boom/de bomen; de bloem/de bloemen; de hemel; de ster/de sterren; de maan; het noorden; het zuiden
+g How you travel and where to | Met names the vehicle: met de trein. Naar says where to: naar Rome. Van says where from: van Berlijn. We gaan with another verb talks about a plan.
+s We gaan met de fiets naar het meer. | met | op, door | The vehicle: met de fiets.
+s Het schip komt uit Italië. | uit | van, naar | The country it comes from: uit.
+s Het is heet in het zuiden. | het | de, een | Zuiden is a het word: het zuiden.
+s Hoe ga je naar je werk? | ga | gaat, gaan | Before je, no t: ga je.
+s De trein vertrekt van spoor twee. | vertrekt | vertrek, vertrekken | The train leaves: hij vertrekt.
+s Ik reis met mijn ouders. | reis | reist, reizen | I travel: ik reis.
+s De zon schijnt vandaag. | schijnt | schijn, schijnen | The sun shines: ze schijnt.
+s Ze vliegen van Berlijn naar Rome. | naar | tot, bij | Where they are going: naar.
+r Maandag: Eindelijk zijn we bij het meer. De reis was lang, maar de hotelkamer is mooi en de zon schijnt. Dinsdag: Het regent. We kaarten. Woensdag: Het regent. We kaarten. Ik hou niet van kaarten. Donderdag: Geen regen! We gaan met de boot naar het eiland. Het water is warm, de hemel is blauw en overal zijn bloemen. 's Avonds zien we de maan en duizend sterren. Vrijdag: We gaan met de trein naar huis. Natuurlijk schijnt de zon. Het is heet, en mijn man zegt: Volgend jaar gaan we naar het zuiden.
+r De trein naar het noorden vertrekt vandaag van spoor negen, niet van spoor twee. Vertrek: 10.15 uur. De reis duurt drie uur. Er is een restaurant in de trein, maar vandaag is er alleen koffie. De trein naar zee vertrekt om elf uur van spoor vier. Neem alstublieft uw koffers mee. De taxistandplaats is buiten, aan de linkerkant. De bus naar de luchthaven vertrekt om de twintig minuten. De buschauffeur verkoopt geen kaartjes: koop ze alstublieft hier. De klok bij de uitgang loopt niet goed. Dat weten we. Twee keer per dag klopt hij.
+h Twee kaartjes naar zee, alstublieft. Welke zee? In het noorden of in het zuiden? Waar is het warm? In het zuiden. Dan naar het zuiden! Met de trein of met de bus? Hoe lang duurt het met de trein? Vijf uur. En met de bus? Elf uur. Hoeveel kost de trein? Negentig euro. En de bus? Dertig. Goed, dan nemen we de bus. De bus vertrekt om zes uur 's morgens. 's Morgens? Dan nemen we de trein.
+
+u health
+w de neus/de neuzen; de mond/de monden; de voet/de voeten; het gezicht/de gezichten; de lip/de lippen; de kin; het voorhoofd/de voorhoofden; de wang/de wangen; de vingernagel/de vingernagels; het bloed; het hart/de harten; het lichaam/de lichamen
+w de griep; de ambulance/de ambulances; de tandarts/de tandartsen; de pleister/de pleisters; niezen; de prik/de prikken; zwanger; beter; de wachtkamer/de wachtkamers; gaan liggen; het ziekenhuisbed/de ziekenhuisbedden; verkouden zijn
+g Should, and telling people | Je moet says what is necessary, je kunt beter gives friendly advice. To tell somebody what to do, use the short verb: ga, drink, doe. Doe … open splits.
+s Mijn voeten doen pijn. | doen | doet, doe | More than one foot: ze doen pijn.
+s Je moet veel water drinken. | drinken | drinkt, drink | After moet, the basic form at the end.
+s Ga vandaag niet naar je werk. | Ga | Gaat, Gaan | Telling somebody: ga.
+s Ze voelt zich vandaag beter. | zich | haar, zij | To feel: zich voelen.
+s Hij is verkouden en niest de hele dag. | niest | nies, niezen | He sneezes: hij niest.
+s Doe uw mond open, alstublieft. | open | op, uit | To open your mouth: doe open.
+s Je kunt beter niet roken. | beter | goed, best | Friendly advice: je kunt beter.
+s Ik voel me heel moe. | me | mij, ik | I feel: ik voel me.
+r Er zitten zes mensen in de wachtkamer. Een man heeft een rode neus en niest elke minuut. Een vrouw is zwanger en leest een boek over namen. Een jongen heeft een pleister op zijn voorhoofd. Hij is blij, want hij hoeft vandaag niet naar school. Een oude vrouw heeft niets. Ze is niet ziek. Ze komt elke maandag, want de stoelen zijn goed en de mensen zijn aardig. En ik? Mijn voet doet pijn, maar ik wil geen prik. De dokter doet de deur open. Wie is er aan de beurt? We kijken allemaal naar de man met de rode neus. Hij zegt: Nee, nee, na u!
+r Bent u verkouden? Uw neus is rood, uw hoofd is heet en u voelt zich vreselijk? Hier is het advies van mijn oma. Blijf in bed, maar niet de hele dag. Drink veel hete thee met citroen. Eet soep, 's morgens, 's middags en 's avonds. Ga niet naar uw werk: uw collega's willen uw verkoudheid niet. Slaap veel en kijk maar weinig op uw telefoon. Drink geen koud bier. Hebt u langer dan drie dagen koorts? Bel dan de dokter. Zonder dokter duurt een verkoudheid een week. Met dokter duurt ze zeven dagen.
+h Goedemorgen. Doe uw mond open, alstublieft. Aaah. Welke tand doet pijn? Aah aah. Deze? Aah! Ik begrijp het. Sinds wanneer doet hij pijn? Aah aah aah. Sinds gisteren? Aah! Goed. Eet u veel suiker? Aah. Weinig of veel? Veel, denk ik. Wilt u een prik? Nnn! U hoeft niet bang te zijn. Nu mag u uw mond sluiten. Dank u. Het is de andere tand. Links.
+
+u work
+w de e-mail/de e-mails; de map/de mappen; de laptop/de laptops; printen; de ingenieur/de ingenieurs; de journalist/de journalisten; de schilder/de schilders; de zakenreis/de zakenreizen; het visitekaartje/de visitekaartjes; de paperclip/de paperclips; de architect/de architecten; de taxichauffeur/de taxichauffeurs
+w het klaslokaal/de klaslokalen; de leerling/de leerlingen; de professor/de professoren; lesgeven; gemakkelijk; het woord/de woorden; de zin/de zinnen; de tekst/de teksten; vragen; het antwoord/de antwoorden; de taalschool/de taalscholen; de grammatica
+g Question words | The question word comes first and the verb second: Waar werk je? Welk goes with a het word, welke with a de word and with more than one: welk woord, welke school.
+s Waar werkt u? | Waar | Wie, Wanneer | A question about a place: waar.
+s Wie is de nieuwe baas? | Wie | Wat, Welke | A question about a person: wie.
+s Waarom leer je deze taal? | leer | leert, leren | Before je, the t goes: leer je.
+s Wanneer begint de cursus? | Wanneer | Waar, Als | A question about the time: wanneer.
+s Wat doet je vader? | doet | doe, doen | Your father does: hij doet.
+s Hoeveel collega's heb je? | Hoeveel | Hoe, Veel | A question about a number: hoeveel.
+s Welk woord is nieuw? | Welk | Welke, Wat | Woord is a het word: welk.
+s Hoe schrijf je dit woord? | dit | deze, die | Woord is a het word: dit.
+r Ik ben de nieuwe ingenieur in een klein bedrijf. Op maandag krijg ik een laptop, een stoel en honderd e-mails. Op dinsdag ken ik vier namen. Op woensdag wil ik een tekst printen, maar de printer werkt niet. Een collega zegt: Op woensdag werkt hij nooit. Op donderdag vraag ik mijn baas: Waar is mijn kantoor? Ze zegt: Waar staat je stoel? Dat is je kantoor. Op vrijdag is er taart, want een collega is jarig. Nu ken ik alle namen, want iedereen komt als er taart is. Het werk is niet gemakkelijk, maar ik vind het leuk hier.
+r Wilt u een nieuwe taal leren? Onze taalschool is in het centrum, naast de bank. We hebben cursussen in de ochtend, in de middag en in de avond. De groepen zijn klein: maar acht mensen in een klaslokaal. Onze leraren spreken langzaam, en u mag alles twee keer vragen. U leert nieuwe woorden met liedjes, spelletjes en korte teksten. Grammatica? Ja, een beetje, maar het doet geen pijn. Een cursus duurt tien weken en kost 200 euro. De eerste les is gratis. Kom op maandag om zes uur, vraag naar mevrouw Lind en neem een vriend mee!
+h En wat doet u? Ik ben schilder. Wat interessant! Waar werkt u? Morgen in uw keuken. In mijn keuken? Ja, u bent toch mevrouw Berg? Ja. Ik schilder morgen uw keuken. O! Zo'n schilder bent u! Ja. Wit, geen schilderijen. En wat doet u? Ik geef les. Ik ben professor aan de universiteit. Wat geeft u? De geschiedenis van de schilderkunst.
+
+u past
+w komen; geven; nemen; denken; weten; laten zien; zeggen; ontvangen; zetten; worden; horen; weggaan
+w vorig jaar; vorige maand; vannacht; gisteravond; een maand geleden; al; lange tijd; het uitstapje/de uitstapjes; prachtig; vreselijk; interessant; de pret
+g Was, had and the past with zijn | For zijn and hebben use the short past: ik was, ik had. Most verbs take hebben: ze heeft genomen. Verbs of going and coming take zijn: hij is gekomen.
+s Hij is gisteren laat thuisgekomen. | is | heeft, was | Coming and going: is gekomen.
+s Mijn oma heeft me een boek gegeven. | gegeven | geven, gaf | After heeft: gegeven.
+s Vorig jaar was ik in Italië. | was | waren, ben | To be in the past: ik was.
+s Waar was je gisteravond? | was | waren, bent | You were, one person: je was.
+s Ze heeft de laatste bus genomen. | genomen | nemen, nam | After heeft: genomen.
+s Ze hebben niets gezegd. | gezegd | zeggen, zegt | After hebben: gezegd.
+s Het uitstapje was prachtig. | Het | De, Een | Words that end in je take het.
+s We hadden geen geld. | hadden | had, hebben | We had: we hadden.
+r Vorig jaar kwam ik naar deze stad. Ik kende niemand. Op mijn eerste avond had ik honger, maar ik kende het woord voor brood niet. Ik ging een kleine winkel in en liet de vrouw op mijn telefoon een foto van brood zien. Ze lachte en gaf me brood, kaas en een appel. Hoeveel is het? vroeg ik. Dat was de enige zin die ik kende. Ze zei een getal, maar ik begreep het niet. Dus gaf ik haar al mijn munten. Ze nam er twee en gaf me de andere terug. Nu ken ik het woord voor brood, en ik koop het daar elke dag. Ze heet Irina.
+r Gisteren was een vreselijke dag. Ik stond laat op, want mijn wekker werkte niet. Er was thuis geen koffie. Ik ging naar de bus, maar de bus was al weg. Dus nam ik een taxi. De taxichauffeur was heel aardig, maar hij kende de weg niet. Om tien uur was ik op kantoor, en er was niemand. Geen collega's, geen baas. Toen zag ik het op mijn computer: het was zaterdag. Ik ging naar een café, dronk een grote koffie en at twee stukken taart. Uiteindelijk was het een prachtige dag.
+h Hoe was het uitstapje gisteren? Prachtig! We waren bij een meer. Was het warm? Nee, het was heel koud. Hebben jullie gezwommen? Nee, maar Karl wel. Hij viel uit de boot. O nee! En wat heb jij gedaan? Ik heb een foto gemaakt. En toen? Toen heb ik hem mijn jas gegeven. Zei hij dank je wel? Nee, hij zei: Laat me de foto zien. En? Het is een heel goede foto. Hij heeft hem aan iedereen laten zien.
+
+u dates
+w januari; februari; maart; april; mei; juni; juli; augustus; september; oktober; november; december
+w de verjaardag/de verjaardagen; de verjaardagstaart/de verjaardagstaarten; de verjaardagskaart/de verjaardagskaarten; geboren worden; gefeliciteerd met je verjaardag; het nieuwjaar; de kerst; de Pasen; de ramadan; het carnaval; de geboortedatum/de geboortedatums; de oudejaarsavond/de oudejaarsavonden
+w deze week; deze maand; dit jaar; volgende week; volgende maand; aan het begin; in het midden; aan het einde; hoe lang; hoe vaak; één keer; twee keer
+g In May, on Monday, at five | Use in for months and seasons: in mei, in de winter. Use op for days: op maandag. Use om for the clock: om vijf uur. Months have no capital letter.
+s Mijn verjaardag is in mei. | in | op, om | A month: in.
+s We zijn in augustus op vakantie. | op | in, aan | On holiday: op vakantie.
+s De cursus begint op maandag. | op | in, om | A day: op.
+s In de winter is het om vijf uur donker. | om | op, in | A time on the clock: om.
+s Ik ben in maart geboren. | ben | heb, was | To say when you were born: ik ben geboren.
+s Het feest is op vrijdagavond. | op | in, om | A day and its evening: op.
+s Het regent vaak in november. | regent | regen, regenen | It rains: het regent.
+s Ze zijn in juni getrouwd. | getrouwd | trouwen, trouwt | After zijn: getrouwd.
+g When, how long, how often | Wanneer asks for a point in time, hoe lang for a length and hoe vaak for a number of times. Ga ik with another verb talks about a plan. Komend or volgend names the next one.
+s Wanneer ben je jarig? | Wanneer | Als, Waar | A question about the time: wanneer.
+s Hoe vaak bezoek je je ouders? | vaak | lang, veel | How many times: hoe vaak.
+s Hoe lang duurt de vakantie? | lang | vaak, lange | A length of time: hoe lang.
+s Ik ga twee keer per week zwemmen. | per | op, om | In each week: per week.
+s Volgende maand ga ik naar Spanje. | ga | gaat, gaan | I go: ga ik.
+s Hij belt één keer per jaar. | keer | tijd, maal | How many times: één keer.
+s Wat doe je volgende week? | volgende | volgend, volgens | Week is a de word: volgende week.
+s Onze zoon wordt dit jaar tien. | wordt | word, worden | He becomes: hij wordt.
+r In januari zijn we allemaal moe. In februari is mijn zus jarig, en in maart mijn vader. In april is er niemand jarig, en dan sparen we allemaal. In mei zijn er drie verjaardagen in één week: die van mijn moeder, die van mijn oom en die van de hond. De zomer is rustig. In juni gaan we naar zee, in juli zijn we thuis en in augustus is het te heet voor taart. In september is mijn broer jarig, in oktober mijn oma. In november hebben we geen taart nodig, alleen thee. En in december is er zo veel taart dat we in januari weer moe zijn.
+r Meneer Holm is op 29 februari geboren. Die dag is er maar één keer in de vier jaar. In de andere jaren is hij niet jarig. Wat doet hij dan? Sommige vrienden bellen hem op 28 februari, andere vrienden bellen hem op 1 maart. Zijn kinderen zeggen: Geen verjaardag, geen taart. Maar zijn vrouw bakt elk jaar een taart, en ze bakt hem om middernacht, precies tussen de twee dagen. Meneer Holm is nu 60 jaar oud, maar hij heeft maar vijftien echte verjaardagen gehad. Mijn dochter is ouder dan ik, zegt hij, en hij zet vijftien kaarsen op de taart.
+h Gefeliciteerd met je verjaardag, opa! Dank je, maar ik ben morgen jarig. Morgen? Vandaag is het drie mei. Nee, lieverd, vandaag is het twee mei. O! Dan bel ik morgen weer. Nee, nee, praat vandaag ook met me. Hoe oud word je? Tachtig. Tachtig! En wat wil je als cadeau? Een trommel. Een trommel, opa? Ja. Je oom heeft je er een gegeven toen je zes was. Ik woonde hiernaast. Nu ben ik aan de beurt.
+
+u cash
+w honderd; duizend; het miljoen/de miljoenen; het nummer/de nummers; meer; minder; plus; min; is gelijk aan; niets; alleen maar; alles
+w de euro/de euro's; de dollar/de dollars; de cent/de centen; de portemonnee/de portemonnees; de geldautomaat/de geldautomaten; de winkelkassa/de winkelkassa's; arm; rijk; in totaal; veel; een paar; hoeveel
+w de winkel/de winkels; de kauwgom; willen; nodig hebben; iets; iets anders; de sleutelhanger/de sleutelhangers; de aansteker/de aanstekers; de shampoo; de tandenborstel/de tandenborstels; het toiletpapier; het parfum/de parfums
+g Numbers and more than one | Euro keeps its form after a number: honderd euro. Other nouns change: twee kaartjes, twee tandenborstels. One thing kost, two things kosten.
+s De tas kost honderd euro. | kost | kosten, kostte | One bag: hij kost.
+s Drie plus vier is zeven. | is | zijn, heeft | A sum: drie plus vier is.
+s Ik heb maar twintig euro. | maar | en, meer | Not more than that: maar.
+s Twee kaartjes kosten dertig dollar. | kosten | kost, koste | Two tickets: ze kosten.
+s Hoeveel mensen wonen hier? | mensen | mens, menses | More than one: mensen.
+s De stad heeft een miljoen inwoners. | miljoen | miljoenen, miljard | After een: miljoen.
+s We hebben twee tandenborstels nodig. | tandenborstels | tandenborstel, tandenborstelen | More than one: tandenborstels.
+s Ze heeft veel vrienden. | vrienden | vriend, vriends | More than one: vrienden.
+g This one, that one, which one | Dit and dat go with het words: dit parfum. Deze and die go with de words and with more than one: deze schoenen, die man. Welk and welke ask which one.
+s Hoeveel kost deze shampoo? | deze | dit, dat | Shampoo is a de word: deze.
+s Dit parfum is te duur. | Dit | Deze, Die | Parfum is a het word: dit.
+s Deze schoenen zijn goedkoop. | Deze | Dit, Dat | More than one: deze.
+s Die man is heel rijk. | Die | Dat, Dit | Man is a de word, over there: die.
+s Ik wil graag iets anders. | anders | andere, ander | After iets: anders.
+s Hebt u een tas nodig? | nodig | moet, nood | To need: nodig hebben.
+s Welke sleutelhanger wilt u? | Welke | Welk, Wat | Sleutelhanger is a de word: welke.
+s Ik neem ze allebei, alstublieft. | allebei | alle, beide | The one and the other, after ze: allebei.
+r Op de hoek is een kleine winkel. De deur is klein, de eigenaar is klein en de winkel is vol. Meneer Aziz heeft shampoo, toiletpapier, parfum, aanstekers en driehonderd sleutelhangers. Hebt u brood? vragen de mensen. Natuurlijk. Hebt u een verjaardagskaart? Natuurlijk. Gisteren kwam er een man binnen en die vroeg: Hebt u een linkerschoen, alleen de linker? Meneer Aziz dacht een minuut na. Toen ging hij naar achteren en kwam terug met een linkerschoen. Hoeveel kost hij? vroeg de man. Tien euro. En de rechter? Meneer Aziz glimlachte. Die kost honderd euro.
+r Op maandag schreef ik op hoeveel geld ik uitgaf. De koffie 's morgens: drie euro. Het buskaartje: twee euro vijftig. De lunch: negen euro. Een koffie met mijn collega: drie euro, en nog een voor hem, want hij had geen geld. 's Middags een cadeau voor mijn zus: twintig euro. Toen had ik alleen toiletpapier nodig, maar de winkel had ook een mooie lamp. Toiletpapier: vier euro. Lamp: vijfendertig euro. In totaal is dat bijna tachtig euro. Op dinsdag bleef ik in bed. Dat kostte niets.
+h Goedemorgen. De shampoo is drie euro, de tandenborstel is twee euro en het brood is vier euro. Dat is samen negen euro, alstublieft. Alstublieft, tien euro. Dank u. O, en deze sleutelhanger, alstublieft. Drie euro. Dan is het twaalf euro. Hier zijn nog twee euro. Dank u. O, en een aansteker! Twee euro. Hebt u nog iets nodig? Nee, dat is alles. O! Ja? Hebt u een tasje? Voor alles samen, of alleen voor de sleutelhanger?
+
+u wearing
+w de broek/de broeken; het overhemd/de overhemden; het T-shirt/de T-shirts; de rok/de rokken; de jurk/de jurken; de schoen/de schoenen; de spijkerbroek/de spijkerbroeken; de bloes/de bloezen; de stropdas/de stropdassen; de korte broek/de korte broeken; de pet/de petten; de panty/de panty's
+w de halsketting/de halskettingen; de oorbel/de oorbellen; de armband/de armbanden; de handtas/de handtassen; de bikini/de bikini's; de sportschoen/de sportschoenen; de sandaal/de sandalen; de pantoffel/de pantoffels; het pak/de pakken; de regenjas/de regenjassen; het ondergoed; het nachthemd/de nachthemden
+w aanhebben; de kleren; de mode/de modes; kleurrijk; geruit; gestippeld; sportief; nonchalant; donkerblauw; lichtblauw; met lange mouwen; waterdicht
+g Endings before a noun | A word like rood takes an e before its noun: de rode jurk, zwarte schoenen. Only after een with a het word there is no e: een nieuw overhemd. After zijn there is no ending.
+s Ik heb een nieuw overhemd nodig. | nieuw | nieuwe, nieuws | Een with a het word: nieuw.
+s Ze heeft een rode jurk aan. | rode | rood, roden | Jurk is a de word: rode.
+s De zwarte schoenen zijn heel mooi. | zwarte | zwart, zwarten | More than one: zwarte.
+s Hij heeft een groene pet. | groene | groen, groenen | Pet is a de word: groene.
+s Deze broek is te lang. | is | zijn, ben | In Dutch one pair of trousers is one thing: hij is.
+s Waar is mijn witte bloes? | witte | wit, wite | Bloes is a de word: witte.
+s De blauwe rok is nieuw. | nieuw | nieuwe, nieuws | After is, no ending: nieuw.
+s We dragen geen oude kleren. | oude | oud, ouden | More than one: oude.
+g It, him, her, them | For a de word say hem, for a het word het, for more than one ze: ik neem hem, the jacket. Hem is also him, haar is her.
+s De jas is mooi, ik neem hem. | hem | het, ze | Jas is a de word: hem.
+s Ik vind de schoenen mooi, maar ik heb ze niet nodig. | ze | hem, het | More than one: ze.
+s Zie je die man? Ik ken hem. | hem | hij, zijn | A man, as the object: hem.
+s Waar zijn mijn pantoffels? Ik kan ze niet vinden. | vinden | vind, vindt | After kan, the basic form at the end.
+s De jurk is mooi, ze wil hem kopen. | hem | ze, het | Jurk is a de word: hem.
+s Dit is mijn zus. Ken je haar? | haar | zij, hem | A woman, as the object: haar.
+s Kun je me helpen? | me | mijn, ik | I, as the object: me.
+s Hij roept ons. | ons | wij, onze | We, as the object: ons.
+r Ik heb één zwarte jas en ik draag hem elke dag. Ik draag hem naar mijn werk, naar de bioscoop en naar de supermarkt. Mijn vriendin Zoe heeft veertig jassen, en ze weet nooit welke ze wil dragen. Op zaterdag kwam ze naar me toe met een grote tas. Er zaten tien jassen in: een gele, een gestippelde, een heel kleine. Ze zijn voor jou, zei ze. Ik deed de gele aan en keek in de spiegel. Ik leek wel een banaan. Zoe lachte. Toen deed ze mijn oude zwarte jas aan. Hij is perfect! zei ze. Nu draagt zij hem elke dag, en ik heb tien nieuwe.
+r We vroegen het aan vier mensen. Ada, 29: Ik draag een bloes en een spijkerbroek, en sportschoenen, want ik fiets naar mijn werk. Meneer Koch, 51: Een pak en een stropdas, elke dag. Thuis draag ik een korte broek. Op kantoor weet niemand dat. Yusuf, 35: Ik werk thuis. Boven de tafel draag ik een overhemd, onder de tafel een pyjama. Mijn baas ziet alleen het overhemd. Greta, 44: Ik ben de baas. Ik weet wat Yusuf draagt. Vorige week stond hij op, want de bel ging. De broek was lichtblauw, met kleine eendjes. Ik schreef hem: Leuke broek! Waar heb je die gekocht?
+h Hoe zit de broek? Te kort. En de andere, de zwarte? Te lang. We hebben hem ook in het blauw. Ik hou niet van blauw. En deze jurk? Hij is mooi, maar hoeveel kost hij? Tweehonderd euro. Tweehonderd! Voor een jurk? Het is een heel goede jurk. En die daar, die groene? Die is van mij. Ik werk hier. O, sorry! Hij staat u heel goed. Dank u. Ik heb hem op de markt gekocht. Voor tien euro.
+
+u fruit
+w de banaan/de bananen; de peer/de peren; de druif/de druiven; de citroen/de citroenen; de aardbei/de aardbeien; de kers/de kersen; de perzik/de perziken; de meloen/de meloenen; de sinaasappel/de sinaasappels; de pruim/de pruimen; de ananas/de ananassen; de mango/de mango's
+w de wortel/de wortels; de komkommer/de komkommers; de krop sla/de kroppen sla; de paddenstoel/de paddenstoelen; de boon/de bonen; de erwt/de erwten; de spinazie; de kool/de kolen; de mais; de broccoli; de pompoen/de pompoenen; de aubergine/de aubergines
+w sappig; rot; bitter; heerlijk; de kokosnoot/de kokosnoten; de framboos/de frambozen; de abrikoos/de abrikozen; de olijf/de olijven; de noot/de noten; een handvol; anders nog iets; dat is alles
+g How much | After a weight the food follows directly: een kilo wortels. Kilo keeps its form after a number: drie kilo. Te veel goes with everything: te veel peren, te veel rijst. Een halve goes with a de word.
+s Ik wil graag een kilo wortels. | kilo | kilo's, kilos | After een: kilo.
+s We hebben nog een beetje rijst. | beetje | paar, weinig | A little of something: een beetje.
+s Er zijn hier te veel peren. | veel | vele, erg | A number that is too big: te veel.
+s Koop drie citroenen, alstublieft. | citroenen | citroen, citroens | More than one: citroenen.
+s Ik heb een halve meloen nodig. | halve | half, helft | Meloen is a de word: een halve.
+s Ze eet elke dag een sinaasappel. | eet | eten, eets | She eats: ze eet.
+s Er is vandaag geen spinazie. | geen | niet, niets | Not any: geen.
+s Hoeveel bananen wil je? | wil | wilt, willen | Before je, no t: wil je.
+g Like and prefer | Houden van names what you like: ik hou van aardbeien. Liever says which of two you like better: ik eet liever perziken dan pruimen. Het liefst is what you like best of all.
+s Ik hou van aardbeien. | van | voor, aan | To like: houden van.
+s Hij houdt niet van paddenstoelen. | niet | geen, niets | To deny houden van: niet van.
+s Mijn kinderen zijn dol op druiven. | op | van, aan | To love something: dol op.
+s Hou je van olijven? | Hou | Houdt, Houden | Before je, the short form: hou je.
+s Ik eet liever perziken dan pruimen. | dan | als, of | The other one of the two: dan.
+s Wat vind je het lekkerst? | lekkerst | lekker, lekkerder | The best of all: het lekkerst.
+s We vinden de rode appels lekker. | rode | rood, roden | More than one: rode.
+s Niemand houdt hier van kool. | houdt | houden, houd | Nobody is one: niemand houdt.
+r Mijn buurman meneer Pohl heeft een kleine tuin en een heel grote pompoen. Elke ochtend geeft hij hem water, en elke avond praat hij met hem. In juni was de pompoen zo klein als een appel. In augustus was hij zo groot als een stoel. In oktober moesten vier mannen hem dragen. Ze brachten hem naar de markt, en hij woog 210 kilo. Meneer Pohl won de eerste prijs: een mand met fruit. Er zaten bananen, druiven, een ananas en een kleine pompoen in. Nu praat hij met de kleine. En wij? Wij eten pompoensoep, elke dag, de hele straat.
+r Eet u genoeg groente en fruit? Dit is gemakkelijk: eet vijf kleuren per dag. Rood is voor tomaten, aardbeien en kersen. Oranje is voor wortels, pompoenen en natuurlijk sinaasappels. Geel is voor bananen, citroenen en mais. Groen is voor komkommers, erwten, bonen, spinazie en broccoli. Paars is voor pruimen, druiven en aubergines. Houdt u niet van groente? Maak soep, dan ziet u ze niet. Houdt u niet van fruit? Drink het dan. En nee: rode wijn is geen kleur, en aardbeientaart is geen fruit.
+h Goedemorgen! Wat mag het zijn? Een kilo tomaten, alstublieft. Alstublieft. Anders nog iets? Ja, twee komkommers en een krop sla. De aardbeien zijn vandaag heel goed. Zijn ze zoet? Proef er maar een! Mm, heerlijk. Hoeveel kosten ze? Vier euro. Dan neem ik ze ook. Wilt u paddenstoelen? Nee, dank u, mijn zoon houdt niet van paddenstoelen. En kersen? Hij is dol op kersen. Een kilo? Twee kilo. Hij is twee meter lang.
+
+u moods
+w blij; verdrietig; boos; verveeld; verrast; opgewonden; bang; eenzaam; tevreden; bezorgd; gestrest; gek
+w leuk vinden; haten; omhelzen; kussen; schreeuwen; praten; de traan/de tranen; troosten; genieten van; iemand missen; elkaar de hand geven; klappen
+w wat jammer; het spijt me; echt waar; natuurlijk; gelukkig; in orde; het gaat wel; helemaal niet; o jee; veel plezier; insgelijks; eet smakelijk
+g Why you feel that way | Omdat gives the reason and sends the verb to the end: omdat de zon schijnt. Want gives a reason too, but the order stays the same. Bang voor names what you are afraid of.
+s Ik ben blij omdat de zon schijnt. | schijnt | schijn, schijnen | The sun shines, at the end after omdat: schijnt.
+s Ze is verdrietig omdat haar kat ziek is. | omdat | want, dat | The reason, with the verb at the end: omdat.
+s Ben je boos? | Ben | Bent, Is | Before je: ben.
+s We zijn moe, maar tevreden. | maar | of, want | The other side of it: maar.
+s Hij is bang voor honden. | voor | van, met | Afraid of: bang voor.
+s Waarom ben je zo gestrest? | zo | te, heel | To such a degree: zo.
+s De kinderen vervelen zich. | vervelen | verveelt, verveel | More than one: ze vervelen zich.
+s Ik maak me geen zorgen. | me | mij, ik | To worry: ik maak me zorgen.
+g Me, you, him, her | As the object: me, je, hem, haar, ons, jullie, hen. With more stress: mij, jou. Missen takes no other word: ze mist me.
+s Ik hou van jou. | jou | jij, jouw | You, after van and with stress: jou.
+s Ze mist me. | me | mijn, ik | Me as the object: me.
+s Vind je hem leuk? | hem | hij, zijn | Him as the object: hem.
+s Hij begrijpt haar niet. | begrijpt | begrijp, begrijpen | He understands: hij begrijpt.
+s Onze grootouders bezoeken ons vaak. | ons | wij, onze | Us as the object: ons.
+s Kan ik u helpen? | u | uw, jij | Polite, as the object: u.
+s Vertel hun de waarheid. | hun | zij, hem | To them: hun.
+s Ik geef je mijn nummer. | geef | geeft, geven | I give: ik geef.
+r Op maandag ben ik moe en praat ik met niemand. Op dinsdag ben ik gestrest, want iedereen wil iets van me. Op woensdag ben ik boos: iemand heeft op kantoor mijn kaas opgegeten. Op donderdag ben ik verdrietig, want het is geen vrijdag. Op vrijdag ben ik zo blij dat ik mijn buurman omhels. Hij is verrast, maar hij omhelst mij ook. Op zaterdag ben ik opgewonden, want ik ga dansen. En op zondag? Op zondag ben ik alleen thuis, ik drink thee, ik kijk uit het raam en ik ben gewoon tevreden. 's Avonds denk ik aan maandag. O jee.
+r Lieve tante Rosa, ik ben verliefd, maar ik ben zo bang. Ze werkt in de bakkerij in onze straat. Elke dag koop ik brood bij haar, en elke dag wil ik haar zeggen: Ik vind je leuk. Maar dan zeg ik alleen: één brood, alstublieft. Nu heb ik veertig broden thuis. Ik kan niet slapen en ik kan niet eten, en zeker geen brood. Wat moet ik doen? Jouw Tim. Beste Tim, vraag hoe ze heet. Dat is niet moeilijk. Zeg haar dan jouw naam. Geef haar dan een bloem en geen geld. En breng de broden naar het park. De eenden zullen van je houden, en dat is ook een begin. Jouw tante Rosa
+h Wat is er aan de hand? Je ziet er verdrietig uit. Ik ben niet verdrietig, ik heb honger. Echt waar? Maar je hebt tranen in je ogen. Ik was uien aan het snijden. O! Ik dacht dat je verdrietig was om Paul. Paul? Nee. Waarom? O, niets. Wat is er met Paul? Hij verhuist naar Spanje. Naar Spanje? Wanneer? Volgende week. O jee. Nu ben ik verdrietig. Het spijt me. Kom hier, ik geef je een knuffel. En dan eten we jouw uiensoep.
+
+u visitors
+w kom binnen; neem plaats; doe alsof je thuis bent; bedien jezelf; proost; met plezier; een ogenblikje; heel erg bedankt; maak je geen zorgen; geen probleem; kom gauw terug; stilte, alsjeblieft
+w de kan/de kannen; de theepot/de theepotten; het schoteltje/de schoteltjes; het dienblad/de dienbladen; het tafelkleed/de tafelkleden; het rietje/de rietjes; het ijsblokje/de ijsblokjes; de flesopener/de flesopeners; de popcorn; de chips; het koekje/de koekjes; de pannenkoek/de pannenkoeken
+w zitten; staan; aanbellen; serveren; blijven slapen; langskomen; dag zeggen; naar huis gaan; bekijken; aandoen; de deurbel/de deurbellen; de kapstok/de kapstokken
+g Asking politely | The short verb tells somebody what to do: kom, geef, doe. Kan ik and mag ik ask for something. Zou u kunnen is the most polite way to ask.
+s Kom binnen en ga zitten! | zitten | zit, zat | To sit down: gaan zitten.
+s Trek je schoenen uit, alsjeblieft. | uit | aan, af | To take off clothes: uittrekken.
+s Geef me je jas, alsjeblieft. | Geef | Geeft, Geven | Telling somebody: geef.
+s Kan ik je toilet gebruiken? | gebruiken | gebruik, gebruikt | After kan, the basic form.
+s Zou u het raam kunnen openen? | Zou | Zal, Zult | A very polite request: zou u.
+s Wees niet verlegen! | Wees | Ben, Zijn | Telling somebody to be something: wees.
+s Kunnen we hier zitten? | Kunnen | Kan, Kunt | More than one: kunnen we.
+s Doe het licht aan, alsjeblieft. | aan | uit, op | To turn on: aandoen.
+g Offers and plans | Laten we invites others to do something together. Zal ik offers to do it. Wil je asks what your guest would like.
+s Laten we koffie drinken. | Laten | Laat, Lieten | Let us: laten we.
+s Wilt u een koekje? | koekje | koekjes, koekjen | After een: koekje.
+s Zal ik thee zetten? | Zal | Zult, Zou | An offer: zal ik.
+s Laten we op het terras gaan zitten. | op | in, aan | On the terrace: op het terras.
+s Wil je blijven slapen? | blijven | blijft, blijf | After wil je, the basic form.
+s Wie wil er nog taart? | nog | al, pas | Some more: nog.
+s Ik breng je een glas. | breng | brengt, brengen | I bring: ik breng.
+s We moeten nu naar huis. | moeten | moet, moest | We must: we moeten.
+r We zeiden tegen onze gasten: Kom om zeven uur. Om zes uur gaat de deurbel. Ik sta onder de douche, en mijn man staat in zijn ondergoed in de keuken. Hij kijkt door het raam. Het is mijn baas met zijn vrouw en een grote plant. Een ogenblikje! roept mijn man. Hij doet mijn jas aan, want zijn broek ligt boven, en doet de deur open. Kom binnen, neem plaats, doe alsof u thuis bent! Mijn baas kijkt naar de jas. Hij is rood, met bloemen. Een mooie jas, zegt hij. Dank u, zegt mijn man. Wilt u een koekje? Het was een prachtige avond. Ze bleven tot twee uur 's nachts.
+r Welkom in ons huis! We hebben een paar kleine regels. Trek alsjeblieft je schoenen uit: er staan pantoffels naast de deur. De grote zijn voor jullie, de kleine zijn voor de kinderen. De kat mag op de bank zitten. Jullie hond niet, en de kat weet dat. Neem koffie en koekjes, ze staan op het dienblad in de keuken. De goede chocolade ligt achter de rijst. Dat hebben wij niet geschreven. De douche heeft drie minuten nodig, dan is hij warm. Willen jullie blijven slapen? Met plezier! De bank wordt een bed. Het ontbijt is om negen uur, en jullie mogen de broodjes meebrengen.
+h Hallo! Kom binnen, kom binnen! Hallo! Zijn we te laat? Helemaal niet, jullie zijn de eersten. Hier, dit is voor jou. Een plant! Heel erg bedankt! Geef me jullie jassen. Willen jullie iets drinken? Een thee, alsjeblieft. En jij? Heb je een koud biertje? Natuurlijk. Ga zitten, doe alsof je thuis bent. Mm, wat ruikt hier zo lekker? De pizza. Heb je hem zelf gemaakt? Natuurlijk! Op dat moment gaat de deurbel. Goedenavond, twee grote pizza's, tweeëntwintig euro, alstublieft.
+
+u country
+w de hen/de hennen; de ezel/de ezels; de tractor/de tractoren; de schuur/de schuren; de akker/de akkers; het gras; de steen/de stenen; het hek/de hekken; de poort/de poorten; het hooi; het kuiken/de kuikens; de stier/de stieren
+w het pad/de paden; de heuvel/de heuvels; de beek/de beken; de vijver/de vijvers; het dal/de dalen; de struik/de struiken; de wortel van een boom/de wortels van een boom; de lucht; de aarde; het vuur/de vuren; de vlinder/de vlinders; de slak/de slakken
+w diep; hoog; laag; het oosten; het westen; bloemen plukken; de picknick/de picknicks; een vuur maken; de natuur; de wandelschoen/de wandelschoenen; de wolf/de wolven; het hert/de herten
+g This is, these are | Dit and dat point at one thing or many: dit is een ezel, dit zijn onze kippen. Er is and er zijn say what exists. Geen says that there is none.
+s Dit is onze boerderij. | onze | ons, wij | Boerderij is a de word: onze.
+s Dit zijn onze kippen. | zijn | is, bent | More than one: dit zijn.
+s Dat is een oude schuur. | oude | oud, ouden | Schuur is a de word: oude.
+s Er zijn hier geen auto's. | geen | niet, niets | Not any: geen.
+s Er is een vijver achter het huis. | het | de, een | Huis is a het word: het huis.
+s De heuvels zijn niet erg hoog. | hoog | hoge, hoger | After zijn, no ending: hoog.
+s Is dat een ezel? | dat | die, deze | Pointing at something: dat.
+s Dat zijn mijn wandelschoenen. | zijn | is, ben | More than one: dat zijn.
+g What is happening now | Dutch often uses the simple present: ik zoek is I look for and I am looking for. To stress that it is going on now: ik ben aan het zoeken. Zijn aan het and the basic verb.
+s De ezel eet mijn hoed op. | op | uit, in | To eat all of it: opeten.
+s De kinderen spelen buiten. | spelen | speelt, speel | More than one: ze spelen.
+s We zijn aan het picknicken. | aan | op, bij | Going on now: aan het picknicken.
+s Wat ben je daar aan het doen? | het | de, een | Going on now: aan het doen.
+s Ik zoek het pad. | het | de, een | Pad is a het word: het pad.
+s De boer rijdt op zijn tractor. | rijdt | rijd, rijden | He drives: hij rijdt.
+s De stier slaapt niet! | slaapt | slaap, slapen | He sleeps: hij slaapt.
+s Ze plukt bloemen. | plukt | pluk, plukken | She picks: ze plukt.
+r We wonen in een grote stad, op de negende verdieping. Vorig weekend waren we voor het eerst op een boerderij. Mijn dochter zag een kip en vroeg: Waar is het ei? Ze wachtte een uur naast de kip. Mijn zoon zat op de tractor en wilde er niet meer af. Ik wilde slapen, maar om vier uur 's morgens begon de haan te schreeuwen. Om vijf uur antwoordde de ezel. Om zes uur waren we allemaal in de keuken, en er waren verse eieren, warm brood en boter. Het was het beste ontbijt van mijn leven. Op zondagavond waren we weer thuis. Het was zo rustig dat niemand kon slapen. Alleen auto's.
+r De wandeling naar de vijver is gemakkelijk en duurt een uur. Ze begint bij de kerk. Neem het kleine pad tussen de twee akkers en ga de heuvel op. Bovenaan staat een oude boom en is er een mooi uitzicht. Ga niet onder de boom zitten: de ezel denkt dat hij van hem is. Ga dan naar beneden het dal in en over de kleine brug. Hier kunt u 's avonds herten zien. Na tien minuten bent u bij de vijver. Het water is koud, maar niet diep, en kinderen kunnen erin spelen. U mag picknicken, maar maak alstublieft geen vuur. En doe de poort dicht! De stier wandelt ook graag.
+h Papa, wat is dat? Dat is een ezel. En wat doet hij? Hij eet gras. En wat is dat? Dat is een stier. Eet hij ook gras? Nee, hij kijkt naar ons. Waarom kijkt hij naar ons? Ik weet het niet. Hij komt eraan! Ja. Papa, is de poort dicht? Ik denk het. Je denkt het? Kom, we gaan naar huis. Gaan we wandelen? Nee. We gaan rennen!
