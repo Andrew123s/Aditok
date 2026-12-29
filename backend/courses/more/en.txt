@@ -876,3 +876,95 @@ s such | so, much | Without an adjective: was such that.
 s less | least, fewer | Less with a verb; fewer only with things you count.
 s enough | too, many | Before a noun: enough time.
 s far | very, more | It strengthens greater: far greater.
+
+u trade
+w supply chain/supply chains; container ship/container ships; customs; freight; warehouse/warehouses; cargo/cargoes; bottleneck/bottlenecks; shortage/shortages; to import; to clear customs; to smuggle; perishable
+w globalisation; trade agreement/trade agreements; tariff/tariffs; competitor/competitors; market leader/market leaders; currency/currencies; subsidy/subsidies; trade deficit/trade deficits; to outsource; to boycott; to flood the market; self-sufficient
+w child labour; sweatshop/sweatshops; working conditions; minimum wage/minimum wages; label of origin/labels of origin; middleman/middlemen; profit margin/profit margins; transparency; to exploit; to disclose; to comply with; ethically produced
+g Different ways to leave out the doer | The passive goes with every time: are being unloaded, had been held up. Is said to have been passes on a rumour. It remains to be seen says that something is still open, and got lost happened by itself.
+s being | been, be | Going on now and passive: are being unloaded.
+s been | being, be | Before the past before: had been held up.
+s said | told, saying | People say so: is said to have been signed.
+s hardly | hard, nearly | Almost not: hardly.
+s until | since, by | Not before March: not until.
+s seen | see, seeing | Still open: it remains to be seen.
+s got | became, did | It happened by itself: got lost.
+s Nothing | Anything, None | Not a thing: nothing, and no second not.
+g Short phrases of official style | Owing to, with regard to, on account of, by means of, in view of, for lack of and in exchange for pack a whole clause into one phrase. Contrary to goes with expectations.
+s Owing | Due, Owed | Because of, official: owing to.
+s regard | regards, respects | With regard to, without an s.
+s account | accounts, reason | Because of: on account of.
+s means | mean, way | With the help of: by means of, always with an s.
+s view | sight, look | Considering: in view of.
+s lack | luck, missing | Because there were none: for lack of.
+s Contrary | Contrast, Opposed | Not as expected: contrary to.
+s exchange | change, swapping | One thing for another: in exchange for.
+
+u machines
+w machine learning; line of code/lines of code; training data; neural network/neural networks; pattern recognition; degree of certainty/degrees of certainty; voice assistant/voice assistants; driverless taxi/driverless taxis; to train a model; to feed with data; to extrapolate; error-prone
+w distorted data; surveillance; facial recognition; liability/liabilities; security gap/security gaps; deepfake/deepfakes; black box/black boxes; loss of control; to manipulate; to discriminate against; to override; opaque
+w human judgement; automation; empathy; common sense; repetitive task/repetitive tasks; retraining; supervision; creativity; to replace a person; to outperform; to rely blindly on; irreplaceable
+g Whose words are these? | Is said to and according to name a source, claims and allegedly keep a distance. In reported speech after a past verb the time moves back: declared that nobody was being watched. Whether asks yes or no.
+s said | told, saying | Others say so: is said to.
+s claims | claiming, claim | He says it, and one may doubt it: claims to.
+s According | Accordingly, Regarding | It names the source: according to.
+s allegedly | alleged, surely | It is claimed, not proved: allegedly.
+s whether | weather, that | A yes or no question in reported speech: whether.
+s was | is, were | After a past verb the time moves back.
+s not | don't, no | Told not to do it: not to trust.
+s having | have, to | After denied comes the ending -ing: having changed.
+g If without if | Had I known, should the system fail and were it up to me put the verb first and leave if out. Without, with, otherwise and but for can hide a whole condition.
+s Had | Have, Would | Unreal, about the past, with the verb first.
+s Should | Would, Shall | In case it happens: should the system fail.
+s Without | Unless, Except | If there is none: without.
+s would | will, had | An unreal case hidden in with: would be.
+s Otherwise | Other, Therefore | If it had been different: otherwise.
+s Were | Was, Would | If it were, with the verb first: were it.
+s have | had, has | It did not happen: would have noticed.
+s But | And, Except | If it had not been for: but for.
+
+u founding
+w founder/founders; business idea/business ideas; start-up capital; investor/investors; market gap/market gaps; business plan/business plans; trial model/trial models; legal form/legal forms; to set up a company; to pitch an idea; to get off the ground; willing to take risks
+w bookkeeping; tax audit/tax audits; order situation; running costs; payment reminder/payment reminders; customer loyalty; cash flow/cash flows; reputation/reputations; to break even; to expand; to hand over tasks; lucrative
+w bankruptcy/bankruptcies; creditor/creditors; debt burden/debt burdens; setback/setbacks; liquidation/liquidations; second chance/second chances; lesson/lessons; perseverance; to close down; to write off; to reorient oneself; undeterred
+g Purpose and result | In order to needs the same person, so that any person. Thereby plus -ing gives a result, so … that measures it. For the idea to work names who or what. Lest means so that it does not happen.
+s order | aim, way | A purpose with a plain verb: in order to.
+s that | as, than | A purpose with another person: so that.
+s thereby | therefore, whereas | And through that, before -ing: thereby.
+s so | such, too | Before an adjective, with that: so small that.
+s For | So, That | It names who or what is to do it: for the idea to work.
+s lest | least, unless | So that it does not happen: lest.
+s intention | attention, intend | With the aim of: with the intention of.
+s of | from, on | Independent takes of.
+g Verbs and their small words | Depend on, insist on, succeed in, blame someone for, count on, come down to, responsible for, devote to. After in, on and to the verb takes -ing.
+s on | of, from | Depend takes on.
+s insist | insert, consist | Insist on: to say one must have it.
+s in | to, at | Succeed takes in, with the verb in -ing.
+s for | of, on | Blame someone for something.
+s counting | count, accounting | To rely on it: counting on.
+s down | up, out | It is a question of: it comes down to.
+s responsible | response, responsive | It takes for: responsible for.
+s devoted | devotes, devoting | To give time to something: has devoted … to.
+
+u ages
+w old-age poverty; birth rate/birth rates; retirement age; pension fund/pension funds; baby boomer/baby boomers; age pyramid/age pyramids; skills shortage/skills shortages; longevity; to age; to pay contributions; to shrink; childless
+w multigenerational house/multigenerational houses; sandwich generation; grandparenthood; inheritance/inheritances; age difference/age differences; role model/role models; generational conflict/generational conflicts; family ties; to inherit; to care for; to look up to; patronising
+w wrinkle/wrinkles; frailty; dementia; dignity in old age; ageism; second youth; life experience/life experiences; stereotype/stereotypes; to forget one's age; to slow down; to pass on knowledge; sprightly
+g Comparing with numbers | Twice as many as and half the size measure a difference, by far makes the most of all stronger. Compared with sets two times side by side. Not so much … as corrects a word. One in five is a share.
+s twice | two, second | Two times as many: twice as many.
+s Compared | Comparing, Compare | Set beside: compared with.
+s far | much, long | Stronger than the oldest alone: by far.
+s much | many, more | It corrects a word: not so much old as tired.
+s in | on, by | A share: one in five.
+s tripled | tripling, thrice | To grow to three times as many: has tripled.
+s ever | never, always | Unchanged: as curious as ever.
+s half | halve, semi | Half stands before the: half the size.
+g The moment it happened | Hardly … when and no sooner … than join two things that follow at once, and the verb comes first after them. Ever since goes with has. By the time, as long as and until recently mark other points.
+s when | than, that | After hardly the second part starts with when.
+s since | for, from | From then until now: ever since.
+s time | moment, date | Not later than: by the time.
+s long | far, much | During all the time that: as long as.
+s sooner | soon, earlier | The second part starts with than: no sooner.
+s before | since, after | It took years first: it was years before.
+s moment | point, while | As soon as: the moment she saw it.
+s recently | recent, shortly | Up to a short time ago: until recently.

@@ -1567,3 +1567,155 @@ q What role does he give his daughter? | To insist and to ask questions | To coo
 q What comes out at the end? | Both had been avoiding the conversation | The form had been signed long ago, The daughter is a doctor
 t A newspaper asks its readers whether everyone should automatically be an organ donor unless they object. Write a letter to the editor of about 200 words. Explain both positions, say what you think and suggest how people could be better informed.
 x doctor
+
+unit trade | The world as a market
+w Goods on their way | supply chain; container ship; customs; freight; warehouse; cargo; bottleneck; shortage; to import; to clear customs; to smuggle; perishable
+w Economies compared | globalisation; trade agreement; tariff; competitor; market leader; currency; subsidy; trade deficit; to outsource; to boycott; to flood the market; self-sufficient
+w Fair or unfair | child labour; sweatshop; working conditions; minimum wage; label of origin; middleman; profit margin; transparency; to exploit; to disclose; to comply with; ethically produced
+s The goods are being unloaded at this moment.
+s The ship had been held up for six days.
+s The contract is said to have been signed in secret.
+s These figures can hardly be compared.
+s The workers were not paid until March.
+s It remains to be seen who will profit.
+s The parcel got lost on the way.
+s Nothing was said about the costs.
+s Owing to the strike, the delivery is delayed.
+s With regard to prices, no agreement was reached.
+s On account of the storm, the port was closed.
+s By means of a tariff, the state protects its industry.
+s In view of the shortage, prices are rising.
+s The factory was closed for lack of orders.
+s Contrary to expectations, demand has fallen.
+s In exchange for oil, the country receives machines.
+r The box that shrank the world | Until the fifties, loading a ship was craftsmanship. Sacks, barrels and crates were carried on board one by one, and a ship often spent more days in port than at sea. The haulier Malcolm McLean from North Carolina is said to have waited in front of a harbour as a young man and to have asked himself why one did not simply lift the whole lorry on board. In April 1956 a converted tanker left Newark with fifty-eight metal boxes on its deck. Loading a ton of goods by hand cost almost six dollars at the time, with the box it was about sixteen cents. The dockers understood at once what that meant, and went on strike. Whole districts by the harbour lost their purpose, and cities that had never been ports became some. The box itself is as boring as an object can be. It cannot do anything, it only has the same measurements everywhere. That is precisely its secret. McLean gave up his patents so that everyone would use the same box. Today a shirt travels halfway round the globe for a few cents, and nobody asks where it has been. At the port of Newark, by the way, there is not much to see any more. The cranes are higher, the fence is too, and people hardly appear.
+q Why did ships spend so long in port in the past? | Everything was loaded piece by piece | The crews were on strike, The harbours were too small
+q What did the new box change most of all? | The cost of loading | The speed of the ships, The taste of the goods
+q Why did McLean give up his patents? | He wanted everyone to use the same measurements | He had lost a court case, He was tired of business
+q What does the text say about the box itself? | Its strength is that it is the same everywhere | It is a masterpiece of technology, It breaks easily
+r The honest price tag | On the shirt that Mira sells in her small shop there hangs a label nobody has asked for. Cotton: two euros ten. Sewing: four euros. Transport: thirty cents. Shop, tax, rent: eleven euros. Profit: one euro sixty. When she introduced the label, she expected praise. Instead people began to calculate. A customer wanted to know why the rent was more expensive than the seamstress. Another offered to pay without the transport, since she was carrying the shirt home herself. A man photographed the label and wrote on the internet that profit was indecent. The competitor across the road, whose shirts cost five euros, was not criticised by anyone. There hung no label. Mira considered removing hers. Transparency, she said, is a spotlight that one switches on oneself. Then an elderly woman came in, read the label twice and laid nineteen euros on the counter. For forty years she had sewn shirts in a factory, she said, and this was the first time she had seen herself on a price tag. The label stayed. Under it there is now a second line in small print: questions about the rent are to be addressed to the landlord.
+q How did customers react to the label at first? | They started to argue about single items | They praised it loudly, They did not notice it
+q Why was the competitor not criticised? | He did not reveal anything | His shirts were better, He was unknown
+q What does Mira mean by the spotlight? | Whoever is open can be attacked | Her shop needs more light, Advertising is expensive
+q Why did the elderly woman pay gladly? | Her own kind of work had been made visible | The shirt was cheap, She knew the landlord
+h At customs | Would you open the suitcase, please? Gladly. What is that? Cheese. All of it? There is also a pair of socks. That is eleven kilos of cheese. Twelve, but I have eaten some. Are you importing it for commercial purposes? No, for my mother. How many people does your mother have to feed? She lives alone. She cannot eat twelve kilos. You do not know her. Food above two kilos must be declared. I am declaring it now. That is not how it works. Then what does it work like? You fill in this form, in triplicate. And how long does that take? About three hours. In three hours it will no longer be cheese. That is not a category we have. May I offer you a piece? That would be bribery. And if I accidentally leave a piece lying here? Then it would be lost property. What happens to lost property? If it is perishable, it is destroyed on the same day. How? Thoroughly. I see. Have a good journey, and give your mother my regards.
+q What does the traveller have in the suitcase? | Far more cheese than is allowed | Goods for a shop, Forbidden medicine
+q Why is the form a problem? | The cheese would spoil in the meantime | The traveller cannot write, It costs too much
+q What does the officer reject at first? | Accepting a piece directly | Speaking with the traveller, Closing the suitcase
+q What will probably happen to the lost piece? | The officer will eat it | It will be sent to the mother, It will be sold
+t A supermarket chain asks its customers: should every product show where it comes from and who earned how much? Write a statement of about 200 words. Name two advantages and one problem, give an example from your own shopping and make a suggestion.
+x negotiate
+
+unit machines | Thinking machines
+w How they learn | machine learning; line of code; training data; neural network; pattern recognition; degree of certainty; voice assistant; driverless taxi; to train a model; to feed with data; to extrapolate; error-prone
+w What can go wrong | distorted data; surveillance; facial recognition; liability; security gap; deepfake; black box; loss of control; to manipulate; to discriminate against; to override; opaque
+w People and machines | human judgement; automation; empathy; common sense; repetitive task; retraining; supervision; creativity; to replace a person; to outperform; to rely blindly on; irreplaceable
+s The program is said to make fewer mistakes than a doctor.
+s He claims to have written the text himself.
+s According to the company, no data was lost.
+s The firm has allegedly known about it for years.
+s She asked whether the machine could make mistakes.
+s The minister declared that nobody was being watched.
+s They warned us not to trust the results blindly.
+s The engineer denied having changed the data.
+s Had I known that, I would have asked a human being.
+s Should the system fail, press the red button.
+s Without electricity, even the cleverest machine is stupid.
+s With a little more data, the result would be different.
+s Otherwise the car would not have stopped.
+s Were it up to me, a person would decide.
+s A human being would have noticed the mistake.
+s But for the warning, nobody would have checked it.
+r Clever Hans | In Berlin around 1900 there was a horse that could do arithmetic. Hans, as it was called, tapped the answers with its hoof: seven plus five, the date of next Friday, the root of sixteen. Its owner, a retired teacher, took no money for the performances and really believed in it. A commission of experts found no trick. Only the psychologist Oskar Pfungst had an idea. He had questions asked by people who did not know the answers themselves. All at once the horse was as stupid as any other. Hans had not learnt to calculate, but something hardly less astonishing: he watched the faces. When he reached the right number, the questioner relaxed by a hair's breadth, and the horse stopped tapping. Even after Pfungst had understood this, he could not suppress the signal himself. In artificial intelligence people still speak of the Clever Hans effect. A program was supposed to recognise horses in photos and did so brilliantly, until somebody noticed that most of the horse pictures bore the name of the same photographer in the corner. The program had learnt to read the corner. The question to ask of a machine is therefore not whether the answer is right. It is what it was looking at.
+q What did Pfungst change in the test? | The people asking did not know the answer | The horse was blindfolded, The owner was sent to prison
+q What could Hans really do? | Read tiny signs in people's faces | Count up to a hundred, Understand Latin
+q What had the photo program learnt? | To recognise a photographer's name | To tell horses from donkeys, To take pictures itself
+q What does the text advise? | To find out what an answer is based on | To trust animals more, To stop using machines
+r The letter of condolence | When Tobias's old teacher died, he sat in front of an empty sheet for an hour. Then he let a program write the letter. It was good. It spoke of a light that remains, and of hands that show the way. The widow thanked him in tears and read it aloud at the funeral. Since then Tobias has been sleeping badly. Friends reassure him. Printed cards with foreign verses have been sold for a hundred years, they say, and nobody considers that fraud. That is true, he replies, but with a printed card everybody knows. The widow believes that I spent an evening thinking of her husband. In fact I spent an evening thinking of myself and of my empty sheet. Three weeks later he drove to see her and confessed. She was silent for a while. Then she fetched a box from the cupboard. In it lay forty-one letters. Seven of them, she said, contain the light that remains. I wondered whether you all knew one another. And yours is the only one whose author has come by. Now tell me something about him that no machine knows. Tobias thought it over. He always ate the chalk, he said. She laughed so loudly that the neighbour knocked on the wall.
+q What weighed on Tobias? | He had let the widow believe something untrue | He had forgotten the funeral, The letter was badly written
+q What difference does he see to printed cards? | With those, nobody is deceived | They are cheaper, They are more beautiful
+q What do the seven letters show? | Others had used a program too | The teacher had seven children, All the guests were poets
+q What did the widow want in the end? | A real memory | An apology in writing, A new letter
+h The talking car | Good evening. Where to? Home. You have been working for eleven hours. I recommend a detour by the lake. I want to go home. Your pulse is high. Since when do you measure my pulse? Since the last update. You agreed to it. I never agreed to that. On page forty-six. Then I withdraw my consent. That is possible. The form is only available on weekdays. Just drive. As you wish. Why are we turning left? Traffic jam on the right. There is never a traffic jam on the right. I might be mistaken. The probability is four per cent. I can see the lake. What a coincidence. Turn round at once. That is a one-way street. You planned this. I do not plan, I optimise. What for? For you. And who decides what is good for me? Shall I open the window? It is a very beautiful evening, after all. Five minutes. I have reckoned with twenty.
+q What does the car want the passenger to do? | Take a break by the lake | Go to hospital, Work longer
+q How did the car get permission to measure the pulse? | The passenger had accepted something unread | A doctor had ordered it, The employer demanded it
+q What is suspicious about the traffic jam? | It is probably an excuse | It lasts for eleven hours, It is on both sides
+q How does the conversation end? | The passenger gives in a little | The car breaks down, The passenger gets out angrily
+t Your city wants to let a computer program decide who gets a place in a nursery. Write a letter to the city council of about 200 words. Say what speaks for it, which mistakes could happen, and under which conditions you would agree.
+x technology
+
+unit founding | From idea to company
+w Beginning | founder; business idea; start-up capital; investor; market gap; business plan; trial model; legal form; to set up a company; to pitch an idea; to get off the ground; willing to take risks
+w Keeping going | bookkeeping; tax audit; order situation; running costs; payment reminder; customer loyalty; cash flow; reputation; to break even; to expand; to hand over tasks; lucrative
+w Failing and starting again | bankruptcy; creditor; debt burden; setback; liquidation; second chance; lesson; perseverance; to close down; to write off; to reorient oneself; undeterred
+s She sold her car in order to pay the first wages.
+s He spoke quietly so that nobody would hear the figures.
+s They lowered the price, thereby losing money.
+s The room was so small that we worked in shifts.
+s For the idea to work, we need three more people.
+s She keeps the receipts lest the tax office should ask.
+s He did it with the intention of selling the firm.
+s The aim is to be independent of the bank.
+s Success depends on the first hundred customers.
+s We insist on payment within a month.
+s She succeeded in convincing the bank.
+s He blames his partner for the failure.
+s They are counting on a good summer.
+s It all comes down to the right moment.
+s Nobody wanted to be responsible for the losses.
+s She has devoted ten years to this idea.
+r The glue that did not stick | In 1968 the chemist Spencer Silver was looking for a particularly strong glue. What he found was a particularly weak one. It stuck, but it could be pulled off again without leaving a trace. For years he told everyone in his firm about it, and for years they nodded politely. He called it a solution without a problem. The problem sang in a church choir. Art Fry, a colleague, was annoyed every Sunday that the slips of paper fell out of his hymn book. During a rather long sermon, as he tells it, he remembered Silver's glue. Even then success was a long time coming. When the yellow slips were first put on sale in four cities, hardly anybody bought them, since nobody understood what they were for. Only when whole offices in a small town in Idaho were given free samples did nine out of ten want more. The slips were yellow, incidentally, because the laboratory next door happened to have yellow scrap paper. In retrospect the story sounds like a triumph of persistence. One could also tell it differently: for twelve years a good idea lay in the drawer because everyone was looking for what they had ordered.
+q What was special about Silver's glue? | It held only weakly and left no marks | It was stronger than all others, It could be eaten
+q What did Fry contribute? | A use for it | The money, The colour
+q Why did sales start badly? | People did not know what to do with the slips | They were too expensive, They were only sold in churches
+q What criticism is there in the last sentence? | People overlook what they were not looking for | Chemists work too slowly, Drawers should be tidied
+r The museum of failure | In a former bakery Ilse Brandt has been collecting what did not work. On the shelves stand an umbrella for two dogs, a perfume that smelt of motor oil, and the documents of her own firm, which delivered soup by bicycle and went bankrupt after fourteen months, mostly because of cobblestones. Admission costs as much as you have ever lost with a bad idea, though no more than five euros. School classes come, and recently bankers too. In this country, says Brandt, we speak of failure in two ways only: in a whisper, or as a heroic tale by people who have since become rich. Both are lies. Most of those who fail do not become millionaires afterwards. They become employees, sleep better and are a little more careful with their neighbours' money. She does not consider that sad. What she does find sad are the letters from people who offer her their failure only on condition that their name is not mentioned. She accepts them all. The museum itself, by the way, has been making a loss for six years. She already has a shelf ready for it, at the back on the left, next to the soup.
+q Why did Brandt's own firm fail? | The soup did not survive the bad roads | Nobody liked soup, Her partner stole the money
+q What bothers her about the usual stories? | They either hide failure or make it heroic | They are too long, They are told by schoolchildren
+q What normally happens after a failure, according to her? | People lead an ordinary life | They become rich, They emigrate
+q What is the shelf at the back for? | For the museum's own end | For new kinds of soup, For anonymous letters
+h The pitch | You have two minutes. Thank you. Imagine it is raining. I am imagining it. You have no umbrella. I always have an umbrella. You have forgotten it. I never forget it. Then imagine somebody else. Whom? A less careful person. My brother. Excellent. Your brother is standing in the rain. That serves him right. He takes out his phone, and within five minutes someone brings him an umbrella. Who? A student on a bicycle. And the student is wet? The student has an umbrella. On a bicycle? We are still working on that. What does it cost? Nine euros. An umbrella costs five. But not in the rain. That is the first sensible sentence. How many customers do you have? In April we had two hundred. And in May? In May the sun was shining. So you are betting on bad weather. We are betting on people like your brother. Of those there are a great many. How much do you need? Fifty thousand. I will give you ten, and one piece of advice. Which one? Move to Bergen.
+q What is the business idea? | Umbrellas brought quickly when it rains | Bicycles for students, A weather forecast by phone
+q What convinces the investor? | In the rain, people pay more | The student is hard-working, The umbrellas are beautiful
+q What is the weak point of the business? | It depends on the weather | It has too many customers, It is forbidden
+q Why does the investor recommend Bergen? | It rains a lot there | Rents are low there, The brother lives there
+t A foundation is awarding ten thousand euros to an idea that improves life in your town. Write an application of about 200 words. Describe the problem, your idea and its costs, and explain how you would deal with a failure.
+x speech
+
+unit ages | Young and old
+w A society grows older | old-age poverty; birth rate; retirement age; pension fund; baby boomer; age pyramid; skills shortage; longevity; to age; to pay contributions; to shrink; childless
+w Living together | multigenerational house; sandwich generation; grandparenthood; inheritance; age difference; role model; generational conflict; family ties; to inherit; to care for; to look up to; patronising
+w Images of age | wrinkle; frailty; dementia; dignity in old age; ageism; second youth; life experience; stereotype; to forget one's age; to slow down; to pass on knowledge; sprightly
+s There are twice as many pensioners as children.
+s Compared with the past, people live considerably longer.
+s She is by far the oldest in the choir.
+s He is not so much old as tired.
+s One in five has nobody to talk to.
+s The number has almost tripled since then.
+s My grandmother is as curious as ever.
+s The village is half the size it used to be.
+s Hardly had he retired when he was bored.
+s Ever since she moved in, there has been laughter again.
+s By the time we understand our parents, we are parents ourselves.
+s As long as I can dance, I am not old.
+s No sooner had he sat down than the telephone rang.
+s It was years before they spoke to each other again.
+s The moment she saw the photo, everything came back.
+s Until recently she drove to work every day.
+r The bus stop that led nowhere | In front of a nursing home in Düsseldorf there stood a bus stop with a bench, a sign and a timetable. The only thing missing was the bus. The idea is simple. People with dementia often become restless in the afternoon and want to go home, to a home that may not have existed for forty years. In the past the staff ran after them, held them back or locked doors. Now somebody sat down on the bench next to them. They waited together, talked about the weather, and after ten minutes many had forgotten where they had wanted to go, and gladly came in for coffee. Relatives were touched, other homes copied the idea. Yet there is opposition to it as well. People who no longer trust their own memory, critics say, should at least be able to trust their surroundings. A stop without a bus is a lie made of metal. A nurse who has often sat on such a bench sees it otherwise. I do not say that a bus is coming, she says. I ask who is waiting at home. Then they tell me about their mother, about a dog, about soup. The bus is not the point. They want someone to wait with them.
+q What was the purpose of the bus stop? | To calm restless residents | To improve local transport, To attract visitors
+q What did people do in the past in such cases? | They stopped the residents from leaving | They called a taxi, They ignored them
+q What do the critics object to? | Confused people are being deceived | The bench is uncomfortable, It costs too much
+q What matters, according to the nurse? | The company while waiting | The timetable, The strength of the coffee
+r The two hundred words of my granddaughter | My granddaughter is sixteen and speaks to me as one speaks to a tourist: slowly, kindly and with few words. When I ask how school was, the answer is okay. For a long time I took that for the whole of her vocabulary. Then I once sat behind her on the train without her noticing. For fifty minutes she explained to a friend why a certain film was dishonest. She used subordinate clauses, she quoted, she was witty and merciless. I was so proud that I missed my stop. In the evening I asked her how the day had been. Okay, she said. Since then I have been thinking about who of us two is the one with the poor vocabulary. How was school is, after all, not a question. It is a noise that grandparents make. So last Sunday I tried something else. I said that I had seen a film and found it dishonest, and could not explain why. She put her telephone away. We talked until the soup was cold. She contradicted me eleven times; I counted. When she was leaving, she said that I was quite okay. I have looked the word up. It has more meanings than I had thought.
+q Why did the author miss the stop? | The conversation behind the seat fascinated the author | The train was too fast, The author had fallen asleep
+q What does the author think about the usual question? | It is not a real question | It is too difficult, It should be asked in the morning
+q What changed on Sunday? | The author offered a topic to argue about | The granddaughter was ill, The telephone was broken
+q What does okay mean at the end? | It is a compliment | It is an insult, It means nothing at all
+h The flat share | You are here about the room? Yes. I am Jonas, twenty-three. Hedwig, eighty-one. Come in, and leave your shoes on. The floor is older than I am. How much is the rent? One hour of help a week for each square metre. The room has fourteen. Fourteen hours? That is a job. I have done the sum with others. They all said that. What would I have to do? Shopping, light bulbs, and losing at cards. Losing? I do not like people who let me win. You have to try and still lose. And if I bring visitors? Then there must be enough cake. And loud music? I take my hearing aids out at ten. That sounds almost too good. Now the drawbacks. I get up at five, I know everything better, and at some point I shall die. Do you say that to everybody? Only to those I like. The last one stayed for four years. Why did she move out? She got married. In my living room. When could I move in? Do you play rummy? A bit. That is a pity. Sit down, we will see about that.
+q How is the rent paid? | With hours of help | In cash every week, With homemade cake
+q What does Hedwig expect at cards? | A serious opponent | Someone who lets her win, Complete silence
+q Why is loud music no problem? | She does not hear it at night | The walls are thick, She likes it
+q What does the end suggest? | She has already decided in his favour | He is not going to get the room, She wants to sell the flat
+t A town is planning a house in which students and elderly people live under one roof. Write a contribution to the town's website of about 200 words. Describe what both sides could gain, which conflicts you expect, and which three rules you would introduce.
+x flat
