@@ -241,7 +241,8 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
     _ending = false;
     _invited = _recovery = null;
     return everything
-        ? 'The copy is deleted. What is on this device stays.'
+        ? 'The copy is deleted, and after 14 days also from our nightly backups. What is on this '
+              'device stays.'
         : 'This device no longer takes part. What is on it stays.';
   });
 
