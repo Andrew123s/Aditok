@@ -11,6 +11,7 @@ import 'engine/course.dart';
 import 'engine/engine.dart';
 import 'engine/packs.dart';
 import 'engine/store.dart';
+import 'engine/sync.dart';
 import 'engine/voice.dart';
 import 'session.dart';
 
@@ -21,6 +22,9 @@ abstract interface class Server {
 
   /// The speech models that this device downloads. Null where they came with the app.
   Packs? get packs;
+
+  /// Speaks up when something from another device of this learner has arrived.
+  Listenable? get news;
 
   Future<Uri> find();
 }
@@ -36,6 +40,9 @@ class FixedServer implements Server {
 
   @override
   Packs? get packs => null;
+
+  @override
+  Listenable? get news => null;
 
   @override
   Future<Uri> find() async => address;
@@ -73,6 +80,9 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   Packs? packs;
 
   @override
+  Listenable? get news => _engine?.sync;
+
+  @override
   Future<Uri> find() async {
     try {
       _engine ??= await _open();
@@ -99,6 +109,7 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
       keys: SecureKeys(),
       voice: voice,
       ears: ears,
+      meeting: Meeting.built,
     );
     await engine.open();
     return engine;

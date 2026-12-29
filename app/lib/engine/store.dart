@@ -22,6 +22,60 @@ create table made (
 create index made_by_kind on made (enrolment_id, kind, created_at desc);
 ''';
 
+/// For sync, which `Sync` turns on by adding the one row of `sync`. From then on every change of
+/// what the devices share leaves a note in `outbox`: which row it was, when, and whether it is gone.
+/// Rows whose own number means nothing on another device have a `sid`.
+final _syncTables = [
+  'alter table learning_event add column sid text;',
+  'alter table practice_log add column sid text;',
+  'create unique index event_sid on learning_event (sid);',
+  'create unique index log_sid on practice_log (sid);',
+  '''
+create table sync (
+  id int primary key check (id = 1), seen int not null, devices int not null default 1,
+  synced_at int);
+create table outbox (
+  kind text not null, key text not null, gone int not null default 0, at int not null,
+  n int not null default 1, primary key (kind, key));
+''',
+  _noted('insert', 'attempt', 'attempt', 'new.id'),
+  _noted('insert', 'learning_event', 'event', 'new.sid', when: 'new.attempt_id is null', sid: true),
+  _noted('delete', 'learning_event', 'event', 'old.sid', when: 'old.sid is not null'),
+  _noted('insert', 'practice_log', 'log', 'new.sid', sid: true),
+  for (final how in const ['insert', 'update']) ...[
+    _noted(how, 'enrolment', 'course', 'new.course_id'),
+    _noted(how, 'card', 'card', "course_id || '|' || new.target", of: 'new.enrolment_id'),
+    _noted(how, 'made', 'made', 'new.id'),
+  ],
+  _noted('delete', 'card', 'card', "course_id || '|' || old.target", of: 'old.enrolment_id'),
+  _noted('update', 'preference', 'me', "'me'"),
+  _noted('update', 'profile', 'me', "'me'", when: 'new.display_name <> old.display_name'),
+].join('\n');
+
+/// Notes a change of [table]. With [of], [key] is made from the course of that enrolment. With
+/// [sid], the new row gets its own first.
+String _noted(
+  String how,
+  String table,
+  String kind,
+  String key, {
+  String when = 'true',
+  String? of,
+  bool sid = false,
+}) {
+  const now = "cast(unixepoch('subsec') * 1000000 as int)";
+  final named = sid ? '(select sid from $table where id = new.id)' : key;
+  return '''
+create trigger ${table}_${how}_noted after $how on $table
+when exists (select 1 from sync) and $when begin
+  ${sid ? 'update $table set sid = coalesce(sid, lower(hex(randomblob(16)))) where id = new.id;' : ''}
+  insert into outbox (kind, key, gone, at)
+  select '$kind', $named, ${how == 'delete' ? 1 : 0}, $now
+  ${of == null ? '' : 'from enrolment e where e.id = $of'} ${of == null ? 'where true' : ''}
+  on conflict (kind, key) do update set gone = excluded.gone, at = excluded.at, n = n + 1;
+end;''';
+}
+
 const _schema = '''
 create table profile (
   id text primary key, display_name text not null, interface_language text not null default 'en',
@@ -132,7 +186,8 @@ class Store {
       if (_db.userVersion == 0) _db.execute(_schema);
       if (_db.userVersion == 1) _db.execute(_manyLanguages);
       if (_db.userVersion case 1 || 2) _db.execute(_startByUnit);
-      _db.userVersion = 3;
+      if (_db.userVersion < 4) _db.execute(_syncTables);
+      _db.userVersion = 4;
     });
   }
 

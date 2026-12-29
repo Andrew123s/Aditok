@@ -12,6 +12,7 @@ import 'package:aditok/server.dart';
 import 'package:aditok/session.dart';
 import 'package:aditok/sound.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart' show Listenable;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' show Navigator, NavigatorState, Scrollable;
 import 'package:http/http.dart' as http;
@@ -291,6 +292,9 @@ class PhoneServer implements Server, TokenStore {
 
   @override
   final Packs? packs;
+
+  @override
+  Listenable get news => engine.sync;
 
   @override
   bool get isOwn => true;

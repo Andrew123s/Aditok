@@ -15,6 +15,7 @@ import 'library.dart';
 import 'progress.dart';
 import 'spacing.dart';
 import 'store.dart';
+import 'sync.dart';
 import 'tutor.dart';
 import 'voice.dart';
 
@@ -42,8 +43,16 @@ class Engine extends http.BaseClient {
     this.voice,
     this._ears,
     Spacing? spacing,
+    Meeting? meeting,
   }) : _spacing = spacing ?? Spacing(),
-       _gateway = Gateway(http);
+       _gateway = Gateway(http),
+       sync = Sync(
+         store,
+         http,
+         meeting,
+         () => _keys.read('sync'),
+         (token) => _keys.write('sync', token),
+       );
 
   final Store store;
 
@@ -57,6 +66,9 @@ class Engine extends http.BaseClient {
   final KeyRing _keys;
   final Gateway _gateway;
   final Spacing _spacing;
+
+  /// Tells its listeners when something from another device has arrived.
+  final Sync sync;
   late final _progress = Progress(store);
 
   /// The open courses. All of them share one record, one voice and one gateway.
@@ -68,6 +80,7 @@ class Engine extends http.BaseClient {
     await _useKeys();
     final id = store.row('select course_id from profile')?['course_id'];
     if (id != null) _current = await _desk(id);
+    sync.soon(changed: true);
   }
 
   Future<void> _useKeys() async => _gateway.use(
@@ -104,6 +117,7 @@ class Engine extends http.BaseClient {
     Object? reply;
     try {
       reply = await _answer(_Asked(request));
+      sync.soon(changed: request.method != 'GET');
     } on Refusal catch (refusal) {
       status = refusal.status;
       reply = {'code': refusal.code};
@@ -140,6 +154,10 @@ class Engine extends http.BaseClient {
         return _restore(body);
       case ['GET', 'abilities']:
         return _abilities;
+      case ['GET', 'sync']:
+        return sync.status;
+      case ['POST', 'sync', 'join']:
+        return _joinDevices(body['code']);
     }
     final learner = store.row('select id from profile')?['id'] as String?;
     if (learner == null) throw const Refusal(401, 'no_profile');
@@ -152,6 +170,8 @@ class Engine extends http.BaseClient {
         return enrolment;
       });
     }
+    if (asked.path case [_, 'sync' || 'friends', ...]) return _together(asked.path, body);
+    if (asked.path case ['DELETE', 'me']) await sync.leave(everything: true);
     if (asked.path case [_, 'me', ...] || ['POST', 'reports']) {
       return store.change(() => _record(asked, body, learner));
     }
@@ -207,7 +227,51 @@ class Engine extends http.BaseClient {
     return store.change(() => _study(asked, body, desk));
   }
 
-  /// Takes a backup file in place of the record that is here.
+  /// Brings this device to the learner's others. A new device needs no introduction: the name and
+  /// everything else come from there.
+  Future<Object?> _joinDevices(String code) async {
+    await sync.join(code, () {
+      if (!hasLearner) store.change(() => _join(const {'display_name': '?'}));
+    });
+    _desks.clear();
+    _current = null;
+    await open();
+    return sync.status;
+  }
+
+  /// Sync and friends, as a member.
+  Future<Object?> _together(List<String> path, Row body) async {
+    switch (path) {
+      case ['POST', 'sync']:
+        return {'recovery': await sync.start(_me['display_name'])};
+      case ['DELETE', 'sync']:
+        await sync.leave(everything: body['everything'] ?? false);
+        return sync.status;
+      case ['POST', 'sync', 'now']:
+        await sync.now();
+        return sync.status;
+      case ['POST', 'sync', 'invite']:
+        return sync.askAsMember('sync_invite');
+      case ['POST', 'sync', 'recovery']:
+        return sync.askAsMember('sync_recovery');
+      case ['GET', 'friends']:
+        // The score should count what was done a moment ago.
+        await sync.now();
+        return sync.askAsMember('friends');
+      case ['PUT', 'friends']:
+        return sync.askAsMember('friends_on', {'name': body['name']});
+      case ['DELETE', 'friends']:
+        return sync.askAsMember('friends_off');
+      case ['POST', 'friends']:
+        return sync.askAsMember('friend_add', {'code': body['code']});
+      case ['POST', 'friends', final id]:
+        return sync.askAsMember('friend_answer', {'id': int.parse(id), 'yes': body['yes']});
+    }
+    throw const Refusal(404, 'not_found');
+  }
+
+  /// Takes a backup file in place of the record that is here. Sync ends on this device first, or
+  /// what the other devices have would come back.
   Future<Object?> _restore(Row backup) async {
     try {
       store.restore(backup);
@@ -216,6 +280,7 @@ class Engine extends http.BaseClient {
     } catch (_) {
       throw const Refusal(422, 'bad_backup');
     }
+    await sync.leave(everything: false);
     _desks.clear();
     _current = null;
     await open();

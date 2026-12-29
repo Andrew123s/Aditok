@@ -88,6 +88,8 @@ class Session extends ChangeNotifier {
       api.base = await server.find();
       packs?.removeListener(_packsChanged);
       packs?.addListener(_packsChanged);
+      server.news?.removeListener(_newsCame);
+      server.news?.addListener(_newsCame);
       api.token = await tokens.saved();
       if (api.token == null) {
         stage = Stage.signedOut;
@@ -119,6 +121,44 @@ class Session extends ChangeNotifier {
     can = Abilities(await api.call('GET', '/abilities'));
     notifyListeners();
   }
+
+  /// Counts what came from other devices, so that the page on the screen is read again.
+  int news = 0;
+
+  Future<void> _newsCame() async {
+    if (stage != Stage.ready) return;
+    _use(await api.call('GET', '/me') as Json);
+    await _loadStudy();
+    news++;
+    notifyListeners();
+  }
+
+  // Together with other devices and other people
+
+  Future<Json> together() async => await api.call('GET', '/sync') as Json;
+
+  /// Returns the recovery code.
+  Future<String> startSync() async => (await api.call('POST', '/sync'))['recovery'];
+
+  Future<void> joinSync(String code) async {
+    await api.call('POST', '/sync/join', {'code': code});
+    await start();
+  }
+
+  Future<String> inviteDevice() async => (await api.call('POST', '/sync/invite'))['code'];
+  Future<String> newRecovery() async => (await api.call('POST', '/sync/recovery'))['recovery'];
+  Future<Json> syncNow() async => await api.call('POST', '/sync/now') as Json;
+  Future<Json> leaveSync({bool everything = false}) async =>
+      await api.call('DELETE', '/sync', {'everything': everything}) as Json;
+
+  Future<Friends> friends() async => Friends(await api.call('GET', '/friends'));
+  Future<Friends> showToFriends(String name) async =>
+      Friends(await api.call('PUT', '/friends', {'name': name}));
+  Future<Friends> leaveFriends() async => Friends(await api.call('DELETE', '/friends'));
+  Future<Friends> addFriend(String code) async =>
+      Friends(await api.call('POST', '/friends', {'code': code}));
+  Future<Friends> answerFriend(int id, {required bool yes}) async =>
+      Friends(await api.call('POST', '/friends/$id', {'yes': yes}));
 
   Future<void> _load() async {
     final me = await api.call('GET', '/me') as Json;

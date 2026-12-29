@@ -86,7 +86,7 @@ class _ShellState extends State<Shell> {
 
   Widget _frame(BuildContext context, bool wide) {
     final p = Palette.of(context);
-    final key = ValueKey((_area, _visit)), session = widget.session;
+    final key = ValueKey((_area, _visit, widget.session.news)), session = widget.session;
     final page = switch (_area) {
       Area.home => HomeScreen(key: key, session: session),
       Area.learn => LearnScreen(key: key, session: session),

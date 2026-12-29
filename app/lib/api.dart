@@ -46,6 +46,16 @@ const _wording = {
   'too_long': 'That recording is too long. Try a shorter answer.',
   'key_refused': 'The service did not accept this key. Copy it again and check that it is whole.',
   'no_internet': 'The service did not answer. Check your internet connection.',
+  'sync_not_now': 'Sync does not work at the moment. Everything is safe on this device.',
+  'sync_unknown':
+      'This device is no longer part of your sync. Everything is still here. You can join again.',
+  'sync_is_off': 'Turn on sync first.',
+  'sync_full': 'There is no more room for sync at the moment. Everything is safe on this device.',
+  'wrong_code': 'This code does not work. Check it, or make a new one.',
+  'too_many_tries': 'That was tried too often. Wait an hour, then try again.',
+  'own_code': 'This is your own code. Ask your friend for theirs.',
+  'bad_name': 'Write a name with at most 40 letters.',
+  'too_many_friends': 'You have reached 100 friends.',
 };
 
 class Api {
@@ -708,3 +718,37 @@ class ExamResult {
 
 /// An extra lesson that an AI made. [made] is what to remove it by.
 typedef ExtraLesson = ({String id, String title, String made});
+
+/// The learner among their friends. Without a code they have not turned friends on.
+class Friends {
+  Friends(Json j)
+    : name = j['name'],
+      code = j['code'],
+      week = j['week'],
+      all = [for (final x in j['friends']) Friend(x)];
+
+  final String name;
+  final String? code;
+  final int week;
+  final List<Friend> all;
+
+  /// Friends who said yes and the learner, best week first.
+  List<({String name, int week, Friend? friend})> get ranked => [
+    (name: name, week: week, friend: null),
+    for (final f in all)
+      if (f.state == 'friend') (name: f.name, week: f.week!, friend: f),
+  ]..sort((a, b) => b.week != a.week ? b.week - a.week : a.name.compareTo(b.name));
+}
+
+class Friend {
+  Friend(Json j) : id = j['id'], name = j['name'], state = j['state'], week = j['week'];
+
+  final int id;
+  final String name;
+
+  /// `friend`, `asked` when the learner waits for an answer, `asks` when the other one does.
+  final String state;
+
+  /// This week's points. Null until both said yes.
+  final int? week;
+}

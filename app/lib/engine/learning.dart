@@ -30,6 +30,43 @@ Known estimate(List<Evidence> events) {
   );
 }
 
+/// Works out again how well an item is known, from everything that was seen of it.
+void rebuild(Store store, String enrolment, String item) {
+  final events = store.rows(
+    'select success, weight, source_kind, occurred_at from learning_event '
+    'where enrolment_id = ? and item_id = ? order by occurred_at, id',
+    [enrolment, item],
+  );
+  if (events.isEmpty) {
+    store.run('delete from item_state where enrolment_id = ? and item_id = ?', [enrolment, item]);
+    return;
+  }
+  final state = estimate([
+    for (final e in events)
+      (
+        success: e['success'],
+        weight: (e['weight'] as num).toDouble(),
+        source: e['source_kind'],
+        at: e['occurred_at'],
+      ),
+  ]);
+  store.insert(
+    'item_state',
+    {
+      'enrolment_id': enrolment,
+      'item_id': item,
+      'mastery': state.mastery,
+      'confidence': state.confidence,
+      'status': state.status,
+      'last_seen_at': state.last,
+    },
+    otherwise:
+        'on conflict (enrolment_id, item_id) do update set mastery = excluded.mastery, '
+        'confidence = excluded.confidence, status = excluded.status, '
+        'last_seen_at = excluded.last_seen_at',
+  );
+}
+
 const _kinds = {
   'listening': ['listen', 'dictate', 'hear'],
   'reading': ['read', 'sign'],
@@ -237,7 +274,7 @@ class Learning {
       'weight': weight,
       'occurred_at': at,
     });
-    _rebuild(enrolment, item);
+    rebuild(_store, enrolment, item);
   }
 
   /// Takes back the latest mistake counted against something, because it was none.
@@ -248,46 +285,7 @@ class Learning {
       "where enrolment_id = ? and item_id = ? and source_kind = 'speaking' and not success)",
       [here, item],
     );
-    _rebuild(here, item);
-  }
-
-  void _rebuild(String enrolment, String item) {
-    final events = _store.rows(
-      'select success, weight, source_kind, occurred_at from learning_event '
-      'where enrolment_id = ? and item_id = ? order by id',
-      [enrolment, item],
-    );
-    if (events.isEmpty) {
-      _store.run('delete from item_state where enrolment_id = ? and item_id = ?', [
-        enrolment,
-        item,
-      ]);
-      return;
-    }
-    final state = estimate([
-      for (final e in events)
-        (
-          success: e['success'],
-          weight: (e['weight'] as num).toDouble(),
-          source: e['source_kind'],
-          at: e['occurred_at'],
-        ),
-    ]);
-    _store.insert(
-      'item_state',
-      {
-        'enrolment_id': enrolment,
-        'item_id': item,
-        'mastery': state.mastery,
-        'confidence': state.confidence,
-        'status': state.status,
-        'last_seen_at': state.last,
-      },
-      otherwise:
-          'on conflict (enrolment_id, item_id) do update set mastery = excluded.mastery, '
-          'confidence = excluded.confidence, status = excluded.status, '
-          'last_seen_at = excluded.last_seen_at',
-    );
+    rebuild(_store, here, item);
   }
 
   /// What went wrong lately and is not firm yet.
