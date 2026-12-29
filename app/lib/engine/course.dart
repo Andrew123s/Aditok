@@ -41,6 +41,26 @@ class CourseInfo {
 class Course {
   factory Course.read(String text) => Course._(_whole(jsonDecode(text) as Row));
 
+  /// Reads a course file. Some hold only what differs from another course, which is read first.
+  static Future<Course> open(String file, Future<String> Function(String file) read) async {
+    final j = jsonDecode(await read(file)) as Row;
+    if (j['like'] == null) return Course._(_whole(j));
+    return Course._(_whole(_changed(jsonDecode(await read(j['like'])), j['change']) as Row));
+  }
+
+  /// A list holds a new value. A map holds what changes in some places of an object or a list.
+  static Object? _changed(Object? old, Object? change) {
+    if (change is List) return change.single;
+    for (final MapEntry(:key, :value) in (change as Map<String, dynamic>).entries) {
+      if (old is List) {
+        old[int.parse(key)] = _changed(old[int.parse(key)], value);
+      } else {
+        (old as Map)[key] = _changed(old[key], value);
+      }
+    }
+    return old;
+  }
+
   /// The files leave out the ids of activities, which take much room. This works them out again,
   /// always the same ones, because a learner's answers are stored under them.
   static Row _whole(Row j) {

@@ -3,6 +3,7 @@
 import json
 import re
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -11,6 +12,23 @@ from aditok.courses import LANGUAGES, LEVELS, build, every, german, openings, re
 from aditok.readings import readings
 
 APP = Path(__file__).parents[2] / "app" / "assets" / "course"
+
+
+def opened(file: str) -> Any:
+    """A course file as the app opens it."""
+    held = json.loads((APP / file).read_text(encoding="utf-8"))
+    return changed(opened(held["like"]), held["change"]) if "like" in held else held
+
+
+def changed(old: Any, change: Any) -> Any:
+    if isinstance(change, list):
+        return change[0]
+    for key, value in change.items():
+        place = int(key) if isinstance(old, list) else key
+        old[place] = changed(old[place], value)
+    return old
+
+
 SCRIPTS = {
     "ja": "\u3040-\u30ff\u4e00-\u9fff",
     "ko": "\uac00-\ud7a3",
@@ -46,7 +64,7 @@ def test_a_course_is_whole_and_in_the_app(code, base):
         assert {"choose", "build", "type"} <= kinds, unit["key"]
         if unit["cefr"] != "Pre-A1":
             assert {"listen", "read"} <= kinds, unit["key"]
-    packed = json.loads((APP / f"{course['key']}.json").read_text(encoding="utf-8"))
+    packed = opened(f"{course['key']}.json")
     assert packed["id"] == str(stable_id(course["key"]))
     assert [u["title"] for u in packed["units"]] == [u["title"] for u in course["units"]]
     exercises = [a for u in course["units"] for x in u["lessons"] for a in x["activities"]]

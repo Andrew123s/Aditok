@@ -81,7 +81,7 @@ class Engine extends http.BaseClient {
     return _desks[id] ??= () async {
       try {
         return _Desk(
-          Course.read(await _read(info.file)),
+          await Course.open(info.file, _read),
           store,
           _spacing,
           _progress,

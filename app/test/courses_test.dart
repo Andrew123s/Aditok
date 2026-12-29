@@ -79,7 +79,7 @@ void main() {
 
   for (final info in shelf) {
     test('${info.file}: every level can be the start, and right answers count', () async {
-      final course = Course.read(File('assets/course/${info.file}').readAsStringSync());
+      final course = await Course.open(info.file, readCourseFile);
       expect(course.id, info.id);
       final learner = Learner();
       await learner.join();
@@ -128,7 +128,7 @@ void main() {
   }
 
   test('Arabic words in an English explanation keep their places', () async {
-    final arabic = Course.read(await readCourseFile(find('ar').file));
+    final arabic = await Course.open(find('ar').file, readCourseFile);
     final lesson = arabic.lessons.firstWhere((x) => x.title == 'Verbs that change in the middle');
     expect(lesson.intro['text'], contains('\u2068قام\u2069 becomes \u2068قمت\u2069, \u2068نام'));
   });
@@ -136,7 +136,7 @@ void main() {
   test('each language keeps its own progress, words and history', () async {
     final learner = Learner();
     await learner.join();
-    final french = Course.read(await readCourseFile(find('fr').file));
+    final french = await Course.open(find('fr').file, readCourseFile);
     await learner.choose(find('fr'), level: 'B1');
     final lesson = french.units.firstWhere((u) => u.cefr == 'B1').lessons.first;
     for (final a in lesson.activities) {
@@ -178,7 +178,7 @@ void main() {
     final learner = Learner();
     await learner.join();
     await learner.choose(find('es'), level: 'C1');
-    final spanish = Course.read(await readCourseFile(find('es').file));
+    final spanish = await Course.open(find('es').file, readCourseFile);
     final lesson = spanish.units.firstWhere((u) => u.cefr == 'C1').lessons.first;
     for (final a in lesson.activities) {
       await learner.submit(a, (a.body['answer'] as List).cast());
@@ -195,7 +195,7 @@ void main() {
     final learner = Learner();
     await learner.join();
     await learner.choose(find('it'));
-    final italian = Course.read(await readCourseFile(find('it').file));
+    final italian = await Course.open(find('it').file, readCourseFile);
     final questions = (await learner.ask('GET', '/placement'))['questions'] as List;
     String right(dynamic q) => italian.byVersion[q['version_id']]!.body['answer'][0];
     final b2 = italian.units.firstWhere((u) => u.cefr == 'B2').position;

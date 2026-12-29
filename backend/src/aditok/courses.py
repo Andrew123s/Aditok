@@ -549,8 +549,23 @@ def every() -> list[tuple[str, str | None]]:
     return bases + [("en", code) for code, _ in bases if "en" in present]
 
 
+def change(old: Any, new: Any) -> Any:
+    """What makes `old` into `new`: 0 for nothing, [value] for another value, and for an object or
+    a list of the same shape only the places that change. The app puts it together again."""
+    if type(old) is type(new):
+        if old == new:
+            return 0
+        if isinstance(old, dict) and old.keys() == new.keys():
+            return {k: c for k in old if (c := change(old[k], new[k])) != 0}
+        if isinstance(old, list) and len(old) == len(new):
+            pairs = enumerate(zip(old, new, strict=True))
+            return {str(n): c for n, (a, b) in pairs if (c := change(a, b)) != 0}
+    return [new]
+
+
 def main() -> None:
     problems: list[str] = []
+    first: tuple[str, Any] | None = None
     out = None if sys.argv[1:] == ["--check"] else Path(sys.argv[1])
     listed = []
     for code, base in every():
@@ -577,7 +592,13 @@ def main() -> None:
             | {"units": len(course["units"]), "file": f"{course['key']}.json"}
         )
         if out:
-            text = json.dumps(small(written), ensure_ascii=False, separators=(",", ":"))
+            whole = json.loads(json.dumps(small(written)))
+            # The English courses share their English texts, so all but one hold only what differs.
+            if base and first:
+                whole = {"like": first[0], "change": change(first[1], whole)}
+            elif base:
+                first = (f"{course['key']}.json", whole)
+            text = json.dumps(whole, ensure_ascii=False, separators=(",", ":"))
             (out / f"{course['key']}.json").write_text(text + "\n", encoding="utf-8")
         print(f"{course['key']}: {len(course['units'])} units, {', '.join(levels)}")
     if out:

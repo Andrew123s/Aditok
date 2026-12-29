@@ -239,7 +239,7 @@ void main() {
       final me = Learner();
       await me.join();
       await me.choose(course, level: 'B1');
-      final own = Course.read(await readCourseFile(course.file));
+      final own = await Course.open(course.file, readCourseFile);
       final info = await me.ask('GET', '/exam'), mock = info['mocks'][0];
       final kinds = {for (final t in mock['tasks']) t['kind']};
       expect(kinds, {
@@ -278,7 +278,7 @@ void main() {
     final me = Learner(), course = find('de');
     await me.join();
     await me.choose(course, level: 'B1');
-    final own = Course.read(await readCourseFile(course.file));
+    final own = await Course.open(course.file, readCourseFile);
     final mock = (await me.ask('GET', '/exam'))['mocks'][0];
     expect(
       [for (final t in mock['tasks']) t['kind']],
