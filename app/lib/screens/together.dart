@@ -15,10 +15,10 @@ String inGroups(String code, int size) => [
 ].join(' ');
 
 /// Runs what a button starts, and says what went wrong.
-mixin _Working<T extends StatefulWidget> on State<T> {
+mixin Working<T extends StatefulWidget> on State<T> {
   bool busy = false;
   String? note;
-  final _noted = GlobalKey();
+  final noted = GlobalKey();
 
   Future<void> run(Future<String?> Function() work) async {
     setState(() {
@@ -41,7 +41,7 @@ mixin _Working<T extends StatefulWidget> on State<T> {
   void say(String? words) {
     setState(() => note = words);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (_noted.currentContext case final BuildContext place when place.mounted) {
+      if (noted.currentContext case final BuildContext place when place.mounted) {
         Scrollable.ensureVisible(
           place,
           alignment: 0.5,
@@ -120,6 +120,32 @@ class _EnterCodeState extends State<_EnterCode> {
   );
 }
 
+/// Friends and the exchange need sync, because what one writes has to get to the other.
+class NeedsSync extends StatelessWidget {
+  const NeedsSync(this.why, {super.key, required this.session, required this.after});
+
+  final String why;
+  final Session session;
+  final VoidCallback after;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Text(why),
+      const SizedBox(height: 14),
+      AditokButton(
+        'Turn on sync',
+        look: ButtonLook.learn,
+        onPressed: () async {
+          await Nav.of(context).show(SyncScreen(session: session));
+          after();
+        },
+      ),
+    ],
+  );
+}
+
 /// Shown before anything is sent: what is shared and what is not.
 class _WhatIsShared extends StatelessWidget {
   const _WhatIsShared();
@@ -159,7 +185,7 @@ class JoinScreen extends StatefulWidget {
   State<JoinScreen> createState() => _JoinScreenState();
 }
 
-class _JoinScreenState extends State<JoinScreen> with _Working {
+class _JoinScreenState extends State<JoinScreen> with Working {
   void _join(String code) => run(() async {
     final navigator = Navigator.of(context);
     await widget.session.joinSync(code);
@@ -178,7 +204,7 @@ class _JoinScreenState extends State<JoinScreen> with _Working {
       ),
       const SizedBox(height: 18),
       _EnterCode(hint: 'The code', label: 'Bring my progress here', busy: busy, done: _join),
-      if (note != null) Note(key: _noted, note!),
+      if (note != null) Note(key: noted, note!),
       const SizedBox(height: 18),
       const _WhatIsShared(),
     ],
@@ -194,7 +220,7 @@ class SyncScreen extends StatefulWidget {
   State<SyncScreen> createState() => _SyncScreenState();
 }
 
-class _SyncScreenState extends State<SyncScreen> with _Working {
+class _SyncScreenState extends State<SyncScreen> with Working {
   late Future<Json> _status = widget.session.together();
   String? _invited, _recovery;
   bool _ending = false;
@@ -277,7 +303,7 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
           children: status['on'] ? _on(context, status) : _off(context),
         ),
       ),
-      if (note != null) Note(key: _noted, note!),
+      if (note != null) Note(key: noted, note!),
     ],
   );
 
@@ -297,7 +323,7 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
     return [
       if (_recovery != null) ...[
         Panel(
-          key: note == null ? _noted : null, // or it is out of sight on a small screen
+          key: note == null ? noted : null, // or it is out of sight on a small screen
           color: p.rose,
           raised: true,
           child: Column(
@@ -375,7 +401,7 @@ class _SyncScreenState extends State<SyncScreen> with _Working {
         IconRow(
           tile: IconTile(Icons.delete_outline_rounded, color: p.rose),
           title: 'Stop and delete the copy',
-          detail: 'Ends sync and friends on all devices',
+          detail: 'Ends sync, friends and the exchange on all devices',
           onTap: busy ? null : () => setState(() => _ending = true),
         ),
       ]),
@@ -417,7 +443,7 @@ class FriendsScreen extends StatefulWidget {
   State<FriendsScreen> createState() => _FriendsScreenState();
 }
 
-class _FriendsScreenState extends State<FriendsScreen> with _Working {
+class _FriendsScreenState extends State<FriendsScreen> with Working {
   late Future<({Friends? friends})> _found = _load();
   late final _name = TextEditingController(text: widget.session.name);
 
@@ -452,28 +478,21 @@ class _FriendsScreenState extends State<FriendsScreen> with _Working {
         builder: (context, found) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: switch (found.friends) {
-            null => _needsSync(context),
+            null => [
+              NeedsSync(
+                'To compare points with friends, turn on sync first. Both are free.',
+                session: widget.session,
+                after: () => mounted ? _again() : null,
+              ),
+            ],
             Friends(code: null) => _off(context),
             final friends => _on(context, friends),
           },
         ),
       ),
-      if (note != null) Note(key: _noted, note!),
+      if (note != null) Note(key: noted, note!),
     ],
   );
-
-  List<Widget> _needsSync(BuildContext context) => [
-    const Text('To compare points with friends, turn on sync first. Both are free.'),
-    const SizedBox(height: 14),
-    AditokButton(
-      'Turn on sync',
-      look: ButtonLook.learn,
-      onPressed: () async {
-        await Nav.of(context).show(SyncScreen(session: widget.session));
-        if (mounted) _again();
-      },
-    ),
-  ];
 
   List<Widget> _off(BuildContext context) => [
     const Text(

@@ -2,42 +2,12 @@
 
 import re
 from datetime import UTC, date, datetime, timedelta
-from pathlib import Path
 
 import psycopg
 import pytest
 from psycopg.types.json import Jsonb
 
-SCRIPT = Path(__file__).parents[1] / "sync" / "0001_sync.sql"
 NOW = datetime.now(UTC) - timedelta(minutes=5)
-
-
-@pytest.fixture(scope="module")
-def db(database):
-    with psycopg.connect(database, autocommit=True) as conn:
-        conn.execute("drop schema if exists aditok cascade")
-        if not conn.execute("select 1 from pg_roles where rolname = 'anon'").fetchone():
-            conn.execute("create role anon nologin")
-        conn.execute("grant usage on schema public to anon")  # as on Supabase
-        conn.execute(SCRIPT.read_text())
-        conn.execute("set role anon")
-        yield conn
-
-
-@pytest.fixture(autouse=True)
-def fresh(db):
-    db.execute("reset role")
-    db.execute("truncate aditok.tries, aditok.account cascade")
-    db.execute("set role anon")
-
-
-@pytest.fixture
-def call(db):
-    def call(name, *args):
-        marks = ", ".join(["%s"] * len(args))
-        return db.execute(f"select public.{name}({marks})", args).fetchone()[0]
-
-    return call
 
 
 @pytest.fixture

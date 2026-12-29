@@ -56,6 +56,15 @@ const _wording = {
   'own_code': 'This is your own code. Ask your friend for theirs.',
   'bad_name': 'Write a name with at most 40 letters.',
   'too_many_friends': 'You have reached 100 friends.',
+  'adults_only': 'The exchange is only for adults of 18 or older.',
+  'bad_languages':
+      'Choose at least one language that you speak well, other than the one you learn.',
+  'exchange_off': 'Join the exchange first.',
+  'exchange_stopped':
+      'You cannot take part in the exchange at the moment, because others have reported you.',
+  'partner_gone': 'This person is not here any more.',
+  'too_many_asked': 'Ten people have not answered you yet. Wait for them, or take a question back.',
+  'message_too_long': 'Write between 1 and 1,000 letters.',
 };
 
 class Api {
@@ -751,4 +760,61 @@ class Friend {
 
   /// This week's points. Null until both said yes.
   final int? week;
+}
+
+/// What others see of a learner in the language exchange.
+class Person {
+  Person(Json j)
+    : id = j['id'],
+      name = j['name'],
+      speaks = [...(j['speaks'] as List).cast<String>()],
+      learns = j['learns'],
+      level = j['level'],
+      topics = [...(j['topics'] as List).cast<String>()];
+
+  final int id;
+  final String name, learns, level;
+  final List<String> speaks, topics;
+}
+
+class Chat {
+  Chat(Json j)
+    : person = Person(j),
+      state = j['state'],
+      last = j['last'],
+      lastMine = j['last_mine'] ?? false,
+      unread = j['unread'];
+
+  final Person person;
+
+  /// `partner`, `asked` when the learner waits for an answer, `asks` when the other one does.
+  final String state;
+  final String? last;
+  final bool lastMine;
+  final int unread;
+}
+
+class Exchange {
+  Exchange(Json j)
+    : me = j['me'] == null ? null : Person(j['me']),
+      stopped = j['stopped'],
+      chats = [for (final x in j['chats']) Chat(x)];
+
+  /// Null while the learner does not take part.
+  final Person? me;
+  final bool stopped;
+  final List<Chat> chats;
+}
+
+class Message {
+  Message(Json j)
+    : id = j['id'],
+      mine = j['mine'],
+      text = j['text'],
+      at = DateTime.parse(j['at']).toLocal();
+
+  final int id;
+  final bool mine;
+  final String text;
+  final DateTime at;
 }

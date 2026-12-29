@@ -164,6 +164,49 @@ class Session extends ChangeNotifier {
   Future<Friends> answerFriend(int id, {required bool yes}) async =>
       Friends(await api.call('POST', '/friends/$id', {'yes': yes}));
 
+  Future<Exchange> exchange() async => Exchange(await api.call('GET', '/exchange'));
+  Future<Exchange> joinExchange({
+    required String name,
+    required List<String> speaks,
+    required List<String> topics,
+    required bool adult,
+  }) async => Exchange(
+    await api.call('PUT', '/exchange', {
+      'name': name,
+      'speaks': speaks,
+      'learns': study.code,
+      'level': study.level,
+      'topics': topics,
+      'adult': adult,
+    }),
+  );
+  Future<Exchange> leaveExchange() async => Exchange(await api.call('DELETE', '/exchange'));
+  Future<List<Person>> findPeople() async => [
+    for (final x in (await api.call('GET', '/exchange/people'))['people']) Person(x),
+  ];
+  Future<Exchange> askPerson(int id) async =>
+      Exchange(await api.call('POST', '/exchange/people/$id'));
+
+  /// Yes to somebody who asked, or the end of a chat for good.
+  Future<Exchange> answerPerson(int id, {required bool yes}) async =>
+      Exchange(await api.call('POST', '/exchange/chats/$id', {'yes': yes}));
+  Future<List<Message>> messages(int id, {required int after}) async => [
+    for (final x in (await api.call('GET', '/exchange/chats/$id?after=$after'))['messages'])
+      Message(x),
+  ];
+
+  /// The same [key] again does not write the message twice.
+  Future<void> sendMessage(int id, {required String key, required String text}) =>
+      api.call('POST', '/exchange/chats/$id/messages', {'key': key, 'text': text});
+  Future<void> reportPerson(int id, {required String reason, required String note}) =>
+      api.call('POST', '/exchange/chats/$id/report', {'reason': reason, 'note': note});
+  Future<List<Line>> openers(List<String> topics) async => [
+    for (final x in (await api.call('POST', '/exchange/help/ideas', {'topics': topics}))['openers'])
+      Line(x),
+  ];
+  Future<TextFeedback> checkDraft(String text) async =>
+      TextFeedback(await api.call('POST', '/exchange/help/check', {'text': text}));
+
   Future<void> _load() async {
     final me = await api.call('GET', '/me') as Json;
     _use(me);

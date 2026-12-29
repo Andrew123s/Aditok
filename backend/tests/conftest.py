@@ -1,5 +1,6 @@
 import os
 from datetime import UTC, datetime
+from pathlib import Path
 from uuid import uuid4
 
 import psycopg
@@ -78,3 +79,33 @@ def learner(client):
 @pytest.fixture
 def new_learner(client):
     return lambda name="Ben": Learner(client, name)
+
+
+@pytest.fixture(scope="session")
+def sync_database(database):
+    """The functions of the sync service, for a caller who may do no more than the app."""
+    with psycopg.connect(database, autocommit=True) as conn:
+        conn.execute("drop schema if exists aditok cascade")
+        if not conn.execute("select 1 from pg_roles where rolname = 'anon'").fetchone():
+            conn.execute("create role anon nologin")
+        conn.execute("grant usage on schema public to anon")  # as on Supabase
+        for script in sorted((Path(__file__).parents[1] / "sync").glob("*.sql")):
+            conn.execute(script.read_text())
+        yield conn
+
+
+@pytest.fixture
+def db(sync_database):
+    sync_database.execute("reset role")
+    sync_database.execute("truncate aditok.tries, aditok.report, aditok.account cascade")
+    sync_database.execute("set role anon")
+    return sync_database
+
+
+@pytest.fixture
+def call(db):
+    def call(name, *args):
+        marks = ", ".join(["%s"] * len(args))
+        return db.execute(f"select public.{name}({marks})", args).fetchone()[0]
+
+    return call

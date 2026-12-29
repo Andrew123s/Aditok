@@ -7,6 +7,7 @@ import '../parts.dart';
 import '../reminders.dart';
 import '../session.dart';
 import '../theme.dart';
+import 'exchange.dart';
 import 'keys.dart';
 import 'languages.dart';
 import 'nav.dart';
@@ -197,6 +198,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
               title: 'Friends',
               detail: 'Compare the points of the week',
               onTap: () => nav.show(FriendsScreen(session: session)),
+            ),
+            IconRow(
+              tile: IconTile(Icons.forum_outlined, color: p.mint),
+              title: 'Language exchange',
+              detail: 'Write with somebody who learns your language',
+              onTap: () => nav.show(ExchangeScreen(session: session)),
             ),
           ],
           IconRow(

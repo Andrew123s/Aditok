@@ -50,6 +50,32 @@ void main() {
     }
   });
 
+  test('Mara helps with the language exchange, and nothing of it is kept', () async {
+    final me = Learner(
+      ai: scripted({
+        'openers': (system, _) {
+          expect(system, allOf(contains('French'), contains('food, music'), contains('A2')));
+          return {
+            'openers': [
+              {'target': 'Tu aimes cuisiner ?', 'meaning': 'Do you like cooking?'},
+            ],
+          };
+        },
+      }),
+    );
+    await me.join();
+    await me.choose(find('fr'), level: 'A2');
+    final ideas = await me.ask('POST', '/exchange/help/ideas', {
+      'topics': ['food', 'music'],
+    });
+    expect(ideas['openers'].single['target'], 'Tu aimes cuisiner ?');
+    final before = await me.ask('GET', '/writings');
+    // Without enough models nothing is claimed about the text.
+    final checked = await me.ask('POST', '/exchange/help/check', {'text': 'Je aime le pain.'});
+    expect(checked, containsPair('known', false));
+    expect(await me.ask('GET', '/writings'), before);
+  });
+
   test('another word is looked up in its sentence', () async {
     late String asked;
     final me = Learner(

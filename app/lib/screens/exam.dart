@@ -80,7 +80,7 @@ class _ExamScreenState extends State<ExamScreen> {
                   : IconTile(Icons.record_voice_over_outlined, color: p.rose),
               title: task.title,
               detail: task.writes
-                  ? 'Writing, about ${task.amount} words'
+                  ? 'Writing, about ${task.amount} ${const {'zh', 'ja', 'ko'}.contains(session.study.code) ? 'characters' : 'words'}'
                   : 'Speaking, about ${count(task.amount, 'minute')}, with Mara',
               onTap: _busy
                   ? null

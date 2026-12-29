@@ -46,6 +46,9 @@ final _plan = _fields({
   'situations': _many({'title': _text, 'wish': _text}),
 });
 final _task = _fields({'task': _text});
+final _openers = _fields({
+  'openers': _many({'target': _text, 'meaning': _text}),
+});
 
 const _patience = Duration(seconds: 25);
 const _dataNote =
@@ -592,6 +595,25 @@ class Coach {
     };
     _keep('exam', result);
     return {...result, 'mistakes': mistakes};
+  }
+
+  /// Things to write to an exchange partner. Only the topics leave the device, no message does.
+  Future<Row> openers(List<String> topics) async {
+    final about = topics.isEmpty ? 'everyday life' : topics.join(', ');
+    final reply = await _ask(
+      'openers',
+      'A learner of $_language at level ${_learning.level} (CEFR) writes to a language exchange '
+          'partner, an adult they do not know well. Write three short, friendly questions in '
+          '$_language that open a conversation about: $about. Use words of that level and correct, '
+          'natural $_language. Never ask for an address, a workplace, a phone number, money, '
+          'photos or anything about love or the body. target: the question. meaning: the same in '
+          '${_course.base}.',
+      'Set number ${Random().nextInt(40) + 1} of 40, so that they are not always the same.',
+      _openers,
+      500,
+      careful: true,
+    );
+    return reply.data;
   }
 
   Future<Row> examTask() async {
