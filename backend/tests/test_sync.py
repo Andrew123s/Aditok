@@ -200,3 +200,32 @@ def test_wrong_friends(call, friends):
     assert call("friends_on", ada, "  ") == {"error": "bad_name"}
     assert call("friends_on", ada, " Ada L. ")["name"] == "Ada L."
     assert call("friends", "wrong") == {"error": "sync_unknown"}
+
+
+def test_points_without_sync(call, friends):
+    (ada, ada_code), (ben, _) = friends
+    monday = date.today() - timedelta(days=date.today().weekday())
+    call("friend_add", ben, ada_code)
+    assert call("friends_score", ada, monday, 40)["week"] == 40
+    call("friend_answer", ada, call("friends", ada)["friends"][0]["id"], True)
+    assert call("friends", ben)["friends"][0]["week"] == 40
+    assert call("friends_score", ada, monday, 999_999)["week"] == 14000
+    assert call("friends_score", ada, monday - timedelta(days=7), 50)["week"] == 0
+    # Whoever does not use friends leaves no points here.
+    call("friends_off", ada)
+    call("friends_score", ada, monday, 30)
+    assert call("friends_on", ada, "Ada")["week"] == 0
+    assert call("friends_score", "wrong", monday, 1) == {"error": "sync_unknown"}
+
+
+def test_a_device_that_joins_another_account_leaves_its_own(call, turn):
+    old, other, new = (call("sync_start", name) for name in ("Old", "Other", "New"))
+    second = call("sync_join", other["recovery"])["token"]
+    call("sync_replace", new["token"], old["token"])
+    assert call("sync_join", old["recovery"]) == {"error": "wrong_code"}
+    call("sync_replace", new["token"], second)  # another device still uses that one
+    assert turn(second)["error"] == "sync_unknown"
+    assert turn(other["token"])["devices"] == 1
+    again = call("sync_join", new["recovery"])["token"]
+    call("sync_replace", again, new["token"])
+    assert turn(again)["devices"] == 1

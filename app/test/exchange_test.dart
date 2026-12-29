@@ -16,7 +16,7 @@ import 'sync_test.dart' show Device, MeetingPlace;
 
 final _real = Platform.environment['SYNC_TEST_URL'];
 
-/// Does what backend/sync/0002_exchange.sql does, as far as the pages need it. The rules
+/// Does what the exchange in backend/sync does, as far as the pages need it. The rules
 /// themselves are tested there, and here too when SYNC_TEST_URL is set.
 class ExchangePlace {
   final people = <int, Json>{};
@@ -24,6 +24,7 @@ class ExchangePlace {
   final messages = <(int, String, String)>[]; // sender, key, text
   final sounds = <int, (int, String)>{}; // by message: milliseconds, recording
   final reports = <Json>[];
+  final codes = <String, int>{}; // and who made them
   ({int caller, bool video, bool answered})? call;
   final _parted = <(int, int)>{};
 
@@ -31,10 +32,15 @@ class ExchangePlace {
   bool _new(int a, int b) =>
       ![(a, b), (b, a)].any((x) => asked.containsKey(x) || _parted.contains(x));
 
+  /// Whether somebody speaks a language, or one that somebody else learns.
+  static bool _speaks(Json person, Object wanted) =>
+      [if (wanted is Json) ...(wanted['goals'] as Map).keys else wanted]
+          .any((person['speaks'] as List).contains);
+
   Json answer(String what, int me, Json body) {
     final int other = body['id'] ?? -1;
     switch (what) {
-      case 'exchange_on':
+      case 'exchange_join':
         if (body['adult'] != true) return {'error': 'adults_only'};
         people[me] = {...body..remove('token'), 'id': me};
       case 'exchange_off':
@@ -44,10 +50,27 @@ class ExchangePlace {
         return {
           'people': [
             for (final MapEntry(key: id, value: p) in people.entries)
-              if (id != me && _new(id, me) && (p['speaks'] as List).contains(people[me]!['learns']))
-                p,
+              if (id != me && _new(id, me) && _speaks(p, body['language'] ?? people[me]!))
+                {...p, 'mutual': _speaks(people[me]!, p)},
+          ]..sort((a, b) => a['mutual'] == b['mutual'] ? 0 : (a['mutual'] as bool ? -1 : 1)),
+        };
+      case 'exchange_invites':
+        if (body['make'] == true) codes['CODE000${codes.length + 2}'] = me;
+        codes.remove(body['cancel']);
+        return {
+          'invites': [
+            for (final MapEntry(key: code, value: owner) in codes.entries)
+              if (owner == me) {'code': code, 'until': '2027-01-05T18:00:00Z'},
           ],
         };
+      case 'exchange_enter':
+        final from = codes[body['code']];
+        if (from == null) return {'error': 'wrong_code'};
+        if (from == me) return {'error': 'own_code'};
+        codes.remove(body['code']);
+        asked.remove((me, from));
+        asked[(from, me)] = true;
+        return {...answer('exchange', me, {}), 'met': from};
       case 'exchange_ask':
         asked[(me, other)] = false;
       case 'exchange_answer' || 'exchange_report':
@@ -169,8 +192,13 @@ void main() {
   Future<Device> learner(String name, List<String> speaks, {String learns = 'es'}) async {
     final device = Device(place);
     await device.begin(name, study: learns);
-    await device.session.startSync();
-    await device.session.joinExchange(name: name, speaks: speaks, topics: ['food'], adult: true);
+    await device.session.joinExchange(
+      name: name,
+      speaks: speaks,
+      goals: {learns: 'A1'},
+      topics: ['food'],
+      adult: true,
+    );
     return device;
   }
 
@@ -180,7 +208,7 @@ void main() {
     final eva = await learner('Eva', ['es'], learns: 'en');
     final found = await ada.session.findPeople();
     final id = found.first.id;
-    expect((found.first.name, found.first.learns), ('Eva', 'en'));
+    expect((found.first.name, found.first.goals['en'], found.first.mutual), ('Eva', 'A1', true));
     expect((await ada.session.askPerson(id)).chats.first.state, 'asked');
     final asks = (await eva.session.exchange()).chats.single;
     expect((asks.person.name, asks.state), ('Ada', 'asks'));
@@ -236,6 +264,49 @@ void main() {
     expect((await ada.session.exchange()).me, isNull);
   });
 
+  test('a code brings two friends together, whatever they learn', () async {
+    final ada = await learner('Ada', ['en'], learns: 'es');
+    final ben = await learner('Ben', ['en'], learns: 'fr');
+    final made = (await ada.session.invites(make: true)).single;
+    expect(made.link, endsWith('/friend/#${made.code}'));
+    await expectLater(
+      ada.session.enterCode(made.code),
+      throwsA(isA<ApiException>().having((e) => e.code, 'code', 'own_code')),
+    );
+    ben.session.openLink(Uri.parse('aditok://friend/${made.code}'));
+    expect(ben.session.friendCode, made.code);
+    final chat = await ben.session.enterCode(ben.session.friendCode!);
+    expect((chat.person.name, chat.state, ben.session.friendCode), ('Ada', 'partner', null));
+    await ben.session.sendMessage(chat.person.id, key: Store.newId(), text: 'Hi');
+    final there = (await ada.session.exchange()).chats.single;
+    expect((there.person.name, there.unread, ada.session.waiting.value), ('Ben', 1, 1));
+    expect(await ada.session.invites(), isEmpty);
+    await expectLater(
+      ben.session.enterCode(made.code),
+      throwsA(isA<ApiException>().having((e) => e.code, 'code', 'wrong_code')),
+    );
+    final second = (await ada.session.invites(make: true)).single.code;
+    expect(await ada.session.invites(cancel: second), isEmpty);
+    for (final wrong in ['aditok://friend/', 'aditok://friend/a%20b', 'aditok://other/ABCD2345']) {
+      ben.session.openLink(Uri.parse(wrong));
+    }
+    expect(ben.session.friendCode, isNull);
+  });
+
+  test('the exchange needs no sync, and stays when sync comes and goes', () async {
+    final ada = await learner('Ada', ['en'], learns: 'es');
+    expect((await ada.session.together())['on'], isFalse);
+    final me = (await ada.session.exchange()).me!.id;
+    await ada.session.startSync();
+    expect((await ada.session.exchange()).me!.id, me);
+    await ada.session.leaveSync();
+    expect((await ada.session.together())['on'], isFalse);
+    expect((await ada.session.exchange()).me!.id, me);
+    // Whoever leaves the exchange as well leaves nothing behind.
+    await ada.session.leaveExchange();
+    expect((await ada.session.together())['member'], isFalse);
+  });
+
   test('a recording gets small and sounds the same', () {
     final wav = tone(60), small = pack(wav)!, back = unpack(small)!;
     // The database takes up to 500,000 bytes.
@@ -281,6 +352,24 @@ void main() {
     await expectLater(find.byType(AditokApp), matchesGoldenFile('$folder/$name.png'));
   }
 
+  testWidgets('somebody new opens a friend\'s link', (tester) async {
+    if (_real != null) return;
+    final mia = await learner('Mia', ['de'], learns: 'fr');
+    final code = (await mia.session.invites(make: true)).single.code;
+    final phone = Device(place);
+    await phone.begin('Ada');
+    phone.session.openLink(Uri.parse('aditok://friend/$code'));
+    await openApp(tester, phone.session, size: const Size(390, 844));
+    expect(find.text(code), findsOneWidget);
+    await look(tester, 'new-link');
+    await press(tester, 'I am 18 or older');
+    await press(tester, 'Join the exchange');
+    expect(find.bySemanticsLabel('Record a voice message'), findsOneWidget);
+    expect(exchange.asked.values.single, isTrue);
+    await tester.pump(const Duration(seconds: 5));
+    await tester.pumpAndSettle();
+  });
+
   for (final (size, scale) in [(const Size(390, 844), 1.0), (const Size(320, 640), 1.6)]) {
     final wide = size.width.round();
     testWidgets('the pages of the exchange, $wide wide', (tester) async {
@@ -288,12 +377,8 @@ void main() {
       final phone = Device(place);
       await phone.begin('Ada');
       await openApp(tester, phone.session, size: size, textScale: scale);
-      await go(tester, Area.profile);
-      await press(tester, 'Language exchange');
-      expect(find.text('Turn on sync'), findsOneWidget);
-      await phone.session.startSync();
-      await back(tester);
-      await press(tester, 'Language exchange');
+      await tester.tap(find.text('Find'));
+      await tester.pumpAndSettle();
       await look(tester, 'exchange-off-$wide');
       await press(tester, 'Music');
       await look(tester, 'exchange-form-$wide');
@@ -301,24 +386,30 @@ void main() {
       expect(find.textContaining('only for adults').hitTestable(), findsOneWidget);
       await press(tester, 'I am 18 or older');
       await press(tester, 'Join the exchange');
-      expect(find.textContaining('Nobody new speaks Spanish'), findsOneWidget);
+      expect(find.textContaining('nobody else in the exchange speaks Spanish'), findsOneWidget);
+      expect(place.turns, 0, reason: 'sync stays off');
       expect(exchange.people.values.single, containsPair('speaks', ['en']));
+      final me = exchange.people.keys.single;
 
       final eva = await learner('Eva', ['es', 'de'], learns: 'en');
       final leo = await learner('Leo', ['es'], learns: 'en');
-      await leo.session.askPerson(0);
-      await back(tester);
-      await press(tester, 'Language exchange');
-      expect(find.text('Leo would like to write with you.'), findsOneWidget);
+      final mia = await learner('Mia', ['es'], learns: 'fr');
+      await leo.session.askPerson(me);
+      await go(tester, Area.find);
+      expect(find.bySemanticsLabel(RegExp('1 new')), findsOneWidget);
+      expect(find.text('Leo invites you to a language exchange.'), findsOneWidget);
+      expect(find.text('You can help each other', skipOffstage: false), findsOneWidget);
+      expect(find.text('They also speak Spanish', skipOffstage: false), findsOneWidget);
+      expect(find.text('Invite Mia', skipOffstage: false), findsOneWidget);
       await look(tester, 'exchange-people-$wide');
       await press(tester, 'No, thank you');
-      expect(find.textContaining('would like to write'), findsNothing);
-      await press(tester, 'Ask Eva');
+      expect(find.textContaining('invites you'), findsNothing);
+      expect(find.bySemanticsLabel(RegExp('1 new')), findsNothing);
+      await press(tester, 'Invite Eva');
       expect(find.textContaining('as soon as Eva says yes').hitTestable(), findsOneWidget);
-      await eva.session.answerPerson(0, yes: true);
-      await eva.session.sendMessage(0, key: 'a', text: '¡Hola, Ada! ¿Qué tal?');
-      await back(tester);
-      await press(tester, 'Language exchange');
+      await eva.session.answerPerson(me, yes: true);
+      await eva.session.sendMessage(me, key: 'a', text: '¡Hola, Ada! ¿Qué tal?');
+      await go(tester, Area.find);
       expect(find.text('1 new'), findsOneWidget);
       await look(tester, 'exchange-chats-$wide');
 
@@ -337,7 +428,7 @@ void main() {
       expect(exchange.messages.last.$3, 'Muy bien, gracias. ¿Y tú?');
       expect(find.text('Muy bien, gracias. ¿Y tú?'), findsOneWidget);
       // What the other writes appears by itself.
-      await eva.session.sendMessage(0, key: 'b', text: 'What do you like to cook?');
+      await eva.session.sendMessage(me, key: 'b', text: 'What do you like to cook?');
       await tester.pump(const Duration(seconds: 6));
       await tester.pumpAndSettle();
       expect(find.text('What do you like to cook?'), findsOneWidget);
@@ -379,7 +470,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(exchange.sounds, hasLength(1));
       await eva.session.sendRecording(
-        0,
+        me,
         key: 'c',
         sound: pack(tone(12))!,
         length: const Duration(seconds: 12),
@@ -422,7 +513,7 @@ void main() {
       await tap('Call');
       await press(tester, 'Video call');
       final line = FakeLine.last!;
-      expect((line.microphone, line.camera, line.ticket), (true, true, 'wss://x for0'));
+      expect((line.microphone, line.camera, line.ticket), (true, true, 'wss://x for$me'));
       line.change(() => line.together = true);
       await tester.pump();
       for (var n = 0; n < 3; n++) {
@@ -458,7 +549,7 @@ void main() {
       await press(tester, 'Back to the chat');
 
       // Eva calls: once refused, once taken, and ended by going to the report.
-      await eva.session.call(0, video: true, answer: false);
+      await eva.session.call(me, video: true, answer: false);
       await tester.pump(const Duration(seconds: 21));
       await tester.pumpAndSettle();
       expect(find.text('Eva is calling with video.'), findsOneWidget);
@@ -466,7 +557,7 @@ void main() {
       await press(tester, 'Not now');
       expect(exchange.call, isNull);
       expect(find.textContaining('is calling'), findsNothing);
-      await eva.session.call(0, video: false, answer: false);
+      await eva.session.call(me, video: false, answer: false);
       await tester.pump(const Duration(seconds: 21));
       await tester.pumpAndSettle();
       await press(tester, 'Answer');
@@ -486,10 +577,28 @@ void main() {
       await press(tester, 'Report and block');
       expect(jsonEncode(exchange.reports.single), contains('"reason":"money"'));
       expect(find.text('Eva'), findsNothing);
+
+      // A friend's code, made here or opened from a link.
+      await press(tester, 'Invite a friend');
+      await press(tester, 'Make a code');
+      expect(find.text('CODE 0002'), findsOneWidget);
+      await look(tester, 'invite-$wide');
+      await press(tester, 'Take the code back');
+      expect(find.text('CODE 0002'), findsNothing);
+      final code = (await mia.session.invites(make: true)).single.code;
+      phone.session.openLink(Uri.parse('aditok://friend/$code'));
+      await tester.pumpAndSettle();
+      await look(tester, 'link-$wide');
+      await press(tester, 'Open the chat');
+      expect(find.text('Mia'), findsOneWidget);
+      expect(find.bySemanticsLabel('Record a voice message'), findsOneWidget);
+      await back(tester);
+      expect(find.text('Open the chat'), findsNothing);
+
       await press(tester, 'Leave the exchange');
       await press(tester, 'Leave the exchange');
       expect(find.text('Join the exchange'), findsOneWidget);
-      expect(exchange.people.keys, isNot(contains(0)));
+      expect(exchange.people.keys, isNot(contains(me)));
       await tester.pump(const Duration(seconds: 5));
       await tester.pumpAndSettle();
     });

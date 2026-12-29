@@ -1,12 +1,13 @@
 name: aditok
 description: "Aditok, a free language-learning app."
 publish_to: 'none'
-version: 0.16.0+19
+version: 0.17.0+20
 
 environment:
   sdk: ^3.14.4
 
 dependencies:
+  app_links: ^7.2.2
   archive: ^4.8.3
   audioplayers: ^6.8.1
   crypto: ^3.0.8

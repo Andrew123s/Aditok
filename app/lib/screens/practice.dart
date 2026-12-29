@@ -72,6 +72,12 @@ class _PracticeScreenState extends State<PracticeScreen> {
           const SizedBox(height: 12),
           Rows([
             IconRow(
+              tile: IconTile(Area.library.icon!, color: p.mint),
+              title: Area.library.label,
+              detail: 'Your words, and those to review now',
+              onTap: () => nav.open(Area.library),
+            ),
+            IconRow(
               tile: IconTile(Icons.mic_none_rounded, color: p.rose),
               title: 'Speaking',
               detail: 'Choose a scene with Mara',

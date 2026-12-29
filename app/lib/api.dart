@@ -46,9 +46,9 @@ const _wording = {
   'too_long': 'That recording is too long. Try a shorter answer.',
   'key_refused': 'The service did not accept this key. Copy it again and check that it is whole.',
   'no_internet': 'The service did not answer. Check your internet connection.',
-  'sync_not_now': 'Sync does not work at the moment. Everything is safe on this device.',
+  'sync_not_now': 'This does not work at the moment. Everything is safe on this device.',
   'sync_unknown':
-      'This device is no longer part of your sync. Everything is still here. You can join again.',
+      'Aditok no longer knows this device. What you learned is still here. You can join again.',
   'sync_is_off': 'Turn on sync first.',
   'sync_full': 'There is no more room for sync at the moment. Everything is safe on this device.',
   'wrong_code': 'This code does not work. Check it, or make a new one.',
@@ -58,10 +58,11 @@ const _wording = {
   'too_many_friends': 'You have reached 100 friends.',
   'adults_only': 'The exchange is only for adults of 18 or older.',
   'bad_languages':
-      'Choose at least one language that you speak well, other than the one you learn.',
+      'Choose at least one language that you speak well, other than the ones you learn.',
   'exchange_off': 'Join the exchange first.',
   'exchange_stopped':
       'You cannot take part in the exchange at the moment, because others have reported you.',
+  'too_many_invites': 'You have too many codes. Take one back, or try again in an hour.',
   'partner_gone': 'This person is not here any more.',
   'too_many_asked': 'Ten people have not answered you yet. Wait for them, or take a question back.',
   'message_too_long': 'Write between 1 and 1,000 letters.',
@@ -774,13 +775,19 @@ class Person {
     : id = j['id'],
       name = j['name'],
       speaks = [...(j['speaks'] as List).cast<String>()],
-      learns = j['learns'],
-      level = j['level'],
-      topics = [...(j['topics'] as List).cast<String>()];
+      goals = (j['goals'] as Map).cast<String, String>(),
+      topics = [...(j['topics'] as List).cast<String>()],
+      mutual = j['mutual'] ?? false;
 
   final int id;
-  final String name, learns, level;
+  final String name;
   final List<String> speaks, topics;
+
+  /// The level in each language they learn.
+  final Map<String, String> goals;
+
+  /// They also learn a language that the learner speaks. Known only of people who were found.
+  final bool mutual;
 }
 
 class Chat {
@@ -810,6 +817,20 @@ class Exchange {
   final Person? me;
   final bool stopped;
   final List<Chat> chats;
+
+  /// Messages and invitations that the learner has not seen.
+  int get waiting => chats.fold(0, (n, c) => n + (c.state == 'asks' ? 1 : c.unread));
+}
+
+/// A code that brings one friend into a chat with the learner.
+class Invite {
+  Invite(Json j) : code = j['code'], until = DateTime.parse(j['until']).toLocal();
+
+  final String code;
+  final DateTime until;
+
+  /// The page shows the code and opens the app. What follows the # never leaves the device.
+  String get link => 'https://andrew123s.github.io/Aditok/friend/#$code';
 }
 
 /// What is new in a chat.

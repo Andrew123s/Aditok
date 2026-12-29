@@ -53,8 +53,8 @@ mixin Working<T extends StatefulWidget> on State<T> {
 }
 
 /// A code to type on another device or to give to a friend.
-class _Code extends StatelessWidget {
-  const _Code(this.code, {required this.size});
+class CodeText extends StatelessWidget {
+  const CodeText(this.code, {super.key, required this.size});
 
   final String code;
   final int size;
@@ -75,8 +75,9 @@ class _Code extends StatelessWidget {
   );
 }
 
-class _EnterCode extends StatefulWidget {
-  const _EnterCode({
+class EnterCode extends StatefulWidget {
+  const EnterCode({
+    super.key,
     required this.hint,
     required this.label,
     required this.busy,
@@ -88,10 +89,10 @@ class _EnterCode extends StatefulWidget {
   final ValueChanged<String> done;
 
   @override
-  State<_EnterCode> createState() => _EnterCodeState();
+  State<EnterCode> createState() => _EnterCodeState();
 }
 
-class _EnterCodeState extends State<_EnterCode> {
+class _EnterCodeState extends State<EnterCode> {
   final _text = TextEditingController();
 
   @override
@@ -116,32 +117,6 @@ class _EnterCodeState extends State<_EnterCode> {
       ),
       const SizedBox(height: 10),
       AditokButton(widget.label, look: ButtonLook.learn, busy: widget.busy, onPressed: _send),
-    ],
-  );
-}
-
-/// Friends and the exchange need sync, because what one writes has to get to the other.
-class NeedsSync extends StatelessWidget {
-  const NeedsSync(this.why, {super.key, required this.session, required this.after});
-
-  final String why;
-  final Session session;
-  final VoidCallback after;
-
-  @override
-  Widget build(BuildContext context) => Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [
-      Text(why),
-      const SizedBox(height: 14),
-      AditokButton(
-        'Turn on sync',
-        look: ButtonLook.learn,
-        onPressed: () async {
-          await Nav.of(context).show(SyncScreen(session: session));
-          after();
-        },
-      ),
     ],
   );
 }
@@ -203,7 +178,7 @@ class _JoinScreenState extends State<JoinScreen> with Working {
         'a code. If you have no other device any more, use your recovery code.',
       ),
       const SizedBox(height: 18),
-      _EnterCode(hint: 'The code', label: 'Bring my progress here', busy: busy, done: _join),
+      EnterCode(hint: 'The code', label: 'Bring my progress here', busy: busy, done: _join),
       if (note != null) Note(key: noted, note!),
       const SizedBox(height: 18),
       const _WhatIsShared(),
@@ -300,21 +275,28 @@ class _SyncScreenState extends State<SyncScreen> with Working {
         }),
         builder: (context, status) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: status['on'] ? _on(context, status) : _off(context),
+          children: status['on'] ? _on(context, status) : _off(context, member: status['member']),
         ),
       ),
       if (note != null) Note(key: noted, note!),
     ],
   );
 
-  List<Widget> _off(BuildContext context) => [
+  List<Widget> _off(BuildContext context, {required bool member}) => [
     const _WhatIsShared(),
     const SizedBox(height: 18),
     AditokButton('Start sync', look: ButtonLook.learn, busy: busy, onPressed: _start),
     const SubHeading('Is it on already on another device?'),
     const Text('Choose Add a device there, and type the code here.'),
+    if (member) ...[
+      const SizedBox(height: 10),
+      const Text(
+        'You use friends or the language exchange on this device, and joining ends them here. To '
+        'keep them, start sync here instead, and join from the other device.',
+      ),
+    ],
     const SizedBox(height: 10),
-    _EnterCode(hint: 'The code', label: 'Join', busy: busy, done: _join),
+    EnterCode(hint: 'The code', label: 'Join', busy: busy, done: _join),
   ];
 
   List<Widget> _on(BuildContext context, Json status) {
@@ -336,7 +318,7 @@ class _SyncScreenState extends State<SyncScreen> with Working {
                 'it only now. Nobody can look it up for you.',
               ),
               const SizedBox(height: 12),
-              _Code(_recovery!, size: 5),
+              CodeText(_recovery!, size: 5),
               const SizedBox(height: 12),
               AditokButton(
                 'I have written it down',
@@ -372,7 +354,7 @@ class _SyncScreenState extends State<SyncScreen> with Working {
             children: [
               const Text('Type this on the other device. It works once, for ten minutes.'),
               const SizedBox(height: 12),
-              _Code(_invited!, size: 4),
+              CodeText(_invited!, size: 4),
               const SizedBox(height: 8),
               Text(
                 'A new device asks for it on its first page, under I already use Aditok. One that '
@@ -444,7 +426,7 @@ class FriendsScreen extends StatefulWidget {
 }
 
 class _FriendsScreenState extends State<FriendsScreen> with Working {
-  late Future<({Friends? friends})> _found = _load();
+  late Future<Friends> _found = widget.session.friends();
   late final _name = TextEditingController(text: widget.session.name);
 
   @override
@@ -453,17 +435,9 @@ class _FriendsScreenState extends State<FriendsScreen> with Working {
     super.dispose();
   }
 
-  /// Null while sync is off, because the points have to get from one learner to the other.
-  Future<({Friends? friends})> _load() async =>
-      (friends: (await widget.session.together())['on'] ? await widget.session.friends() : null);
-
-  void _again() => setState(() {
-    _found = _load();
-  });
-
   void _do(Future<Friends> Function() work, [String? done]) => run(() async {
     final friends = await work();
-    _found = Future.value((friends: friends));
+    _found = Future.value(friends);
     return done;
   });
 
@@ -474,20 +448,12 @@ class _FriendsScreenState extends State<FriendsScreen> with Working {
       const SizedBox(height: 18),
       Loaded(
         future: _found,
-        retry: _again,
-        builder: (context, found) => Column(
+        retry: () => setState(() {
+          _found = widget.session.friends();
+        }),
+        builder: (context, friends) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: switch (found.friends) {
-            null => [
-              NeedsSync(
-                'To compare points with friends, turn on sync first. Both are free.',
-                session: widget.session,
-                after: () => mounted ? _again() : null,
-              ),
-            ],
-            Friends(code: null) => _off(context),
-            final friends => _on(context, friends),
-          },
+          children: friends.code == null ? _off(context) : _on(context, friends),
         ),
       ),
       if (note != null) Note(key: noted, note!),
@@ -575,7 +541,7 @@ class _FriendsScreenState extends State<FriendsScreen> with Working {
       Panel(
         child: Row(
           children: [
-            Expanded(child: _Code(friends.code!, size: 4)),
+            Expanded(child: CodeText(friends.code!, size: 4)),
             RoundButton(
               Icons.copy_rounded,
               label: 'Copy the code',
@@ -588,7 +554,7 @@ class _FriendsScreenState extends State<FriendsScreen> with Working {
         ),
       ),
       const SubHeading('Add a friend'),
-      _EnterCode(
+      EnterCode(
         hint: "Your friend's code",
         label: 'Ask',
         busy: busy,

@@ -1,10 +1,13 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:material_ui/material_ui.dart';
 
+import '../api.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
+import 'exchange.dart';
 import 'home.dart';
 import 'learn.dart';
 import 'lesson.dart';
@@ -32,9 +35,14 @@ class _ShellState extends State<Shell> {
   Area _area = Area.home;
   int _visit = 0;
 
+  late final Timer _timer;
+
   @override
   void initState() {
     super.initState();
+    unawaited(_look());
+    _timer = Timer.periodic(const Duration(minutes: 1), (_) => _look());
+    _followLink();
     if (!widget.session.placeFirst) return;
     widget.session.placeFirst = false;
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -42,10 +50,48 @@ class _ShellState extends State<Shell> {
     });
   }
 
+  @override
+  void didUpdateWidget(Shell old) {
+    super.didUpdateWidget(old);
+    _followLink();
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    super.dispose();
+  }
+
+  /// A friend's link leads to the page that uses its code.
+  void _followLink() {
+    if (!widget.session.followLink || !widget.session.offersSync) return;
+    widget.session.followLink = false;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      Navigator.of(context).popUntil((route) => route.isFirst);
+      _open(Area.find);
+    });
+  }
+
+  Future<void> _look() async {
+    final state = WidgetsBinding.instance.lifecycleState;
+    if (!widget.session.offersSync) return;
+    if (state != null && state != AppLifecycleState.resumed) return;
+    try {
+      await widget.session.exchange();
+    } on ApiException {
+      // The next look may work.
+    }
+  }
+
   void _open(Area area) => setState(() {
     _area = area;
     _visit++;
   });
+
+  /// Without a meeting place there is nobody to find.
+  Iterable<Area> get _areas =>
+      Area.values.where((area) => area != Area.find || widget.session.offersSync);
 
   Future<void> _show(Widget screen) async {
     await Navigator.of(context).push(
@@ -56,6 +102,7 @@ class _ShellState extends State<Shell> {
     );
     // What was done there changes what the areas say.
     if (mounted) setState(() => _visit++);
+    await _look();
   }
 
   void _startLesson(String id, {String? first}) => _show(
@@ -91,6 +138,7 @@ class _ShellState extends State<Shell> {
       Area.home => HomeScreen(key: key, session: session),
       Area.learn => LearnScreen(key: key, session: session),
       Area.speak => SpeakScreen(key: key, session: session),
+      Area.find => FindScreen(key: key, session: session),
       Area.practice => PracticeScreen(key: key, session: session),
       Area.library => LibraryScreen(key: key, session: session),
       Area.progress => ProgressScreen(key: key, session: session),
@@ -107,7 +155,9 @@ class _ShellState extends State<Shell> {
           child: SafeArea(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(8, 8, 8, 10),
-              child: Row(children: [for (final area in Area.bar) Expanded(child: _tab(area, p))]),
+              child: Row(
+                children: [for (final area in _areas.take(5)) Expanded(child: _tab(area, p))],
+              ),
             ),
           ),
         ),
@@ -129,7 +179,7 @@ class _ShellState extends State<Shell> {
               children: [
                 const Align(alignment: Alignment.centerLeft, child: Logo()),
                 const SizedBox(height: 24),
-                for (final area in Area.values) _sideLink(area, p),
+                for (final area in _areas) _sideLink(area, p),
               ],
             ),
           ),
@@ -156,12 +206,24 @@ class _ShellState extends State<Shell> {
               border: Border.all(color: on ? p.ink : p.card, width: 2),
               borderRadius: BorderRadius.circular(16),
             ),
-            child: Icon(area.icon, size: 20, color: on ? Palette.onOchre : p.muted),
+            child: Stack(
+              alignment: Alignment.center,
+              clipBehavior: Clip.none,
+              children: [
+                AreaIcon(area, size: 20, color: on ? Palette.onOchre : p.muted),
+                if (area == Area.find)
+                  Positioned(top: -7, right: 0, child: _Waiting(widget.session.waiting)),
+              ],
+            ),
           ),
           const SizedBox(height: 4),
-          Text(
-            area.label,
-            style: Theme.of(context).textTheme.labelSmall!.copyWith(color: on ? p.ink : p.muted),
+          // A long word in large letters gets smaller instead of breaking.
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              area.label,
+              style: Theme.of(context).textTheme.labelSmall!.copyWith(color: on ? p.ink : p.muted),
+            ),
           ),
         ],
       ),
@@ -187,7 +249,7 @@ class _ShellState extends State<Shell> {
           ),
           child: Row(
             children: [
-              Icon(area.icon, size: 22, color: color),
+              AreaIcon(area, size: 22, color: color),
               const SizedBox(width: 12),
               Flexible(
                 child: FittedBox(
@@ -202,10 +264,51 @@ class _ShellState extends State<Shell> {
                   ),
                 ),
               ),
+              if (area == Area.find)
+                Padding(
+                  padding: const EdgeInsets.only(left: 8),
+                  child: _Waiting(widget.session.waiting),
+                ),
             ],
           ),
         ),
       ),
     );
   }
+}
+
+/// How much is new behind a tab.
+/// How much the learner has not seen. Nothing when that is nothing.
+class _Waiting extends StatelessWidget {
+  const _Waiting(this.waiting);
+
+  final ValueListenable<int> waiting;
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder(
+    valueListenable: waiting,
+    builder: (context, count, _) => count == 0 ? const SizedBox() : _badge(count),
+  );
+
+  Widget _badge(int count) => Semantics(
+    label: '$count new',
+    excludeSemantics: true,
+    child: Container(
+      constraints: const BoxConstraints(minWidth: 18),
+      height: 18,
+      padding: const EdgeInsets.symmetric(horizontal: 4),
+      alignment: Alignment.center,
+      decoration: BoxDecoration(color: Palette.vermilion, borderRadius: BorderRadius.circular(9)),
+      child: Text(
+        count > 9 ? '9+' : '$count',
+        textScaler: TextScaler.noScaling,
+        style: const TextStyle(
+          color: Palette.cream,
+          fontSize: 11,
+          height: 1.2,
+          fontWeight: FontWeight.w800,
+        ),
+      ),
+    ),
+  );
 }

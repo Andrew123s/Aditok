@@ -155,7 +155,7 @@ class Engine extends http.BaseClient {
       case ['GET', 'abilities']:
         return _abilities;
       case ['GET', 'sync']:
-        return sync.status;
+        return {...sync.status, 'member': await sync.member};
       case ['POST', 'sync', 'join']:
         return _joinDevices(body['code']);
     }
@@ -269,13 +269,22 @@ class Engine extends http.BaseClient {
       case ['POST', 'sync', 'recovery']:
         return sync.askAsMember('sync_recovery');
       case ['GET', 'friends']:
+        if (!await sync.member) {
+          return {'name': _me['display_name'], 'code': null, 'week': 0, 'friends': const []};
+        }
         // The score should count what was done a moment ago.
+        if (!sync.on) return _score();
         await sync.now();
         return sync.askAsMember('friends');
       case ['PUT', 'friends']:
-        return sync.askAsMember('friends_on', {'name': body['name']});
+        return _enter(body['name'], () async {
+          final friends = await sync.askAsMember('friends_on', {'name': body['name']});
+          return sync.on ? friends : _score();
+        });
       case ['DELETE', 'friends']:
-        return sync.askAsMember('friends_off');
+        final friends = await sync.askAsMember('friends_off');
+        await _leaveIfAlone();
+        return friends;
       case ['POST', 'friends']:
         return sync.askAsMember('friend_add', {'code': body['code']});
       case ['POST', 'friends', final id]:
@@ -284,17 +293,78 @@ class Engine extends http.BaseClient {
     throw const Refusal(404, 'not_found');
   }
 
+  /// Does something that makes the learner a member. If it fails, they are not left as one.
+  Future<Row> _enter(String name, Future<Row> Function() work) async {
+    final isNew = await sync.enter(name.trim().isEmpty ? _me['display_name'] : name);
+    try {
+      return await work();
+    } on Refusal {
+      if (isNew) await sync.leave(everything: true).catchError((_) {});
+      rethrow;
+    }
+  }
+
+  /// Whoever uses neither friends nor the exchange nor sync needs no account.
+  Future<void> _leaveIfAlone() async {
+    if (sync.on) return;
+    final left = await sync.askAsMember('exchange');
+    if (left['me'] == null && left['friends'] != true) await sync.leave(everything: true);
+  }
+
+  /// Without sync, friends get the points of this week and nothing else of the record.
+  Future<Row> _score() async {
+    final (monday, points) = _week();
+    final friends = await sync.askAsMember('friends_score', {'monday': monday, 'points': points});
+    _told = (monday, points);
+    return friends;
+  }
+
+  /// The Monday of this week, and the points since then.
+  (String, int) _week() {
+    final now = store.now.toLocal(), day = DateTime.utc(now.year, now.month, now.day);
+    String text(DateTime day) => day.toIso8601String().substring(0, 10);
+    final monday = text(day.subtract(Duration(days: day.weekday - 1)));
+    final points =
+        store.row(
+              'select coalesce(sum(min(xp, 25)), 0) as n from practice_log '
+              'where local_date >= ?',
+              [monday],
+            )!['n']
+            as int;
+    return (monday, points);
+  }
+
+  /// The score that friends saw last.
+  (String, int)? _told;
+
+  static const _alone = {'stopped': false, 'friends': false, 'me': null, 'chats': <Object>[]};
+
   /// The language exchange. All of it lives where the learners meet, and nothing on the device.
-  Future<Object?> _exchange(_Asked asked, Row body) {
+  Future<Object?> _exchange(_Asked asked, Row body) async {
     switch (asked.path) {
       case ['GET', _]:
-        return sync.askAsMember('exchange');
+        if (!await sync.member) return _alone;
+        final reply = await sync.askAsMember('exchange');
+        // The app looks here every minute, which also keeps the score that friends see fresh.
+        if (reply['friends'] == true && !sync.on && _told != _week()) {
+          await _score().then((_) {}, onError: (_) {});
+        }
+        return reply;
       case ['PUT', _]:
-        return sync.askAsMember('exchange_on', body);
+        return _enter(body['name'], () => sync.askAsMember('exchange_join', body));
       case ['DELETE', _]:
-        return sync.askAsMember('exchange_off');
+        final left = await sync.askAsMember('exchange_off');
+        await _leaveIfAlone();
+        return left;
       case ['GET', _, 'people']:
-        return sync.askAsMember('exchange_find');
+        return sync.askAsMember('exchange_find', {'language': asked.query['language']});
+      case ['POST', _, 'invites']:
+        return sync.askAsMember('exchange_invites', {
+          'make': body['make'] ?? false,
+          'cancel': body['cancel'],
+        });
+      case ['POST', _, 'enter']:
+        return sync.askAsMember('exchange_enter', {'code': body['code']});
       case ['POST', _, 'people', final id]:
         return sync.askAsMember('exchange_ask', {'id': int.parse(id)});
       case ['POST', _, 'chats', final id]:
