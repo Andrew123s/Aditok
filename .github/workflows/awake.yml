@@ -1,0 +1,23 @@
+name: Keep the database awake
+# Supabase pauses a free project that nobody uses for a week. A failure here also means that sync
+# does not work, and GitHub tells the owner by e-mail.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+permissions: {}
+jobs:
+  ask:
+    if: vars.SYNC_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          answer=$(curl --fail-with-body --silent --show-error --retry 3 --retry-all-errors \
+            -H "apikey: $SYNC_KEY" -H 'Content-Type: application/json' -d '{}' \
+            "$SYNC_URL/rest/v1/rpc/awake")
+          echo "$answer"
+          [ "$answer" = true ]
+        env:
+          SYNC_URL: ${{ vars.SYNC_URL }}
+          SYNC_KEY: ${{ vars.SYNC_KEY }}

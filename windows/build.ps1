@@ -9,7 +9,8 @@ $app = "$root\app\build\windows\x64\runner\Release"
 Write-Host '== The app'
 Push-Location app
 flutter pub get --enforce-lockfile
-flutter build windows --release
+# Without these two the app offers no sync and no friends.
+flutter build windows --release "--dart-define=SYNC_URL=$env:SYNC_URL" "--dart-define=SYNC_KEY=$env:SYNC_KEY"
 Pop-Location
 
 # Mara's voice and ears go beside the program, where the app looks for them.

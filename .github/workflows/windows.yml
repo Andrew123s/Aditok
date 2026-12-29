@@ -19,6 +19,9 @@ jobs:
       - run: ./windows/build.ps1
         shell: pwsh
         timeout-minutes: 25
+        env:
+          SYNC_URL: ${{ vars.SYNC_URL }}
+          SYNC_KEY: ${{ vars.SYNC_KEY }}
       - run: ./windows/check.ps1
         shell: pwsh
         timeout-minutes: 10
