@@ -69,7 +69,11 @@ class _CallScreenState extends State<CallScreen> {
         video: widget.video,
         answer: widget.answer,
       );
-      if (_over || !mounted) return;
+      if (_over) {
+        // Hung up before the call existed. It must not ring now.
+        widget.session.hangUp(widget.person.id).ignore();
+        return;
+      }
       await _line.connect(ring.url, ring.ticket);
       if (_over || !mounted) return;
       setState(() => _ready = true);

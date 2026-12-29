@@ -412,6 +412,13 @@ void main() {
       expect(find.text('Eva did not answer.'), findsOneWidget);
       expect(FakeLine.last!.left, isTrue);
       await press(tester, 'Back to the chat');
+      // Hung up before the call has begun: it must not ring afterwards.
+      await tap('Call');
+      await tester.tap(find.text('Voice call').last);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      await tap('Hang up');
+      expect((exchange.call, FakeLine.last!.left), (null, true));
       await tap('Call');
       await press(tester, 'Video call');
       final line = FakeLine.last!;

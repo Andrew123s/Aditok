@@ -55,6 +55,9 @@ class LiveKitLine extends CallLine {
   late final _listener = _room.createListener();
   bool _lost = false, _left = false, _front = true;
 
+  /// A microphone or camera that is being switched, so that none stays on after the call.
+  Future<void>? _switching;
+
   @override
   bool get lost => _lost;
   @override
@@ -75,9 +78,12 @@ class LiveKitLine extends CallLine {
       });
     try {
       await _room.connect(url, ticket).timeout(const Duration(seconds: 25));
-    } on Exception {
+    } catch (error) {
+      debugPrint('$error');
       throw const LineProblem('The call could not begin. Check your connection and try again.');
     }
+    // Somebody may have hung up in the meantime.
+    if (_left) return _room.disconnect();
     await _stayAwake(true);
   }
 
@@ -96,8 +102,9 @@ class LiveKitLine extends CallLine {
 
   // The packages below throw many kinds of things when a device is missing or not allowed.
   Future<void> _switch(Future<void>? Function() work, String problem) async {
+    if (_left) return;
     try {
-      await work();
+      await (_switching = work());
     } catch (error) {
       debugPrint('$error');
       throw LineProblem(problem);
@@ -122,10 +129,16 @@ class LiveKitLine extends CallLine {
     _left = true;
     await _stayAwake(false);
     try {
+      await _switching?.timeout(const Duration(seconds: 3));
+    } catch (_) {
+      // Whoever switched it has heard about it already.
+    }
+    try {
       await _room.disconnect();
-    } finally {
       await _listener.dispose();
       await _room.dispose();
+    } catch (error) {
+      debugPrint('$error'); // The call is over in any case.
     }
   }
 
