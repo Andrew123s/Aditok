@@ -1933,3 +1933,107 @@ s Biri hata yapınca kimse gülmez. | gülmez | güler, gülmek | Kimse takes a 
 r Yeni okuldaki ilk yılımda dili kötü konuşuyordum, onun için hiçbir şey söylemiyordum. Öğretmenim Okoro Hanım bunu fark etti. Bir pazartesi tahtaya bir kelime yazdı ve kelime yanlıştı. Herkes gördü ama kimse bir şey demedi. Salı günü iki yanlış kelime vardı. Çarşamba günü üç. Perşembe günü artık dayanamadım. Elimi kaldırdım ve çok alçak sesle dedim ki: Orada bir E eksik. Teşekkür ederim, dedi ve E harfini yazdı. Cuma günü dört hata buldum ve ondan önceki bütün aydan daha çok konuştum. Yıl sonunda yanına gittim ve dedim ki: Bir öğretmene göre çok hata yapıyorsunuz. Gülümsedi ve masaya bir kitap koydu. Üstünde onun adı vardı. Bu bir sözlüktü. Onu o yazmıştı.
 r Sevgili anne babalar, on iki mayıs cuma günü 4b sınıfı ormana gidiyor. Saat sekizde okulun önünde buluşuyoruz ve üç civarında döneceğiz. Çocuklara iyi ayakkabı, yağmurluk, yiyecek bir şey ve yeterince içecek lazım. Lütfen karıncalar yüzünden onlara şeker vermeyin. Telefonlar evde kalıyor. Çocuğunuz kaybolursa onu buluruz; bir telefon kaybolursa bulamayız. Gezi altı avro. Bu sizin için sorunsa lütfen benimle konuşun, bir yolunu buluruz. Bizimle gelmek isteyen iki veli daha arıyoruz. Örümceklerden korkmamalı ve en az bir şarkı bilmeliler. Geçen yıl Lindner Bey geldi. Kayboldu ve çocuklar onu bir saat sonra buldu. Selamlar, Eva Brandt
 h Ödevini yaptın mı? Neredeyse. Neredeyse ne demek? Tarihi yazdım. Bu çok değil. Zor bir tarih. Göster bakayım. Konu ne? Matematik. Bir tren saat sekizde kalkıyor ve saatte doksan kilometre gidiyor. Ee? Ne zaman varıyor? Ne kadar uzak? Yüz seksen kilometre. Peki sen ne düşünüyorsun? Zamanında varmaz. Neden? Sen hiç trene bindin mi anne? Onların istediği cevap bu değil. Ama doğru. Saat on yaz. Yalnızca saat on mu? Evet. Gecikme olmadan mı? Gecikme olmadan. Peki. Ama öğretmen sorarsa bunu sen söyledin. Tamam. Anne? Efendim? Sen işini yaptın mı? Neredeyse. Neredeyse ne demek?
+
+u town
+w kütüphane/kütüphaneler; postane/postaneler; kilise/kiliseler; katedral/katedraller; şato/şatolar; kule/kuleler; tiyatro/tiyatrolar; sinema/sinemalar; hayvanat bahçesi/hayvanat bahçeleri; anaokulu/anaokulları; ekmek fırını/ekmek fırınları; otobüs durağı/otobüs durakları
+w dört yol ağzı/dört yol ağızları; dönel kavşak/dönel kavşaklar; kaldırım/kaldırımlar; sokak köşesi/sokak köşeleri; çeşme/çeşmeler; meydandaki heykel/meydandaki heykeller; bank/banklar; metro/metrolar; motosiklet/motosikletler; kamyon/kamyonlar; şehir planı/şehir planları; yaya geçidi/yaya geçitleri
+w otobüse binmek; otobüsten inmek; yol sormak; önünden geçmek; bisiklete binmek; yürüyerek; arkasında; yanında; arasında; yukarıda; aşağıda; yakında bir yerde
+g Where something is | Place words stand after the noun, which takes ın: kilisenin yanında, sinemanın önünde. Var says that something exists. A or e says where to.
+s Affedersiniz, istasyona nasıl gidebilirim? | istasyona | istasyon, istasyonda | Where to: a at the end.
+s Düz gidin, sonra sola dönün. | sola | solda, sol | Where to, not where: sola.
+s Kütüphane kilisenin yanında. | kilisenin | kilise, kiliseyi | Before yanında: kilisenin.
+s Buralarda bir postane var mı? | var | yok, ne | Is there: var mı.
+s Üçüncü durakta inmeniz gerekiyor. | durakta | durak, durağı | Where: ta at the end.
+s Yürüyerek on dakika. | Yürüyerek | Yürümek, Yürüyor | How you go, on foot: yürüyerek.
+s Sinemanın önünden geçin ve köprüyü geçin. | önünden | önünde, önüne | To go past something: önünden.
+s Fırın köşede. | köşede | köşe, köşeye | On the corner: köşede.
+g Around town | De as a word of its own is also or either. Kadar after a time is until. Misiniz asks politely.
+s Ben de buralı değilim. | de | ki, mi | Me too, or me neither: ben de.
+s Durak bankayla parkın arasında. | arasında | yanında, üstünde | One on each side: arasında.
+s Hayvanat bahçesine hangi otobüs gidiyor? | hangi | kim, nasıl | One of several: hangi.
+s Görmemeniz imkânsız. | Görmemeniz | Görmek, Görmüyor | Your not seeing it: görmemeniz.
+s Müze saat altıya kadar açık. | kadar | beri, sonra | Until: altıya kadar.
+s Yanlış otobüse bindik. | otobüse | otobüs, otobüste | To get on something: otobüse.
+s Bunu bana planda gösterebilir misiniz? | bana | beni, ben | To show to me: bana.
+s Tuvaletler aşağıda sağda. | aşağıda | aşağı, altında | Where, on the floor below: aşağıda.
+r Şehirdeki ilk günümde şatoyu görmek istiyordum. Bir planım vardı ama büyükbabamındı ve elli yaşındaydı. Plandaki sinema artık bir bankaydı, nehir de yer değiştirmişti ya da bana öyle geldi. Bankta oturan yaşlı bir adama sordum. Planıma uzun uzun baktı ve gülümsedi. Bu benim şehrim, dedi, içinde büyüdüğüm şehir. Ayağa kalktı ve benimle yürüdü. Burada fırın vardı, dedi bir otoparkın önünde. Burada karımı öptüm, dedi bir otobüs durağında. On dakikalık yol için iki saate ihtiyacımız oldu. Vardığımızda şato kapalıydı. Üzgün değildim. Başka hiç kimsenin gezemeyeceği bir şehir görmüştüm.
+r Hoş geldiniz! Bu yürüyüş belediye binasında başlar ve yaklaşık bir saat sürer. Sırtınızı büyük kapıya verin ve çeşmenin önünden geçerek sola gidin. Şişman fırıncının heykeline bakın. Burnuna dokunan bir daha hiç acıkmaz, der insanlar. Burnu bu yüzden bu kadar parlıyor. Dört yol ağzında sağa dönün ve dar sokaktan yukarı çıkın. Lütfen kaldırımda kalın, çünkü buradan kamyonlar da geçiyor. Kilisenin yanında kuleyi bulacaksınız. İki yüz on iki basamağı var ve asansörü yok. Yukarıdan denizi görebilirsiniz ama yalnızca açık günlerde. Kilisenin arkasında bankları olan sessiz bir bahçe var. Orada sandviçinizi yiyebilirsiniz. Yürüyüş limanda, sinemanın karşısında biter. Oradan yedi numaralı otobüs her on dakikada bir belediye binasına döner.
+h Affedersiniz, tiyatro nerede? Tiyatro mu? Dört yol ağzına kadar düz gidin. Düz. Sonra ışıklardan sola. Sola. Postanenin önünden geçin ve sağdaki ikinci sokağa girin. Sağdaki ikinci. Sonra heykeli olan büyük bir meydan göreceksiniz. At üstünde bir adam. Evet! Karşısında da tiyatro mu var? Hayır, o kütüphane. Anladım. Tiyatro onun arkasında. Ne kadar uzak? Yürüyerek on dakika. Eyvah. Oyununuz ne zaman başlıyor? Sekiz dakika sonra. O zaman koşmanız lazım. Koşamam, bu ayakkabılarla olmaz. Orada biriyle mi buluşacaksınız? Hayır, oyunda ben oynuyorum. Oyuncu musunuz? Kraliçeyi oynuyorum. Bisikletim şurada. Binmeyi biliyor musunuz? Bu elbiseyle mi? Arkaya oturun. Sizi ben götürürüm, majesteleri.
+
+u shops
+w bitpazarı/bitpazarları; kitapçı/kitapçılar; ayakkabı mağazası/ayakkabı mağazaları; büyük mağaza/büyük mağazalar; büfe/büfeler; alışveriş sepeti/alışveriş sepetleri; alışveriş arabası/alışveriş arabaları; alışveriş listesi/alışveriş listeleri; poşet/poşetler; madeni para/madeni paralar; kâğıt para/kâğıt paralar; açılış saatleri
+w şişe/şişeler; konserve kutusu/konserve kutuları; paket makarna/paket makarnalar; kilo/kilolar; gram/gramlar; litre/litreler; çikolata tableti/çikolata tabletleri; kavanoz/kavanozlar; düzine/düzineler; bir çift ayakkabı; parça/parçalar; çeyrek/çeyrekler
+w fiyatı olmak; aramak; para harcamak; nakit ödemek; kartla ödemek; geri vermek; açık; kapalı; ücretsiz; çok az; çok fazla; yarı fiyatına
+g Asking and buying | After a measure or a number there is no plural: bir kilo elma, iki şişe süt. Kartla is with a card. Istiyorum is I would like in a shop.
+s Bu ne kadar? | kadar | gibi, için | How much: ne kadar.
+s Bir kilo elma istiyorum lütfen. | elma | elmalar, elmayı | After a measure, no plural: elma.
+s Kartla ödeyebilir miyim? | Kartla | Kart, Kartta | With a card: la at the end.
+s Bunun daha küçük bedeni var mı? | daha | en, çok | Less big than this one: daha küçük.
+s Bu benim için çok pahalı. | benim | ben, bana | Before için: benim.
+s Yalnızca bakıyorum, teşekkürler. | bakıyorum | bakmak, baktım | Just now, and I: bakıyorum.
+s İki şişe süte ihtiyacımız var. | süte | süt, sütü | To need something: süte ihtiyaç.
+s Dükkân saat sekizde kapanıyor. | sekizde | sekiz, sekize | At an exact time: sekizde.
+g Choosing and taking | Kalmadı says that none is left. Mavi olan is the blue one. Başka bir şey is something else.
+s Pirinci nerede bulabilirim? | nerede | ne, kim | The place: nerede.
+s Alışveriş listemi unuttum. | listemi | listem, liste | My list as the object: listemi.
+s Poşet ister misiniz? | misiniz | misin, mi | Polite, to one person: misiniz.
+s Bu ayakkabılar yarı fiyatınaydı. | yarı | tam, çok | Fifty per cent: yarı.
+s Başka bir şey lazım mı? | Başka | Hâlâ, Artık | In addition: başka bir şey.
+s Mavi olanı alıyorum. | olanı | olan, olmak | The one as the object: olanı.
+s Her zaman çok fazla para harcıyor. | para | paralar, parayı | Money in general: para.
+s Hiç ekmek kalmadı. | Hiç | Bazen, Biraz | None at all: hiç, and the verb says no too.
+r Cumartesi günü alışveriş arabamda bir alışveriş listesi buldum. Biri orada bırakmıştı. Şöyle yazıyordu: süt, ekmek, iki mum, bir kişilik pasta, bir kart, Peter için hiçbir şey. Alacaklarımı aldım ama listeyi unutamadım. Peter kimdi ve ona neden hiçbir şey yoktu? Kasada önümde yaşlı bir kadın duruyordu. Elinde süt, ekmek, iki mum ve çok küçük bir pasta vardı. Affedersiniz, dedim, sanırım bu sizin. Kıpkırmızı oldu. Doğum gününüz mü? diye sordum. Evet, dedi, seksen iki yaşına giriyorum. Ya Peter? Peter benim kedim, dedi. Çok şişman. Doktor pasta yememesi gerektiğini söylüyor. Güldüm ve ona kendim için aldığım çiçekleri verdim. Beni pazar gününe davet etti. Peter dizimde oturdu ve sonunda o da bir dilim aldı.
+r Bu pazar istasyonun önündeki meydanda sabah sekizden öğleden sonra dörde kadar büyük bir bitpazarı var. Kitaplar, giysiler, oyuncaklar, tabaklar, lambalar ve kimsenin açıklayamadığı şeyler bulacaksınız. Özel bir şey arıyorsanız erken gelin, az ödemek istiyorsanız geç gelin: üçten sonra birçok şey yarı fiyatına. Lütfen bozuk para ve küçük kâğıt para getirin, çünkü satıcıların çoğu kart almıyor. Siz de bir şey satmak ister misiniz? Bir masa on avro, çocuklar için ücretsiz. Perşembeye kadar bize yazın. Yeni eşya ve hayvan satmak yasak. Yağmur yağarsa okulun içine gireriz. Büfede kahve ve çorba var. Bir ricamız daha var: geçen sefer kahverengi bir kutu alan kişi lütfen bizi arasın. İçinde Weber Hanım'ın dişleri vardı.
+h İyi günler, yardımcı olabilir miyim? Evet, ayakkabı arıyorum. Nasıl bir ayakkabı? Siyah, bir düğün için. Kaç numara? Kırk üç. Bunları denemek ister misiniz? Biraz dar. Ya bunlar? Daha iyi. Ne kadar? Yüz yirmi avro. Ah. Bir gün için çok. Onları yine giyebilirsiniz. Başka bir düğünde mi? Neden olmasın? Bu benim kendi düğünüm. Ah! Tebrikler! Ne zaman? Bugün. Bugün mü? Saat üçte. Saat iki buçuk! Biliyorum. Köpeğim eski ayakkabıları yedi. İkisini de mi? Birini. Ama bu yeter. Bunları alın, çabuk. Kartla lütfen. Ya çoraplarınız? Ne olmuş onlara? Biri kırmızı. Olamaz. Durun, burada siyah bir çift var. Ne kadar? Onlar hediyemiz. Şimdi koşun!
+
+u post
+w mektup/mektuplar; zarf/zarflar; kartpostal/kartpostallar; posta pulu/posta pulları; posta kutusu/posta kutuları; posta kodu/posta kodları; ev numarası/ev numaraları; ad/adlar; soyadı/soyadları; telefon numarası/telefon numaraları; tükenmez kalem/tükenmez kalemler; form/formlar
+w telefon görüşmesi/telefon görüşmeleri; zil sesi/zil sesleri; telesekreter/telesekreterler; kısa mesaj/kısa mesajlar; alan kodu/alan kodları; sabit telefon/sabit telefonlar; görüntülü arama/görüntülü aramalar; kişi listesi/kişi listeleri; grup sohbeti/grup sohbetleri; cevapsız arama/cevapsız aramalar; telefon kılıfı/telefon kılıfları; uyandırma araması/uyandırma aramaları
+w mektup atmak; numara çevirmek; mesaj bırakmak; geri aramak; cevap yazmak; göndermek; teslim almak; form doldurmak; telefona bağlamak; hat meşgul; elle yazılmış; bilinmeyen
+g On the phone | Ebilir miyim asks politely. Ile is with: Lopez Hanım ile. The person called takes ı or i: beni arayın.
+s Lopez Hanım ile görüşebilir miyim? | ile | için, gibi | To speak with somebody: ile.
+s Şu anda burada değil. | değil | yok, hayır | Is not here: burada değil.
+s Mesaj bırakabilir miyim? | miyim | misin, mi | May I: bırakabilir miyim.
+s Lütfen bu akşam beni geri arayın. | beni | bana, ben | To call somebody: beni.
+s Sana Roma'dan bir kartpostal gönderdim. | Sana | Seni, Sen | To send to you: sana.
+s Yurt dışına mektup için pul ne kadar? | için | gibi, kadar | What the stamp is for: için.
+s Adınızı buraya, soyadınızı oraya yazın. | oraya | orada, orası | To that place: oraya.
+s Pardon, yanlış numarayı aradım. | yanlış | doğru, kötü | Not the right number: yanlış.
+g Writing and sending | Içinde after a time is within. Kimse goes with a verb that says no: kimse açmıyor. Eceğim says what I will do.
+s Pilim neredeyse bitti. | neredeyse | hâlâ, henüz | Not quite: neredeyse.
+s Paket üç gün içinde gelecek. | içinde | önce, beri | No later than three days from now: içinde.
+s Beni duyuyor musunuz? | Beni | Bana, Ben | To hear somebody: beni.
+s Biraz daha yüksek sesle konuşun lütfen. | sesle | ses, sesi | With a voice: sesle.
+s Adresi sana göndereceğim. | göndereceğim | gönderdim, göndermek | Later, and I: göndereceğim.
+s Telefona kimse bakmıyor. | kimse | biri, herkes | Nobody: kimse, and the verb says no too.
+s Mesajımı aldın mı? | aldın | aldı, almak | You, a friend, over and done: aldın.
+s Annesine her hafta yazıyor. | her | bütün, bazı | Each week: her hafta.
+r Geçen hafta bana bir kartpostal geldi. Ön yüzünde mavi bir deniz vardı, arkasında şunlar yazıyordu: Sevgili Rosa, hava harika, çok fazla balık yiyorum ve seni özlüyorum. Paul. Benim adım Rosa ama Paul diye birini tanımıyorum. Sonra pulu gördüm. Kart bin dokuz yüz seksen sekizdendi. Dört yüz kilometre için otuz beş yıla ihtiyacı olmuştu. Eski bir evde oturuyorum, onun için komşularıma sordum. Zemin kattaki kadın birden sustu. Benim adım da Rosa, dedi. O zamanlar sizin dairenizde oturuyordum. Kartı birlikte okuduk. Beni unuttuğunu sanmıştım, dedi, onun için onu karşılamaya istasyona gitmedim. Üç akşam onu internette aradık. Dün aşağıda telefon çaldı. Onun şöyle dediğini duydum: Merhaba Paul. Kartın geldi.
+r Dört yeni mesajınız var. Birinci mesaj, saat dokuz: Günaydın, burası postane. Paketiniz burada. Lütfen cumaya kadar gelip alın ve pasaportunuzu getirin. İkinci mesaj, on biri on geçe: Merhaba canım, ben annen. Neden hiç açmıyorsun? Yeterince yiyor musun? Beni geri ara. Üçüncü mesaj, saat bir: Selam, ben Karim. Sinemanın önünde duruyorum. Film beş dakika sonra başlıyor. Neredesin? Biletin bende. Dördüncü mesaj, bir buçuk: Yine ben, annen. Hastaneyi aradım ama orada değilsin, çok şükür. Arkadaşın Karim çok tatlı biri. Onunla sinemanın önünde karşılaştım. Şimdi filmi birlikte seyrediyoruz. Her şeyi hep unuttuğunu söylüyor. Ona çocukken de böyle olduğunu anlattım. Patlamış mısır güzel. Beni ara ama saat dörtten önce arama.
+h Alo? Alo, orası pizzacı mı? Hayır, burası özel bir numara. Ah, pardon. Beş beş iki bir değil mi? Hayır, beş beş bir iki. Özür dilerim. Sorun değil. İyi günler. Alo? Yine ben. Orası pizzacı mı? Hayır, hâlâ değil. Eyvah. Çok özür dilerim. Önemli değil. Çok mu açsınız? Hem de nasıl. Bütün gün çalıştım. Ne ısmarlamak istiyorsunuz? Mantarlı büyük bir pizza. Kulağa hoş geliyor. Orayı biliyor musunuz? Hayır ama şimdi ben de acıktım. Bahçe Sokağı'nda. Ben Bahçe Sokağı'nda oturuyorum! On numarada. Ben de on iki numarada oturuyorum. Gerçekten mi? Size bir pizza getireyim mi? Mantarlı mı? Mantarlı. O zaman ben de bir şişe meyve suyu açarım. Adınız ne? Nadia. Ya sizin? Tim. Memnun oldum, yanlış numara.
+
+u seaside
+w plaj/plajlar; kayalık/kayalıklar; deniz dalgası/deniz dalgaları; deniz kabuğu/deniz kabukları; liman/limanlar; feribot/feribotlar; yelkenli/yelkenliler; deniz feneri/deniz fenerleri; martı/martılar; kumdan kale/kumdan kaleler; erkek mayosu/erkek mayoları; şezlong/şezlonglar
+w çadır/çadırlar; kamp yeri/kamp yerleri; uyku tulumu/uyku tulumları; sırt çantası/sırt çantaları; el feneri/el fenerleri; resepsiyon; çift kişilik oda/çift kişilik odalar; tek kişilik oda/tek kişilik odalar; tam pansiyon; gençlik hosteli/gençlik hostelleri; şişme yatak/şişme yataklar; oda anahtarı/oda anahtarları
+w güneşlenmek; şnorkelle dalmak; doğa yürüyüşü yapmak; gecelemek; fotoğraf çekmek; otele giriş yapmak; bavulu boşaltmak; iniş yapmak; tatilden dönmek; yalınayak; hiç boş yer yok; güneşten yanmış
+g Booking and travelling | Için after a time says for how long you want it: iki gece için. Hiç … bulundun mu asks about life so far. Dahil says that it is part of the price.
+s İki gece için çift kişilik bir oda istiyorum. | gece | geceler, geceyi | After a number, no plural: gece.
+s Kahvaltı dahil mi? | dahil | içinde, hariç | Part of the price: dahil.
+s Deniz kenarında iki hafta geçirdik. | geçirdik | geçirdi, geçirmek | We, over and done: geçirdik.
+s Feribot saat kaçta kalkıyor? | kaçta | kaç, kaça | At what time: kaçta.
+s Hiç Yunanistan'da bulundun mu? | Hiç | Hep, Hâlâ | At any time in your life, a question: hiç.
+s Costa adına bir oda ayırttım. | adına | adı, adında | In the name of: adına.
+s Su yüzmek için çok soğuktu. | yüzmek | yüzdü, yüzer | Before için, the basic form: yüzmek.
+s Bir çadırda uyuduk. | çadırda | çadır, çadıra | Where: da at the end.
+g Seasons and plans | Yazın is in summer. Den or dan beri is since: pazartesiden beri. Tercih ederdin asks which one you would like better.
+s Pasaportunu unutma. | unutma | unutmak, unutmaz | Telling a friend not to: unutma.
+s Yazın bütün oteller dolu. | oteller | otel, oteli | After bütün, for all of them: oteller.
+s Pazartesiden beri tatildeyim. | beri | kadar, önce | From then until now: beri.
+s Denize mi yoksa dağa mı gitmeyi tercih ederdin? | yoksa | ve, ama | One of two in a question: yoksa.
+s Uçak bir saat geç indi. | geç | geçen, sonra | Not on time: geç.
+s Penceremizden manzara çok güzel. | Penceremizden | Penceremiz, Penceremizi | Out of our window: den at the end.
+s Gelecek yaz oraya yine gitmek istiyoruz. | Gelecek | Geçen, Gelmek | The one still to come: gelecek.
+s Her gün yağmur yağdı ama eğlenceliydi. | yağdı | yağıyor, yağmak | Over and done: yağdı.
+r Kardeşim bir çadır almıştı ve onunla çok gurur duyuyordu. Beş dakikada kurulur, dedi. İki saate ihtiyacımız oldu ve sonunda ne olduğunu anlayamadığımız bir parça kaldı. İlk gece yağmur yağdı. O parçanın ne işe yaradığını öğrendik. İkinci gece kuruydu ama inekler vardı. Biri kardeşimin şapkasını yedi ve bize sanki misafir bizmişiz gibi baktı, haklıydı da. Üçüncü akşam ateş yaktık, sosisleri yaktık ve hayatımda gördüğümden daha çok yıldız gördük. Kardeşim tam bir saat hiçbir şey söylemedi, bu daha önce hiç olmamıştı. Eve dönerken bir gece duşu ve yumuşak yatağı olan iyi bir otelde kaldık. İkimiz de uyuyamadık. Çok sessiz, dedi kardeşim. İnekler nerede?
+r Sevgili misafirler, deniz kenarındaki küçük otelimize hoş geldiniz! Kahvaltı yediden ona kadar, büyük pencereli odada. Güneşin doğuşunu görmek istiyorsanız resepsiyondan bir termos kahve isteyin, ücretsizdir. Plaj üç dakika uzakta. Lütfen içeri girmeden önce ayaklarınızdaki kumu yıkayın; kapının yanında bir musluk var. Bizden şezlong ve bisiklet ödünç alabilirsiniz. Adaya giden feribot dokuzda ve ikide kalkar, sonuncusu altıda döner. Onu kaçırırsanız geceyi kuşlarla geçirmeniz gerekir. Lütfen martımız Oskar'a, üzgün baksa bile, yiyecek vermeyin. O yemeğini yedi, her zaman yemiştir. Son gününüzde oda anahtarını on bire kadar almamız gerekiyor. Bavullarınız daha uzun kalabilir, mutfakta bize yardım ederseniz siz de.
+h İyi akşamlar. Bir oda ayırtmıştık. Kimin adına? Bauer. Bir dakika. Sizi bulamıyorum. Bauer, B ile. Bugün için mi? Evet, iki gece, deniz manzaralı çift kişilik bir oda. Üzgünüm, burada bir şey yok. Ama bir e-postam var! Görebilir miyim? Buyurun. Ah. Bu Güneş Oteli için. Evet. Biz Ay Oteli'yiz. Ah. Peki Güneş Oteli nerede? İspanya'da. İspanya'da mı? Ama biz Portekiz'deyiz! Evet. Tom! Odayı sen ayırttın! Arabayı sen kullandın! Acaba boş bir odanız var mı? Hiç boş yerimiz yok. Olamaz. Ama annem yan tarafta oturuyor. Onda manzaralı bir oda var. Deniz manzaralı mı? Tavuk manzaralı. Tutuyoruz. Kahvaltı dahil mi? Yumurtalar bundan daha taze olamaz.

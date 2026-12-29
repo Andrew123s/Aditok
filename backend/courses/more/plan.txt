@@ -2927,3 +2927,151 @@ q Why does the child think the train will be late? | Trains often are | The way 
 q What is funny about the end? | The mother has not finished her work either | The mother cannot do maths, The train has arrived
 t Write to a friend about a school or a course that you go to or went to. Say which subjects you like, what your teacher is like, and what is difficult for you. Five or six sentences.
 x smalltalk
+
+unit town | Around town
+w Buildings | library; post office; church; cathedral; castle; tower; theatre; cinema; zoo; kindergarten; bakery; bus stop
+w Streets | crossroads; roundabout; pavement; street corner; fountain; statue; bench; underground; motorbike; lorry; town map; zebra crossing
+w Finding the way | to get on; to get off; to ask the way; to walk past; to ride; on foot; behind; next to; between; upstairs; downstairs; nearby
+s Excuse me, how do I get to the station?
+s Go straight on and then turn left.
+s The library is next to the church.
+s Is there a post office near here?
+s You have to get off at the third stop.
+s It is ten minutes on foot.
+s Go past the cinema and over the bridge.
+s The bakery is on the corner.
+s I am not from here either.
+s The bus stop is between the bank and the park.
+s Which bus goes to the zoo?
+s You cannot miss it.
+s The museum is open until six o'clock.
+s We got on the wrong bus.
+s Could you show me that on the map?
+s The toilets are downstairs on the right.
+r The way to the castle | On my first day in the city I wanted to see the castle. I had a map, but the map was from my grandfather, and it was fifty years old. The cinema on the map was now a bank, and the river had moved, or so it seemed to me. I asked an old man on a bench. He looked at my map for a long time and smiled. This is my city, he said, the one I grew up in. He stood up and walked with me. Here was the bakery, he said in front of a car park. Here I kissed my wife, he said at a bus stop. We needed two hours for a way of ten minutes. When we arrived, the castle was closed. I was not sad. I had seen a city that nobody else can visit.
+q What was the problem with the map? | It was very old | It was torn, It showed a different country
+q What did the old man do? | He went along | He called a taxi, He bought a new map
+q What stood where the bakery used to be? | A car park | A bank, A cinema
+q Why was the visitor not sad? | The walk was worth more than the castle | The castle was ugly, The visitor had already been inside
+r A walk through our old town | Welcome! This walk begins at the town hall and takes about one hour. Stand with your back to the big door and go left, past the fountain. Look at the statue of the fat baker. If you touch his nose, you will never be hungry, people say. That is why the nose is so shiny. At the crossroads go right and up the narrow street. Please walk on the pavement, because lorries drive here too. Next to the church you will find the tower. It has two hundred and twelve steps and no lift. From the top you can see the sea, but only on clear days. Behind the church is a quiet garden with benches. There you can eat your sandwich. The walk ends at the harbour, opposite the cinema. From there bus seven goes back to the town hall every ten minutes.
+q Why is the baker's nose shiny? | Many people touch it | It is new, It is washed every day
+q What should you know about the tower? | You have to climb it yourself | It costs a lot, It is closed in winter
+q Where can you have a rest and eat? | Behind the church | At the crossroads, In the town hall
+q How do you get back to the start? | By bus | On foot through the garden, By boat
+h Asking the way | Excuse me, where is the theatre? The theatre? Go straight on to the crossroads. Straight on. Then left at the traffic light. Left. Go past the post office and take the second street on the right. Second on the right. Then you will see a big square with a statue. A man on a horse. Yes! And opposite is the theatre? No, that is the library. I see. The theatre is behind it. How far is it? Ten minutes on foot. Oh dear. When does your play begin? In eight minutes. Then you must run. I cannot, in these shoes. Are you meeting somebody there? No, I am in it. You are an actress? I play the queen. My bike is over there. Can you ride? In this dress? Sit on the back. I will take you, your majesty.
+q Where is the theatre? | Behind the library | Next to the post office, At the traffic light
+q Why is the woman in a hurry? | She is on stage in a few minutes | Her friend is waiting, The shop is closing
+q How will she get there? | On somebody's bike | On foot, By taxi
+t Write to a friend who is visiting you for the first time. Explain the way from the station or bus stop to your home and say what they will see on the way. Five or six sentences.
+x directions
+
+unit shops | Going shopping
+w Where and with what | flea market; bookshop; shoe shop; department store; kiosk; shopping basket; shopping trolley; shopping list; carrier bag; coin; banknote; opening hours
+w How much | bottle; tin; packet; kilo; gram; litre; bar of chocolate; jar; dozen; pair; piece; quarter
+w Buying | to cost; to look for; to spend money; to pay in cash; to pay by card; to give back; open; closed; free of charge; too little; too much; half price
+s How much does this cost?
+s I would like a kilo of apples, please.
+s Can I pay by card?
+s Do you have this in a smaller size?
+s That is too expensive for me.
+s I am only looking, thank you.
+s We need two bottles of milk.
+s The shop closes at eight o'clock.
+s Where can I find the rice?
+s I have forgotten my shopping list.
+s Would you like a bag?
+s These shoes were half price.
+s Is there anything else you need?
+s I will take the blue one.
+s She always spends too much money.
+s There is no bread left.
+r The shopping list | On Saturday I found a shopping list in my trolley. Somebody had left it there. It said: milk, bread, two candles, a cake for one person, a card, nothing for Peter. I bought my things, but I could not forget the list. Who was Peter, and why did he get nothing? At the till an old woman was standing in front of me. She had milk, bread, two candles and a very small cake. Excuse me, I said, I think this is yours. She went red. Is it your birthday? I asked. Yes, she said, I am eighty-two. And Peter? Peter is my cat, she said. He is too fat. The doctor says that he must not have any cake. I laughed and gave her my flowers, which I had bought for myself. She invited me for Sunday. Peter sat on my knee and got a piece after all.
+q Where did the person find the list? | In a trolley | On the pavement, At the till
+q What was the old woman celebrating? | Her birthday | Her cat's birthday, A wedding
+q Why should Peter get nothing? | He weighs too much | He was not nice, He does not live there any more
+q What happened on Sunday? | The cat got some cake | The woman was not at home, The cat ran away
+r Flea market on Sunday | This Sunday there is a big flea market on the square in front of the station, from eight in the morning until four in the afternoon. You will find books, clothes, toys, plates, lamps and things that nobody can explain. Come early if you are looking for something special, and come late if you want to pay little: after three o'clock many things are half price. Please bring coins and small notes, because most sellers do not take cards. Do you want to sell something yourself? A table costs ten euros, for children it is free of charge. You must write to us by Thursday. New things and animals may not be sold. If it rains, we go into the school. There is coffee and soup at the kiosk. And one more request: whoever bought a brown box last time, please call us. Mrs Weber's teeth were in it.
+q When is the best time for cheap things? | In the last hour | Early in the morning, At noon
+q How do you pay at most tables? | With cash | By card, With a phone
+q Who does not have to pay for a table? | Children | Members, People from the school
+q Why should the buyer of the brown box call? | Something in it was not for sale | It is broken, It was too cheap
+h In the shoe shop | Good afternoon, can I help you? Yes, I am looking for shoes. What kind? Black ones, for a wedding. What size? Forty-three. Would you like to try these on? They are a little tight. And these? Better. How much do they cost? A hundred and twenty euros. Oh. That is a lot for one day. You can wear them again. At another wedding? Why not? It is my own. Oh! Congratulations! When is it? Today. Today? At three o'clock. It is half past two! I know. My dog ate the old shoes. Both? One. But that is enough. Take these, quickly. By card, please. And your socks? What about them? One is red. Oh no. Wait, here is a black pair. How much are they? They are a present. Now go!
+q What does the man need the shoes for? | For his own wedding | For a friend's wedding, For his work
+q Why can he not wear the old ones? | An animal destroyed one | They are too small, He lost them
+q What does he get for nothing? | Socks | A bag, The shoes
+t Write about your last time shopping. Say where you were, what you bought, how much it cost, and whether you were happy with it. Five or six sentences.
+x clothes
+
+unit post | Post and phone
+w Post | letter; envelope; postcard; stamp; letterbox; postcode; house number; first name; surname; telephone number; ballpoint pen; form
+w On the phone | phone call; ringtone; answering machine; text message; area code; landline; video call; contact list; group chat; missed call; phone case; wake-up call
+w What you do | to post a letter; to dial; to leave a message; to call back; to write back; to send; to receive; to fill in; to put through; engaged; handwritten; unknown
+s May I speak to Mrs Lopez, please?
+s She is not here at the moment.
+s Can I leave a message?
+s Please call me back this evening.
+s I sent you a postcard from Rome.
+s How much is a stamp for a letter abroad?
+s Write your first name here and your surname there.
+s Sorry, I dialled the wrong number.
+s My battery is almost empty.
+s The parcel will arrive in three days.
+s Can you hear me?
+s Speak a little louder, please.
+s I will send you the address.
+s Nobody answers the phone.
+s Did you get my message?
+s He writes to his mother every week.
+r The postcard | Last week a postcard came for me. On the front was a blue sea, on the back it said: Dear Rosa, the weather is wonderful, I am eating too much fish and I miss you. Your Paul. My name is Rosa, but I do not know any Paul. Then I saw the stamp. The card was from nineteen eighty-eight. It had needed thirty-five years for four hundred kilometres. I live in an old house, so I asked my neighbours. The woman on the ground floor went very quiet. I am Rosa too, she said. I lived in your flat then. We read the card together. I thought that he had forgotten me, she said, so I did not go to the station to meet him. We looked for him on the internet for three evenings. Yesterday the telephone rang downstairs. I heard her say: Hello, Paul. Your card has arrived.
+q Why was the postcard strange? | It was very old | It had no stamp, It was empty
+q Who was the card really for? | The neighbour | The old postman, Paul's mother
+q Why did the neighbour not go to the station then? | She thought that Paul did not write | She missed the bus, She was ill
+q What happened yesterday? | The two talked on the phone | Paul stood at the door, A second card came
+r On the answering machine | You have four new messages. First message, nine o'clock: Good morning, this is the post office. Your parcel is here. Please collect it by Friday and bring your passport. Second message, ten past eleven: Hello, darling, it is Mum. Why do you never answer? Are you eating enough? Call me back. Third message, one o'clock: Hi, it is Karim. I am standing in front of the cinema. The film starts in five minutes. Where are you? I have your ticket. Fourth message, half past one: It is Mum again. I have called the hospital, but you are not there, thank goodness. Your friend Karim is very nice. I met him in front of the cinema. We are watching the film together now. He says that you always forget everything. I told him that you were already like that as a child. The popcorn is good. Call me back, but not before four o'clock.
+q What do you need to get the parcel? | A passport | The ticket, Ten euros
+q What did the person forget? | A meeting with a friend | Mum's birthday, An exam
+q Who is using the ticket now? | The mother | Karim's brother, Nobody
+q Why should the person not call before four? | The film is still on | The mother is asleep, The post office is closed
+h The wrong number | Hello? Hello, is that the pizza place? No, this is a private number. Oh, sorry. Is that not five five two one? No, five five one two. I am sorry. No problem. Goodbye. Hello? Me again. Is that the pizza place? No, still not. Oh dear. I am very sorry. It does not matter. Are you very hungry? Terribly. I have been working all day. What do you want to order? A big pizza with mushrooms. That sounds good. Do you know the place? No, but now I am hungry too. It is in Garden Street. I live in Garden Street! At number ten. I live at number twelve. Really? Shall I bring you a pizza? With mushrooms? With mushrooms. Then I will open a bottle of juice. What is your name? Nadia. And yours? Tim. Nice to meet you, wrong number.
+q What did the caller want? | To order food | To talk to a friend, To sell something
+q What do the two find out? | They live in the same street | They work together, They know the same people
+q What will they probably do? | Eat together | Never talk again, Complain to the pizza place
+t Write a postcard to a friend. Say where you are, what the weather is like, what you have done, and when you are coming back. Five or six sentences.
+x smalltalk
+
+unit seaside | On holiday
+w By the sea | beach; cliff; wave; shell; harbour; ferry; sailing boat; lighthouse; seagull; sandcastle; swimming trunks; deckchair
+w Where you sleep | tent; campsite; sleeping bag; rucksack; torch; reception; double room; single room; full board; youth hostel; air mattress; room key
+w What you do | to sunbathe; to snorkel; to go hiking; to spend the night; to take photos; to check in; to unpack; to land; to come back; barefoot; fully booked; sunburnt
+s I would like a double room for two nights.
+s Is breakfast included?
+s We spent two weeks by the sea.
+s What time does the ferry leave?
+s Have you ever been to Greece?
+s I have booked a room in the name of Costa.
+s The water was too cold for swimming.
+s We slept in a tent.
+s Do not forget your passport.
+s In summer all the hotels are full.
+s I have been on holiday since Monday.
+s Would you rather go to the sea or to the mountains?
+s The plane landed an hour late.
+s The view from our window is beautiful.
+s Next summer we want to go back there.
+s It rained every day, but it was fun.
+r Three days in a tent | My brother had bought a tent, and he was very proud of it. You can put it up in five minutes, he said. We needed two hours, and at the end there was a piece left that we could not explain. The first night it rained. We found out what the piece was for. The second night was dry, but there were cows. One of them ate my brother's hat and looked at us as if we were the visitors, and she was right. On the third evening we made a fire, burned the sausages and saw more stars than I had ever seen. My brother said nothing for a whole hour, which had never happened before. On the way home we slept for one night in a good hotel, with a shower and a soft bed. We both could not fall asleep. It is too quiet, said my brother. Where are the cows?
+q What happened with the tent on the first night? | It was not waterproof | It flew away, A cow sat on it
+q What did a cow eat? | A hat | The sausages, The missing piece
+q What was special on the third evening? | The brother was silent | It rained again, The fire went out
+q Why could they not sleep in the hotel? | They had got used to the outdoors | The bed was too hard, The guests were loud
+r Welcome to the Seagull | Dear guests, welcome to our small hotel by the sea! Breakfast is from seven until ten in the room with the big window. If you want to see the sun rise, ask at reception for a flask of coffee, free of charge. The beach is three minutes away. Please wash the sand from your feet before you come in; there is a tap next to the door. You can borrow deckchairs and bikes from us. The ferry to the island leaves at nine and at two, and the last one comes back at six. If you miss it, you must spend the night with the birds. Please do not feed our seagull Oskar, even if he looks sad. He has already eaten, he always has. On your last day we need the room key by eleven. Your suitcases may stay longer, and so may you, if you help us in the kitchen.
+q What do early guests get for nothing? | Coffee | A bike, A boat trip
+q What should you do before you go into the hotel? | Clean your feet | Show your passport, Ring the bell
+q What happens if you miss the ferry at six? | You stay on the island overnight | You pay double, You take the next one at eight
+q Why should you not feed Oskar? | He gets enough to eat | He is ill, He bites
+h At reception | Good evening. We have booked a room. In what name? Bauer. One moment. I cannot find you. Bauer, with a B. For today? Yes, two nights, a double room with a view of the sea. I am sorry, there is nothing here. But I have an email! May I see? Here. Ah. This is for the Hotel Sun. Yes. We are the Hotel Moon. Oh. And where is the Hotel Sun? In Spain. In Spain? But we are in Portugal! Yes. Tom! You booked it! You drove! Do you perhaps still have a room? We are fully booked. Oh no. But my mother lives next door. She has a room with a view. Of the sea? Of her chickens. We will take it. Is breakfast included? The eggs could not be fresher.
+q Why is there no room for the couple? | They are at the wrong hotel | They came a day late, They did not pay
+q What does the hotel offer? | A room at somebody's home | A tent in the garden, A room without a window
+q What can they see from their window? | Animals | The sea, The harbour
+t Write about a holiday or a trip. Say where you were, how you travelled, where you slept, and what was the best thing. Five or six sentences.
+x weekend

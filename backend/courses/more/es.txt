@@ -1933,3 +1933,107 @@ s Nadie se ríe cuando alguien se equivoca. | alguien | algo, ninguno | Some per
 r En mi primer año en el colegio nuevo hablaba mal el idioma, así que no decía nada. La profesora, la señora Okoro, se dio cuenta. Un lunes escribió una palabra en la pizarra, y estaba mal. Todos lo vieron, pero nadie dijo nada. El martes había dos palabras mal. El miércoles, tres. El jueves no aguanté más. Levanté la mano y dije muy bajito: Falta una E. Gracias, dijo, y escribió la E. El viernes encontré cuatro faltas y hablé más que en todo el mes anterior. Al final del curso fui a verla y le dije: Comete usted muchas faltas para ser profesora. Sonrió y puso un libro en la mesa. En él estaba su nombre. Era un diccionario. Lo había escrito ella.
 r Queridos padres: el viernes doce de mayo la clase 4b va al bosque. Quedamos a las ocho delante del colegio y volveremos sobre las tres. Los niños necesitan buenos zapatos, una chaqueta para la lluvia, algo de comer y bastante agua. No les den dulces, por favor, por las hormigas. Los teléfonos se quedan en casa. Si su hijo se pierde, lo encontraremos; si se pierde un teléfono, no. La excursión cuesta seis euros. Si eso es un problema para ustedes, hablen conmigo y buscaremos una solución. Todavía buscamos a dos padres que quieran acompañarnos. No deben tener miedo a las arañas y deben saber al menos una canción. El año pasado vino el señor Lindner. Se perdió, y los niños lo encontraron una hora después. Un saludo, Eva Brandt
 h ¿Has hecho los deberes? Casi. ¿Qué quiere decir casi? He escrito la fecha. Eso no es mucho. Es una fecha difícil. Enséñamelo. ¿De qué va? De matemáticas. Un tren sale a las ocho y va a noventa kilómetros por hora. ¿Y? ¿Cuándo llega? ¿Está muy lejos? A ciento ochenta kilómetros. ¿Y tú qué crees? Que no llega puntual. ¿Por qué no? ¿Has ido alguna vez en tren, mamá? Esa no es la respuesta que quieren. Pero es verdad. Escribe las diez. ¿Las diez y ya está? Sí. ¿Sin retraso? Sin retraso. Vale. Pero si el profesor pregunta, la respuesta es tuya. Bien. ¿Mamá? ¿Sí? ¿Has hecho tu trabajo? Casi. ¿Qué quiere decir casi?
+
+u town
+w la biblioteca/bibliotecas; la oficina de correos/oficinas de correos; la iglesia/iglesias; la catedral/catedrales; el castillo/castillos; la torre/torres; el teatro/teatros; el cine/cines; el zoo/zoos; la guardería/guarderías; la panadería/panaderías; la parada de autobús/paradas de autobús
+w el cruce de calles/cruces de calles; la rotonda/rotondas; la acera/aceras; la esquina/esquinas; la fuente/fuentes; la estatua/estatuas; el banco del parque/bancos del parque; el metro/metros; la moto/motos; el camión/camiones; el plano de la ciudad/planos de la ciudad; el paso de cebra/pasos de cebra
+w subirse al autobús; bajarse; preguntar el camino; pasar por delante; montar en bicicleta; a pie; detrás de; al lado de; entre; arriba; abajo; cerca de aquí
+g Where something is | Está says where a certain thing is, hay that something exists: la iglesia está allí, hay un banco. De and el become del, a and el become al.
+s Perdone, ¿cómo se llega a la estación? | llega | llegar, llegan | How one gets there: se llega.
+s Siga recto y luego gire a la izquierda. | izquierda | izquierdo, derecho | The direction: a la izquierda.
+s La biblioteca está al lado de la iglesia. | está | es, hay | Where a certain thing is: está.
+s ¿Hay una oficina de correos cerca de aquí? | Hay | Está, Es | Is there one: hay.
+s Tiene que bajarse en la tercera parada. | tercera | tercer, tercero | La parada: tercera.
+s Son diez minutos a pie. | pie | pies, pierna | On foot, always one: a pie.
+s Pase por delante del cine y cruce el puente. | del | de, al | De and el become del.
+s La panadería está en la esquina. | en | a, por | On the corner: en.
+g Around town | Tampoco is not either. Para goes with where a bus goes, hasta is until. ¿Podría …? asks politely.
+s Yo tampoco soy de aquí. | tampoco | también, nunca | Not either: tampoco.
+s La parada está entre el banco y el parque. | entre | detrás, sobre | One on each side: entre.
+s ¿Qué autobús va al zoo? | Qué | Quién, Cómo | Which bus: qué autobús.
+s No tiene pérdida. | pérdida | perder, perdido | Said of a place that you cannot miss: no tiene pérdida.
+s El museo está abierto hasta las seis. | hasta | desde, hacia | Up to that time: hasta.
+s Nos subimos al autobús equivocado. | subimos | subieron, subir | We, over and done: nos subimos.
+s ¿Podría enseñármelo en el plano? | Podría | Puede, Poder | Very polite: podría.
+s Los servicios están abajo a la derecha. | abajo | bajo, arriba | On the floor below: abajo.
+r Mi primer día en la ciudad quería ver el castillo. Tenía un plano, pero era de mi abuelo y tenía cincuenta años. El cine del plano era ahora un banco, y el río había cambiado de sitio, o eso me parecía. Le pregunté a un anciano que estaba sentado en el parque. Miró mi plano mucho rato y sonrió. Esta es mi ciudad, dijo, en la que yo crecí. Se levantó y caminó conmigo. Aquí estaba la panadería, dijo delante de un aparcamiento. Aquí besé a mi mujer, dijo en una parada de autobús. Necesitamos dos horas para un camino de diez minutos. Cuando llegamos, el castillo estaba cerrado. No me puse triste. Había visto una ciudad que nadie más puede visitar.
+r ¡Bienvenidos! Este paseo empieza en el ayuntamiento y dura más o menos una hora. Pónganse de espaldas a la puerta grande y vayan a la izquierda, pasando por la fuente. Miren la estatua del panadero gordo. Si le tocan la nariz, no volverán a tener hambre nunca, dice la gente. Por eso la nariz brilla tanto. En el cruce vayan a la derecha y suban por la calle estrecha. Caminen por la acera, por favor, porque por aquí también pasan camiones. Al lado de la iglesia encontrarán la torre. Tiene doscientos doce escalones y no tiene ascensor. Desde arriba se puede ver el mar, pero solo en los días claros. Detrás de la iglesia hay un jardín tranquilo con bancos. Allí pueden comerse su bocadillo. El paseo termina en el puerto, enfrente del cine. Desde allí el autobús siete vuelve al ayuntamiento cada diez minutos.
+h Perdone, ¿dónde está el teatro? ¿El teatro? Siga recto hasta el cruce. Recto. Luego a la izquierda en el semáforo. A la izquierda. Pase por delante de correos y tome la segunda calle a la derecha. La segunda a la derecha. Entonces verá una plaza grande con una estatua. Un hombre a caballo. ¡Sí! ¿Y enfrente está el teatro? No, esa es la biblioteca. Ya veo. El teatro está detrás. ¿Está lejos? Diez minutos a pie. Vaya. ¿A qué hora empieza su obra? Dentro de ocho minutos. Entonces tiene que correr. No puedo, con estos zapatos. ¿Ha quedado con alguien allí? No, yo actúo. ¿Es usted actriz? Hago de reina. Mi bicicleta está allí. ¿Sabe montar? ¿Con este vestido? Siéntese detrás. Yo la llevo, majestad.
+
+u shops
+w el mercadillo/mercadillos; la librería/librerías; la zapatería/zapaterías; los grandes almacenes; el quiosco/quioscos; la cesta de la compra/cestas de la compra; el carrito de la compra/carritos de la compra; la lista de la compra/listas de la compra; la bolsa de plástico/bolsas de plástico; la moneda/monedas; el billete de banco/billetes de banco; el horario de apertura/horarios de apertura
+w la botella/botellas; la lata/latas; el paquete de arroz/paquetes de arroz; el kilo/kilos; el gramo/gramos; el litro/litros; la tableta de chocolate/tabletas de chocolate; el tarro/tarros; la docena/docenas; el par/pares; el trozo/trozos; el cuarto de kilo/cuartos de kilo
+w costar; buscar; gastar dinero; pagar en efectivo; pagar con tarjeta; devolverle algo a alguien; abierto; cerrado; gratis; demasiado poco; demasiado; a mitad de precio
+g Asking and buying | After a measure comes de: un kilo de manzanas. Quería and quisiera are polite for quiero. Demasiado before an adjective never changes.
+s ¿Cuánto cuesta esto? | cuesta | cuestan, costar | One thing: cuesta.
+s Quería un kilo de manzanas, por favor. | de | con, en | After a measure: de.
+s ¿Puedo pagar con tarjeta? | con | en, por | With a card: con tarjeta.
+s ¿Tiene esto en una talla más pequeña? | pequeña | pequeño, pequeñas | La talla: pequeña.
+s Es demasiado caro para mí. | mí | yo, me | After para: mí, with an accent.
+s Solo estoy mirando, gracias. | mirando | mirar, miro | Just now, after estoy: mirando.
+s Necesitamos dos botellas de leche. | botellas | botella, litro | Two of them: botellas.
+s La tienda cierra a las ocho. | cierra | cierran, cerrar | The shop: cierra.
+g Choosing and taking | Ya no queda is there is none left. He with the ado or ido form says what has happened. For one of several, use the colour alone: el azul.
+s ¿Dónde está el arroz? | Dónde | Cuándo, Quién | The place: dónde.
+s Me he olvidado la lista de la compra. | he | ha, soy | I have: he.
+s ¿Quiere una bolsa? | Quiere | Quieres, Querer | Polite, to one person: quiere.
+s Estos zapatos estaban a mitad de precio. | Estos | Estas, Este | Los zapatos: estos.
+s ¿Necesita algo más? | más | otro, mucho | Anything else: algo más.
+s Me llevo el azul. | llevo | lleva, llevar | I take it with me: me llevo.
+s Siempre gasta demasiado dinero. | demasiado | demasiada, demasiados | El dinero: demasiado.
+s Ya no queda pan. | queda | quedo, quedan | Bread, still there: queda.
+r El sábado encontré una lista de la compra en mi carrito. Alguien la había dejado allí. Decía: leche, pan, dos velas, una tarta para una persona, una tarjeta, nada para Pedro. Compré mis cosas, pero no podía olvidar la lista. ¿Quién era Pedro y por qué no le tocaba nada? En la caja había una anciana delante de mí. Llevaba leche, pan, dos velas y una tarta muy pequeña. Perdone, le dije, creo que esto es suyo. Se puso roja. ¿Es su cumpleaños?, le pregunté. Sí, dijo, cumplo ochenta y dos. ¿Y Pedro? Pedro es mi gato, dijo. Está demasiado gordo. El médico dice que no puede comer tarta. Me reí y le di mis flores, que había comprado para mí. Me invitó para el domingo. Pedro se sentó en mis rodillas y al final le tocó un trozo.
+r Este domingo hay un gran mercadillo en la plaza que está delante de la estación, desde las ocho de la mañana hasta las cuatro de la tarde. Encontrarán libros, ropa, juguetes, platos, lámparas y cosas que nadie sabe explicar. Vengan pronto si buscan algo especial, y vengan tarde si quieren pagar poco: después de las tres muchas cosas están a mitad de precio. Traigan monedas y billetes pequeños, porque la mayoría de los vendedores no acepta tarjetas. ¿Quieren vender algo ustedes? Una mesa cuesta diez euros, para los niños es gratis. Escríbannos antes del jueves. No se pueden vender cosas nuevas ni animales. Si llueve, nos vamos a la escuela. En el quiosco hay café y sopa. Y una petición más: la persona que la última vez compró una caja marrón, que nos llame, por favor. Dentro estaban los dientes de la señora Weber.
+h Buenas tardes, ¿puedo ayudarle? Sí, busco unos zapatos. ¿De qué tipo? Negros, para una boda. ¿Qué número? El cuarenta y tres. ¿Quiere probarse estos? Me aprietan un poco. ¿Y estos? Mejor. ¿Cuánto cuestan? Ciento veinte euros. Uf. Es mucho para un día. Puede volver a ponérselos. ¿En otra boda? ¿Por qué no? Es la mía. ¡Oh! ¡Felicidades! ¿Cuándo es? Hoy. ¿Hoy? A las tres. ¡Son las dos y media! Lo sé. Mi perro se comió los zapatos viejos. ¿Los dos? Uno. Pero con eso basta. Llévese estos, rápido. Con tarjeta, por favor. ¿Y sus calcetines? ¿Qué les pasa? Uno es rojo. Oh, no. Espere, aquí tiene un par negro. ¿Cuánto cuestan? Son un regalo. ¡Y ahora, corra!
+
+u post
+w la carta/cartas; el sobre/sobres; la tarjeta postal/tarjetas postales; el sello/sellos; el buzón/buzones; el código postal/códigos postales; el número de la casa/números de la casa; el nombre de pila/nombres de pila; el apellido/apellidos; el número de teléfono/números de teléfono; el bolígrafo/bolígrafos; el formulario/formularios
+w la llamada de teléfono/llamadas de teléfono; el tono de llamada/tonos de llamada; el contestador/contestadores; el mensaje de texto/mensajes de texto; el prefijo telefónico/prefijos telefónicos; el teléfono fijo/teléfonos fijos; la videollamada/videollamadas; la lista de contactos/listas de contactos; el chat de grupo/chats de grupo; la llamada perdida/llamadas perdidas; la funda del móvil/fundas de móvil; la llamada de despertador/llamadas de despertador
+w echar una carta al buzón; marcar un número; dejar un recado; devolver la llamada; contestar por escrito; enviar; recibir; rellenar; pasar con alguien; comunicando; escrito a mano; desconocido
+g On the phone | ¿Puedo …? asks politely. Está says that somebody is at home or in the office. The small word joins the end of what you ask for: llámeme.
+s ¿Puedo hablar con la señora López, por favor? | con | a, de | To speak with somebody: con.
+s Ahora mismo no está. | está | es, hay | To be in: está.
+s ¿Puedo dejar un mensaje? | dejar | dejo, dejado | After puedo, the basic form: dejar.
+s Por favor, llámeme esta tarde. | esta | este, está | La tarde: esta.
+s Te envié una postal desde Roma. | envié | envío, envió | I, over and done: envié.
+s ¿Cuánto cuesta un sello para una carta al extranjero? | para | por, a | What the stamp is for: para.
+s Escriba aquí su nombre y allí su apellido. | su | sus, suyo | One name: su.
+s Perdone, me he equivocado de número. | equivocado | equivocar, equivoco | After he: equivocado.
+g Writing and sending | Dentro de is for a time ahead. Nadie before the verb needs no no: nadie contesta. Le says to him or to her.
+s Me queda muy poca batería. | poca | poco, pocas | La batería: poca.
+s El paquete llegará dentro de tres días. | llegará | llegó, llega | Later: llegará.
+s ¿Me oye? | oye | escucha, oír | What your ears do without trying: oír, and polite: oye.
+s Hable un poco más alto, por favor. | más | muy, mucho | More than now: más alto.
+s Te enviaré la dirección. | enviaré | enviar, envié | Later, and I: enviaré.
+s Nadie contesta al teléfono. | Nadie | Nada, Alguien | No person: nadie.
+s ¿Recibiste mi mensaje? | Recibiste | Recibí, Recibir | You, a friend, over and done: recibiste.
+s Le escribe a su madre todas las semanas. | todas | todos, cada | Las semanas: todas.
+r La semana pasada llegó una postal para mí. Delante había un mar azul, y detrás decía: Querida Rosa, hace un tiempo maravilloso, como demasiado pescado y te echo de menos. Tu Paul. Me llamo Rosa, pero no conozco a ningún Paul. Entonces vi el sello. La postal era de mil novecientos ochenta y ocho. Había necesitado treinta y cinco años para cuatrocientos kilómetros. Vivo en una casa vieja, así que pregunté a mis vecinos. La mujer de la planta baja se quedó muy callada. Yo también me llamo Rosa, dijo. Entonces vivía en su piso. Leímos la postal juntas. Pensaba que me había olvidado, dijo, así que no fui a la estación a recogerlo. Durante tres noches lo buscamos en internet. Ayer sonó el teléfono abajo. La oí decir: Hola, Paul. Tu postal ha llegado.
+r Tiene cuatro mensajes nuevos. Primer mensaje, nueve en punto: Buenos días, llamamos de correos. Su paquete está aquí. Por favor, recójalo antes del viernes y traiga su pasaporte. Segundo mensaje, once y diez: Hola, cariño, soy mamá. ¿Por qué no contestas nunca? ¿Comes bastante? Llámame. Tercer mensaje, una en punto: Hola, soy Karim. Estoy delante del cine. La película empieza dentro de cinco minutos. ¿Dónde estás? Tengo tu entrada. Cuarto mensaje, una y media: Soy mamá otra vez. He llamado al hospital, pero no estás allí, menos mal. Tu amigo Karim es muy simpático. Lo he conocido delante del cine. Ahora estamos viendo la película juntos. Dice que siempre lo olvidas todo. Le he contado que de niño ya eras así. Las palomitas están buenas. Llámame, pero no antes de las cuatro.
+h ¿Diga? Hola, ¿es la pizzería? No, es un número privado. Ay, perdone. ¿No es el cinco cinco dos uno? No, el cinco cinco uno dos. Lo siento. No pasa nada. Adiós. ¿Diga? Soy yo otra vez. ¿Es la pizzería? No, todavía no. Ay, madre. Lo siento mucho. No importa. ¿Tiene mucha hambre? Muchísima. He trabajado todo el día. ¿Qué quiere pedir? Una pizza grande con champiñones. Suena bien. ¿Conoce el sitio? No, pero ahora yo también tengo hambre. Está en la calle Jardín. ¡Yo vivo en la calle Jardín! En el número diez. Yo vivo en el número doce. ¿De verdad? ¿Le llevo una pizza? ¿Con champiñones? Con champiñones. Entonces abro una botella de zumo. ¿Cómo se llama? Nadia. ¿Y usted? Tim. Encantada, número equivocado.
+
+u seaside
+w la playa/playas; el acantilado/acantilados; la ola/olas; la concha/conchas; el puerto/puertos; el ferry/ferris; el velero/veleros; el faro/faros; la gaviota/gaviotas; el castillo de arena/castillos de arena; el bañador de hombre/bañadores de hombre; la tumbona/tumbonas
+w la tienda de campaña/tiendas de campaña; el camping/campings; el saco de dormir/sacos de dormir; la mochila/mochilas; la linterna/linternas; la recepción/recepciones; la habitación doble/habitaciones dobles; la habitación individual/habitaciones individuales; la pensión completa; el albergue juvenil/albergues juveniles; el colchón hinchable/colchones hinchables; la llave de la habitación/llaves de la habitación
+w tomar el sol; bucear con tubo; hacer senderismo; pasar la noche; hacer fotos; registrarse; deshacer la maleta; aterrizar; regresar; descalzo; completo; quemado por el sol
+g Booking and travelling | Para dos noches says for how long you want it, durante how long something went on. ¿Has estado …? asks about life so far.
+s Quería una habitación doble para dos noches. | para | por, durante | How long you want it for: para.
+s ¿El desayuno está incluido? | incluido | incluida, incluir | El desayuno: incluido.
+s Pasamos dos semanas en la playa. | Pasamos | Pasaron, Pasar | We, over and done: pasamos.
+s ¿A qué hora sale el ferry? | sale | salen, salir | One ferry: sale.
+s ¿Has estado alguna vez en Grecia? | alguna | algún, ninguna | La vez, a question: alguna vez.
+s He reservado una habitación a nombre de Costa. | nombre | apellido, número | In the name of: a nombre de.
+s El agua estaba demasiado fría para nadar. | fría | frío, frías | El agua is a she word: fría.
+s Dormimos en una tienda de campaña. | Dormimos | Durmieron, Dormir | We, over and done: dormimos.
+g Seasons and plans | En verano names the season. Desde goes with the present: estoy de vacaciones desde el lunes. ¿Prefieres …? asks which one you like better.
+s No olvides tu pasaporte. | olvides | olvidas, olvidar | Telling a friend not to: no olvides.
+s En verano todos los hoteles están llenos. | llenos | lleno, llenas | Los hoteles: llenos.
+s Estoy de vacaciones desde el lunes. | desde | hace, hasta | From then until now: desde.
+s ¿Prefieres ir al mar o a la montaña? | o | y, u | One of two: o.
+s El avión aterrizó con una hora de retraso. | retraso | tarde, tiempo | An hour late: una hora de retraso.
+s La vista desde nuestra ventana es preciosa. | desde | hacia, hasta | Out of the window: desde.
+s El próximo verano queremos volver allí. | volver | volvemos, vuelto | After queremos, the basic form: volver.
+s Llovió todos los días, pero fue divertido. | Llovió | Llueve, Llover | Over and done: llovió.
+r Mi hermano había comprado una tienda de campaña y estaba muy orgulloso de ella. Se monta en cinco minutos, dijo. Necesitamos dos horas, y al final sobró una pieza que no podíamos explicar. La primera noche llovió. Descubrimos para qué era la pieza. La segunda noche no llovió, pero había vacas. Una de ellas se comió el sombrero de mi hermano y nos miró como si nosotros fuéramos los visitantes, y tenía razón. La tercera noche hicimos un fuego, quemamos las salchichas y vimos más estrellas de las que yo había visto nunca. Mi hermano no dijo nada durante una hora entera, y eso no había pasado nunca. En el camino a casa dormimos una noche en un buen hotel, con ducha y una cama blanda. Ninguno de los dos podía dormir. Hay demasiado silencio, dijo mi hermano. ¿Dónde están las vacas?
+r Queridos huéspedes, ¡bienvenidos a nuestro pequeño hotel junto al mar! El desayuno es de siete a diez en la sala de la ventana grande. Si quieren ver salir el sol, pidan en recepción un termo de café, es gratis. La playa está a tres minutos. Lávense la arena de los pies antes de entrar, por favor; al lado de la puerta hay un grifo. Les prestamos tumbonas y bicicletas. El ferry a la isla sale a las nueve y a las dos, y el último vuelve a las seis. Si lo pierden, tendrán que pasar la noche con los pájaros. No den de comer a nuestra gaviota Óscar, por favor, aunque parezca triste. Ya ha comido, como siempre. El último día necesitamos la llave de la habitación antes de las once. Sus maletas pueden quedarse más tiempo, y ustedes también, si nos ayudan en la cocina.
+h Buenas noches. Hemos reservado una habitación. ¿A qué nombre? Bauer. Un momento. No los encuentro. Bauer, con B. ¿Para hoy? Sí, dos noches, una habitación doble con vistas al mar. Lo siento, aquí no hay nada. ¡Pero tengo un correo! ¿Puedo verlo? Aquí tiene. Ah. Esto es para el Hotel Sol. Sí. Nosotros somos el Hotel Luna. Oh. ¿Y dónde está el Hotel Sol? En España. ¿En España? ¡Pero estamos en Portugal! Sí. ¡Tom! ¡Tú hiciste la reserva! ¡Tú conducías! ¿Le queda quizás alguna habitación? Estamos completos. Oh, no. Pero mi madre vive al lado. Tiene una habitación con vistas. ¿Al mar? A sus gallinas. Nos la quedamos. ¿El desayuno está incluido? Los huevos no podrían ser más frescos.

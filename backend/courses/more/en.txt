@@ -1676,3 +1676,95 @@ s borrow | lend, borrowing | I take it for a short time: borrow.
 s so | because, for | The aim: so that.
 s mean | means, meaning | After does, the plain verb.
 s makes | make, making | Somebody is one: makes.
+
+u town
+w library/libraries; post office/post offices; church/churches; cathedral/cathedrals; castle/castles; tower/towers; theatre/theatres; cinema/cinemas; zoo/zoos; kindergarten/kindergartens; bakery/bakeries; bus stop/bus stops
+w crossroads; roundabout/roundabouts; pavement/pavements; street corner/street corners; fountain/fountains; statue/statues; bench/benches; underground; motorbike/motorbikes; lorry/lorries; town map/town maps; zebra crossing/zebra crossings
+w to get on; to get off; to ask the way; to walk past; to ride; on foot; behind; next to; between; upstairs; downstairs; nearby
+g Where something is | Next to, behind, between and on the corner say where something is. There is and is there tell and ask whether something exists. On foot has no article.
+s get | go, come | To find the way to a place: get to.
+s turn | turns, turning | Telling somebody: the bare verb, turn.
+s next | near, beside | With to after it: next to.
+s near | next, nearby | Before here: near here.
+s off | out, on | To leave a bus: get off.
+s foot | feet, leg | Always one: on foot.
+s past | passed, over | To walk by something: go past.
+s on | in, by | On the corner.
+g Around town | Between needs two things. Which asks about a small choice. Could you is a polite request, with the bare verb after it.
+s either | too, also | After not: either.
+s between | behind, beside | One on each side: between.
+s Which | Who, Whose | One of several buses: which.
+s miss | missing, missed | After cannot, the bare verb: miss.
+s until | since, from | Up to that time: until.
+s got | get, gotten | Over and done: got.
+s Could | Must, Did | A polite request: could you.
+s downstairs | under, below | On the floor below: downstairs.
+
+u shops
+w flea market/flea markets; bookshop/bookshops; shoe shop/shoe shops; department store/department stores; kiosk/kiosks; shopping basket/shopping baskets; shopping trolley/shopping trolleys; shopping list/shopping lists; carrier bag/carrier bags; coin/coins; banknote/banknotes; opening hours
+w bottle/bottles; tin/tins; packet/packets; kilo/kilos; gram/grams; litre/litres; bar of chocolate/bars of chocolate; jar/jars; dozen/dozens; pair/pairs; piece/pieces; quarter/quarters
+w to cost; to look for; to spend money; to pay in cash; to pay by card; to give back; open; closed; free of charge; too little; too much; half price
+g Asking and buying | How much asks the price and takes does for one thing. After a measure comes of: a kilo of apples. Would like is polite for want.
+s does | do, is | One thing, a question: does.
+s of | from, with | After a measure: of.
+s by | with, in | By card, without an article.
+s smaller | small, smallest | Less big than this one: smaller.
+s too | very, much | More than is good: too.
+s only | already, still | Nothing more than that: only.
+s bottles | bottle, tins | Two of them: bottles.
+s closes | close, closing | The shop, every day: closes.
+g Choosing and taking | One takes the place of a noun: the blue one. Much goes with things you cannot count. Left at the end means remaining.
+s Where | What, Who | In what place: where.
+s forgotten | forgot, forget | After have: forgotten.
+s Would | Do, Will | With like, a polite offer: would you like.
+s These | This, That | Several shoes, here: these.
+s else | more, other | In addition: anything else.
+s one | it, ones | In place of the noun, just one: one.
+s much | many, lot | Money cannot be counted: much.
+s left | leave, leaving | Still there: left.
+
+u post
+w letter/letters; envelope/envelopes; postcard/postcards; stamp/stamps; letterbox/letterboxes; postcode/postcodes; house number/house numbers; first name/first names; surname/surnames; telephone number/telephone numbers; ballpoint pen/ballpoint pens; form/forms
+w phone call/phone calls; ringtone/ringtones; answering machine/answering machines; text message/text messages; area code/area codes; landline/landlines; video call/video calls; contact list/contact lists; group chat/group chats; missed call/missed calls; phone case/phone cases; wake-up call/wake-up calls
+w to post a letter; to dial; to leave a message; to call back; to write back; to send; to receive; to fill in; to put through; engaged; handwritten; unknown
+g On the phone | May I and can I ask politely. The small word can stand after me: call me back. At the moment means now.
+s May | Will, Do | Asking politely to do something: may I.
+s at | in, on | At the moment.
+s leave | let, leaving | A message for somebody who is not there: leave.
+s back | again, up | To return a call: call back.
+s sent | send, sended | Over and done: sent.
+s for | to, of | What the stamp is for: for a letter.
+s there | here, their | In that place, not here: there.
+s wrong | false, bad | Not the right number: wrong.
+g Writing and sending | Will says what comes later. Nobody and he take an s in the present: nobody answers. Did takes the bare verb: did you get.
+s almost | most, already | Not quite: almost.
+s in | after, since | Three days from now: in.
+s hear | listen, here | What your ears do without trying: hear.
+s louder | loud, loudest | More than now: louder.
+s will | am, was | Later: will send.
+s answers | answer, answering | Nobody is one: answers.
+s get | got, getting | After did, the bare verb: get.
+s every | all, each | Again and again: every week.
+
+u seaside
+w beach/beaches; cliff/cliffs; wave/waves; shell/shells; harbour/harbours; ferry/ferries; sailing boat/sailing boats; lighthouse/lighthouses; seagull/seagulls; sandcastle/sandcastles; swimming trunks; deckchair/deckchairs
+w tent/tents; campsite/campsites; sleeping bag/sleeping bags; rucksack/rucksacks; torch/torches; reception; double room/double rooms; single room/single rooms; full board; youth hostel/youth hostels; air mattress/air mattresses; room key/room keys
+w to sunbathe; to snorkel; to go hiking; to spend the night; to take photos; to check in; to unpack; to land; to come back; barefoot; fully booked; sunburnt
+g Booking and travelling | For says how long: for two nights. Have you ever been asks about your life so far. Too cold for says why something did not work.
+s for | since, during | How long: for two nights.
+s included | including, include | Part of the price: included.
+s spent | spend, spended | Over and done: spent.
+s does | do, is | One ferry, a question: does.
+s been | was, gone | After have, there and back: been.
+s booked | book, booking | After have: booked.
+s too | very, enough | More than is good: too.
+s slept | sleep, sleeped | Over and done: slept.
+g Seasons and plans | In goes with a season. Since goes with a starting point: since Monday. Would rather says what you like better.
+s forget | forgot, forgetting | After do not, the bare verb: forget.
+s In | On, At | A season: in summer.
+s since | for, ago | The starting point: since Monday.
+s rather | better, more | One of two: would rather.
+s late | later, lately | Not on time: late.
+s from | of, out | Where you look: from our window.
+s back | again, behind | To the same place: go back.
+s but | because, so | The other side of it: but.

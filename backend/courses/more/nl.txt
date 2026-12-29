@@ -1933,3 +1933,107 @@ s Niemand lacht als iemand een fout maakt. | iemand | iets, niets | Some person:
 r In mijn eerste jaar op de nieuwe school sprak ik de taal slecht, dus ik zei niets. De juf, mevrouw Okoro, merkte het. Op een maandag schreef ze een woord op het bord, en het was fout. Iedereen zag het, maar niemand zei iets. Op dinsdag waren er twee foute woorden. Op woensdag drie. Op donderdag hield ik het niet meer uit. Ik stak mijn hand op en zei heel zacht: Er ontbreekt een E. Dank je, zei ze, en ze schreef de E erbij. Op vrijdag vond ik vier fouten en praatte ik meer dan in de hele maand daarvoor. Aan het eind van het jaar ging ik naar haar toe en zei: U maakt veel fouten voor een juf. Ze lachte en legde een boek op tafel. Haar naam stond erop. Het was een woordenboek. Zij had het geschreven.
 r Beste ouders, op vrijdag twaalf mei gaat klas 4b naar het bos. We komen om acht uur bij elkaar voor de school en zijn rond drie uur weer terug. De kinderen hebben goede schoenen nodig, een regenjas, iets te eten en genoeg te drinken. Geef ze alstublieft geen snoep mee, vanwege de mieren. Telefoons blijven thuis. Als uw kind kwijtraakt, vinden we het terug; als een telefoon kwijtraakt niet. Het uitje kost zes euro. Als dat voor u een probleem is, praat dan met mij, dan vinden we een oplossing. We zoeken nog twee ouders die graag mee willen. Ze mogen niet bang zijn voor spinnen en moeten minstens één liedje kennen. Vorig jaar ging meneer Lindner mee. Hij verdwaalde, en de kinderen vonden hem na een uur. Hartelijke groeten, Eva Brandt
 h Heb je je huiswerk gemaakt? Bijna. Wat betekent bijna? Ik heb de datum opgeschreven. Dat is niet veel. Het is een moeilijke datum. Laat eens zien. Waar gaat het over? Wiskunde. Een trein vertrekt om acht uur en rijdt negentig kilometer per uur. En? Wanneer komt hij aan? Hoe ver is het? Honderdtachtig kilometer. En wat denk je? Hij komt niet op tijd aan. Waarom niet? Heb je weleens met de trein gereisd, mam? Dat is niet het antwoord dat ze willen. Maar het klopt wel. Schrijf tien uur op. Gewoon tien uur? Ja. Zonder vertraging? Zonder vertraging. Goed. Maar als de meester het vraagt, komt het van jou. Prima. Mam? Ja? Heb jij je werk gedaan? Bijna. Wat betekent bijna?
+
+u town
+w de bibliotheek/bibliotheken; het postkantoor/postkantoren; de kerk/kerken; de kathedraal/kathedralen; het kasteel/kastelen; de toren/torens; het theater/theaters; de bioscoop/bioscopen; de dierentuin/dierentuinen; de kleuterschool/kleuterscholen; de bakkerij/bakkerijen; de bushalte/bushaltes
+w de kruising van straten/kruisingen van straten; de rotonde/rotondes; de stoep/stoepen; de straathoek/straathoeken; de fontein/fonteinen; het standbeeld/standbeelden; het bankje/bankjes; de metro/metro's; de motor/motoren; de vrachtwagen/vrachtwagens; de plattegrond/plattegronden; het zebrapad/zebrapaden
+w instappen; uitstappen; de weg vragen; voorbijlopen; op de fiets rijden; te voet; achter; naast; tussen; boven; beneden; in de buurt
+g Where something is | Naast, achter, tussen and op say where something is. Er is or is er tells and asks whether something exists. Te voet has no article.
+s Pardon, hoe kom ik bij het station? | bij | aan, op | To find the way to a place: bij iets komen.
+s Ga rechtdoor en dan linksaf. | linksaf | linker, linkse | To turn to the left: linksaf.
+s De bibliotheek staat naast de kerk. | naast | achter, tussen | Next to: naast.
+s Is er hier een postkantoor in de buurt? | er | het, daar | Is there: is er.
+s Je moet bij de derde halte uitstappen. | uitstappen | instappen, overstappen | To leave the bus: uitstappen.
+s Het is tien minuten lopen. | lopen | loop, gelopen | The time it takes on foot: lopen.
+s Ga langs de bioscoop en over de brug. | langs | naast, door | To go past something: langs.
+s De bakkerij is op de hoek. | op | in, aan | On the corner: op de hoek.
+g Around town | Ook niet is not either. Tot is until. Zou u asks very politely and sends the second verb to the end.
+s Ik kom hier ook niet vandaan. | ook | nog, al | Not either: ook niet.
+s De halte is tussen de bank en het park. | tussen | achter, naast | One on each side: tussen.
+s Welke bus gaat naar de dierentuin? | Welke | Welk, Wie | De bus: welke.
+s Je kunt het niet missen. | missen | mist, gemist | After kunt, the basic form: missen.
+s Het museum is open tot zes uur. | tot | sinds, vanaf | Up to that time: tot.
+s We zijn in de verkeerde bus gestapt. | verkeerde | verkeerd, verkeerder | Before de bus: verkeerde.
+s Zou u me dat op de kaart kunnen aanwijzen? | Zou | Zal, Zult | Very polite: zou u.
+s De toiletten zijn beneden rechts. | beneden | onder, boven | On the floor below: beneden.
+r Op mijn eerste dag in de stad wilde ik het kasteel zien. Ik had een kaart, maar die was van mijn opa en hij was vijftig jaar oud. De bioscoop op de kaart was nu een bank, en de rivier was verhuisd, zo leek het mij. Ik vroeg het aan een oude man op een bankje. Hij keek lang naar mijn kaart en glimlachte. Dit is mijn stad, zei hij, de stad waar ik ben opgegroeid. Hij stond op en liep met me mee. Hier was de bakkerij, zei hij voor een parkeerplaats. Hier heb ik mijn vrouw gekust, zei hij bij een bushalte. We hadden twee uur nodig voor een weg van tien minuten. Toen we aankwamen, was het kasteel dicht. Ik was niet verdrietig. Ik had een stad gezien die niemand anders kan bezoeken.
+r Welkom! Deze wandeling begint bij het stadhuis en duurt ongeveer een uur. Ga met uw rug naar de grote deur staan en ga naar links, langs de fontein. Kijk naar het standbeeld van de dikke bakker. Wie zijn neus aanraakt, heeft nooit meer honger, zeggen de mensen. Daarom glimt de neus zo. Ga bij het kruispunt naar rechts en de smalle straat in, omhoog. Blijf alstublieft op de stoep, want hier rijden ook vrachtwagens. Naast de kerk vindt u de toren. Die heeft tweehonderdtwaalf treden en geen lift. Van boven kunt u de zee zien, maar alleen op heldere dagen. Achter de kerk is een rustige tuin met bankjes. Daar kunt u uw broodje eten. De wandeling eindigt bij de haven, tegenover de bioscoop. Daarvandaan rijdt bus zeven elke tien minuten terug naar het stadhuis.
+h Pardon, waar is het theater? Het theater? Ga rechtdoor tot het kruispunt. Rechtdoor. Dan linksaf bij het stoplicht. Linksaf. Loop langs het postkantoor en neem de tweede straat rechts. De tweede rechts. Dan ziet u een groot plein met een standbeeld. Een man op een paard. Ja! En daartegenover is het theater? Nee, dat is de bibliotheek. O, juist. Het theater staat erachter. Hoe ver is het? Tien minuten lopen. O jee. Hoe laat begint uw stuk? Over acht minuten. Dan moet u rennen. Dat kan ik niet, op deze schoenen. Hebt u daar met iemand afgesproken? Nee, ik speel mee. Bent u actrice? Ik speel de koningin. Mijn fiets staat daar. Kunt u fietsen? In deze jurk? Ga maar achterop zitten. Ik breng u, majesteit.
+
+u shops
+w de rommelmarkt/rommelmarkten; de boekhandel/boekhandels; de schoenenwinkel/schoenenwinkels; het warenhuis/warenhuizen; de kiosk/kiosken; het winkelmandje/winkelmandjes; het winkelwagentje/winkelwagentjes; het boodschappenlijstje/boodschappenlijstjes; de boodschappentas/boodschappentassen; de munt/munten; het bankbiljet/bankbiljetten; de openingstijd/openingstijden
+w de fles/flessen; het blik/blikken; het pak rijst/pakken rijst; de kilo/kilo's; de gram/grammen; de liter/liters; de reep chocolade/repen chocolade; de pot jam/potten jam; het dozijn; het paar/paren; het stuk/stukken; het kwart
+w kosten; zoeken; geld uitgeven; contant betalen; met de kaart betalen; teruggeven; open; dicht; gratis; te weinig; te veel; voor de halve prijs
+g Asking and buying | After a measure there is no of: een kilo appels. After a number, kilo stays the same. Graag makes a wish polite.
+s Hoeveel kost dit? | kost | kosten, kostte | One thing: kost.
+s Ik wil graag een kilo appels. | graag | goed, liefst | It makes the wish polite: graag.
+s Kan ik met de kaart betalen? | betalen | betaal, betaald | After kan, the basic form at the end: betalen.
+s Hebt u dit in een kleinere maat? | kleinere | klein, kleinst | Less big, before de maat: kleinere.
+s Dat is te duur voor mij. | te | erg, veel | More than is good: te.
+s Ik kijk alleen even, dank u. | alleen | nog, al | Nothing more than that: alleen.
+s We hebben twee flessen melk nodig. | nodig | moeten, graag | To need: nodig hebben.
+s De winkel sluit om acht uur. | om | op, in | At an exact time: om.
+g Choosing and taking | Geen … meer is none left. For one of several, use the colour with e: de blauwe. Nog iets anders is anything else.
+s Waar kan ik de rijst vinden? | vinden | vind, gevonden | After kan, the basic form at the end: vinden.
+s Ik ben mijn boodschappenlijstje vergeten. | vergeten | vergeet, vergat | After ben: vergeten.
+s Wilt u een tasje? | Wilt | Willen, Wilde | Polite, to one person: wilt u.
+s Deze schoenen waren voor de halve prijs. | waren | was, zijn | Several shoes, in the past: waren.
+s Hebt u nog iets anders nodig? | iets | niets, iemand | A thing, not known which: iets.
+s Ik neem de blauwe. | blauwe | blauw, blauwer | With de: blauwe.
+s Ze geeft altijd te veel geld uit. | uit | af, op | To spend: uitgeven.
+s Er is geen brood meer. | meer | nog, al | There was some before, not now: geen … meer.
+r Zaterdag vond ik een boodschappenlijstje in mijn winkelwagentje. Iemand had het daar laten liggen. Er stond op: melk, brood, twee kaarsen, een taart voor één persoon, een kaart, niets voor Peter. Ik kocht mijn spullen, maar ik kon het lijstje niet vergeten. Wie was Peter, en waarom kreeg hij niets? Bij de kassa stond een oude vrouw voor me. Ze had melk, brood, twee kaarsen en een heel klein taartje. Pardon, zei ik, ik geloof dat dit van u is. Ze werd rood. Bent u jarig? vroeg ik. Ja, zei ze, ik word tweeëntachtig. En Peter? Peter is mijn kat, zei ze. Hij is te dik. De dokter zegt dat hij geen taart mag. Ik lachte en gaf haar mijn bloemen, die ik voor mezelf had gekocht. Ze nodigde me uit voor zondag. Peter zat op mijn knie en kreeg toch een stukje.
+r Deze zondag is er een grote rommelmarkt op het plein voor het station, van acht uur 's ochtends tot vier uur 's middags. U vindt er boeken, kleding, speelgoed, borden, lampen en dingen die niemand kan uitleggen. Kom vroeg als u iets bijzonders zoekt, en kom laat als u weinig wilt betalen: na drie uur zijn veel dingen voor de halve prijs. Neem munten en kleine biljetten mee, want de meeste verkopers nemen geen kaarten aan. Wilt u zelf iets verkopen? Een tafel kost tien euro, voor kinderen is hij gratis. Schrijf ons vóór donderdag. Nieuwe spullen en dieren mogen niet verkocht worden. Als het regent, gaan we de school in. Bij de kiosk zijn er koffie en soep. En nog één verzoek: wie de vorige keer een bruine doos heeft gekocht, bel ons alstublieft. De tanden van mevrouw Weber zaten erin.
+h Goedemiddag, kan ik u helpen? Ja, ik zoek schoenen. Wat voor schoenen? Zwarte, voor een bruiloft. Welke maat? Drieënveertig. Wilt u deze passen? Ze zitten een beetje strak. En deze? Beter. Hoeveel kosten ze? Honderdtwintig euro. O. Dat is veel voor één dag. U kunt ze nog een keer dragen. Op een andere bruiloft? Waarom niet? Het is mijn eigen bruiloft. O! Gefeliciteerd! Wanneer is het? Vandaag. Vandaag? Om drie uur. Het is half drie! Ik weet het. Mijn hond heeft de oude schoenen opgegeten. Allebei? Eén. Maar dat is genoeg. Neem deze, snel. Met de kaart, alstublieft. En uw sokken? Wat is daarmee? Eén is rood. O nee. Wacht, hier is een zwart paar. Hoeveel kosten die? Die krijgt u van mij. En nu weg!
+
+u post
+w de brief/brieven; de envelop/enveloppen; de ansichtkaart/ansichtkaarten; de postzegel/postzegels; de brievenbus/brievenbussen; de postcode/postcodes; het huisnummer/huisnummers; de voornaam/voornamen; de achternaam/achternamen; het telefoonnummer/telefoonnummers; de balpen/balpennen; het formulier/formulieren
+w het telefoongesprek/telefoongesprekken; de beltoon/beltonen; het antwoordapparaat/antwoordapparaten; het sms'je/sms'jes; het netnummer/netnummers; de vaste telefoon/vaste telefoons; het videogesprek/videogesprekken; de contactenlijst/contactenlijsten; de groepschat/groepschats; de gemiste oproep/gemiste oproepen; het telefoonhoesje/telefoonhoesjes; het wektelefoontje/wektelefoontjes
+w een brief posten; een nummer kiezen; een bericht achterlaten; terugbellen; terugschrijven; versturen; krijgen; invullen; doorverbinden; in gesprek; met de hand geschreven; onbekend
+g On the phone | Mag ik and kan ik ask politely. Terugbellen splits: belt u me terug. Is zij er asks whether somebody is in.
+s Mag ik mevrouw Lopez spreken, alstublieft? | spreken | spreek, gesproken | After mag, the basic form: spreken.
+s Ze is er op dit moment niet. | er | het, daar | To be in: er zijn.
+s Kan ik een bericht achterlaten? | achterlaten | achtergelaten, laat | After kan, the basic form at the end.
+s Belt u me vanavond terug, alstublieft. | terug | weer, op | To return a call: terugbellen.
+s Ik heb je een kaart uit Rome gestuurd. | gestuurd | sturen, stuur | After heb: gestuurd.
+s Hoeveel kost een postzegel voor een brief naar het buitenland? | naar | in, op | Where the letter goes: naar.
+s Schrijf hier uw voornaam en daar uw achternaam. | daar | hier, waar | In that place, not here: daar.
+s Sorry, ik heb het verkeerde nummer gedraaid. | verkeerde | verkeerd, foute | Het nummer, with an e: verkeerde.
+g Writing and sending | Over is for a time ahead: over drie dagen. Niemand is one person: niemand neemt op. Hoor je me asks if the line is good.
+s Mijn batterij is bijna leeg. | bijna | nog, al | Not quite: bijna.
+s Het pakket komt over drie dagen aan. | over | sinds, geleden | Three days from now: over.
+s Kunt u me horen? | horen | luisteren, hoort | What your ears do without trying: horen.
+s Praat wat harder, alstublieft. | harder | hard, hardst | More loudly than now: harder.
+s Ik zal je het adres sturen. | zal | zou, zullen | Later, and I: zal.
+s Niemand neemt de telefoon op. | Niemand | Niets, Iemand | No person: niemand.
+s Heb je mijn bericht gekregen? | gekregen | krijgen, kreeg | After heb: gekregen.
+s Hij schrijft elke week aan zijn moeder. | elke | elk, alle | De week: elke.
+r Vorige week kwam er een ansichtkaart voor mij. Op de voorkant stond een blauwe zee, op de achterkant stond: Lieve Rosa, het weer is prachtig, ik eet te veel vis en ik mis je. Jouw Paul. Ik heet Rosa, maar ik ken geen Paul. Toen zag ik de postzegel. De kaart was uit negentienhonderdachtentachtig. Hij had vijfendertig jaar nodig gehad voor vierhonderd kilometer. Ik woon in een oud huis, dus vroeg ik het aan mijn buren. De vrouw op de begane grond werd heel stil. Ik heet ook Rosa, zei ze. Ik woonde toen in uw flat. We lazen de kaart samen. Ik dacht dat hij me vergeten was, zei ze, dus ging ik niet naar het station om hem op te halen. Drie avonden zochten we hem op internet. Gisteren ging beneden de telefoon. Ik hoorde haar zeggen: Hallo, Paul. Je kaart is aangekomen.
+r U hebt vier nieuwe berichten. Eerste bericht, negen uur: Goedemorgen, hier is het postkantoor. Uw pakket is er. Kom het vóór vrijdag ophalen en neem uw paspoort mee. Tweede bericht, tien over elf: Hallo, schat, met mama. Waarom neem je nooit op? Eet je wel genoeg? Bel me terug. Derde bericht, één uur: Hoi, met Karim. Ik sta voor de bioscoop. De film begint over vijf minuten. Waar ben je? Ik heb jouw kaartje. Vierde bericht, half twee: Weer met mama. Ik heb het ziekenhuis gebeld, maar daar ben je niet, gelukkig. Je vriend Karim is heel aardig. Ik ben hem voor de bioscoop tegengekomen. We kijken nu samen naar de film. Hij zegt dat je altijd alles vergeet. Ik heb hem verteld dat je als kind al zo was. De popcorn is lekker. Bel me terug, maar niet vóór vier uur.
+h Hallo? Hallo, is dit de pizzeria? Nee, dit is een privénummer. O, sorry. Is dit niet vijf vijf twee een? Nee, vijf vijf een twee. Het spijt me. Geen probleem. Dag. Hallo? Ik weer. Is dit de pizzeria? Nee, nog steeds niet. O jee. Het spijt me heel erg. Het geeft niet. Hebt u erge honger? Vreselijk. Ik heb de hele dag gewerkt. Wat wilt u bestellen? Een grote pizza met champignons. Dat klinkt lekker. Kent u de zaak? Nee, maar nu heb ik ook honger. Hij is in de Tuinstraat. Ik woon in de Tuinstraat! Op nummer tien. Ik woon op nummer twaalf. Echt? Zal ik een pizza voor u meenemen? Met champignons? Met champignons. Dan maak ik een fles sap open. Hoe heet u? Nadia. En u? Tim. Aangenaam, verkeerd nummer.
+
+u seaside
+w het strand/stranden; de klif/kliffen; de golf/golven; de schelp/schelpen; de haven/havens; de veerboot/veerboten; de zeilboot/zeilboten; de vuurtoren/vuurtorens; de meeuw/meeuwen; het zandkasteel/zandkastelen; de zwembroek/zwembroeken; de ligstoel/ligstoelen
+w de tent/tenten; de camping/campings; de slaapzak/slaapzakken; de rugzak/rugzakken; de zaklamp/zaklampen; de receptie/recepties; de tweepersoonskamer/tweepersoonskamers; de eenpersoonskamer/eenpersoonskamers; het volpension; de jeugdherberg/jeugdherbergen; het luchtbed/luchtbedden; de kamersleutel/kamersleutels
+w zonnebaden; snorkelen; gaan wandelen; overnachten; foto's maken; inchecken; je koffer uitpakken; landen; terugkomen; op blote voeten; volgeboekt; door de zon verbrand
+g Booking and travelling | Aan zee is by the sea, naar zee to the sea. For how long needs no small word after a verb: twee weken. Ben je ooit asks about life so far.
+s Ik wil graag een tweepersoonskamer voor twee nachten. | nachten | nacht, dagen | Two of them: nachten.
+s Is het ontbijt inbegrepen? | inbegrepen | begrijpen, begrepen | It is part of the price: inbegrepen.
+s We zijn twee weken aan zee geweest. | aan | op, naar | By the sea: aan zee.
+s Hoe laat vertrekt de veerboot? | vertrekt | vertrekken, vertrok | One ferry: vertrekt.
+s Ben je ooit in Griekenland geweest? | ooit | altijd, nooit | At any time in your life: ooit.
+s Ik heb een kamer gereserveerd op naam van Costa. | gereserveerd | reserveren, reserveer | After heb: gereserveerd.
+s Het water was te koud om te zwemmen. | om | voor, zonder | With te and a verb: om te.
+s We hebben in een tent geslapen. | geslapen | slapen, sliepen | After hebben: geslapen.
+g Seasons and plans | In de zomer names the season. Sinds goes with the present: ik ben sinds maandag op vakantie. Liever says which you like better.
+s Vergeet je paspoort niet. | Vergeet | Vergeten, Vergat | Telling a friend: vergeet.
+s In de zomer zijn alle hotels vol. | vol | volle, voller | After zijn, no ending: vol.
+s Ik ben sinds maandag op vakantie. | sinds | voor, tot | From then until now: sinds.
+s Ga je liever naar zee of naar de bergen? | liever | graag, liefst | One of two: liever.
+s Het vliegtuig landde een uur te laat. | landde | landt, geland | Over and done, without a helper: landde.
+s Het uitzicht uit ons raam is prachtig. | ons | onze, wij | Het raam: ons.
+s Volgende zomer willen we er weer naartoe. | naartoe | vandaan, aan | To that place: er naartoe.
+s Het regende elke dag, maar het was leuk. | regende | regent, geregend | Over and done, without a helper: regende.
+r Mijn broer had een tent gekocht en hij was er heel trots op. Die zet je in vijf minuten op, zei hij. We hadden twee uur nodig, en aan het eind was er een stuk over dat we niet konden verklaren. De eerste nacht regende het. We ontdekten waar het stuk voor was. De tweede nacht was droog, maar er waren koeien. Een ervan at de hoed van mijn broer op en keek naar ons alsof wij de bezoekers waren, en ze had gelijk. Op de derde avond maakten we een vuur, lieten we de worstjes aanbranden en zagen we meer sterren dan ik ooit had gezien. Mijn broer zei een heel uur niets, en dat was nog nooit gebeurd. Op weg naar huis sliepen we één nacht in een goed hotel, met een douche en een zacht bed. We konden allebei niet in slaap komen. Het is te stil, zei mijn broer. Waar zijn de koeien?
+r Beste gasten, welkom in ons kleine hotel aan zee! Het ontbijt is van zeven tot tien in de kamer met het grote raam. Als u de zon wilt zien opkomen, vraag dan bij de receptie om een thermosfles koffie, gratis. Het strand is drie minuten lopen. Was alstublieft het zand van uw voeten voordat u binnenkomt; naast de deur is een kraan. U kunt bij ons ligstoelen en fietsen lenen. De veerboot naar het eiland vertrekt om negen uur en om twee uur, en de laatste komt om zes uur terug. Als u die mist, moet u bij de vogels overnachten. Geef onze meeuw Oskar alstublieft geen eten, ook niet als hij verdrietig kijkt. Hij heeft al gegeten, dat heeft hij altijd. Op uw laatste dag hebben we de kamersleutel vóór elf uur nodig. Uw koffers mogen langer blijven, en u ook, als u ons in de keuken helpt.
+h Goedenavond. We hebben een kamer gereserveerd. Op welke naam? Bauer. Een ogenblik. Ik kan u niet vinden. Bauer, met een B. Voor vandaag? Ja, twee nachten, een tweepersoonskamer met uitzicht op zee. Het spijt me, hier staat niets. Maar ik heb een e-mail! Mag ik eens zien? Hier. Ah. Die is voor Hotel Zon. Ja. Wij zijn Hotel Maan. O. En waar is Hotel Zon? In Spanje. In Spanje? Maar we zijn in Portugal! Ja. Tom! Jij hebt gereserveerd! Jij hebt gereden! Hebt u misschien nog een kamer? We zijn volgeboekt. O nee. Maar mijn moeder woont hiernaast. Ze heeft een kamer met uitzicht. Op zee? Op haar kippen. We nemen hem. Is het ontbijt inbegrepen? De eieren kunnen niet verser zijn.

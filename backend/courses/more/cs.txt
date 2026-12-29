@@ -1933,3 +1933,107 @@ s Nikdo se nesměje, když někdo udělá chybu. | někdo | nikdo, něco | Some 
 r V prvním roce na nové škole jsem mluvil špatně, a tak jsem nic neříkal. Učitelka, paní Okoro, si toho všimla. Jednou v pondělí napsala na tabuli slovo a bylo špatně. Všichni to viděli, ale nikdo nic neřekl. V úterý byla špatně dvě slova. Ve středu tři. Ve čtvrtek jsem to už nevydržel. Zvedl jsem ruku a úplně potichu jsem řekl: Chybí tam E. Děkuji, řekla a to E dopsala. V pátek jsem našel čtyři chyby a mluvil jsem víc než za celý měsíc předtím. Na konci roku jsem za ní šel a řekl: Na učitelku děláte hodně chyb. Usmála se a položila na stůl knihu. Bylo na ní její jméno. Byl to slovník. Napsala ho ona.
 r Milí rodiče, v pátek dvanáctého května jde třída 4b do lesa. Sejdeme se v osm hodin před školou a vrátíme se asi ve tři. Děti potřebují dobré boty, bundu do deště, něco k jídlu a dost pití. Nedávejte jim prosím žádné sladkosti, kvůli mravencům. Telefony zůstanou doma. Když se ztratí vaše dítě, najdeme ho; když se ztratí telefon, ne. Výlet stojí šest eur. Jestli je to pro vás problém, řekněte mi to, najdeme nějakou cestu. Hledáme ještě dva rodiče, kteří by šli rádi s námi. Neměli by se bát pavouků a měli by znát aspoň jednu písničku. Loni s námi šel pan Lindner. Zabloudil a děti ho našly po hodině. Srdečně zdraví Eva Brandtová
 h Udělal sis úkol? Skoro. Co znamená skoro? Napsal jsem datum. To není moc. Je to těžké datum. Ukaž. O čem to je? Matematika. Vlak odjíždí v osm hodin a jede devadesát kilometrů za hodinu. A? Kdy přijede? Jak je to daleko? Sto osmdesát kilometrů. A co myslíš ty? Nepřijede včas. Proč ne? Jela jsi někdy vlakem, mami? To není odpověď, kterou chtějí. Ale je to pravda. Napiš deset hodin. Jenom deset hodin? Ano. Bez zpoždění? Bez zpoždění. Tak jo. Ale když se učitel zeptá, je to od tebe. Dobře. Mami? Ano? Udělala sis svoji práci? Skoro. Co znamená skoro?
+
+u town
+w knihovna/knihovny; pošta/pošty; kostel/kostely; katedrála/katedrály; hrad/hrady; věž/věže; divadlo/divadla; kino/kina; zoologická zahrada/zoologické zahrady; mateřská škola/mateřské školy; pekárna/pekárny; autobusová zastávka/autobusové zastávky
+w křižovatka ulic/křižovatky ulic; kruhový objezd/kruhové objezdy; chodník/chodníky; roh ulice/rohy ulic; kašna/kašny; socha na náměstí/sochy na náměstí; lavička/lavičky; metro; motorka/motorky; nákladní auto/nákladní auta; plán města/plány města; přechod pro chodce/přechody pro chodce
+w nastoupit; vystoupit; zeptat se na cestu; projít kolem; jet na kole; pěšky; za; vedle; mezi; nahoře; dole; poblízku
+g Where something is | Vedle takes the second case: vedle kostela. Mezi and za, saying where, take the seventh: mezi bankou a parkem. K or do is to a place.
+s Promiňte, jak se dostanu na nádraží? | na | v, z | To the station: na nádraží.
+s Jděte rovně a pak doleva. | doleva | vlevo, levý | Where to, not where: doleva.
+s Knihovna je vedle kostela. | kostela | kostel, kostelem | After vedle, the second case: kostela.
+s Je tady poblízku pošta? | poblízku | daleko, blízký | Not far from here: poblízku.
+s Musíte vystoupit na třetí zastávce. | vystoupit | vystoupíte, nastoupit | After musíte, the basic form: vystoupit.
+s Pěšky je to deset minut. | Pěšky | Noha, Autem | On foot: pěšky.
+s Jděte kolem kina a přes most. | kolem | vedle, za | To go past something: kolem.
+s Pekárna je na rohu. | na | v, u | On the corner: na rohu.
+g Around town | Ani … ne is not either. Do is until and to: do šesti, do zoo. Mohl byste asks politely.
+s Já taky nejsem odsud. | odsud | tady, sem | From here: odsud.
+s Zastávka je mezi bankou a parkem. | mezi | vedle, za | One on each side: mezi.
+s Který autobus jede do zoo? | Který | Která, Kdo | Autobus is a he word: který.
+s Nemůžete to minout. | minout | minete, minul | After nemůžete, the basic form: minout.
+s Muzeum je otevřené do šesti hodin. | do | od, za | Up to that time: do.
+s Nastoupili jsme do špatného autobusu. | špatného | špatný, špatném | After do, the second case: špatného.
+s Mohl byste mi to ukázat na mapě? | mi | mě, já | To show to me: mi.
+s Toalety jsou dole vpravo. | dole | dolů, pod | Where, on the floor below: dole.
+r Svůj první den ve městě jsem chtěl vidět hrad. Měl jsem mapu, ale byla od mého dědečka a bylo jí padesát let. Kino na mapě teď bylo bankou a řeka se přestěhovala, aspoň mi to tak připadalo. Zeptal jsem se starého pána na lavičce. Dlouho se na mou mapu díval a usmál se. To je moje město, řekl, to, ve kterém jsem vyrostl. Vstal a šel se mnou. Tady byla pekárna, řekl před parkovištěm. Tady jsem políbil svou ženu, řekl na autobusové zastávce. Na cestu na deset minut jsme potřebovali dvě hodiny. Když jsme přišli, hrad byl zavřený. Nebyl jsem smutný. Viděl jsem město, které nikdo jiný navštívit nemůže.
+r Vítejte! Tato procházka začíná u radnice a trvá asi hodinu. Postavte se zády k velkým dveřím a jděte doleva, kolem kašny. Podívejte se na sochu tlustého pekaře. Kdo se dotkne jeho nosu, nebude mít už nikdy hlad, říkají lidé. Proto se ten nos tak leskne. Na křižovatce jděte doprava a nahoru úzkou ulicí. Zůstaňte prosím na chodníku, protože tudy jezdí i nákladní auta. Vedle kostela najdete věž. Má dvě stě dvanáct schodů a žádný výtah. Shora je vidět moře, ale jen za jasných dnů. Za kostelem je klidná zahrada s lavičkami. Tam můžete sníst svůj chleba. Procházka končí v přístavu naproti kinu. Odtud jede autobus číslo sedm každých deset minut zpátky k radnici.
+h Promiňte, kde je divadlo? Divadlo? Jděte rovně až ke křižovatce. Rovně. Pak na semaforu doleva. Doleva. Jděte kolem pošty a dejte se druhou ulicí vpravo. Druhou vpravo. Pak uvidíte velké náměstí se sochou. Muž na koni. Ano! A naproti je divadlo? Ne, to je knihovna. Aha. Divadlo je za ní. Jak je to daleko? Deset minut pěšky. Ale ne. Kdy vaše hra začíná? Za osm minut. Tak to musíte běžet. To nemůžu, v těchhle botách. Máte tam s někým schůzku? Ne, já v ní hraju. Vy jste herečka? Hraju královnu. Moje kolo stojí támhle. Umíte jezdit? V těchhle šatech? Sedněte si dozadu. Odvezu vás, Veličenstvo.
+
+u shops
+w bleší trh/bleší trhy; knihkupectví/knihkupectví; obchod s obuví/obchody s obuví; obchodní dům/obchodní domy; stánek/stánky; nákupní košík/nákupní košíky; nákupní vozík/nákupní vozíky; nákupní seznam/nákupní seznamy; igelitka/igelitky; mince/mince; bankovka/bankovky; otevírací doba
+w láhev/láhve; plechovka/plechovky; balíček těstovin/balíčky těstovin; kilo/kila; gram/gramy; litr/litry; tabulka čokolády/tabulky čokolády; sklenice marmelády; tucet/tucty; pár bot/páry bot; kousek/kousky; čtvrtka
+w stát peníze; hledat; utrácet; platit hotově; platit kartou; dát zpátky; otevřený; zavřený; zadarmo; příliš málo; příliš mnoho; za polovinu
+g Asking and buying | After a measure comes the second case: kilo jablek, dvě láhve mléka. Chtěl bych is polite for chci. With a card is just kartou.
+s Kolik to stojí? | stojí | stojím, stát | One thing: stojí.
+s Chtěl bych kilo jablek, prosím. | jablek | jablka, jablko | After a measure, the second case: jablek.
+s Můžu platit kartou? | kartou | karta, kartu | With what, the seventh case: kartou.
+s Máte to v menší velikosti? | menší | malé, nejmenší | Less big than this one: menší.
+s To je pro mě moc drahé. | mě | mi, já | After pro: mě.
+s Jen se dívám, děkuji. | Jen | Ještě, Už | Nothing more than that: jen.
+s Potřebujeme dvě láhve mléka. | dvě | dva, dvou | Láhev is a she word: dvě.
+s Obchod zavírá v osm hodin. | v | na, o | At an exact time: v.
+g Choosing and taking | Už není or už nemáme is none left. For one of several, use ten, ta, to with the colour: ten modrý. Ještě něco is anything else.
+s Kde najdu rýži? | rýži | rýže, rýží | What I find, the fourth case: rýži.
+s Zapomněl jsem si nákupní seznam. | Zapomněl | Zapomenout, Zapomenu | Over and done: zapomněl.
+s Chcete tašku? | tašku | taška, tašky | What you want, the fourth case: tašku.
+s Tyhle boty byly za polovinu. | byly | byl, bylo | Boty are several: byly.
+s Potřebujete ještě něco? | něco | někdo, nic | A thing, not known which: něco.
+s Vezmu si ten modrý. | modrý | modrá, modré | With ten: modrý.
+s Vždycky utrácí moc peněz. | peněz | peníze, penězi | After moc, the second case: peněz.
+s Chleba už není. | už | ještě, jen | There was some before, not now: už není.
+r V sobotu jsem ve svém vozíku našel nákupní seznam. Někdo ho tam nechal. Stálo na něm: mléko, chleba, dvě svíčky, dort pro jednu osobu, přání, nic pro Petra. Nakoupil jsem si svoje věci, ale na seznam jsem nemohl zapomenout. Kdo byl Petr a proč nic nedostal? U pokladny stála přede mnou stará paní. Měla mléko, chleba, dvě svíčky a velmi malý dort. Promiňte, řekl jsem, myslím, že tohle je vaše. Zčervenala. Máte narozeniny? zeptal jsem se. Ano, řekla, je mi osmdesát dva. A Petr? Petr je můj kocour, řekla. Je moc tlustý. Doktor říká, že nesmí jíst dort. Zasmál jsem se a dal jí svoje květiny, které jsem si koupil pro sebe. Pozvala mě na neděli. Petr mi seděl na koleni a nakonec kousek dostal.
+r Tuto neděli je na náměstí před nádražím velký bleší trh, od osmi hodin ráno do čtyř odpoledne. Najdete tu knihy, oblečení, hračky, talíře, lampy a věci, které nikdo neumí vysvětlit. Přijďte brzy, pokud hledáte něco zvláštního, a přijďte pozdě, pokud chcete málo zaplatit: po třetí hodině je spousta věcí za polovinu. Vezměte si prosím mince a malé bankovky, protože většina prodavačů nebere karty. Chcete sami něco prodat? Stůl stojí deset eur, pro děti je zadarmo. Napište nám do čtvrtka. Nové věci a zvířata se prodávat nesmějí. Když bude pršet, půjdeme do školy. U stánku je káva a polévka. A ještě jedna prosba: kdo si minule koupil hnědou krabici, ať nám prosím zavolá. Byly v ní zuby paní Weberové.
+h Dobrý den, můžu vám pomoct? Ano, hledám boty. Jaké? Černé, na svatbu. Jakou velikost? Čtyřicet tři. Chcete si zkusit tyhle? Jsou trochu těsné. A tyhle? Lepší. Kolik stojí? Sto dvacet eur. Aha. To je na jeden den hodně. Můžete si je vzít znovu. Na jinou svatbu? Proč ne? Je to moje vlastní. Ach! Gratuluji! Kdy je? Dnes. Dnes? Ve tři hodiny. Je půl třetí! Já vím. Můj pes snědl ty staré boty. Obě? Jednu. Ale to stačí. Vezměte si tyhle, rychle. Kartou, prosím. A vaše ponožky? Co je s nimi? Jedna je červená. Ale ne. Počkejte, tady je černý pár. Kolik stojí? Ty máte ode mě. A teď běžte!
+
+u post
+w dopis/dopisy; obálka/obálky; pohlednice/pohlednice; známka/známky; poštovní schránka/poštovní schránky; poštovní směrovací číslo; číslo domu/čísla domů; křestní jméno/křestní jména; příjmení/příjmení; telefonní číslo/telefonní čísla; propiska/propisky; formulář/formuláře
+w telefonát/telefonáty; vyzvánění; záznamník/záznamníky; esemeska/esemesky; telefonní předvolba/telefonní předvolby; pevná linka/pevné linky; videohovor/videohovory; seznam kontaktů/seznamy kontaktů; skupinový chat/skupinové chaty; zmeškaný hovor/zmeškané hovory; obal na telefon/obaly na telefon; buzení telefonem
+w hodit dopis do schránky; vytočit číslo; nechat vzkaz; zavolat zpátky; odpovědět písemně; posílat; dostávat; vyplnit; přepojit; obsazeno; psaný rukou; neznámý
+g On the phone | Můžu and mohl bych ask politely. Mluvit s takes the seventh case: s paní. Zavolejte mi: the person called stands in the third case.
+s Můžu mluvit s paní Lopezovou, prosím? | s | k, o | To speak with somebody: s.
+s Teď tady není. | není | nemá, nejsem | She is not here: není.
+s Můžu nechat vzkaz? | nechat | nechám, nechal | After můžu, the basic form: nechat.
+s Zavolejte mi prosím dnes večer zpátky. | mi | mě, já | To call somebody, the third case: mi.
+s Poslala jsem ti pohlednici z Říma. | z | ze, od | From a city: z Říma.
+s Kolik stojí známka na dopis do zahraničí? | do | v, na | Where the letter goes: do zahraničí.
+s Sem napište křestní jméno a tam příjmení. | Sem | Tady, Kde | To this place: sem.
+s Promiňte, vytočil jsem špatné číslo. | špatné | špatný, špatná | Číslo is an it word: špatné.
+g Writing and sending | Za is for a time ahead: za tři dny. Nikdo goes with ne: nikdo nebere. A person who gets something stands in the third case.
+s Mám skoro vybitou baterku. | skoro | ještě, už | Not quite: skoro.
+s Balík přijde za tři dny. | za | po, před | Three days from now: za.
+s Slyšíte mě? | mě | mi, já | To hear somebody, the fourth case: mě.
+s Mluvte prosím trochu hlasitěji. | hlasitěji | hlasitě, hlasitý | More loudly than now: hlasitěji.
+s Pošlu ti adresu. | adresu | adresa, adresy | What I send, the fourth case: adresu.
+s Nikdo nebere telefon. | Nikdo | Nic, Někdo | No person: nikdo.
+s Dostal jsi mou zprávu? | jsi | jsem, je | You, over and done: jsi.
+s Píše své matce každý týden. | matce | matka, matku | To his mother, the third case: matce.
+r Minulý týden mi přišla pohlednice. Vpředu bylo modré moře, vzadu stálo: Milá Roso, počasí je nádherné, jím moc ryb a chybíš mi. Tvůj Paul. Jmenuju se Rosa, ale žádného Paula neznám. Pak jsem uviděla známku. Pohlednice byla z roku devatenáct set osmdesát osm. Na čtyři sta kilometrů potřebovala třicet pět let. Bydlím ve starém domě, a tak jsem se zeptala sousedů. Žena z přízemí úplně ztichla. Já se taky jmenuju Rosa, řekla. Tehdy jsem bydlela ve vašem bytě. Přečetly jsme si pohlednici spolu. Myslela jsem, že na mě zapomněl, řekla, a tak jsem pro něj nešla na nádraží. Tři večery jsme ho hledaly na internetu. Včera dole zazvonil telefon. Slyšela jsem, jak říká: Ahoj, Paule. Tvoje pohlednice došla.
+r Máte čtyři nové zprávy. První zpráva, devět hodin: Dobré ráno, tady je pošta. Váš balík je tady. Vyzvedněte si ho prosím do pátku a vezměte si s sebou pas. Druhá zpráva, jedenáct deset: Ahoj, miláčku, tady máma. Proč nikdy nebereš telefon? Jíš dost? Zavolej mi zpátky. Třetí zpráva, jedna hodina: Ahoj, tady Karim. Stojím před kinem. Film začíná za pět minut. Kde jsi? Mám tvůj lístek. Čtvrtá zpráva, půl druhé: Tady zase máma. Volala jsem do nemocnice, ale tam nejsi, díkybohu. Tvůj kamarád Karim je moc milý. Potkala jsem ho před kinem. Teď se spolu díváme na film. Říká, že vždycky všechno zapomeneš. Řekla jsem mu, že jsi byl takový už jako dítě. Popcorn je dobrý. Zavolej mi, ale ne před čtvrtou hodinou.
+h Haló? Haló, je to pizzerie? Ne, tohle je soukromé číslo. Aha, promiňte. Není to pět pět dva jedna? Ne, pět pět jedna dva. Omlouvám se. To nevadí. Na shledanou. Haló? To jsem zase já. Je to pizzerie? Ne, pořád ne. Ale ne. Moc se omlouvám. Nic se nestalo. Máte velký hlad? Strašný. Celý den jsem pracovala. Co si chcete objednat? Velkou pizzu s houbami. To zní dobře. Znáte ten podnik? Ne, ale teď mám hlad taky. Je v Zahradní ulici. Já bydlím v Zahradní ulici! V čísle deset. Já bydlím v čísle dvanáct. Opravdu? Mám vám přinést pizzu? S houbami? S houbami. Tak já otevřu láhev džusu. Jak se jmenujete? Nadia. A vy? Tim. Těší mě, špatné číslo.
+
+u seaside
+w pláž/pláže; útes/útesy; mořská vlna/mořské vlny; mušle/mušle; přístav/přístavy; trajekt/trajekty; plachetnice/plachetnice; maják/majáky; racek/racci; hrad z písku/hrady z písku; pánské plavky; lehátko/lehátka
+w stan/stany; kemp/kempy; spací pytel/spací pytle; batoh/batohy; baterka/baterky; recepce/recepce; dvoulůžkový pokoj/dvoulůžkové pokoje; jednolůžkový pokoj/jednolůžkové pokoje; plná penze; ubytovna pro mládež/ubytovny pro mládež; nafukovací matrace/nafukovací matrace; klíč od pokoje/klíče od pokoje
+w opalovat se; šnorchlovat; jít na túru; přenocovat; fotit; přihlásit se v hotelu; vybalit kufr; přistát; přijet zpátky; bosý; plně obsazený; spálený od slunce
+g Booking and travelling | U moře is by the sea, k moři to the sea. Na dvě noci says for how long you want it. Byl jsi někdy asks about life so far.
+s Chtěla bych dvoulůžkový pokoj na dvě noci. | na | za, po | How long you want it for: na.
+s Je snídaně v ceně? | ceně | cena, cenu | In the price, the sixth case: v ceně.
+s Strávili jsme dva týdny u moře. | u | k, na | By the sea: u moře.
+s V kolik hodin odjíždí trajekt? | odjíždí | odjíždějí, odjet | One ferry: odjíždí.
+s Byl jsi někdy v Řecku? | někdy | nikdy, vždy | At any time in your life: někdy.
+s Rezervoval jsem pokoj na jméno Costa. | jméno | příjmení, jménem | In the name of: na jméno.
+s Voda byla moc studená na plavání. | studená | studený, studené | Voda is a she word: studená.
+s Spali jsme ve stanu. | stanu | stan, stany | Where, the sixth case: ve stanu.
+g Seasons and plans | V létě names the season. Od goes with the present: jsem na dovolené od pondělí. Radši says which you like better.
+s Nezapomeň si pas. | Nezapomeň | Nezapomene, Nezapomenout | Telling a friend: nezapomeň.
+s V létě jsou všechny hotely plné. | plné | plný, plná | Hotely are several: plné.
+s Od pondělí jsem na dovolené. | Od | Do, Za | From then until now: od.
+s Chceš jet radši k moři, nebo na hory? | radši | rád, nejradši | One of two: radši.
+s Letadlo přistálo s hodinovým zpožděním. | přistálo | přistál, přistála | Letadlo is an it word: přistálo.
+s Výhled z našeho okna je krásný. | krásný | krásná, krásně | Výhled is a he word: krásný.
+s Příští léto se tam chceme vrátit. | vrátit | vrátíme, vrátili | After chceme, the basic form: vrátit.
+s Každý den pršelo, ale byla to zábava. | pršelo | prší, pršet | Over and done: pršelo.
+r Můj bratr si koupil stan a byl na něj velmi pyšný. Ten se postaví za pět minut, řekl. Potřebovali jsme dvě hodiny a nakonec zbyl jeden díl, který jsme si nedokázali vysvětlit. První noc pršelo. Zjistili jsme, k čemu ten díl byl. Druhá noc byla suchá, ale byly tam krávy. Jedna z nich snědla bratrův klobouk a dívala se na nás, jako bychom návštěvníci byli my, a měla pravdu. Třetí večer jsme rozdělali oheň, spálili klobásy a viděli víc hvězd, než jsem kdy viděl. Můj bratr celou hodinu nic neřekl, a to se ještě nikdy nestalo. Cestou domů jsme spali jednu noc v dobrém hotelu se sprchou a měkkou postelí. Ani jeden z nás nemohl usnout. Je tu moc velké ticho, řekl bratr. Kde jsou krávy?
+r Milí hosté, vítejte v našem malém hotelu u moře! Snídaně je od sedmi do deseti v místnosti s velkým oknem. Pokud chcete vidět, jak vychází slunce, požádejte na recepci o termosku kávy, je zadarmo. Pláž je tři minuty odsud. Umyjte si prosím písek z nohou, než vejdete dovnitř; vedle dveří je kohoutek. Můžete si u nás půjčit lehátka a kola. Trajekt na ostrov odjíždí v devět a ve dvě a poslední se vrací v šest. Když ho zmeškáte, musíte přenocovat s ptáky. Prosíme, nekrmte našeho racka Oskara, i když se tváří smutně. Už jedl, to má vždycky za sebou. Poslední den potřebujeme klíč od pokoje do jedenácti hodin. Vaše kufry můžou zůstat déle a vy také, když nám pomůžete v kuchyni.
+h Dobrý večer. Rezervovali jsme si pokoj. Na jaké jméno? Bauer. Okamžik. Nemůžu vás najít. Bauer, s B. Na dnešek? Ano, dvě noci, dvoulůžkový pokoj s výhledem na moře. Je mi líto, tady nic není. Ale mám e-mail! Můžu se podívat? Tady. Aha. To je pro hotel Slunce. Ano. My jsme hotel Měsíc. Aha. A kde je hotel Slunce? Ve Španělsku. Ve Španělsku? Ale my jsme v Portugalsku! Ano. Tome! Tys to rezervoval! Tys řídil! Nemáte náhodou ještě nějaký pokoj? Máme plně obsazeno. Ale ne. Ale moje matka bydlí vedle. Má pokoj s výhledem. Na moře? Na své slepice. Bereme ho. Je snídaně v ceně? Vejce by nemohla být čerstvější.
