@@ -1414,3 +1414,81 @@ s yet | still, already | Not up to now: nobody … yet.
 s counted | count, accounted | They mattered: counted.
 s later | late, latest | The pair is the later … the longer.
 s with | by, for | To close: with that.
+
+u compare
+w round; square; narrow; wide; soft; hard; thick; thin; empty; full; clean; dirty
+w wood; metal/metals; glass; leather; cotton; paper; half; double; enough; almost; both; the same
+g Heavier, the heaviest | Short words take er and est: warmer, the oldest. Long words take more and most: more comfortable. Not as … as says that one is less. Better comes from good and well. Too is more than you want: too soft.
+s heavier | heavy, heaviest | Two things and than: heavier.
+s oldest | older, old | More than all the others: the oldest.
+s as | than, like | The pair is not as … as.
+s cheapest | cheaper, cheap | More than all the others: the cheapest.
+s warmer | warm, warmest | Two days compared: warmer than.
+s better | good, best | One of two: like better than.
+s of | from, with | What something is made of: of.
+s too | to, very | More than is good: too.
+
+u childhood
+w aunt/aunts; uncle/uncles; nephew/nephews; niece/nieces; grandchild/grandchildren; parents-in-law; baby/babies; pet/pets; rabbit/rabbits; doll/dolls; fairy tale/fairy tales; swing/swings
+w in the past; for the first time; at first; later; finally; the day before yesterday; to climb; to hide; to fall; to find; to sing; to whistle
+g Sang, fell, found | Many common verbs have their own past form: sing, sang; fall, fell; find, found; hide, hid. Learn them with the verb. In questions and with not, did carries the past, and the verb stays simple: where did you live, we did not have.
+s had | have, has | It was so in the past: had.
+s sang | sing, singed | The past of to sing: sang.
+s hid | hide, hided | The past of to hide: hid.
+s fell | fall, falled | The past of to fall: fell.
+s found | find, finded | The past of to find: found.
+s could | can, cans | The past of can: could.
+s did | do, were | A question about the past: did you.
+s have | had, has | After did not, the simple verb: have.
+
+u plans
+w calendar/calendars; date/dates; the day after tomorrow; at noon; midnight; free; busy; to pick up; to arrive; to be late; as well; to hope
+w balloon/balloons; napkin/napkins; barbecue/barbecues; drinks; dish/dishes; surprise party/surprise parties; to thank; to fetch; to dress up; to put on; to blow out; to sweep
+g Will or going to | Will is for a promise, a guess or something you decide now: I will call you. Be going to is for a plan you already have: we are going to move. After if and when, use the simple present: if it rains, we will stay. Shall we makes a suggestion.
+s will | am, would | A promise: I will.
+s going | go, will | A plan you already have: be going to.
+s on | in, at | Before a day: on.
+s be | am, being | After will not, the simple verb: be.
+s rains | will rain, rain | After if, the simple present: rains.
+s arrive | arrives, arriving | After will, the simple verb: arrive.
+s Shall | Will, Do | A suggestion: shall we?
+s that | what, if | After hope comes that.
+
+u advice
+w helmet/helmets; seat belt/seat belts; warning sign/warning signs; entrance/entrances; emergency exit/emergency exits; lifeguard/lifeguards; allowed; forbidden; to push; to pull; to wait; to follow
+w headache/headaches; toothache; stomach ache/stomach aches; vitamin/vitamins; fruit; nap/naps; fresh air; to walk; to stop; to breathe in; weak; quickly
+g Must not, do not have to | Must and have to are for what is necessary, may for what is allowed, should for advice. Careful: must not forbids, but do not have to says that it is not necessary. After must, may and should there is no to.
+s have | has, must | Necessary, with to after it: have to.
+s may | must, need | It is allowed: may.
+s should | shall, would | Friendly advice: should.
+s Do | Does, Are | An order with not starts with do.
+s must | have, may | It is forbidden to us: must not.
+s to | for, that | After it is forbidden: to and the verb.
+s If | That, Or | On this condition: if.
+s have | has, must | After does not, the simple verb: have.
+
+u complaint
+w waiter/waiters; till/tills; change; shop assistant/shop assistants; manager/managers; menu/menus; sweet; salty; sour; burnt; missing; unfriendly
+w sink/sinks; tap/taps; socket/sockets; light bulb/light bulbs; key/keys; hole/holes; stain/stains; wall/walls; to work, to function; to knock; to pay; to drip
+g Some, any, somebody | Not … any more is no longer. Any goes with not, some with yes and with polite requests: send somebody. There is points at one thing, there are at several. Something that still goes on takes have been with ing and for: I have been waiting for an hour.
+s does | is, do | One lamp, with not and a verb: does not work.
+s too | very, to | More than is good: too salty.
+s is | are, has | One hole: there is.
+s waiting | wait, waited | It still goes on: have been waiting.
+s missing | miss, missed | It is not there: is missing.
+s any | some, no | With did not: any.
+s somebody | anything, nobody | One person, no matter who: somebody.
+s but | or, because | The other side: but.
+
+u people
+w beard/beards; moustache/moustaches; curls; blond; bald; slim; strong; tall; short; pretty; hat/hats; ring/rings
+w cheerful; serious; clever; lazy; hard-working; polite; rude; kind; brave; calm; to smile; to look like
+g The man who lives next door | Who joins a person to what you say about them: the man who lives next door. Its verb follows the person: people who laugh, the boy who is smiling. What does she look like asks about her looks, what is she like about her character. Clothes you have on now: she is wearing.
+s has | have, is | One sister: has.
+s who | which, what | A person who does something: who.
+s taller | tall, tallest | Compared with his father: taller than.
+s like | as, how | Asking about looks: what … look like.
+s laugh | laughs, laughing | Several people: laugh, without s.
+s wearing | wears, wear | She has it on now: is wearing.
+s was | is, were | It was so then, one person: was.
+s smiling | smile, smiles | He is doing it now: is smiling.

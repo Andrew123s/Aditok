@@ -2473,3 +2473,161 @@ q What does the story about the key show? | How much knowledge one person takes 
 q Why may the sentence about the gap stay? | It is meant for somebody at home | It is the funniest one, It mentions the printer
 t Write a farewell speech of about 250 words for somebody who is leaving, real or invented. Tell one small, exact story instead of listing virtues. Avoid every phrase that would fit anybody else. End with a sentence that one can say with a glass in one's hand.
 x speech
+
+level A2
+
+unit compare | Compare things
+w What things are like | round; square; narrow; wide; soft; hard; thick; thin; empty; full; clean; dirty
+w Made of what, and how much | wood; metal; glass; leather; cotton; paper; half; double; enough; almost; both; the same
+s My suitcase is heavier than yours.
+s This is the oldest house in the street.
+s The table is not as wide as the door.
+s Which bag is the cheapest?
+s Today is warmer than yesterday.
+s I like tea better than coffee.
+s Both chairs are made of wood.
+s The new bed is too soft for me.
+r The old chair | Last week we wanted to buy new chairs for the kitchen. In the first shop the chairs were beautiful, but they were made of metal and very hard. In the second shop they were softer, but also twice as expensive. After three hours we were tired and drove home. My grandmother was sitting in our kitchen, on an old chair made of wood. It is narrow, one leg is shorter than the others, and it is almost as old as she is. She asked: Why do you need new chairs? This one is the most comfortable in the world. I sat down on it. She was right. On Saturday we went to a market and found five old chairs. Not one is the same as the others. Together they were cheaper than one new chair, and now everybody has a favourite.
+q What was wrong with the chairs in the first shop? | They were hard | They were too old, They were too small
+q Where did the family find their chairs? | At a market | In the second shop, At the grandmother's flat
+q What is special about the five chairs? | They are all different | They are all new, They are all made of metal
+q What did the grandmother think of the old chair? | It was the best one | It was too narrow, It was broken
+r Three hotels | We are looking for a hotel for one week in June. Hotel Sun is the biggest of the three and has a swimming pool. It is right by the sea, but in the evening the music is very loud. A room costs 90 euros a night. Hotel Park is smaller and quieter. It is ten minutes from the beach on foot, and the breakfast is better than in the other hotels. It costs 70 euros. Hotel Star is the cheapest: only 45 euros. The rooms are clean, but very small, and the bus to the sea takes half an hour. My husband likes the swimming pool. My children want to be as near to the sea as possible. I want to sleep. We have written to Hotel Park.
+q Which hotel is the loudest in the evening? | Hotel Sun | Hotel Park, Hotel Star
+q What is good about Hotel Park? | The breakfast | The swimming pool, The price of 45 euros
+q How do you get from Hotel Star to the sea? | By bus | On foot, By train
+q Which hotel does the family choose? | The quiet one | The cheapest one, The biggest one
+h At the market | Good morning! How much are the apples? The red ones cost three euros a kilo, the green ones two. Are the red ones better? They are sweeter. The green ones are better for a cake. Can I try one? Of course, here you are. Mm, very good. But they are smaller than last week. Smaller, yes, but there are more in a kilo! That is true. Then I will take one kilo of the green ones and half a kilo of the red ones. Would you like a bag? No, thank you, I have one. That is three euros fifty. Here are four. Thank you, and here is your change. See you next week!
+q Which apples are sweeter? | The red ones | The green ones, The small ones
+q What does the customer want to make with the green apples? | A cake | A soup, Juice
+q How much does the customer pay? | Three euros fifty | Two euros, Four euros fifty
+
+unit childhood | When I was a child
+w Family and toys | aunt; uncle; nephew; niece; grandchild; parents-in-law; baby; pet; rabbit; doll; fairy tale; swing
+w Telling what happened | in the past; for the first time; at first; later; finally; the day before yesterday; to climb; to hide; to fall; to find; to sing; to whistle
+s In the past we had no computer.
+s My aunt sang every evening.
+s We hid behind the big tree.
+s I fell off my bicycle.
+s He found an old photo.
+s She could swim when she was four.
+s Where did you live as a child?
+s We did not have a car.
+r The secret in the garden | My uncle Karl had a big garden with an old tree. When I was six, I climbed it for the first time. At the top I found a small box made of metal. In it there was a doll with one eye, a red pencil and a letter. I could not read yet, so I took the box to my uncle. He read the letter and laughed for a long time. He had written it himself, forty years earlier. Dear finder, it said, this tree belongs to me. You may climb it, but you must bring me a piece of cake. I ran into the kitchen, and my aunt gave me two pieces. We ate them under the tree. The next day I drew a picture and put it in the box. The box is still up there. Last summer my niece found it. She is six. I had to give her cake.
+q Where was the box? | In a tree | Under a bed, In the kitchen
+q Who wrote the letter? | The uncle | The aunt, The niece
+q What did the uncle want? | Cake | A picture, His doll
+q What did the writer put in the box? | A picture | A photo, A key
+r School in the past | Our teacher gave us homework: Ask your grandparents about their school. This is what my grandfather told me. I went to school on foot, five kilometres every morning. In winter it was still dark, and sometimes I was colder than the snow. There were forty children in one room, big and small together. We had only one book for two children. The teacher was strict, but she could sing beautifully. At first I did not like school. Later I liked it very much, because there I could draw. In the afternoon we did not have free time. We had to help our parents. I asked him: Was it better in the past? No, he said, but we were young. Then he asked me: And how is your school? I told him about my tablet, and he told me that he had one too.
+q How did the grandfather get to school? | On foot | By bus, By bicycle
+q Why did he like school later? | He could draw there | It was warm, He got a book
+q What did the children do in the afternoon? | They helped at home | They played football, They did homework
+q What surprises us at the end? | The grandfather has a tablet | The grandfather cannot read, The teacher is still alive
+h My first pet | Did you have a pet when you were little? Yes, a rabbit. It was called Professor. Professor? Why? Because it ate my uncle's books. All of them? Only the thick ones. My mother was angry, but my uncle said: at last somebody reads them. And where did it sleep? In a box in the kitchen, at first. Later in my bed. Did your parents know that? No. One morning my father was looking for his glasses in my room, and he found the rabbit. What did he do? He gave it an apple and closed the door. The day after, there was a second rabbit in the box. A second one? He said that a professor needs students.
+q Why was the rabbit called Professor? | It ate books | It wore glasses, It was very old
+q Where did the rabbit sleep later? | In the child's bed | In the garden, In the uncle's room
+q What did the father do in the end? | He brought another rabbit | He gave the rabbit away, He bought a new book
+
+unit plans | Plans and promises
+w Making a date | calendar; date; the day after tomorrow; at noon; midnight; free; busy; to pick up; to arrive; to be late; as well; to hope
+w Getting ready for a party | balloon; napkin; barbecue; drinks; dish; surprise party; to thank; to fetch; to dress up; to put on; to blow out; to sweep
+s Tomorrow I will call you.
+s We are going to move in May.
+s Are you free on Saturday?
+s I will not be late.
+s If it rains, we will stay at home.
+s She will arrive at noon.
+s Shall we go to the cinema?
+s I hope that you can come as well.
+r The surprise | On Friday my sister Ines will be thirty, and we are planning a surprise party. She does not know anything about it. I am going to tell her that we want to eat pizza, just the two of us. At six o'clock I will pick her up. Her friends will already be in my flat. Omar will bring the drinks, Lisa will make her famous potato salad, and my father is going to decorate the room with balloons. He has bought fifty. When we open the door, everybody will sing. There is only one problem: yesterday Ines called me. She said: On Friday I will not have time, I am going to visit a friend in Berlin. What shall I do now? If I tell her the truth, it will not be a surprise any more. If I say nothing, we will be alone with fifty balloons.
+q What does Ines think will happen on Friday? | She will be in Berlin | She will have a party, She will work
+q What will Lisa bring? | A salad | The drinks, The balloons
+q What is the writer's plan for six o'clock? | To fetch Ines | To cook pizza, To call the friends
+q What is the problem? | Ines wants to go away | The flat is too small, The father forgot the balloons
+r My plan for next year | Every year in December my family writes down plans, and a year later we read them aloud. My father wrote: Next year I will run ten kilometres. This year he ran to the bus, twice. My mother wrote: I am going to learn Italian. She can now order an ice cream, and she is happy with that. My brother wrote: I will tidy up my room. Nobody says anything about it. And I? I wrote: I will worry less. Perhaps that was the most difficult plan. This time I am going to make a smaller one. I will call my grandmother every Sunday. If I forget it, I will visit her the next day and bring flowers. My grandmother has heard about it. She hopes that I will forget it often.
+q When does the family read the plans? | After a year | Every Sunday, In summer
+q What can the mother do now? | Order something in Italian | Run ten kilometres, Cook Italian food
+q What will the writer do if there is no phone call on Sunday? | Go to the grandmother | Write a letter, Call in the evening
+q Why does the grandmother hope for that? | She would like visits | She does not like phones, She is often busy
+h When can we meet? | Hi Sam, shall we have a coffee this week? I would love to. How about Tuesday? On Tuesday I am busy, I have to go to the dentist. Wednesday? On Wednesday I am going to help my brother, he is moving. Thursday at noon? At noon I only have half an hour. In the evening? In the evening I am free, but I will be very tired. Then Friday. Friday is good! At four? At four I am picking up my daughter. Bring her with you! She will eat all your cake. I will buy two. All right, Friday at half past four, at your place. Great. I will write it in my calendar. In pencil or in pen? In pen, Sam. In pen!
+q Why is Tuesday not possible? | A visit to the dentist | A brother who is moving, A meeting at work
+q When do they meet? | On Friday | On Thursday, On Wednesday
+q Who else is coming? | A daughter | A brother, A dentist
+
+unit advice | Rules and advice
+w On the road and at the pool | helmet; seat belt; warning sign; entrance; emergency exit; lifeguard; allowed; forbidden; to push; to pull; to wait; to follow
+w Feeling better | headache; toothache; stomach ache; vitamin; fruit; nap; fresh air; to walk; to stop; to breathe in; weak; quickly
+s You have to wear a helmet.
+s Children may swim here for free.
+s You should go to the doctor.
+s Do not open the window!
+s We must not be late.
+s It is forbidden to eat here.
+s If you have a headache, lie down.
+s She does not have to work today.
+r Rules in our house | Four people live in our flat, and there are seven rules on the kitchen door. One: whoever cooks does not have to wash up. Two: after ten o'clock you must not play the guitar. Three: you should ask before you eat other people's cheese. Four: shoes stay at the entrance. Five: the person who gets up first makes coffee for everybody. Six: you may bring friends, but please tell us before. Seven is empty. When I moved in, I asked why. Mina said: Every new person may write rule seven. So I thought about it for a week. The others were a little nervous. Then I wrote: On Sundays we have to eat together. Nobody has to talk. Now it is our favourite rule, and we always talk.
+q Who washes up? | Somebody who did not cook | The person who cooked, The person who gets up first
+q What is forbidden late in the evening? | Playing the guitar | Eating cheese, Making coffee
+q Who writes rule seven? | A new person in the flat | Mina, All four together
+q What happens on Sundays? | They eat together | They clean the kitchen, They do not speak
+r Too much screen | Hello everybody, I am seventeen and I have a problem. I often have a headache, and at school I am tired. My mother says that I should put my phone away. But all my friends are on it! What can I do? Finn. Hello Finn, I know this well. You do not have to stop completely. Try small steps. Do not take the phone into your bedroom. You can buy an alarm clock, it costs ten euros. At lunch you should go outside for twenty minutes: fresh air helps against headaches. You also have to drink enough, water and not cola. And talk to your friends. Perhaps they have the same problem. If the headache does not stop after two weeks, you must go to the doctor. Good luck! Dana, school nurse.
+q What does Finn's mother want? | Less time on the phone | Better marks, A new alarm clock
+q What should Finn buy? | A clock | A new phone, Some medicine
+q What helps against headaches? | Going outside | Drinking cola, Sleeping at lunch
+q When must Finn see a doctor? | If it does not get better | Tomorrow morning, If the phone is broken
+h On the first day | Welcome to the museum! This is your first day, isn't it? Yes, I am a little nervous. You do not have to be. The rules are easy. Visitors may take photos, but they must not touch anything. And bags? Big bags have to stay at the entrance. What should I do if a child starts running? Smile first. Then say: here we walk slowly. And if the child does not listen? Then talk to the parents. If they are running too, call me. Am I allowed to sit down? Of course, there is a chair in every room. But you should not fall asleep. Has that happened? Only once. A visitor thought that my colleague was part of the exhibition.
+q What must visitors not do? | Touch things | Take photos, Sit down
+q Where do big bags go? | To the entrance | Into every room, To the parents
+q What did a visitor think about the sleeping colleague? | That he was a work of art | That he was ill, That he was a visitor
+
+unit complaint | When something goes wrong
+w In the shop and the restaurant | waiter; till; change; shop assistant; manager; menu; sweet; salty; sour; burnt; missing; unfriendly
+w Broken at home | sink; tap; socket; light bulb; key; hole; stain; wall; to work, to function; to knock; to pay; to drip
+s The lamp does not work any more.
+s My soup is cold and too salty.
+s There is a hole in this jumper.
+s I have been waiting for an hour.
+s One key is missing.
+s I paid, but I did not get any change.
+s Can you send somebody today?
+s The food was good, but the waiter was unfriendly.
+r The blue jumper | Last Monday I bought a blue jumper for my husband. At home he put it on, and we both had to laugh: one arm was longer than the other. So I went back to the shop. The shop assistant was very friendly. He looked at the jumper, measured both arms and said: You are right, I am sorry. Would you like a new one or your money back? I wanted a new one. He brought it, I said thank you and drove home. My husband put it on. This time the arms were fine, but there was a hole at the back. I did not want to go back again. My mother-in-law repaired it with red wool, in the form of a small heart. Now everybody asks him where he bought it.
+q What was wrong with the first jumper? | The arms were not the same | It had a stain, It was the wrong colour
+q What did the shop assistant do? | He gave her another jumper | He gave the money back, He repaired it
+q What was wrong with the second jumper? | It had a hole | It was too long, It was too expensive
+q Who solved the problem? | The mother-in-law | The manager, The husband
+r A message to the landlord | Dear Mr Beck, I live on the second floor, on the left. For four days the tap in my kitchen has been dripping, day and night. I have put a pot under it, and now it sounds like a clock. I called you on Monday and on Tuesday, but nobody answered. On Wednesday your colleague said that somebody would come at noon. I waited until six o'clock. Nobody came. Today the light in the bathroom stopped working as well. I bought a new light bulb, but that did not help. Can you please send somebody this week? I am at home on Thursday and Friday from three o'clock. My neighbour has a key and can open the door too. Thank you for your help. Kind regards, Salma Aziz
+q What has been broken for four days? | The tap | The light, The door
+q What happened on Wednesday? | Nobody came | The tap was repaired, The landlord called
+q What did Salma try herself? | A new light bulb | A new tap, A new key
+q Who can also open the door? | A neighbour | The colleague, Mr Beck's wife
+h The wrong pizza | Good evening, Pizza Roma. Good evening. I ordered two pizzas an hour ago. My name is Kowalski. One moment, please. Two pizzas with mushrooms, yes. Have they not arrived? They have, but there is fish on them. Fish? Oh, I am very sorry. That was the order for number twelve. We live at number twenty-one. I see. Then number twelve has your pizzas now. And what do we do? I can send you two new ones, in thirty minutes, for free. That is kind, but the children are hungry. Or you could ask at number twelve? A moment, somebody is ringing. Hello? Good evening. I live at number twelve. I think this is yours. Did you hear that? Yes, I heard it. Then enjoy your meal!
+q What is wrong with the pizzas? | There is fish on them | They are cold, They are too small
+q Why did it go wrong? | Two house numbers were mixed up | The driver was late, The name was wrong
+q Who solves the problem? | The person from number twelve | The cook, The children
+
+unit people | Describe people
+w How people look | beard; moustache; curls; blond; bald; slim; strong; tall; short; pretty; hat; ring
+w What people are like | cheerful; serious; clever; lazy; hard-working; polite; rude; kind; brave; calm; to smile; to look like
+s My sister has long dark hair.
+s That is the man who lives next door.
+s He is taller than his father.
+s What does she look like?
+s I like people who laugh a lot.
+s She is wearing a green hat.
+s He was lazy at school.
+s The boy who is smiling is my son.
+r The new teacher | On the first day we were waiting for our new teacher. At eight o'clock a small man with a white beard came in. He was wearing an old jacket and carrying a bucket. We thought he was the man who cleans the school. Somebody said: The bin is over there. He smiled, emptied the bin and sat down on the last chair. We talked loudly and threw paper. After ten minutes he stood up, went to the front and wrote his name on the board: Mr Lang, History. Suddenly it was very quiet. Good morning, he said. Now I know who is polite, who is lazy and who is brave. The girl who had helped him with the door got the first good mark. It was the best lesson of the year.
+q What did the class think about the man? | He was there to clean | He was a father, He was a pupil
+q What did he do first? | He emptied the bin | He wrote on the board, He gave marks
+q Why did he wait for ten minutes? | He wanted to get to know the class | He was looking for his book, He was too early
+q Who got a good mark? | A girl who was kind | The boy who threw paper, The quietest boy
+r Who is who? | This is my family at my cousin's wedding. The tall woman on the left is my mother. She is wearing a blue dress and looks serious, but five minutes later she was dancing on the table. The bald man next to her is my father. In the past he had curls, and nobody believes it. The two boys with the same shirt are my nephews. They are twins, but one is calm and the other one never sits still. You can guess which one is under the table. The old lady with the big hat is my great-aunt Rosa. She is ninety, very clever and a little rude. She told the bride: You are pretty, but your shoes are too small. And where am I? I am the person who took the photo.
+q What did the mother do after the photo? | She danced | She cried, She went home
+q What was different about the father in the past? | He had curls | He had a beard, He was taller
+q What is the great-aunt like? | She says what she thinks | She is shy, She is lazy
+q Why is the writer not in the photo? | The writer took it | The writer was late, The writer was ill
+h Lost in the shop | Attention, please help me, I cannot find my grandfather! Stay calm. What does he look like? He is tall and slim, and he has a white moustache. How old is he? Eighty-two. And what is he wearing? A brown hat and a red scarf. Is he a calm person? No! He is very cheerful and talks to everybody. Where did you see him last? By the cheese. Then we will start there. Excuse me, have you seen an old man with a red scarf? The funny one? Yes, he is behind the till. Behind the till? He is explaining to my colleague how to cut cheese. Grandpa! There you are! Ah, my child. Where were you? I was looking for you for an hour.
+q What is the grandfather wearing? | A red scarf | A white hat, A brown coat
+q Where did they find him? | Behind the till | At the entrance, In the street
+q What does the grandfather think? | That the other person was lost | That the cheese is too expensive, That the shop is closed
