@@ -2037,3 +2037,361 @@ s Her gün yağmur yağdı ama eğlenceliydi. | yağdı | yağıyor, yağmak | O
 r Kardeşim bir çadır almıştı ve onunla çok gurur duyuyordu. Beş dakikada kurulur, dedi. İki saate ihtiyacımız oldu ve sonunda ne olduğunu anlayamadığımız bir parça kaldı. İlk gece yağmur yağdı. O parçanın ne işe yaradığını öğrendik. İkinci gece kuruydu ama inekler vardı. Biri kardeşimin şapkasını yedi ve bize sanki misafir bizmişiz gibi baktı, haklıydı da. Üçüncü akşam ateş yaktık, sosisleri yaktık ve hayatımda gördüğümden daha çok yıldız gördük. Kardeşim tam bir saat hiçbir şey söylemedi, bu daha önce hiç olmamıştı. Eve dönerken bir gece duşu ve yumuşak yatağı olan iyi bir otelde kaldık. İkimiz de uyuyamadık. Çok sessiz, dedi kardeşim. İnekler nerede?
 r Sevgili misafirler, deniz kenarındaki küçük otelimize hoş geldiniz! Kahvaltı yediden ona kadar, büyük pencereli odada. Güneşin doğuşunu görmek istiyorsanız resepsiyondan bir termos kahve isteyin, ücretsizdir. Plaj üç dakika uzakta. Lütfen içeri girmeden önce ayaklarınızdaki kumu yıkayın; kapının yanında bir musluk var. Bizden şezlong ve bisiklet ödünç alabilirsiniz. Adaya giden feribot dokuzda ve ikide kalkar, sonuncusu altıda döner. Onu kaçırırsanız geceyi kuşlarla geçirmeniz gerekir. Lütfen martımız Oskar'a, üzgün baksa bile, yiyecek vermeyin. O yemeğini yedi, her zaman yemiştir. Son gününüzde oda anahtarını on bire kadar almamız gerekiyor. Bavullarınız daha uzun kalabilir, mutfakta bize yardım ederseniz siz de.
 h İyi akşamlar. Bir oda ayırtmıştık. Kimin adına? Bauer. Bir dakika. Sizi bulamıyorum. Bauer, B ile. Bugün için mi? Evet, iki gece, deniz manzaralı çift kişilik bir oda. Üzgünüm, burada bir şey yok. Ama bir e-postam var! Görebilir miyim? Buyurun. Ah. Bu Güneş Oteli için. Evet. Biz Ay Oteli'yiz. Ah. Peki Güneş Oteli nerede? İspanya'da. İspanya'da mı? Ama biz Portekiz'deyiz! Evet. Tom! Odayı sen ayırttın! Arabayı sen kullandın! Acaba boş bir odanız var mı? Hiç boş yerimiz yok. Olamaz. Ama annem yan tarafta oturuyor. Onda manzaralı bir oda var. Deniz manzaralı mı? Tavuk manzaralı. Tutuyoruz. Kahvaltı dahil mi? Yumurtalar bundan daha taze olamaz.
+
+u introduce
+w Almanya; Fransa; İspanya; İtalya; Büyük Britanya; Polonya; Türkiye; Çin; Japonya; Hindistan; Rusya; Brezilya
+w kim; nerede; nasıl; ne zaman; niçin; hangi; turist/turistler; ana vatan; Avrupa; Afrika; Asya; dünya/dünyalar
+g I am, you are, and not | Am, is and are are endings: turistim, turistsin, turistiz. He and she need none. To say no, put değil after the word and the ending goes on it: turist değilim. From is den or dan: Çin'den.
+s Ben İtalya'dan değilim. | değilim | değilsin, değil | I am not: değilim.
+s O Japonya'dan geliyor. | geliyor | geliyorum, geliyorsun | She comes: geliyor.
+s Sen turist misin? | misin | miyim, musun | A question about you, after turist: misin.
+s Şimdi Polonya'dayız. | Polonya'dayız | Polonya'dayım, Polonya'dan | We are in: Polonya'dayız.
+s Onlar Çin'den geliyor. | Çin'den | Çin'de, Çin'e | Where they are from: Çin'den.
+s O benim arkadaşım değil. | değil | yok, değilim | He is not: değil.
+s Bu kim? | kim | ne, nerede | A question about a person: kim.
+s Burada yalnız değilsiniz. | değilsiniz | değilsin, değiliz | You are not, several people: değilsiniz.
+r Merhaba! Benim adım Kenji, Japonya'dan geliyorum. Turist değilim. Şimdi Polonya'da, Varşova'da yaşıyorum. Japonca ve İngilizce, biraz da Lehçe konuşuyorum. Bu benim arkadaşım Rosa. O Brezilya'dan geliyor. Burada tatilde değil, öğrenci. Onun şehri çok büyük. Benim şehrim küçük. Bugün Varşova'da hava soğuk. Rosa diyor ki: Brezilya'da hava hiç bu kadar soğuk olmaz! Biz Avrupa'dan değiliz, ama şimdi burası bizim evimiz.
+r Ad: Maria Costa. Ülke: İtalya. Şehir: Roma. Yaş: 28. Diller: İtalyanca, İngilizce ve biraz Fransızca. Telefon: 555 0142. Neden buradasınız? Buradayım, çünkü dili öğrenmek istiyorum ve kız kardeşim bu şehirde yaşıyor. Ne kadar kalmak istiyorsunuz? Bir yıl. Şimdi nerede oturuyorsunuz? Kız kardeşimin yanında oturuyorum. Onun dairesi küçük, ama okula yakın. Kimi arayabiliriz? Kız kardeşimi. Adı Laura.
+h Merhaba! Siz burada yeni misiniz? Evet, ben Omar. Memnun oldum Omar, ben Eva. Nerelisiniz? Türkiye'den geliyorum. Ya siz? Buralı mısınız? Hayır, İspanya'dan geliyorum, ama şimdi burada yaşıyorum. Bu kim? Bu benim oğlum. Adı Leo. Kaç yaşında? Altı yaşında. Benim kızım da altı yaşında! Gerçekten mi? Adı ne? Adı Ela. Ne güzel! O zaman Leo burada yalnız değil.
+
+u family
+w anne ve baba; büyükanne ve büyükbaba; koca/kocalar; karı; ikizler; boşanmış; bekâr; âşık; birlikte; yalnız; sevmek; üvey anne/üvey anneler
+w hoş; çok güzel; çirkin; şişman; sevimli; hamster/hamsterlar; süs balığı/süs balıkları; papağan/papağanlar; kaplumbağa/kaplumbağalar; gevşemiş; konuşkan; dramatik
+g My, your, his, her | The owner is an ending on the word: karım my wife, kocan your husband, köpeği his dog, köpekleri their dog, çocuğumuz our child. Onun stands in front for his and her. Seven people love: seviyor.
+s Benim karım Çin'den geliyor. | karım | karın, karısı | My: karım.
+s Bu senin kocan mı? | kocan | kocam, kocası | Your, to a friend: kocan.
+s Onun annesi ve babası boşanmış. | annesi | annem, annen | Her mother: annesi.
+s Onların köpeği yaşlı ve şişman. | köpeği | köpeğim, köpeğin | Their dog: köpeği.
+s Büyükannemiz yalnız yaşıyor. | yaşıyor | yaşıyorum, yaşıyorsun | She lives: yaşıyor.
+s Onun papağanı İngilizce konuşuyor. | konuşuyor | konuşuyorum, konuşuyorlar | One parrot: konuşuyor.
+s Erkek kardeşim senin kız kardeşini seviyor. | seviyor | seviyorum, sevmek | He loves: seviyor.
+s Sizin çocuklarınız çok cana yakın. | çocuklarınız | çocuklarımız, çocukları | Your, several people: çocuklarınız.
+r Lara ve Nora ikiz. On yaşındalar. Lara gürültücü, Nora değil. Lara futbolu seviyor, Nora kitaplarını seviyor. Lara'nın bir hamsterı var. Adı Kral ve çok küçük. Nora'nın bir kaplumbağası var. Adı Roket ve çok yavaş. Anneleri ve babaları boşanmış. Kızlar pazartesiden cumaya kadar annelerinde yaşıyor, hafta sonu babalarında kalıyor. Hamster ve kaplumbağa da geliyor, iki küçük kutuda. Babaları diyor ki: Benim iki kızım ve bir hayvanat bahçem var.
+r Büyükannem 74 yaşında ve yalnız yaşıyor. Büyükbabam öldü. Onun küçük bir dairesi, bir papağanı ve çok arkadaşı var. Pazar günü annemi arıyor. Diyor ki: Ben âşığım! Adı Hugo. 76 yaşında, çok cana yakın ve iyi yemek yapıyor. Annem hiçbir şey söylemiyor. Babam hiçbir şey söylemiyor. Papağan diyor ki: Hugo! Hugo! Şimdi Hugo'yu hepimiz tanıyoruz. Pazar günleri büyük bir pastayla bize geliyor. Büyükannem mutlu, papağan da. O pastayı çok seviyor.
+h Bu senin ailen mi? Evet, bu kız kardeşimin düğünü. Ne kadar güzel! Peki bu kim? Bu onun kocası, Jan. Cana yakın, ama sadece Lehçe konuşuyor. Kız kardeşin Lehçe biliyor mu? Tek kelime bile bilmiyor. Peki nasıl konuşuyorlar? Elleriyle ve sevgiyle. Ya soldaki yaşlı adam? O bizim büyükbabamız. Yalnız mı? Hayır, kamera büyükannemde. O fotoğraflarda hiç yok.
+
+u home
+w kanepe/kanepeler; dolap/dolaplar; buzdolabı/buzdolapları; duş/duşlar; tuvalet/tuvaletler; televizyon/televizyonlar; oturma odası/oturma odaları; yatak odası/yatak odaları; yemek odası/yemek odaları; küvet/küvetler; garaj/garajlar; vazo/vazolar
+w altında; üstünde; içeride; dışarıda; en üstte; modern; sıcacık; aydınlık; teras/teraslar; tavan arası/tavan araları; mobilya/mobilyalar; pratik
+g There is, and where | Var means there is and there are, yok means there is none. In, on and at are one ending: mutfakta, terasta, evde. Under and above come after the noun: yatağın altında, masanın üstünde.
+s Oturma odasında bir kanepe var. | var | yok, değil | There is: var.
+s Terasta iki sandalye var. | sandalye | sandalyeler, sandalyede | After a number, no ending for many: sandalye.
+s Kedi yatağın altında. | altında | altı, altından | Where it is: altında.
+s Burada duş yok. | yok | var, değil | There is none: yok.
+s Mutfakta buzdolabı var mı? | mı | mi, mu | A question after var: mı.
+s Lamba masanın üstünde. | masanın | masa, masada | Before üstünde, masa becomes: masanın.
+s Yatak odasında çok kitap var. | kitap | kitaplar, kitabı | After çok, no ending for many: kitap.
+s Köpeğimiz dışarıda uyuyor. | uyuyor | uyuyorum, uyuyorsun | He sleeps: uyuyor.
+r Benim dairemde sadece bir oda var, ama modern ve aydınlık. Bir yatak, bir masa ve iki sandalye var. Yatak aynı zamanda kanepe. Masa aynı zamanda ofisim. Buzdolabı pencerenin altında, televizyon da buzdolabının üstünde. Duşlu küçük bir banyo var. Küvet yok. Dolabım yok, kıyafetlerim yatağın altında. Mutfak nerede? Kapının yanında bir ocak var. Sabah yatağımda oturuyorum ve hem mutfakta, hem oturma odasında, hem de ofisteyim. Çok pratik!
+r Büyük bir aile için bir ev! Aşağıda bir oturma odası, bir yemek odası ve yeni mobilyalı büyük bir mutfak var. Yukarıda dört yatak odası ve iki banyo var, biri duşlu, biri küvetli. İki araba için bir garaj ve bahçeli bir teras var. Ev eski, ama pencereler yeni. Burası çok sessiz: dükkân yok, otobüs yok, komşu yok. Tavan arasında yaşlı bir adam yaşıyor. Çok cana yakın ve evle birlikte geliyor.
+h Telefonum nerede? Masanın üstünde mi? Hayır, masanın üstünde sadece bir fincan var. Kanepenin altında mı? Hayır, ama kanepenin altında eski bir elma var. Banyoda mı? Hayır. Bekle, seni arıyorum. Duyuyor musun? Evet! Mutfakta! Nerede? Buzdolabında, peynirin yanında. Buzdolabında! Peki süt neden senin çalışma masanda?
+
+u food
+w reçel/reçeller; şeker; tuz; fincan/fincanlar; tabak/tabaklar; meyve suyu/meyve suları; jambon; sosis/sosisler; kızarmış ekmek; müsli; kakao; limonata/limonatalar
+w öğle yemeği/öğle yemekleri; akşam yemeği/akşam yemekleri; balık/balıklar; makarna; patates/patatesler; domates/domatesler; şarap/şaraplar; bira/biralar; restoran/restoranlar; susamış; patates kızartması; hamburger/hamburgerler
+g No beer, no fish | To say no, me or ma goes inside the verb: içmiyorum, yemiyor. İstemek is to want, and isterdim is the polite way to order. Lazım means we need it: bize patates lazım. Var and yok do for have.
+s Ben bira içmiyorum. | içmiyorum | içmiyor, içmek | I do not drink: içmiyorum.
+s O balık yemiyor. | yemiyor | yemiyorum, yemek | She does not eat: yemiyor.
+s Biraz çay ister misiniz? | misiniz | misin, miyim | Would you, polite: ister misiniz.
+s Bize patates ve domates lazım. | Bize | Biz, Bizi | To us: bize.
+s Kahvemde şeker yok. | Kahvemde | Kahvem, Kahvemden | In my coffee: kahvemde.
+s Portakal suyunuz var mı? | var | yok, değil | Is there any: var mı.
+s Oğlum her gün patates kızartması istiyor. | istiyor | istiyorum, istemek | He wants: istiyor.
+s Ben makarna alayım, lütfen. | alayım | alıyor, almak | To order, let me take: alayım.
+r Sabahları aç değilim. Sadece bir fincan kahve içiyorum, şekersiz ve sütsüz. Saat on birde çok aç oluyorum ve ofiste reçelli kızarmış ekmek yiyorum. Öğle yemeğinde çorba ya da sandviç yiyorum. İş arkadaşım Ina her gün balık yiyor ve bütün ofis bunu biliyor. Akşam kocamla yemek yapıyorum. O et yemiyor, ben de domates sevmiyorum. Bu yüzden peynirli makarna yiyoruz. Cuma günü bir restorana gidiyoruz. Orada o domates çorbası alıyor, ben hamburger alıyorum ve ikimiz de mutluyuz.
+r Paul'un Yeri'nde öğle yemeği. Bugün: ekmekle domates çorbası, dört avro. Patatesli balık, on bir avro. Jambonlu ve peynirli makarna, dokuz avro. Patates kızartmalı hamburger, on avro. Çocuklar için: patates kızartmalı küçük sosis, beş avro. Günün pastası, üç avro. İçecekler: su, iki avro. Limonata ya da meyve suyu, üç avro. Bira, dört avro. Bir kadeh şarap, beş avro. On ikiden üçe kadar açığız. Pizzamız yok. Lütfen Paul'a pizza sormayın.
+h İyi akşamlar. Ne içmek istersiniz? Bir su ve bir bira, lütfen. Ne yemek istersiniz? Ben balık alayım, lütfen. Maalesef bugün balık yok. O zaman jambonlu makarna. Jambon yok. Patatesiniz var mı? Evet, patates var. Neyle? Patatesle. Tamam, o zaman bana patatesli patates. Eşiniz ne alır? O eve gidiyor. Evde peyniri var.
+
+u time
+w sabah vakti; öğleden sonra; uyanmak; duş almak; diş fırçalamak; saç taramak; başlamak; bırakmak; bazen; genellikle; her gün; sonra
+w bir saat; dakika/dakikalar; saniye/saniyeler; kol saati/kol saatleri; çalar saat/çalar saatler; buçuk; kadar; erken; tam; aşağı yukarı; ondan önce; ondan sonra
+g The clock and always, often, never | Saat altıda is at six, saat dokuz buçukta at half past nine. Hiç and hiçbir zaman need the no form of the verb: hiç kahvaltı yapmıyor. Önce comes after its word: uyumadan önce.
+s Ben her zaman saat altıda uyanıyorum. | altıda | altı, altıdan | At six o'clock: altıda.
+s O hiçbir zaman kahvaltı yapmıyor. | yapmıyor | yapıyor, yapmıyorum | After hiçbir zaman, the no form: yapmıyor.
+s Genellikle saat yedide akşam yemeği yiyoruz. | yiyoruz | yiyorum, yiyorlar | We eat: yiyoruz.
+s Hafta sonu sık sık çalışıyor musun? | musun | mısın, misin | After çalışıyor, a question about you: musun.
+s Bazen o eve geç geliyor. | eve | evde, evden | Where to: eve.
+s Dersim saat dokuz buçukta başlıyor. | buçukta | buçuk, yarım | At half past: buçukta.
+s Uyumadan önce kitap okuyorum. | önce | sonra, kadar | Earlier than that: önce.
+s Film saat on birde bitiyor. | bitiyor | bitiyorum, bitmek | It ends: bitiyor.
+r Sizin gününüz bittiği zaman benim günüm başlıyor. Ben hemşireyim ve gece çalışıyorum. Akşam saat dokuzda uyanıyorum. Duş alıyorum, dişlerimi fırçalıyorum ve kahvaltı yapıyorum. Kocam aynı saatte akşam yemeği yiyor. Saat onda işe gidiyorum. Genellikle gece sakin, ama bazen hiç molam yok. Sabah saat altıda işim bitiyor. Arabayla eve gidiyorum ve kocam kalkıyor. Birlikte bir kahve içiyoruz. Benim için akşam, onun için sabah. Sonra yatağa gidiyorum ve öğleden sonra ikiye kadar uyuyorum.
+r Ben'in beş çalar saati var. Birincisi masanın üstünde. Saat altı ve Ben uyuyor. İkincisi yatağın altında. Saat altıyı beş geçiyor ve Ben uyuyor. Üçüncüsü mutfakta, dördüncüsü banyoda, beşincisi de dışarıda, terasta. Saat altı buçukta hepsi çalıyor ve bütün apartman uyanıyor: komşuları, komşuların çocukları ve bir köpek. Sadece Ben uyuyor. Saat yedide annesi arıyor. Ben, diyor, bugün pazar. Güzel, diyor Ben ve ona kadar uyuyor.
+h Yarın vaktin var mı? Saat kaçta? Sabah sekizde. Sekizde mi? Dokuzdan önce hiç uyanık değilim. O zaman dokuzda? Dokuzda duş alıyorum ve dişlerimi fırçalıyorum. Onda? Onda kahvaltı yapıyorum. Bir saat sürüyor. On birde? On birde yorgunum. Yorgun mu? Kahvaltıdan sonra mı? Evet, her zaman. Peki on ikide? On iki iyi. Birlikte öğle yemeği yiyebiliriz.
+
+u freetime
+w yürüyüşe çıkmak; televizyon izlemek; kayak yapmak; balık tutmak; koşuya çıkmak; bisikletle gezmek; kamp yapmak; dışarı çıkmak; yoga yapmak; bovling; fıkra anlatmak; sauna/saunalar
+w piyano/piyanolar; keman/kemanlar; davul/davullar; satranç; iskambil; basketbol; voleybol; konser/konserler; şarkı/şarkılar; radyo/radyolar; oyun/oyunlar; sirk/sirkler
+g To like, to want, can | Sevmek and istemek come last. Before istemek the verb has mek or mak: çıkmak istiyorum. Before sevmek it has meyi or mayı: okumayı seviyorum. Can is an ending: yüzebiliyor musun?
+s Kız kardeşim yemek yapmayı seviyor. | yapmayı | yapmak, yapıyor | Before seviyor: yapmayı.
+s Bu akşam dışarı çıkmak istiyorum. | çıkmak | çıkıyorum, çıkmayı | Before istiyorum: çıkmak.
+s Kayak yapabiliyor musun? | musun | mısın, muyum | After yapabiliyor, a question about you: musun.
+s O piyano çalmak istiyor. | çalmak | oynamak, çalıyor | To play an instrument: çalmak.
+s Televizyon izlemeyi sevmiyoruz. | sevmiyoruz | sevmiyorum, sevmiyorlar | We do not like: sevmiyoruz.
+s Çok iyi satranç oynuyorlar. | oynuyorlar | çalıyorlar, oynuyoruz | They play a game: oynuyorlar.
+s Yürüyüşe çıkmak ister misin? | misin | musun, miyim | Would you like: ister misin.
+s Radyo dinlemeyi seviyorum. | dinlemeyi | dinlemek, dinliyorum | Before seviyorum: dinlemeyi.
+r Erkek kardeşim Finn'in her hafta yeni bir hobisi var. Pazartesi günü keman çalmak istiyor. Çarşamba günü kemanı artık sevmiyor ve komşularımız mutlu. Perşembe günü kayak yapmak istiyor, ama mevsim yaz. Cuma günü on dakika yoga yapıyor ve iki saat uyuyor. Hafta sonu bahçede kamp yapıyor, bir radyo, bir pizza ve televizyonla. Benim sadece bir hobim var. Satranç oynamayı seviyorum. Finn satranç oynamayı bilmiyor. Diyor ki: Çok uzun oturmak gerekiyor.
+r Boş zamanınızda daha çok şey yapmak ister misiniz? Kulübümüze gelin! Pazartesi günü voleybol oynuyoruz. Salı günü dans etmeyi öğrenebilirsiniz. Çarşamba akşamı kâğıt ve satranç oynuyoruz. Perşembe günü yoga var, ama kalın çorap getirin, salon soğuk. Cuma günü birlikte pasta yapıyoruz ve sonra pastayı yiyoruz. Cumartesi günü konser var: davul grubumuz üç şarkısını çalıyor. Kulüp ayda on avro. İlk hafta ücretsiz. Şarkı söyleyemiyor musunuz, dans edemiyor musunuz? Sorun değil. Biz de edemiyoruz.
+h Gitar çalabiliyor musun? Evet, biraz. Ya piyano? Hayır, ama kız kardeşim piyano çalabiliyor. Harika! Bir grup kurmak istiyoruz. Kim şarkı söyleyebiliyor? Erkek kardeşim şarkı söylemeyi seviyor. İyi söylüyor mu? Yüksek sesle söylüyor. Peki sen ne çalıyorsun? Davul çalıyorum. İyi çalıyor musun? Hayır, ama hızlı çalıyorum. İlk konser ne zaman? Yarın. Yarın mı? Ama hiç şarkımız yok! O zaman bir şarkı çalıyoruz, iki saat boyunca.
+
+u city
+w sokak/sokaklar; havalimanı/havalimanları; alışveriş merkezi/alışveriş merkezleri; polis merkezi/polis merkezleri; otopark/otoparklar; cami/camiler; tapınak/tapınaklar; bina/binalar; dondurmacı/dondurmacılar; diskotek/diskotekler; sandviççi/sandviççiler; turizm ofisi/turizm ofisleri
+w taksi/taksiler; orada; araba kullanmak; metre/metreler; kilometre/kilometreler; çıkış kapısı/çıkış kapıları; köşe/köşeler; yol/yollar; uzak değil; karşıda; içinden; yürüyen merdiven/yürüyen merdivenler
+g Telling the way | To a stranger the verb ends in in, ın, un or ün: gidin, sapın, bekleyin. To say no, put me or ma before it: sapmayın. To a place is e or a: köprüye, parka. Kadar after it means as far as.
+s Soldan ikinci sokağa girin. | girin | girmek, giriyor | To a stranger: girin.
+s Parkın içinden geçin. | içinden | içinde, içine | Through it: içinden.
+s Burada sağa dönmeyin. | dönmeyin | dönmek, dönmüyor | Do not, to a stranger: dönmeyin.
+s Köşede bekleyin, lütfen. | Köşede | Köşe, Köşeden | At the corner: köşede.
+s Buralarda otopark var mı? | var | yok, değil | Is there one: var mı.
+s Çıkış orada. | orada | oraya, oradan | Where it is: orada.
+s Köprüye kadar düz gidin. | Köprüye | Köprü, Köprüde | Before kadar (as far as): köprüye.
+s Turizm ofisine sorun. | sorun | sormak, soruyor | To a stranger: sorun.
+r Sevgili arkadaşlar, partim cumartesi günü saat sekizde. Benim daireme yol şöyle: İstasyondan 12 numaralı otobüse binin ve hastanede inin. Hastaneye girmeyin! Düz gidin ve sağdan ikinci sokağa girin. Köşede bir dondurmacı var. Dondurma yemeyin, bende pasta var. Parkın içinden geçin, ama dikkatli olun: ördekler aç. Parkın arkasında sarı bir bina var. O benim evim değil. Benim evim onun yanındaki küçük ev. Adım kapıda yazıyor. Cumartesi görüşürüz! Mia
+r Günaydın ve hoş geldiniz! Güne eski köprüde başlayın. Oradan nehri, büyük camiyi ve tapınağı görebilirsiniz. Sonra on dakika nehir boyunca Pazar Sokağı'na kadar yürüyün. Köşedeki büfede bir şeyler yiyin: küçük, ama çok iyi. Öğleden sonra parka taksiyle ya da yürüyerek gidin, sadece bir kilometre. Akşam eski istasyonda müzik var. Bugün orası artık istasyon değil, bir diskotek. Son otobüs saat on birde kalkıyor. Turizm ofisi altıya kadar açık ve orada dokuz dilde harita var.
+h İyi akşamlar, nereye? Havalimanına, lütfen. Çabuk! Hangi havalimanına? Birden fazla mı var? Evet, iki tane. Biri yakın, diğeri elli kilometre uzakta. Bilmiyorum. Uçağım saat dokuzda kalkıyor. Biletinize bakın. İşte burada. Ah, bu buradaki havalimanı. Güzel! O zaman gidelim, lütfen! Taksiye ihtiyacımız yok. Neden? Orada. Görüyor musunuz? Otoparkın içinden yürüyün, iki yüz metre.
+
+u travel
+w gemi/gemiler; kayık/kayıklar; koltuk/koltuklar; varış/varışlar; pilot/pilotlar; yolculuk/yolculuklar; harita/haritalar; hareket etmek; otel odası/otel odaları; otobüs şoförü/otobüs şoförleri; tren yolu/tren yolları; taksi durağı/taksi durakları
+w güneş; çok sıcak; sıcak; göl/göller; nehir/nehirler; ağaç/ağaçlar; çiçek/çiçekler; gökyüzü; yıldız/yıldızlar; ay ışığı; kuzey; güney
+g How you travel and where to | By is le or la at the end: trenle, gemiyle, bisikletle. To a place is e or a: göle, Roma'ya. In a place is de or da: güneyde. From a place is den or dan: İtalya'dan.
+s Göle bisikletle gidiyoruz. | Göle | Göl, Gölde | Where to: göle.
+s Gemi İtalya'dan geliyor. | İtalya'dan | İtalya'da, İtalya'ya | Where from: İtalya'dan.
+s Güneyde hava sıcak. | Güneyde | Güney, Güneye | Where: güneyde.
+s İşe nasıl gidiyorsun? | gidiyorsun | gidiyorum, gidiyor | You go: gidiyorsun.
+s Tren iki numaralı perondan kalkıyor. | kalkıyor | kalkıyorum, kalkmak | It leaves: kalkıyor.
+s Annem ve babamla yolculuk yapıyorum. | babamla | babam, babama | With: babamla.
+s Bugün güneş parlıyor. | parlıyor | parlıyorum, parlamak | It shines: parlıyor.
+s Berlin'den Roma'ya uçuyorlar. | Roma'ya | Roma'da, Roma'dan | Where to: Roma'ya.
+r Pazartesi: Sonunda göldeyiz. Yolculuk uzundu, ama otel odası güzel ve güneş parlıyor. Salı: Yağmur yağıyor. Kâğıt oynuyoruz. Çarşamba: Yağmur yağıyor. Kâğıt oynuyoruz. Ben kâğıt oynamayı sevmiyorum. Perşembe: Yağmur yağmıyor! Kayıkla adaya gidiyoruz. Su ılık, gökyüzü mavi ve her yerde çiçekler var. Akşam ayı ve bin yıldızı görüyoruz. Cuma: Trenle eve dönüyoruz. Güneş parlıyor, tabii ki. Hava çok sıcak ve kocam diyor ki: Gelecek yıl güneye gidiyoruz.
+r Kuzeye giden tren bugün iki numaralı perondan değil, dokuz numaralı perondan kalkıyor. Kalkış: 10:15. Yolculuk üç saat sürüyor. Trende bir restoran var, ama bugün sadece kahve var. Sahile giden tren saat on birde dört numaralı perondan kalkıyor. Lütfen bavullarınız yanınızda kalsın. Dışarıda, solda bir taksi durağı var. Havalimanı otobüsü yirmi dakikada bir kalkıyor. Otobüs şoförü bilet satmıyor: lütfen biletinizi buradan alın. Çıkıştaki saat yanlış. Biliyoruz. Günde iki kez doğru.
+h Sahile iki bilet, lütfen. Hangi sahile? Kuzeye mi, güneye mi? Hava nerede sıcak? Güneyde. O zaman güneye! Trenle mi, otobüsle mi? Tren ne kadar sürüyor? Beş saat. Ya otobüs? On bir saat. Tren ne kadar? Doksan avro. Ya otobüs? Otuz. Tamam, o zaman otobüsle gidiyoruz. Otobüs sabah altıda kalkıyor. Sabah mı? O zaman trenle gidiyoruz.
+
+u health
+w burun/burunlar; ağız/ağızlar; ayak/ayaklar; yüz/yüzler; dudak/dudaklar; çene/çeneler; alın/alınlar; yanak/yanaklar; tırnak/tırnaklar; kan; kalp/kalpler; vücut/vücutlar
+w grip; ambulans/ambulanslar; diş hekimi/diş hekimleri; yara bandı/yara bantları; hapşırmak; aşı iğnesi/aşı iğneleri; hamile; daha iyi; bekleme odası/bekleme odaları; yatağa uzanmak; hastane yatağı/hastane yatakları; nezle olmak
+g What hurts, and good advice | The body part takes its owner and then ağrıyor: ayağım ağrıyor. Should is an ending: içmelisin you should drink, içmemelisin you should not. To a friend: gitme; to a stranger: açın.
+s Ayaklarım ağrıyor. | ağrıyor | ağrıyorum, ağrımak | They hurt: ağrıyor.
+s Çok su içmelisin. | içmelisin | içmeliyim, içmek | You should: içmelisin.
+s Bugün işe gitme. | gitme | gitmek, gitmiyor | Do not, to a friend: gitme.
+s Bugün kendini daha iyi hissediyor. | daha | çok, en | More than before: daha iyi.
+s Üşüttü ve bütün gün hapşırıyor. | hapşırıyor | hapşırıyorum, hapşırmak | He sneezes: hapşırıyor.
+s Ağzınızı açın, lütfen. | açın | açmak, açıyor | To a stranger: açın.
+s Sigara içmemelisin. | içmemelisin | içmelisin, içmemek | You should not: içmemelisin.
+s Kendimi çok yorgun hissediyorum. | Kendimi | Kendini, Ben | Myself: kendimi.
+r Bekleme odasında altı kişi oturuyor. Bir adamın burnu kırmızı ve her dakika hapşırıyor. Bir kadın hamile ve isimler hakkında bir kitap okuyor. Bir çocuğun alnında yara bandı var. Çocuk mutlu, çünkü bugün okula gitmek zorunda değil. Yaşlı bir kadının hiçbir şeyi yok. Hasta değil. Her pazartesi geliyor, çünkü sandalyeler iyi ve insanlar cana yakın. Ya ben? Ayağım ağrıyor, ama iğne istemiyorum. Doktor kapıyı açıyor. Sırada kim var? Hepimiz kırmızı burunlu adama bakıyoruz. O diyor ki: Hayır, hayır, lütfen, önce siz!
+r Üşüttünüz mü? Burnunuz kırmızı, başınız sıcak ve kendinizi çok kötü mü hissediyorsunuz? İşte büyükannemin tavsiyeleri. Yatakta kalın, ama bütün gün değil. Limonlu çok sıcak çay için. Sabah, öğle ve akşam çorba için. İşe gitmeyin: iş arkadaşlarınız sizin nezlenizi istemiyor. Çok uyumalı ve telefona az bakmalısınız. Soğuk bira içmemelisiniz. Üç günden uzun süredir ateşiniz mi var? O zaman doktoru arayın. Nezle doktorsuz bir hafta sürer. Doktorla yedi gün sürer.
+h Merhaba. Ağzınızı açın, lütfen. Aaa. Hangi dişiniz ağrıyor? Aa aa. Bu mu? Aa! Anladım. Ne zamandan beri ağrıyor? Aa aa aa. Dünden beri mi? Aa! Güzel. Çok şeker yiyor musunuz? Aa. Az mı, çok mu? Çok, sanırım. İğne ister misiniz? Nnn! Korkmayın. Şimdi ağzınızı kapatabilirsiniz. Teşekkürler. Öbür diş. Soldaki.
+
+u work
+w e-posta/e-postalar; klasör/klasörler; dizüstü bilgisayar/dizüstü bilgisayarlar; yazdırmak; mühendis/mühendisler; gazeteci/gazeteciler; boyacı/boyacılar; iş gezisi/iş gezileri; kartvizit/kartvizitler; ataş/ataşlar; mimar/mimarlar; taksi şoförü/taksi şoförleri
+w sınıf/sınıflar; öğrenci çocuk/öğrenci çocuklar; profesör/profesörler; ders vermek; kolay; kelime/kelimeler; cümle/cümleler; metin/metinler; sormak; cevap/cevaplar; dil okulu/dil okulları; dil bilgisi
+g Question words | The question word stands before the verb: nerede çalışıyorsunuz? kim geliyor? After kaç the noun has no ending for many: kaç kelime. A yes or no question takes mi: çalışıyor mu?
+s Nerede çalışıyorsunuz? | Nerede | Kim, Nereye | A question about a place: nerede.
+s Yeni patron kim? | kim | ne, nerede | A question about a person: kim.
+s Neden bu dili öğreniyorsun? | Neden | Nasıl, Kim | Asking for the reason: neden.
+s Kurs ne zaman başlıyor? | zaman | saat, kadar | A question about the time: ne zaman.
+s Baban ne iş yapıyor? | yapıyor | yapıyorum, yapmak | He does: yapıyor.
+s Kaç iş arkadaşın var? | Kaç | Hangi, Nasıl | How many: kaç.
+s Hangi kelime yeni? | Hangi | Kim, Kaç | Which one: hangi.
+s Bu kelime nasıl yazılıyor? | yazılıyor | yazıyor, yazmak | How it is written: yazılıyor.
+r Küçük bir şirkette yeni mühendisim. Pazartesi günü bir dizüstü bilgisayar, bir sandalye ve yüz e-posta alıyorum. Salı günü dört isim biliyorum. Çarşamba günü bir metin yazdırmak istiyorum, ama yazıcı çalışmıyor. Bir iş arkadaşım diyor ki: Çarşamba günleri hiç çalışmaz. Perşembe günü patronuma soruyorum: Ofisim nerede? O diyor ki: Sandalyeniz nerede? İşte ofisiniz orası. Cuma günü pasta var, çünkü bir iş arkadaşımın doğum günü. Şimdi bütün isimleri biliyorum, çünkü pasta olduğu zaman herkes geliyor. İş kolay değil, ama burayı seviyorum.
+r Yeni bir dil öğrenmek ister misiniz? Dil okulumuz merkezde, bankanın yanında. Sabah, öğleden sonra ve akşam kurslarımız var. Gruplar küçük: bir sınıfta sadece sekiz kişi. Öğretmenlerimiz yavaş konuşuyor ve her şeyi iki kez sorabilirsiniz. Yeni kelimeleri şarkılarla, oyunlarla ve kısa metinlerle öğreniyorsunuz. Dil bilgisi mi? Evet, biraz, ama acıtmıyor. Bir kurs on hafta sürüyor ve 200 avro. İlk ders ücretsiz. Pazartesi günü saat altıda gelin, Bayan Lind'i sorun ve bir arkadaşınızı getirin!
+h Siz ne iş yapıyorsunuz? Ben boya yapıyorum. Ne ilginç! Nerede çalışıyorsunuz? Yarın sizin mutfağınızda. Benim mutfağımda mı? Evet, siz Bayan Berg'siniz, değil mi? Evet. Yarın mutfağınızı boyuyorum. Ah! Siz boyacısınız! Evet. Beyaz boya, resim değil. Siz ne iş yapıyorsunuz? Ben ders veriyorum. Üniversitede profesörüm. Ne dersi veriyorsunuz? Resim tarihi.
+
+u past
+w gelmek; vermek; almak; düşünmek; bilmek; göstermek; demek; hediye almak; koymak; haline gelmek; duymak; ayrılıp gitmek
+w geçen yıl; geçen ay; dün gece; dün akşam; bir ay önce; çoktan; uzun süre; gezi/geziler; muhteşem; berbat; ilginç; eğlence
+g The past | The past is di, dı, du or dü, or ti after some letters: geldi, aldı, gitti. Then the person: geldim I, geldin you, geldik we, geldiler they. For was: evdeydim. Vardı and yoktu are there was and was not.
+s Dün gece eve geç geldi. | geldi | geliyor, gelmek | Over and done: geldi.
+s Büyükannem bana bir kitap verdi. | verdi | veriyor, verdim | She gave: verdi.
+s Geçen yıl İtalya'daydım. | İtalya'daydım | İtalya'dayım, İtalya'daydı | I was in: İtalya'daydım.
+s Dün akşam neredeydin? | neredeydin | neredesin, neredeydim | You were: neredeydin.
+s O son otobüse bindi. | bindi | biniyor, bindim | Over and done: bindi.
+s Onlar hiçbir şey söylemedi. | söylemedi | söyledi, söylemiyor | After hiçbir şey, the no form in the past: söylemedi.
+s Gezi harikaydı. | harikaydı | harikayım, harikaydım | It was: harikaydı.
+s Paramız yoktu. | yoktu | yok, vardı | We had none: yoktu.
+r Geçen yıl bu şehre geldim. Hiç kimseyi tanımıyordum. İlk akşam açtım, ama ekmek kelimesini bilmiyordum. Küçük bir dükkâna gittim ve kadına telefonumda bir ekmek fotoğrafı gösterdim. Güldü ve bana ekmek, peynir ve bir elma verdi. Ne kadar?, diye sordum. Bildiğim tek cümle buydu. Bir sayı söyledi, ama anlamadım. Bu yüzden ona bütün bozuk paralarımı verdim. İkisini aldı ve diğerlerini bana geri verdi. Şimdi ekmek kelimesini biliyorum ve her gün oradan ekmek alıyorum. Kadının adı Irina.
+r Dün berbat bir gündü. Geç kalktım, çünkü çalar saatim çalmadı. Evde kahve yoktu. Otobüse gittim, ama otobüs gitmişti. Bu yüzden taksiye bindim. Taksi şoförü çok cana yakındı, ama yolu bilmiyordu. Saat onda ofise geldim ve kimse yoktu. İş arkadaşları yoktu, patron yoktu. Sonra bilgisayarımda gördüm: günlerden cumartesiydi. Bir kafeye gittim, büyük bir kahve içtim ve iki dilim pasta yedim. Sonunda harika bir gün oldu.
+h Dünkü gezi nasıldı? Harikaydı! Bir göldeydik. Hava sıcak mıydı? Hayır, çok soğuktu. Yüzdünüz mü? Hayır, ama Karl yüzdü. Kayıktan düştü. Olamaz! Peki sen ne yaptın? Fotoğraf çektim. Ya sonra? Sonra ona paltomu verdim. Teşekkür etti mi? Hayır, dedi ki: Bana fotoğrafı göster. Eee? Çok güzel bir fotoğraf. Onu herkese gösterdi.
+
+u dates
+w ocak ayı; şubat; mart; nisan; mayıs; haziran; temmuz; ağustos; eylül; ekim; kasım; aralık ayı
+w doğum günü/doğum günleri; doğum günü pastası/doğum günü pastaları; doğum günü kartı/doğum günü kartları; doğmak; doğum günün kutlu olsun; yılbaşı günü; Noel; Paskalya; Ramazan; karnaval/karnavallar; doğum tarihi/doğum tarihleri; yılbaşı gecesi
+w bu hafta; bu ay; bu yıl; gelecek hafta; gelecek ay; başında; ortasında; sonunda; ne kadar süre; ne sıklıkla; bir kez; iki kez
+g In May, on Monday, at five | The ending de or da, te or ta, does for in and at: mayısta, saat beşte. For a day, say günü: pazartesi günü. Kışın means in winter, yazın in summer. Gelecek hafta needs nothing.
+s Doğum günüm mayısta. | mayısta | mayıs, mayıstan | In May: mayısta.
+s Ağustosta tatildeyiz. | tatildeyiz | tatildeyim, tatil | We are on holiday: tatildeyiz.
+s Kurs pazartesi günü başlıyor. | günü | gün, günde | On a day: pazartesi günü.
+s Kışın hava saat beşte kararıyor. | beşte | beş, beşe | At five o'clock: beşte.
+s Ben martta doğdum. | doğdum | doğdu, doğmak | I was born: doğdum.
+s Parti cuma akşamı. | akşamı | akşam, akşamda | On Friday evening: cuma akşamı.
+s Kasımda sık sık yağmur yağıyor. | yağıyor | yağmak, yapıyor | It rains: yağmur yağıyor.
+s Onlar haziranda evlendi. | evlendi | evleniyor, evlendim | Over and done: evlendi.
+g When, how long, how often | Ne zaman asks for a point in time, ne kadar for a length, ne sıklıkla or kaç kez for a number of times. In each week is haftada, in each year yılda: yılda bir kez.
+s Doğum günün ne zaman? | zaman | kadar, saat | A question about the time: ne zaman.
+s Anneni ne sıklıkla ziyaret ediyorsun? | sıklıkla | zaman, kadar | A number of times: ne sıklıkla.
+s Tatil ne kadar sürüyor? | kadar | zaman, sıklıkla | A length of time: ne kadar.
+s Haftada iki kez yüzüyorum. | Haftada | Hafta, Haftaya | In each week: haftada.
+s Gelecek ay İspanya'ya gidiyorum. | Gelecek | Geçen, Bu | The one after this: gelecek.
+s Yılda bir kez telefon ediyor. | Yılda | Yıl, Yıldan | In each year: yılda.
+s Gelecek hafta ne yapacaksın? | yapacaksın | yaptın, yapıyordun | Still to come: yapacaksın.
+s Oğlumuz bu yıl on yaşına giriyor. | giriyor | giriyorum, girmek | He turns ten: on yaşına giriyor.
+r Ocakta hepimiz yorgunuz. Şubatta kız kardeşimin doğum günü var, martta da babamın. Nisanda kimsenin doğum günü yok ve hepimiz para biriktiriyoruz. Mayısta bir haftada üç doğum günü var: annemin, amcamın ve köpeğin. Yaz sakin. Haziranda denize gidiyoruz, temmuzda evdeyiz, ağustosta hava pasta için çok sıcak. Eylülde erkek kardeşimin doğum günü var, ekimde de büyükannemin. Kasımda bize pasta lazım değil, sadece çay. Aralıkta o kadar çok pasta var ki, ocakta yine yorgunuz.
+r Bay Holm 29 Şubat'ta doğdu. Bu gün sadece dört yılda bir var. Diğer yıllarda onun doğum günü yok. O zaman ne yapıyor? Bazı arkadaşları onu 28 Şubat'ta arıyor, bazıları 1 Mart'ta arıyor. Çocukları diyor ki: Doğum günü yoksa pasta da yok. Ama karısı her yıl pasta yapıyor ve pastayı gece yarısı, tam iki günün arasında yapıyor. Bay Holm şimdi 60 yaşında, ama sadece on beş gerçek doğum günü oldu. Kızım benden daha yaşlı, diyor ve pastaya on beş mum koyuyor.
+h Doğum günün kutlu olsun, büyükbaba! Teşekkürler, ama doğum günüm yarın. Yarın mı? Bugün üç mayıs. Hayır canım, bugün iki mayıs. Ah! O zaman yarın yine ararım. Hayır, hayır, bugün de benimle konuş. Kaç yaşına giriyorsun? Seksen. Seksen! Peki hediye olarak ne istiyorsun? Bir davul. Davul mu, büyükbaba? Evet. Sen altı yaşındayken amcan sana bir davul verdi. Ben yan evde oturuyordum. Şimdi sıra bende.
+
+u cash
+w yüz tane; bin; milyon; sayı/sayılar; daha çok; daha az; artı; eksi; eder; hiçbir şey; yalnızca; her şey
+w avro/avrolar; dolar/dolarlar; sent/sentler; cüzdan/cüzdanlar; bankamatik/bankamatikler; kasa/kasalar; fakir; zengin; toplam; çok sayıda; birkaç; kaç tane
+w dükkân/dükkânlar; sakız/sakızlar; istemek; lazım olmak; bir şey; başka bir şey; anahtarlık/anahtarlıklar; çakmak/çakmaklar; şampuan/şampuanlar; diş fırçası/diş fırçaları; tuvalet kâğıdı; parfüm/parfümler
+g Numbers and more than one | More than one is ler or lar: biletler, çantalar. After a number or çok there is no ending: iki bilet, çok arkadaş. I have is var with my ending: param var, yirmi avrom var.
+s Çanta yüz avro. | avro | avrolar, avroda | After a number, no ending: avro.
+s Üç artı dört yedi eder. | eder | ediyorum, etmek | A sum makes: eder.
+s Sadece yirmi avrom var. | var | yok, değil | I have: var.
+s İki bilet otuz dolar. | bilet | biletler, biletin | After a number, no ending: bilet.
+s Burada kaç kişi yaşıyor? | kişi | kişiler, kişinin | After kaç, no ending: kişi.
+s Şehirde bir milyon insan var. | insan | insanlar, insanın | After a number, no ending: insan.
+s Bize iki diş fırçası lazım. | Bize | Biz, Bizi | To us: bize.
+s Onun çok arkadaşı var. | arkadaşı | arkadaşlar, arkadaşım | Her friend or friends: arkadaşı.
+g This one, that one, which one | Bu is this one here, şu that one there, o the one far away. Before a noun they never change: bu ayakkabılar. Hangi asks which one. İkisini de means both of them.
+s Bu şampuan ne kadar? | Bu | Bunu, Buna | Before a noun it never changes: bu.
+s Bu parfüm çok pahalı. | çok | en, hiç | A lot: çok pahalı.
+s Bu ayakkabılar ucuz. | ayakkabılar | ayakkabıyı, ayakkabıda | More than one: ayakkabılar.
+s Şu adam çok zengin. | Şu | Şunu, Şuna | Before a noun it never changes: şu.
+s Başka bir şey istiyorum. | istiyorum | istiyor, istemek | I want: istiyorum.
+s Poşet ister misiniz? | misiniz | mısınız, miyiz | Polite, after ister: misiniz.
+s Hangi anahtarlığı istiyorsunuz? | Hangi | Kim, Kaç | Which one: hangi.
+s İkisini de alıyorum, lütfen. | de | mi, ki | Both of them: ikisini de.
+r Köşede küçük bir dükkân var. Kapısı küçük, sahibi küçük, ama dükkân dolu. Bay Aziz'de şampuan, tuvalet kâğıdı, parfüm, çakmak ve üç yüz anahtarlık var. Ekmek var mı?, diye soruyor insanlar. Tabii ki. Doğum günü kartı var mı? Tabii ki. Dün bir adam geldi ve sordu: Sol ayakkabınız var mı, sadece sol? Bay Aziz bir dakika düşündü. Sonra arkaya gitti ve bir sol ayakkabıyla geri geldi. Ne kadar?, diye sordu adam. On avro. Ya sağ ayakkabı? Bay Aziz gülümsedi. O yüz avro.
+r Pazartesi günü ne kadar para harcadığımı yazdım. Sabah kahvesi: üç avro. Otobüs bileti: iki avro elli sent. Öğle yemeği: dokuz avro. İş arkadaşımla kahve: üç avro, bir tane de onun için, çünkü parası yoktu. Akşam kız kardeşime bir hediye: yirmi avro. Sonra bana sadece tuvalet kâğıdı lazımdı, ama dükkânda güzel bir lamba da vardı. Tuvalet kâğıdı: dört avro. Lamba: otuz beş avro. Toplam neredeyse seksen avro. Salı günü yatakta kaldım. Hiç para harcamadım.
+h Merhaba. Şampuan üç avro, diş fırçası iki avro, ekmek dört avro. Toplam dokuz avro, lütfen. Buyurun, on avro. Teşekkürler. Ah, bir de bu anahtarlık, lütfen. Üç avro. O zaman on iki avro. Buyurun, iki avro daha. Teşekkürler. Ah, bir de çakmak! İki avro. Başka bir şey ister misiniz? Hayır, hepsi bu. Ah! Evet? Poşetiniz var mı? Her şey için mi, yoksa sadece anahtarlık için mi?
+
+u wearing
+w pantolon/pantolonlar; gömlek/gömlekler; tişört/tişörtler; etek/etekler; elbise/elbiseler; ayakkabı/ayakkabılar; kot pantolon/kot pantolonlar; bluz/bluzlar; kravat/kravatlar; şort/şortlar; kasket/kasketler; külotlu çorap/külotlu çoraplar
+w kolye/kolyeler; küpe/küpeler; bilezik/bilezikler; el çantası/el çantaları; bikini/bikiniler; spor ayakkabı/spor ayakkabılar; sandalet/sandaletler; terlik/terlikler; takım elbise/takım elbiseler; yağmurluk/yağmurluklar; iç çamaşırı/iç çamaşırları; gecelik/gecelikler
+w üstünde taşımak; giyim; moda/modalar; renkli; ekose; puantiyeli; spor tarzı; gündelik; lacivert; açık mavi; uzun kollu; su geçirmez
+g Colours never change | A colour stands before the noun and never changes: kırmızı elbise, siyah ayakkabılar. Bir goes between them: yeni bir gömlek. If a word has an owner, the owner is an ending: beyaz bluzum.
+s Bana yeni bir gömlek lazım. | bir | biri, tek | A new shirt, bir after the adjective: yeni bir gömlek.
+s Kırmızı bir elbise giyiyor. | giyiyor | giyiyorum, giymek | She is wearing: giyiyor.
+s Siyah ayakkabılar çok güzel. | Siyah | Siyahlar, Siyahı | Before a noun a colour never changes: siyah.
+s Onun yeşil bir kasketi var. | kasketi | kasketim, kasketin | His: kasketi.
+s Bu pantolon çok uzun. | pantolon | pantolonlar, pantolonu | One pair is one word: pantolon.
+s Beyaz bluzum nerede? | bluzum | bluzun, bluzu | My: bluzum.
+s Mavi etek yeni. | Mavi | Maviler, Mavisi | Before a noun a colour never changes: mavi.
+s Biz eski kıyafet giymiyoruz. | giymiyoruz | giymiyorum, giymiyorlar | We do not wear: giymiyoruz.
+g It, him, her, them | The object is onu for it, him and her, and onları for them. Me is beni, you is seni, us is bizi. To me is bana, to us bize. Often you leave the word out when it is clear.
+s Ceket güzel, onu alıyorum. | onu | o, ona | It, as the object: onu.
+s Ayakkabıları beğeniyorum, ama onları almıyorum. | onları | onlar, onlara | Them, as the object: onları.
+s Şu adamı görüyor musun? Ben onu tanıyorum. | onu | ona, onun | Him, as the object: onu.
+s Sandaletlerim nerede? Onları bulamıyorum. | Onları | Onlar, Onların | Them, as the object: onları.
+s Elbise güzel, onu almak istiyor. | almak | alıyor, aldı | Before istiyor: almak.
+s Bu benim kız kardeşim. Onu tanıyor musun? | Onu | Ona, O | Her, as the object: onu.
+s Bana yardım edebilir misin? | Bana | Beni, Ben | To help takes to me: bana.
+s O bizi arıyor. | bizi | bize, biz | Us, as the object: bizi.
+r Siyah bir ceketim var ve onu her gün giyiyorum. İşte, sinemada ve markette giyiyorum. Arkadaşım Zoe'nin kırk ceketi var ve hangisini giymek istediğini hiç bilmiyor. Cumartesi günü büyük bir çantayla bana geldi. İçinde on ceket vardı: biri sarı, biri puantiyeli, biri çok küçük. Bunlar senin için, dedi. Sarı ceketi giydim ve aynaya baktım. Muz gibiydim. Zoe güldü. Sonra o benim eski siyah ceketimi giydi. Mükemmel!, dedi. Şimdi onu her gün Zoe giyiyor ve benim on yeni ceketim var.
+r Dört kişiye sorduk. Ada, 29 yaşında: Bluz, kot pantolon ve spor ayakkabı giyiyorum, çünkü işe bisikletle gidiyorum. Bay Koch, 51 yaşında: Her gün takım elbise ve kravat. Evde şort giyiyorum. Ofiste bunu kimse bilmiyor. Yusuf, 35 yaşında: Evde çalışıyorum. Masanın üstünde gömlek, masanın altında pijama giyiyorum. Patronum sadece gömleği görüyor. Greta, 44 yaşında: Patron benim. Yusuf'un ne giydiğini biliyorum. Geçen hafta ayağa kalktı, çünkü kapı çaldı. Pantolon açık maviydi, üstünde küçük ördekler vardı. Ona yazdım: Güzel pantolon! Nereden aldınız?
+h Pantolon nasıl? Çok kısa. Ya öbürü, siyah olan? Çok uzun. Mavisi de var. Maviyi sevmiyorum. Peki bu elbise? Güzel, ama ne kadar? İki yüz avro. İki yüz mü! Bir elbise için mi? Çok iyi bir elbise. Ya şuradaki, yeşil olan? O benim. Ben burada çalışıyorum. Ah, özür dilerim! Size çok yakışıyor. Teşekkürler. Onu pazardan aldım. On avroya.
+
+u fruit
+w muz/muzlar; armut/armutlar; üzüm/üzümler; limon/limonlar; çilek/çilekler; kiraz/kirazlar; şeftali/şeftaliler; kavun/kavunlar; portakal/portakallar; erik/erikler; ananas/ananaslar; mango/mangolar
+w havuç/havuçlar; salatalık/salatalıklar; marul/marullar; mantar/mantarlar; fasulye/fasulyeler; bezelye/bezelyeler; ıspanak; lahana/lahanalar; mısır; brokoli; balkabağı/balkabakları; patlıcan/patlıcanlar
+w sulu; çürük; acı tatlı; nefis; hindistan cevizi/hindistan cevizleri; ahududu/ahududular; kayısı/kayısılar; zeytin/zeytinler; ceviz/cevizler; bir avuç; başka ne var; hepsi bu
+g How much | A measure goes straight before the noun, and nothing changes: bir kilo havuç, biraz pilav, çok armut. Fazla means more than is good. Yarım is half: yarım kavun. Kaç tane asks how many.
+s Bir kilo havuç istiyorum. | havuç | havuçlar, havucu | After a measure, no ending: havuç.
+s Hâlâ biraz pirincimiz var. | biraz | birkaç, kaç | A little of something: biraz.
+s Burada çok fazla armut var. | armut | armutlar, armudu | After çok fazla, no ending: armut.
+s Üç limon al, lütfen. | al | almak, alıyor | Telling a friend: al.
+s Bana yarım kavun lazım. | yarım | buçuk, yarısı | Half, before a noun: yarım.
+s O her gün bir portakal yiyor. | yiyor | yiyorum, yemek | She eats: yiyor.
+s Bugün ıspanak yok. | yok | var, değil | There is none: yok.
+s Kaç muz istiyorsun? | Kaç | Hangi, Nasıl | How many: kaç.
+g Like and prefer | What you like in general takes no ending: çilek seviyorum. Şeftaliyi erikten daha çok seviyorum says which of two you like better: the second one takes den or dan. En çok is the most.
+s Çilek seviyorum. | seviyorum | seviyor, sevmek | I like: seviyorum.
+s O mantar sevmiyor. | sevmiyor | sevmiyorum, sevmek | He does not like: sevmiyor.
+s Çocuklarım üzüme bayılıyor. | üzüme | üzüm, üzümü | Bayılmak (to love) takes to: üzüme.
+s Zeytin seviyor musun? | musun | mısın, misin | After seviyor, a question about you: musun.
+s Şeftaliyi erikten daha çok seviyorum. | erikten | erik, eriği | Than a plum: erikten.
+s En çok ne seversin? | En | Daha, Çok | The most: en çok.
+s Biz kırmızı elma seviyoruz. | seviyoruz | seviyorum, seviyorlar | We like: seviyoruz.
+s Burada kimse lahana sevmiyor. | sevmiyor | seviyor, sevmek | After kimse, the no form: sevmiyor.
+r Komşum Bay Pohl'un küçük bir bahçesi ve çok büyük bir balkabağı var. Her sabah ona su veriyor ve her akşam onunla konuşuyor. Haziranda balkabağı elma kadar küçüktü. Ağustosta sandalye kadar büyüktü. Ekimde onu dört adam taşıdı. Onu pazara götürdüler ve 210 kiloydu. Bay Pohl birinci ödülü kazandı: bir sepet meyve. İçinde muz, üzüm, bir ananas ve küçük bir balkabağı vardı. Şimdi küçük balkabağıyla konuşuyor. Ya biz? Biz balkabağı çorbası içiyoruz, her gün, bütün sokak.
+r Yeterince meyve ve sebze yiyor musunuz? Çok kolay: günde beş renk yiyin. Kırmızı, domates, çilek ve kiraz için. Turuncu, havuç, balkabağı ve tabii ki portakal için. Sarı, muz, limon ve mısır için. Yeşil, salatalık, bezelye, fasulye, ıspanak ve brokoli için. Mor, erik, üzüm ve patlıcan için. Sebze sevmiyor musunuz? Çorba yapın, o zaman sebzeyi görmezsiniz. Meyve sevmiyor musunuz? O zaman için. Ve hayır: kırmızı şarap bir renk değil, çilekli pasta da meyve değil.
+h Günaydın! Ne istersiniz? Bir kilo domates, lütfen. Buyurun. Başka bir şey? Evet, iki salatalık ve bir marul. Çilekler bugün çok güzel. Tatlı mı? Bir tane deneyin! Mm, lezzetli. Ne kadar? Dört avro. O zaman onu da alıyorum. Mantar ister misiniz? Hayır, teşekkürler, oğlum mantar sevmiyor. Ya kiraz? Kiraza bayılıyor. Bir kilo mu? İki kilo. Boyu iki metre.
+
+u moods
+w mutlu; üzgün; kızgın; canı sıkılan; şaşkın; heyecanlı; korkmuş; kimsesiz; memnun; endişeli; stresli; deli
+w hoşlanmak; nefret etmek; sarılmak; öpmek; bağırmak; sohbet etmek; gözyaşı/gözyaşları; teselli etmek; keyfini çıkarmak; birini özlemek; el sıkışmak; el çırpmak
+w ne yazık; üzgünüm; gerçekten; tabii ki; çok şükür; tamam; şöyle böyle; hiç de değil; aman Tanrım; iyi eğlenceler; sana da; afiyet olsun
+g Why you feel that way | Feelings take the ending of the person: mutluyum, üzgünsün, yorgunuz. Çünkü gives the reason and stands at the head of the second part. Neden asks for it. Bu kadar makes a feeling stronger.
+s Mutluyum, çünkü güneş parlıyor. | çünkü | ama, neden | The reason: çünkü.
+s O üzgün, çünkü kedisi hasta. | kedisi | kedim, kedin | Her cat: kedisi.
+s Kızgın mısın? | mısın | misin, musun | A question about you, after kızgın: mısın.
+s Yorgunuz, ama memnunuz. | ama | çünkü, ya | The other side of it: ama.
+s O köpeklerden korkuyor. | köpeklerden | köpekler, köpekleri | To be afraid of takes den or dan: köpeklerden.
+s Neden bu kadar streslisin? | kadar | zaman, gibi | To such a degree: bu kadar.
+s Çocukların canı sıkılıyor. | sıkılıyor | sıkılıyorum, sıkılmak | They are bored: canı sıkılıyor.
+s Endişeli değilim. | değilim | değil, yokum | I am not: değilim.
+g Me, you, him, her | As the object: beni, seni, onu, bizi, sizi, onları. To me, to you and so on: bana, sana, ona, bize, size, onlara. Yardım etmek and söylemek take the second kind.
+s Seni seviyorum. | Seni | Sen, Sana | You, as the object: seni.
+s Beni özlüyor. | Beni | Ben, Bana | Me, as the object: beni.
+s Ondan hoşlanıyor musun? | Ondan | Onu, Ona | Hoşlanmak takes den or dan: ondan.
+s O onu anlamıyor. | anlamıyor | anlamıyorum, anlamak | He does not understand: anlamıyor.
+s Büyükannemiz bizi sık sık ziyaret ediyor. | bizi | bize, biz | Us, as the object: bizi.
+s Size yardım edebilir miyim? | Size | Sizi, Siz | To help takes to you: size.
+s Onlara gerçeği söyle. | Onlara | Onları, Onlar | To them: onlara.
+s Sana numaramı veriyorum. | Sana | Seni, Sen | To you: sana.
+r Pazartesi günü yorgunum ve kimseyle konuşmuyorum. Salı günü stresliyim, çünkü herkes benden bir şey istiyor. Çarşamba günü kızgınım: ofiste biri peynirimi yedi. Perşembe günü üzgünüm, çünkü cuma değil. Cuma günü o kadar mutluyum ki komşuma sarılıyorum. Şaşırıyor, ama o da bana sarılıyor. Cumartesi günü heyecanlıyım, çünkü dans etmeye gidiyorum. Ya pazar? Pazar günü evde yalnızım, çay içiyorum, pencereden bakıyorum ve sadece memnunum. Akşam pazartesiyi düşünüyorum. Aman Tanrım.
+r Sevgili Rosa teyze, âşık oldum, ama çok korkuyorum. O bizim sokaktaki fırında çalışıyor. Her gün ondan ekmek alıyorum ve her gün şunu söylemek istiyorum: Sizden hoşlanıyorum. Ama sonra sadece diyorum ki: bir ekmek, lütfen. Şimdi evde kırk ekmeğim var. Uyuyamıyorum ve yemek yiyemiyorum, ekmeği hiç yiyemiyorum. Ne yapayım? Tim. Sevgili Tim, ona adını sor. Zor değil. Sonra ona kendi adını söyle. Sonra ona para değil, bir çiçek ver. Ekmekleri de parktaki ördeklere götür. Seni sevecekler ve bu da bir başlangıç. Teyzen Rosa
+h Neyin var? Üzgün görünüyorsun. Üzgün değilim, açım. Gerçekten mi? Ama gözlerinde yaş var. Soğan doğruyordum. Ah! Paul yüzünden üzgünsün sandım. Paul yüzünden mi? Hayır. Neden? Hiç. Paul'a ne oldu? İspanya'ya taşınıyor. İspanya'ya mı? Ne zaman? Gelecek hafta. Aman Tanrım. Şimdi üzgünüm. Çok yazık. Gel buraya, sana sarılayım. Sonra da soğan çorbanı içelim.
+
+u visitors
+w buyurun, girin; oturun; evinizdeymiş gibi; afiyetle alın; şerefe; memnuniyetle; bir dakika lütfen; çok teşekkürler; merak etme; sorun değil; yine bekleriz; sessiz olun, lütfen
+w sürahi/sürahiler; çaydanlık/çaydanlıklar; çay tabağı/çay tabakları; tepsi/tepsiler; masa örtüsü/masa örtüleri; pipet/pipetler; buz küpü/buz küpleri; açacak/açacaklar; patlamış mısır; cips; bisküvi/bisküviler; krep/krepler
+w oturmak; ayakta durmak; zili çalmak; servis yapmak; yatıya kalmak; uğramak; hoşça kal demek; eve dönmek; dikkatle bakmak; ışığı yakmak; kapı zili/kapı zilleri; vestiyer/vestiyerler
+g Asking politely | To a friend the verb stands alone: gel, otur, ver. To a stranger add in, ın, un or ün: girin, oturun, verin. May I is an ending with miyim: girebilir miyim? Could you is açar mısınız?
+s İçeri gir ve otur! | otur | oturmak, oturuyor | Telling a friend: otur.
+s Ayakkabılarınızı çıkarın, lütfen. | çıkarın | çıkarmak, çıkarıyor | To a stranger: çıkarın.
+s Bana paltonu ver, lütfen. | Bana | Beni, Ben | To me: bana.
+s Banyonuzu kullanabilir miyim? | miyim | misin, mıyım | May I, after kullanabilir: miyim.
+s Pencereyi açar mısınız? | mısınız | misiniz, mıyım | Could you, after açar: mısınız.
+s Bu kadar utangaç olma! | olma | olmak, değil | Do not be, to a friend: olma.
+s Buraya oturabilir miyiz? | miyiz | miyim, mıyız | May we, after oturabilir: miyiz.
+s Işığı yak, lütfen. | yak | yakmak, yakıyor | Telling a friend: yak.
+g Offers and plans | Let us is elim or alım: içelim, oturalım. Shall I is eyim or ayım with mi: çay yapayım mı? Ister misiniz offers something. Lazım after gitmemiz means we have to go.
+s Hadi kahve içelim. | içelim | içiyoruz, içmek | Let us: içelim.
+s Bisküvi ister misiniz? | misiniz | mısınız, miyim | Would you like: ister misiniz.
+s Çay yapayım mı? | yapayım | yapıyor, yapmak | Shall I: yapayım mı.
+s Terasta oturalım. | Terasta | Teras, Terastan | On the terrace: terasta.
+s Yatıya kalmak ister misin? | kalmak | kalıyorsun, kaldı | Before ister: kalmak.
+s Kim biraz daha pasta ister? | daha | en, hiç | Some more: biraz daha.
+s Sana bir bardak getireyim. | getireyim | getiriyor, getirmek | Let me: getireyim.
+s Şimdi eve gitmemiz lazım. | eve | evde, evden | Where to: eve.
+r Misafirlerimize dedik ki: Saat yedide gelin. Saat altıda kapı çalıyor. Ben duştayım, kocam da mutfakta iç çamaşırıyla duruyor. Pencereden bakıyor. Patronum, karısı ve büyük bir çiçek. Bir dakika lütfen!, diye bağırıyor kocam. Benim paltomu giyiyor, çünkü pantolonu yukarıda, ve kapıyı açıyor. Buyurun, girin, oturun, evinizdeymiş gibi! Patronum paltoya bakıyor. Palto kırmızı ve çiçekli. Çok güzel bir palto, diyor. Teşekkürler, diyor kocam. Bisküvi ister misiniz? Harika bir akşamdı. Gece ikiye kadar kaldılar.
+r Evimize hoş geldiniz! Birkaç küçük kuralımız var. Lütfen ayakkabılarınızı çıkarın: kapının yanında terlikler var. Büyükler sizin için, küçükler çocuklar için. Kedi kanepede oturabilir. Köpeğiniz oturamaz ve kedi bunu biliyor. Kahve ve bisküvi alın, mutfakta tepside duruyor. İyi çikolata pirincin arkasında. Bunu biz yazmadık. Duş üç dakika istiyor, sonra sıcak oluyor. Yatıya kalmak ister misiniz? Memnuniyetle! Kanepe yatak oluyor. Kahvaltı saat dokuzda ve küçük ekmekleri siz getirebilirsiniz.
+h Merhaba! Girin, girin! Merhaba! Geç mi kaldık? Hiç de değil, ilk siz geldiniz. Al, bu senin için. Bir çiçek! Çok teşekkürler! Paltolarınızı bana verin. Bir şey içmek ister misiniz? Çay, lütfen. Ya sen? Soğuk biran var mı? Tabii ki. Oturun, evinizdeymiş gibi. Mm, bu güzel koku ne? Pizza. Onu kendin mi yaptın? Tabii ki! O anda kapı çalıyor. İyi akşamlar, iki büyük pizza, yirmi iki avro, lütfen.
+
+u country
+w yumurta tavuğu/yumurta tavukları; eşek/eşekler; traktör/traktörler; samanlık/samanlıklar; tarla/tarlalar; çimen/çimenler; taş/taşlar; çit/çitler; bahçe kapısı/bahçe kapıları; saman; civciv/civcivler; boğa/boğalar
+w patika/patikalar; tepe/tepeler; dere/dereler; gölet/göletler; vadi/vadiler; çalı/çalılar; kök/kökler; hava; kara; açık ateş; kelebek/kelebekler; salyangoz/salyangozlar
+w derin; yüksek; alçak; doğu; batı; çiçek toplamak; piknik/piknikler; ateş yakmak; doğa; yürüyüş botu/yürüyüş botları; kurt/kurtlar; geyik/geyikler
+g This is, these are | Bu is this is, bunlar these are; o is that is, onlar those are: bunlar bizim tavuklarımız. Before a noun use bu for both. Arkasında is behind and comes after its word: evin arkasında.
+s Bu bizim çiftliğimiz. | Bu | Bunlar, Bunu | One thing here: bu.
+s Bunlar bizim tavuklarımız. | Bunlar | Bu, Bunu | More than one here: bunlar.
+s Şu eski bir ahır. | bir | biri, tek | An old barn: eski bir ahır.
+s Burada araba yok. | yok | değil, var | There are none: yok.
+s Evin arkasında bir gölet var. | arkasında | arka, arkasından | Where it is: arkasında.
+s Tepeler çok yüksek değil. | değil | yok, değilim | Not very high: değil.
+s O bir eşek mi? | mi | mı, mu | A question after eşek: mi.
+s Onlar benim yürüyüş botlarım. | botlarım | botların, botları | My: botlarım.
+g What is happening now | The ending iyor, ıyor, uyor or üyor says what is going on now: yiyor, oynuyor, arıyor. Then the person: arıyorum I, yapıyorsun you, yapıyoruz we. The no form has mi before it: uyumuyor.
+s Eşek şapkamı yiyor. | şapkamı | şapkam, şapkama | My hat, as the object: şapkamı.
+s Çocuklar dışarıda oynuyor. | oynuyor | oynuyorum, oynamak | Going on now: oynuyor.
+s Piknik yapıyoruz. | yapıyoruz | yapıyorum, yapmak | We, going on now: yapıyoruz.
+s Orada ne yapıyorsun? | yapıyorsun | yapıyor, yapıyorum | You, going on now: yapıyorsun.
+s Patikayı arıyorum. | Patikayı | Patika, Patikaya | The path, as the object: patikayı.
+s Çiftçi traktörünü sürüyor. | sürüyor | sürüyorum, sürmek | He is driving: sürüyor.
+s Boğa uyumuyor! | uyumuyor | uyuyorum, uyumak | Not going on: uyumuyor.
+s O çiçek topluyor. | topluyor | topluyorum, toplamak | She is picking: topluyor.
+r Büyük bir şehirde, dokuzuncu katta oturuyoruz. Geçen hafta sonu ilk kez bir çiftlikteydik. Kızım bir tavuk gördü ve sordu: Yumurta nerede? Tavuğun yanında bir saat bekledi. Oğlum traktöre oturdu ve inmek istemedi. Ben uyumak istedim, ama sabah dörtte horoz bağırmaya başladı. Saat beşte eşek cevap verdi. Saat altıda hepimiz mutfaktaydık ve taze yumurta, sıcak ekmek ve tereyağı vardı. Hayatımın en güzel kahvaltısıydı. Pazar akşamı yine evdeydik. O kadar sessizdi ki kimse uyuyamadı. Sadece arabalar vardı.
+r Gölete yürüyüş kolay ve bir saat sürüyor. Kilisede başlıyor. İki tarlanın arasındaki küçük patikadan gidin ve tepeye çıkın. Yukarıda yaşlı bir ağaç ve güzel bir manzara var. Ağacın altına oturmayın: eşek onun kendi ağacı olduğunu düşünüyor. Sonra vadiye inin ve küçük köprüden geçin. Akşamları burada geyik görebilirsiniz. On dakika sonra gölettesiniz. Su soğuk, ama derin değil ve çocuklar suda oynayabilir. Piknik yapabilirsiniz, ama lütfen ateş yakmayın. Bir de bahçe kapısını kapatın! Boğa da yürüyüşe çıkmayı seviyor.
+h Baba, o ne? O bir eşek. Ne yapıyor? Çimen yiyor. Peki o ne? O bir boğa. O da çimen mi yiyor? Hayır, bize bakıyor. Neden bize bakıyor? Bilmiyorum. Buraya geliyor! Evet. Baba, kapı kapalı mı? Sanırım. Sanırım mı? Gel, eve gidiyoruz. Yürüyor muyuz? Hayır. Koşuyoruz!

@@ -2037,3 +2037,361 @@ s Mvua ilinyesha kila siku, lakini tulifurahi. | ilinyesha | inanyesha, itanyesh
 r Kaka yangu alikuwa amenunua hema, na alijivunia sana. Linasimamishwa kwa dakika tano, alisema. Tulihitaji saa mbili, na mwishoni kilibaki kipande ambacho hatukuweza kukieleza. Usiku wa kwanza mvua ilinyesha. Tukagundua kipande kile kilikuwa cha kazi gani. Usiku wa pili ulikuwa mkavu, lakini kulikuwa na ng'ombe. Mmoja wao alikula kofia ya kaka yangu na kututazama kana kwamba sisi ndio wageni, na alikuwa sahihi. Jioni ya tatu tuliwasha moto, tukaunguza soseji na tukaona nyota nyingi kuliko nilizowahi kuona. Kaka yangu hakusema kitu kwa saa nzima, na hilo halikuwahi kutokea. Njiani kurudi nyumbani tulilala usiku mmoja katika hoteli nzuri, yenye bafu na kitanda laini. Sote wawili hatukuweza kulala. Kuna ukimya mno, alisema kaka yangu. Ng'ombe wako wapi?
 r Wageni wapendwa, karibuni katika hoteli yetu ndogo kando ya bahari! Kifungua kinywa ni kuanzia saa moja hadi saa nne katika chumba chenye dirisha kubwa. Kama mnataka kuona jua likichomoza, ombeni chupa ya kahawa ya moto mapokezi, bila malipo. Ufuko uko umbali wa dakika tatu. Tafadhali osheni mchanga miguuni kabla ya kuingia; kuna bomba kando ya mlango. Mnaweza kuazima kwetu viti vya ufukweni na baiskeli. Feri ya kwenda kisiwani inaondoka saa tatu na saa nane, na ya mwisho inarudi saa kumi na mbili. Mkiikosa, itawabidi mlale na ndege. Tafadhali msimlishe shakwe wetu Oskar, hata akionekana mwenye huzuni. Ameshakula, yeye huwa ameshakula. Siku yenu ya mwisho tunahitaji ufunguo wa chumba kabla ya saa tano. Masanduku yenu yanaweza kukaa zaidi, na ninyi pia, mkitusaidia jikoni.
 h Habari za jioni. Tumehifadhi chumba. Kwa jina gani? Bauer. Subirini kidogo. Siwaoni. Bauer, kwa B. Kwa leo? Ndiyo, usiku mbili, chumba cha watu wawili kinachotazama bahari. Samahani, hapa hakuna kitu. Lakini nina barua pepe! Naweza kuiona? Hii hapa. Aha. Hii ni ya Hoteli Jua. Ndiyo. Sisi ni Hoteli Mwezi. Loo. Na Hoteli Jua iko wapi? Uhispania. Uhispania? Lakini tuko Ureno! Ndiyo. Tom! Wewe ndiye uliyehifadhi! Wewe ndiye uliyeendesha! Je, labda bado mna chumba? Tumejaa. La hasha. Lakini mama yangu anaishi jirani. Ana chumba chenye mandhari. Ya bahari? Ya kuku wake. Tunakichukua. Je, kifungua kinywa kimejumuishwa? Hakuna mayai mapya kuliko hayo.
+
+u introduce
+w Ujerumani; Ufaransa; Uhispania; Italia; Uingereza; Polandi; Uturuki; Uchina; Japani; India; Urusi; Brazili
+w nani; wapi; vipi; lini; kwa nini; ipi; mtalii/watalii; taifa la mtu; Ulaya; Afrika; Asia; dunia
+g I am, you are, and not | Ni does for am, is and are, and si for am not and is not: mimi ni mtalii, mimi si mtalii. For a place use niko, uko, yuko, tuko, wako. Natoka means I come from.
+s Mimi sitoki Italia. | sitoki | hatoki, natoka | I do not come from: sitoki.
+s Yeye anatoka Japani. | anatoka | ninatoka, wanatoka | She comes from: anatoka.
+s Je, wewe ni mtalii? | ni | si, wa | You are: wewe ni.
+s Sasa tuko Polandi. | tuko | niko, wako | Where we are: tuko.
+s Wao wanatoka Uchina. | wanatoka | anatoka, tunatoka | They come from: wanatoka.
+s Yeye si rafiki yangu. | si | ni, siko | He is not: si.
+s Huyu ni nani? | nani | nini, wapi | A question about a person: nani.
+s Hamko peke yenu hapa. | Hamko | Hatuko, Hawako | You are not, several people: hamko.
+r Habari za asubuhi! Jina langu ni Kenji na ninatoka Japani. Mimi si mtalii. Sasa ninaishi Polandi, katika mji wa Warsaw. Ninazungumza Kijapani na Kiingereza, na Kipolandi kidogo. Huyu ni rafiki yangu Rosa. Anatoka Brazili. Hayuko hapa likizoni, yeye ni mwanafunzi. Mji wake ni mkubwa sana. Mji wangu ni mdogo. Leo kuna baridi Warsaw. Rosa anasema: Brazili hakuna baridi kama hii kamwe! Sisi hatutoki Ulaya, lakini sasa hapa ni nyumbani kwetu.
+r Jina: Maria Costa. Nchi: Italia. Mji: Roma. Umri: 28. Lugha: Kiitaliano, Kiingereza na Kifaransa kidogo. Simu: 555 0142. Kwa nini uko hapa? Niko hapa kwa sababu ninataka kujifunza lugha na kwa sababu dada yangu anaishi katika mji huu. Unataka kukaa muda gani? Mwaka mmoja. Unaishi wapi sasa? Ninaishi kwa dada yangu. Nyumba yake ni ndogo, lakini iko karibu na shule. Tunaweza kumpigia nani simu? Dada yangu. Jina lake ni Laura.
+h Hujambo! Je, wewe ni mgeni hapa? Ndiyo, mimi ni Omar. Karibu Omar, mimi ni Eva. Unatoka wapi? Ninatoka Uturuki. Na wewe? Je, unatoka hapa? Hapana, ninatoka Uhispania, lakini sasa ninaishi hapa. Huyu ni nani? Huyu ni mwanangu. Anaitwa Leo. Ana miaka mingapi? Ana miaka sita. Binti yangu pia ana miaka sita! Kweli? Anaitwa nani? Anaitwa Ela. Vizuri sana! Basi Leo hayuko peke yake hapa.
+
+u family
+w wazazi; babu na bibi; mume/waume; mke/wake; mapacha; aliyetalikiwa; asiyeoa; mwenye mapenzi; pamoja; peke yake; kupenda; mama wa kambo/mama wa kambo
+w -ema; -zuri; -baya wa sura; -nono; -a kupendeza; panya buku/panya buku; samaki wa dhahabu/samaki wa dhahabu; kasuku/kasuku; kobe/kobe; -liotulia; -a maneno mengi; -a mbwembwe
+g My, your, his, her | People and most family words take w or y: mke wangu, dada yako, wazazi wake. Angu is my, ako your, ake his and her, etu our, enu your for several people, ao their. The word stands after the noun.
+s Mke wangu anatoka Uchina. | wangu | wako, langu | My, one person: wangu.
+s Je, huyu ni mume wako? | wako | wangu, lako | Your, one person: wako.
+s Wazazi wake wametalikiana. | wake | yake, wangu | Her, people: wake.
+s Mbwa wao ni mzee na mnene. | wao | yao, wetu | Their, a living thing: wao.
+s Babu na bibi yetu wanaishi peke yao. | wanaishi | anaishi, tunaishi | Two people: wanaishi.
+s Kasuku wake anazungumza Kiingereza. | anazungumza | wanazungumza, ninazungumza | One parrot, a living thing: anazungumza.
+s Kaka yangu anampenda dada yako. | anampenda | anakupenda, ananipenda | He loves her: anampenda.
+s Watoto wenu ni wema sana. | wema | mwema, njema | About people, more than one: wema.
+r Lara na Nora ni mapacha. Wana miaka kumi. Lara ana kelele, Nora hana. Lara anapenda mpira wa miguu, Nora anapenda vitabu vyake. Lara ana panya buku. Anaitwa Mfalme, na ni mdogo sana. Nora ana kobe. Anaitwa Roketi, na ni wa polepole sana. Wazazi wao wametalikiana. Kuanzia Jumatatu hadi Ijumaa wasichana wanaishi kwa mama yao, na wikendi wako kwa baba yao. Panya buku na kobe wanakuja pia, katika masanduku mawili madogo. Baba yao anasema: Nina mabinti wawili na bustani ya wanyama.
+r Bibi yangu ana miaka 74 na anaishi peke yake. Babu yangu amekufa. Bibi ana nyumba ndogo, kasuku na marafiki wengi. Jumapili anampigia mama yangu simu. Anasema: Nimependa mtu! Anaitwa Hugo. Ana miaka 76, ni mwema sana na anapika vizuri. Mama yangu hasemi kitu. Baba yangu hasemi kitu. Kasuku anasema: Hugo! Hugo! Sasa sote tunamjua Hugo. Anakuja kwetu Jumapili na keki kubwa. Bibi yangu ana furaha, na kasuku pia. Anapenda keki.
+h Je, hii ni familia yako? Ndiyo, hii ni harusi ya dada yangu. Ni mzuri kweli! Na huyu ni nani? Huyu ni mume wake, Jan. Ni mwema, lakini anazungumza Kipolandi tu. Je, dada yako anazungumza Kipolandi? Hata neno moja. Basi wanazungumzaje? Kwa mikono na kwa upendo. Na mwanamume mzee hapa kushoto? Huyo ni babu yetu. Yuko peke yake? Hapana, bibi yangu ana kamera. Hayuko kamwe kwenye picha.
+
+u home
+w sofa/sofa; kabati/makabati; friji/friji; bafu la manyunyu/mabafu ya manyunyu; choo/vyoo; televisheni/televisheni; sebule/sebule; chumba cha kulala/vyumba vya kulala; chumba cha kulia/vyumba vya kulia; beseni la kuogea/mabeseni ya kuogea; gereji/gereji; chombo cha maua/vyombo vya maua
+w chini ya; juu ya; ndani; nje; juu kabisa; -a kisasa; -enye joto na raha; -enye mwanga; baraza/baraza; chumba cha darini/vyumba vya darini; samani; -a kufaa
+g There is, and where | Kuna means there is and there are, hakuna there is none. For a room you can say ina: nyumba ina sebule. Where a thing is depends on its class: paka yuko, taa iko, kitabu kiko, viti viko.
+s Kuna sofa sebuleni. | Kuna | Hakuna, Ana | There is: kuna.
+s Kuna viti viwili barazani. | viwili | wawili, mawili | Viti takes vi: viwili.
+s Paka yuko chini ya kitanda. | yuko | iko, kiko | A living thing, where it is: yuko.
+s Hakuna bafu la manyunyu hapa. | Hakuna | Kuna, Hana | There is none: hakuna.
+s Je, kuna friji jikoni? | jikoni | jiko, nyumba | In the kitchen: jikoni.
+s Taa iko juu ya meza. | iko | yuko, kiko | Taa takes i: iko.
+s Kuna vitabu vingi chumbani. | vingi | wengi, mingi | Vitabu takes vi: vingi.
+s Mbwa wetu analala nje. | analala | wanalala, ninalala | One dog: analala.
+r Nyumba yangu ina chumba kimoja tu, lakini ni ya kisasa na ina mwanga. Kuna kitanda, meza na viti viwili. Kitanda pia ni sofa. Meza pia ni ofisi yangu. Friji iko chini ya dirisha, na televisheni iko juu ya friji. Kuna bafu dogo lenye manyunyu. Hakuna beseni la kuogea. Sina kabati, nguo zangu ziko chini ya kitanda. Jiko liko wapi? Kuna jiko la gesi karibu na mlango. Asubuhi ninakaa kitandani, na niko jikoni, sebuleni na ofisini. Inafaa sana!
+r Nyumba kwa familia kubwa! Chini kuna sebule, chumba cha kulia na jiko kubwa lenye samani mpya. Juu kuna vyumba vinne vya kulala na mabafu mawili, moja lenye manyunyu na moja lenye beseni. Kuna gereji ya magari mawili na baraza yenye bustani. Nyumba ni ya zamani, lakini madirisha ni mapya. Hapa kuna ukimya sana: hakuna maduka, hakuna basi na hakuna majirani. Darini anaishi mzee mmoja. Ni mwema sana, na anakuja pamoja na nyumba.
+h Simu yangu iko wapi? Iko juu ya meza? Hapana, juu ya meza kuna kikombe tu. Iko chini ya sofa? Hapana, lakini kuna tofaa la zamani chini ya sofa. Iko bafuni? Hapana. Subiri, ninakupigia. Unaisikia? Ndiyo! Iko jikoni! Wapi? Ndani ya friji, karibu na jibini. Ndani ya friji! Na kwa nini maziwa yako juu ya meza yako ya kazi?
+
+u food
+w jamu/jamu; sukari; chumvi; kikombe/vikombe; sahani/sahani; juisi/juisi; hemu; soseji/soseji; mkate wa kubanikwa; nafaka za asubuhi; kakao; maji ya limau
+w chakula cha mchana/vyakula vya mchana; chakula cha jioni/vyakula vya jioni; samaki/samaki; makaroni; kiazi/viazi; nyanya/nyanya; divai/divai; bia/bia; mgahawa mkubwa/migahawa mikubwa; mwenye kiu; chipsi; hambaga/hambaga
+g No beer, no fish | To say no, the verb takes ha or si and ends in i: sinywi, hali, hatunywi. Ningependa is a polite way to order. Tunahitaji means we need. Hakuna means there is none.
+s Mimi sinywi bia. | sinywi | ninakunywa, hanywi | I do not drink: sinywi.
+s Yeye hali samaki. | hali | anakula, sili | She does not eat: hali.
+s Je, ungependa chai kidogo? | ungependa | ningependa, unapendwa | You, politely: ungependa.
+s Tunahitaji viazi na nyanya. | Tunahitaji | Ninahitaji, Wanahitaji | We need: tunahitaji.
+s Hakuna sukari kwenye kahawa yangu. | yangu | langu, wangu | Kahawa takes y: yangu.
+s Mna juisi ya machungwa? | Mna | Tuna, Wana | You have, several people: mna.
+s Mwanangu anataka chipsi kila siku. | kila | wote, zote | Each one: kila.
+s Ningependa tambi, tafadhali. | Ningependa | Ninapendwa, Ungependa | I, politely: ningependa.
+r Asubuhi sina njaa. Ninakunywa kikombe cha kahawa tu, bila sukari na bila maziwa. Saa tano nina njaa sana, na ninakula mkate wa kubanikwa na jamu ofisini. Mchana ninakula supu au sandwichi. Mwenzangu Ina anakula samaki kila siku, na ofisi nzima inajua hilo. Jioni ninapika na mume wangu. Yeye hali nyama, na mimi sipendi nyanya. Kwa hiyo tunakula tambi na jibini. Ijumaa tunakwenda mgahawani. Huko yeye anachukua supu ya nyanya, mimi ninachukua hambaga, na sote wawili tuna furaha.
+r Chakula cha mchana kwa Paul. Leo: supu ya nyanya na mkate, euro nne. Samaki na viazi, euro kumi na moja. Tambi na hemu na jibini, euro tisa. Hambaga na chipsi, euro kumi. Kwa watoto: soseji ndogo na chipsi, euro tano. Keki ya leo, euro tatu. Vinywaji: maji, euro mbili. Maji ya limau au juisi, euro tatu. Bia, euro nne. Glasi ya divai, euro tano. Tunafungua kuanzia saa sita hadi saa tisa. Hatuna piza. Tafadhali msimwombe Paul piza.
+h Habari za jioni. Mnataka kunywa nini? Maji na bia, tafadhali. Na kula? Ningependa samaki, tafadhali. Samahani, leo hakuna samaki. Basi tambi na hemu. Hakuna hemu. Je, mna viazi? Ndiyo, viazi tunavyo. Na nini? Na viazi. Sawa, basi mimi nipe viazi na viazi. Na mke wako? Yeye anakwenda nyumbani. Nyumbani ana jibini.
+
+u time
+w asubuhi; baada ya saa sita mchana; kuamka usingizini; kuoga; kupiga mswaki; kuchana nywele; kuanza; kukoma; mara nyingine; kwa kawaida; kila siku; halafu
+w saa moja; dakika/dakika; sekunde/sekunde; saa ya mkononi/saa za mkononi; saa ya kengele/saa za kengele; na nusu; mpaka saa; mapema; kamili; kama saa; kabla ya; baada ya
+g The Swahili clock | The day begins at six, so count six hours less: seven in the morning is saa moja asubuhi, six in the morning saa kumi na mbili asubuhi. Huwa tells what somebody usually does. Kamwe needs the no form of the verb.
+s Mimi huamka saa kumi na mbili asubuhi. | asubuhi | jioni, usiku | Six in the morning: saa kumi na mbili asubuhi.
+s Yeye hali kifungua kinywa kamwe. | kamwe | daima, mara | Not once: kamwe.
+s Kwa kawaida tunakula chakula cha jioni saa moja. | tunakula | wanakula, ninakula | We eat: tunakula.
+s Je, unafanya kazi wikendi mara nyingi? | nyingi | mingi, wengi | Many times: mara nyingi.
+s Mara nyingine anarudi nyumbani amechelewa. | anarudi | wanarudi, ninarudi | She comes back: anarudi.
+s Somo langu linaanza saa tatu na nusu. | nusu | robo, nzima | Half past: na nusu.
+s Ninasoma kabla ya kulala. | kabla | baada, mpaka | Earlier than that: kabla ya.
+s Filamu inaisha saa tano usiku. | inaisha | linaisha, anaisha | Filamu takes i: inaisha.
+r Siku yangu inaanza wakati siku yenu inaisha. Mimi ni muuguzi na ninafanya kazi usiku. Saa tatu usiku ninaamka. Ninaoga, ninapiga mswaki na ninakula kifungua kinywa. Mume wangu anakula chakula cha jioni wakati huohuo. Saa nne ninakwenda kazini. Kwa kawaida usiku ni wa utulivu, lakini mara nyingine sipati mapumziko. Saa kumi na mbili asubuhi kazi yangu inaisha. Ninarudi nyumbani kwa gari, na mume wangu anaamka. Tunakunywa kahawa pamoja. Kwangu ni jioni, kwake ni asubuhi. Halafu ninakwenda kitandani na kulala mpaka saa nane mchana.
+r Ben ana saa tano za kengele. Ya kwanza iko juu ya meza. Ni saa kumi na mbili, na Ben analala. Ya pili iko chini ya kitanda. Ni saa kumi na mbili na dakika tano, na Ben analala. Ya tatu iko jikoni, ya nne iko bafuni na ya tano iko nje barazani. Saa kumi na mbili na nusu zote zinalia, na nyumba nzima inaamka: majirani zake, watoto wa majirani na mbwa mmoja. Ben peke yake analala. Saa moja mama yake anapiga simu. Ben, anasema, leo ni Jumapili. Vizuri, anasema Ben, na analala mpaka saa nne.
+h Je, una nafasi kesho? Saa ngapi? Saa mbili asubuhi. Saa mbili? Siamki kamwe kabla ya saa tatu. Basi saa tatu? Saa tatu ninaoga na kupiga mswaki. Saa nne? Saa nne ninakula kifungua kinywa. Inachukua saa moja. Saa tano? Saa tano nimechoka. Umechoka? Baada ya kifungua kinywa? Ndiyo, daima. Na saa sita? Saa sita ni sawa. Tunaweza kula chakula cha mchana pamoja.
+
+u freetime
+w kutembea kidogo; kutazama televisheni; kuteleza kwenye theluji; kuvua samaki; kukimbia asubuhi; kupanda baiskeli; kupiga kambi; kutoka na marafiki; kufanya yoga; boling; kusimulia vichekesho; sauna/sauna
+w piano/piano; fidla/fidla; ngoma/ngoma; sataranji; karata; mpira wa kikapu; mpira wa wavu; tamasha la muziki/matamasha ya muziki; wimbo/nyimbo; redio/redio; mchezo/michezo; sarakasi/sarakasi
+g To like, to want, can | After kupenda, kutaka and kuweza the second verb keeps ku: ninapenda kupika. Kupiga goes with instruments: kupiga piano. Kucheza goes with games: kucheza karata.
+s Dada yangu anapenda kupika. | kupika | anapika, pika | After anapenda, with ku: kupika.
+s Ninataka kutoka jioni hii. | kutoka | ninatoka, toka | After ninataka, with ku: kutoka.
+s Je, unaweza kuteleza kwenye theluji? | unaweza | anaweza, ninaweza | You can: unaweza.
+s Angependa kupiga piano. | kupiga | kucheza, anapiga | With an instrument: kupiga.
+s Hatupendi kutazama televisheni. | Hatupendi | Hawapendi, Sipendi | We do not like: hatupendi.
+s Wanacheza sataranji vizuri sana. | Wanacheza | Wanapiga, Anacheza | They play a game: wanacheza.
+s Je, unataka kutembea kidogo? | unataka | anataka, ninataka | You want: unataka.
+s Ninapenda kusikiliza redio. | kusikiliza | ninasikiliza, sikiliza | After ninapenda, with ku: kusikiliza.
+r Kaka yangu Finn ana burudani mpya kila wiki. Jumatatu anataka kupiga fidla. Jumatano hapendi fidla tena, na majirani zetu wana furaha. Alhamisi anataka kuteleza kwenye theluji, lakini ni kiangazi. Ijumaa anafanya yoga dakika kumi na kulala saa mbili. Wikendi anapiga kambi bustanini, na redio, piza na televisheni. Mimi nina burudani moja tu. Ninapenda kucheza sataranji. Finn hajui kucheza sataranji. Anasema: Ni lazima kukaa muda mrefu mno.
+r Je, unataka kufanya mengi zaidi wakati wa mapumziko? Njoo kwenye klabu yetu! Jumatatu tunacheza mpira wa wavu. Jumanne unaweza kujifunza kucheza dansi. Jumatano jioni tunacheza karata na sataranji. Alhamisi kuna yoga, lakini leta soksi nene, chumba kina baridi. Ijumaa tunaoka keki pamoja, halafu tunaila. Jumamosi kuna tamasha la muziki: kikundi chetu cha ngoma kinapiga nyimbo zake tatu. Klabu ni euro kumi kwa mwezi. Wiki ya kwanza ni bure. Huwezi kuimba na huwezi kucheza dansi? Hakuna shida. Sisi pia hatuwezi.
+h Je, unaweza kupiga gitaa? Ndiyo, kidogo. Na piano? Hapana, lakini dada yangu anaweza kupiga piano. Vizuri sana! Tunataka kuanzisha bendi. Nani anaweza kuimba? Kaka yangu anapenda kuimba. Anaimba vizuri? Anaimba kwa sauti kubwa. Na wewe unapiga nini? Ninapiga ngoma. Unapiga vizuri? Hapana, lakini ninapiga haraka. Tamasha la kwanza ni lini? Kesho. Kesho? Lakini hatuna nyimbo! Basi tunapiga wimbo mmoja, kwa saa mbili.
+
+u city
+w barabara ya mji/barabara za mji; uwanja wa ndege/viwanja vya ndege; kituo cha maduka/vituo vya maduka; kituo cha polisi/vituo vya polisi; maegesho ya magari/maegesho ya magari; msikiti/misikiti; hekalu/mahekalu; jengo/majengo; duka la aiskrimu/maduka ya aiskrimu; disko/disko; kibanda cha chakula/vibanda vya chakula; ofisi ya utalii/ofisi za utalii
+w teksi/teksi; pale; kuendesha gari; mita/mita; kilomita/kilomita; mlango wa kutokea/milango ya kutokea; kona/kona; njia/njia; karibu na; ng'ambo ya barabara; kupitia; ngazi za umeme
+g Telling the way | To one person the order is short: chukua, enda, subiri. To several people add ni: chukueni. To say no, use usi: usigeuke. Mpaka is as far as, kupitia through.
+s Chukua mtaa wa pili kushoto. | pili | mbili, wawili | The second one: wa pili.
+s Pita katikati ya bustani. | Pita | Kupita, Anapita | Telling one person: pita.
+s Usigeuke kulia hapa. | Usigeuke | Geuka, Kugeuka | Do not: usigeuke.
+s Subiri kwenye kona, tafadhali. | Subiri | Kusubiri, Anasubiri | Telling one person: subiri.
+s Je, kuna maegesho karibu na hapa? | na | ya, wa | Near to: karibu na.
+s Mlango wa kutokea uko pale. | uko | iko, yuko | Mlango takes u: uko.
+s Nenda moja kwa moja mpaka darajani. | mpaka | tangu, kabla | As far as: mpaka.
+s Uliza kwenye ofisi ya utalii. | Uliza | Kuuliza, Anauliza | Telling one person: uliza.
+r Marafiki wapendwa, sherehe yangu ni Jumamosi saa mbili usiku. Hii ndiyo njia ya kufika kwangu: Chukueni basi namba 12 kutoka stesheni na mshuke hospitalini. Msiingie hospitalini! Nendeni moja kwa moja na mchukue mtaa wa pili kulia. Kuna duka la aiskrimu kwenye kona. Msile aiskrimu, nina keki. Piteni katikati ya bustani, lakini muwe waangalifu: bata wana njaa. Nyuma ya bustani kuna jengo la manjano. Hiyo si nyumba yangu. Nyumba yangu ni ile ndogo karibu yake. Jina langu liko mlangoni. Tuonane Jumamosi! Mia
+r Habari za asubuhi na karibuni! Anzeni siku kwenye daraja la zamani. Kutoka hapo mnaweza kuona mto, msikiti mkubwa na hekalu. Halafu tembeeni dakika kumi kando ya mto mpaka Mtaa wa Soko. Kuleni kitu kwenye kibanda cha kona: ni kidogo, lakini ni kizuri sana. Mchana chukueni teksi mpaka bustanini au mtembee kwa miguu, ni kilomita moja tu. Jioni kuna muziki kwenye stesheni ya zamani. Leo si stesheni tena, ni disko. Basi la mwisho linaondoka saa tano usiku. Ofisi ya utalii iko wazi mpaka saa kumi na mbili jioni na ina ramani kwa lugha tisa.
+h Habari za jioni, tunakwenda wapi? Uwanja wa ndege, tafadhali. Haraka! Uwanja upi wa ndege? Kuna zaidi ya mmoja? Ndiyo, viwili. Mmoja uko karibu, mwingine uko umbali wa kilomita hamsini. Sijui. Ndege yangu inaondoka saa tatu. Angalia tiketi yako. Hii hapa. Aha, huu ni uwanja wa hapa karibu. Vizuri! Basi twende, tafadhali! Hatuhitaji teksi. Kwa nini? Uko pale. Unauona? Pita katikati ya maegesho, ni mita mia mbili.
+
+u travel
+w meli/meli; mashua/mashua; siti/siti; ufikaji; rubani/marubani; safari/safari; ramani/ramani; kuondoka safarini; chumba cha hoteli/vyumba vya hoteli; dereva wa basi/madereva wa basi; reli/reli; kituo cha teksi/vituo vya teksi
+w jua; -a joto kali; -a joto; ziwa/maziwa; mto/mito; mti/miti; ua/maua; anga; nyota/nyota; mwezi angani; kaskazini; kusini
+g How you travel and where to | Kwa names the vehicle: kwa basi, kwa treni. A place takes ni at the end, for to, in and from: ziwani, kazini. Names of towns take nothing: tunakwenda Roma. Kuna joto means it is hot.
+s Tunakwenda ziwani kwa baiskeli. | kwa | na, ya | The vehicle: kwa baiskeli.
+s Meli inatoka Italia. | inatoka | anatoka, linatoka | Meli takes i: inatoka.
+s Kusini kuna joto kali. | kuna | ana, ina | About the weather in a place: kuna.
+s Unakwendaje kazini? | kazini | kazi, kazia | To work: kazini.
+s Treni inaondoka kwenye reli ya pili. | pili | mbili, wawili | The second one: ya pili.
+s Ninasafiri na wazazi wangu. | na | kwa, ya | With people: na.
+s Leo jua linawaka. | linawaka | inawaka, anawaka | Jua takes li: linawaka.
+s Wanaruka kutoka Berlin mpaka Roma. | kutoka | kwenda, karibu | Where they begin: kutoka.
+r Jumatatu: Mwishowe tuko ziwani. Safari ilikuwa ndefu, lakini chumba cha hoteli ni kizuri na jua linawaka. Jumanne: Mvua inanyesha. Tunacheza karata. Jumatano: Mvua inanyesha. Tunacheza karata. Mimi sipendi karata. Alhamisi: Hakuna mvua! Tunakwenda kisiwani kwa mashua. Maji ni ya joto, anga ni ya buluu na kuna maua kila mahali. Jioni tunaona mwezi na nyota elfu moja. Ijumaa: Tunarudi nyumbani kwa treni. Jua linawaka, bila shaka. Kuna joto kali, na mume wangu anasema: Mwaka ujao tunakwenda kusini.
+r Treni ya kaskazini leo inaondoka kwenye reli ya tisa, si reli ya pili. Kuondoka: 10:15. Safari inachukua saa tatu. Ndani ya treni kuna mgahawa, lakini leo kuna kahawa tu. Treni ya pwani inaondoka saa tano kwenye reli ya nne. Tafadhali kaeni na masanduku yenu. Nje upande wa kushoto kuna kituo cha teksi. Basi la uwanja wa ndege linaondoka kila baada ya dakika ishirini. Dereva wa basi hauzi tiketi: zinunueni hapa, tafadhali. Saa iliyo mlangoni si sahihi. Tunajua. Ni sahihi mara mbili kwa siku.
+h Tiketi mbili za pwani, tafadhali. Pwani ipi? Kaskazini au kusini? Wapi kuna joto? Kusini. Basi kusini! Kwa treni au kwa basi? Treni inachukua muda gani? Saa tano. Na basi? Saa kumi na moja. Treni ni bei gani? Euro tisini. Na basi? Thelathini. Sawa, basi tunachukua basi. Basi linaondoka saa kumi na mbili asubuhi. Asubuhi? Basi tunachukua treni.
+
+u health
+w pua/pua; mdomo/midomo; wayo/nyayo; uso/nyuso; mdomo wa chini/midomo ya chini; kidevu/videvu; paji la uso/mapaji ya uso; shavu/mashavu; ukucha wa kidole/kucha za vidole; damu; moyo/mioyo; mwili/miili
+w homa ya mafua; gari la wagonjwa/magari ya wagonjwa; daktari wa meno/madaktari wa meno; plasta/plasta; kupiga chafya; sindano ya dawa/sindano za dawa; mjamzito; bora zaidi; chumba cha kusubiri/vyumba vya kusubiri; kujilaza; kitanda cha hospitali/vitanda vya hospitali; kuwa na mafua
+g What hurts, and good advice | Mguu wangu unauma: the verb copies the body part, u for mguu, i for miguu, ki for kichwa. Unapaswa gives advice and takes ku: unapaswa kunywa. To say no: usiende, hupaswi.
+s Miguu yangu inauma. | inauma | unauma, kinauma | Miguu, more than one, takes i: inauma.
+s Unapaswa kunywa maji mengi. | mengi | nyingi, wengi | Maji takes ma: mengi.
+s Usiende kazini leo. | Usiende | Nenda, Kwenda | Do not go: usiende.
+s Leo anajisikia nafuu. | anajisikia | ninajisikia, wanajisikia | He feels: anajisikia.
+s Ana mafua na anapiga chafya siku nzima. | nzima | mzima, zima | Siku, all of it: siku nzima.
+s Fungua mdomo wako, tafadhali. | Fungua | Kufungua, Anafungua | Telling one person: fungua.
+s Hupaswi kuvuta sigara. | Hupaswi | Unapaswa, Hapaswi | You should not: hupaswi.
+s Ninajisikia nimechoka sana. | nimechoka | amechoka, umechoka | I am tired: nimechoka.
+r Katika chumba cha kusubiri wamekaa watu sita. Mwanamume mmoja ana pua nyekundu na anapiga chafya kila dakika. Mwanamke mmoja ni mjamzito na anasoma kitabu kuhusu majina. Mvulana mmoja ana plasta kwenye paji la uso. Ana furaha, kwa sababu leo haendi shuleni. Bibi mzee mmoja haumwi popote. Yeye si mgonjwa. Anakuja kila Jumatatu, kwa sababu viti ni vizuri na watu ni wema. Na mimi? Mguu wangu unauma, lakini sitaki sindano. Daktari anafungua mlango. Nani anafuata? Sote tunamtazama mwanamume mwenye pua nyekundu. Anasema: Hapana, hapana, tafadhali, tangulieni ninyi!
+r Je, una mafua? Pua yako ni nyekundu, kichwa chako kina joto na unajisikia vibaya sana? Haya ni mashauri ya bibi yangu. Kaa kitandani, lakini si siku nzima. Kunywa chai nyingi ya moto na limau. Kula supu asubuhi, mchana na jioni. Usiende kazini: wenzako hawataki mafua yako. Unapaswa kulala sana na kutazama simu yako kidogo. Hupaswi kunywa bia baridi. Una homa kwa zaidi ya siku tatu? Basi mpigie daktari simu. Bila daktari mafua yanakaa wiki moja. Na daktari yanakaa siku saba.
+h Habari za asubuhi. Fungua mdomo wako, tafadhali. Aaa. Jino gani linauma? Aa aa. Hili? Aa! Ninaelewa. Linauma tangu lini? Aa aa aa. Tangu jana? Aa! Vizuri. Je, unakula sukari nyingi? Aa. Kidogo au nyingi? Nyingi, nadhani. Je, unataka sindano? Nnn! Usiogope. Sasa unaweza kufunga mdomo. Asante. Ni jino lingine. La kushoto.
+
+u work
+w barua pepe/barua pepe; jalada/majalada; kompyuta ndogo/kompyuta ndogo; kuchapa karatasi; mhandisi/wahandisi; mwandishi wa habari/waandishi wa habari; mpaka rangi/wapaka rangi; safari ya kikazi/safari za kikazi; kadi ya biashara/kadi za biashara; kibanio cha karatasi/vibanio vya karatasi; msanifu majengo/wasanifu majengo; dereva wa teksi/madereva wa teksi
+w darasa/madarasa; mwanafunzi mdogo/wanafunzi wadogo; profesa/maprofesa; kufundisha; -epesi kufanya; neno/maneno; sentensi/sentensi; maandishi; kuuliza; jibu/majibu; shule ya lugha/shule za lugha; sarufi
+g Question words | The question word can stand at the end: unafanya kazi wapi? anafanya nini? Nani asks about a person, lini about the day, saa ngapi about the hour. Ngapi copies its noun: wangapi for people, mangapi for maneno.
+s Unafanya kazi wapi? | wapi | nani, lini | A question about a place: wapi.
+s Mkuu mpya ni nani? | nani | nini, wapi | A question about a person: nani.
+s Kwa nini unajifunza lugha hii? | hii | huu, hiki | Lugha takes i: hii.
+s Kozi inaanza lini? | lini | wapi, nani | A question about the time: lini.
+s Baba yako anafanya kazi gani? | gani | ngapi, nani | What kind of: gani.
+s Una wafanyakazi wenzako wangapi? | wangapi | ngapi, mangapi | How many people: wangapi.
+s Neno gani ni jipya? | jipya | mpya, kipya | Neno takes ji: jipya.
+s Neno hili linaandikwaje? | linaandikwaje | anaandikaje, inaandikwaje | Neno takes li: linaandikwaje.
+r Mimi ni mhandisi mpya katika kampuni ndogo. Jumatatu ninapata kompyuta ndogo, kiti na barua pepe mia moja. Jumanne ninajua majina manne. Jumatano ninataka kuchapisha maandishi, lakini printa haifanyi kazi. Mwenzangu mmoja anasema: Jumatano haifanyi kazi kamwe. Alhamisi ninamuuliza mkuu wangu: Ofisi yangu iko wapi? Anasema: Kiti chako kiko wapi? Hapo ndipo ofisi yako. Ijumaa kuna keki, kwa sababu ni siku ya kuzaliwa ya mwenzangu mmoja. Sasa ninajua majina yote, kwa sababu kila mtu anakuja kukiwa na keki. Kazi si rahisi, lakini ninapenda hapa.
+r Je, unataka kujifunza lugha mpya? Shule yetu ya lugha iko katikati ya mji, karibu na benki. Tuna kozi asubuhi, mchana na jioni. Vikundi ni vidogo: watu wanane tu darasani. Walimu wetu wanazungumza polepole, na unaweza kuuliza kila kitu mara mbili. Unajifunza maneno mapya kwa nyimbo, michezo na maandishi mafupi. Sarufi? Ndiyo, kidogo, lakini haiumi. Kozi inachukua wiki kumi na ni euro 200. Somo la kwanza ni bure. Njoo Jumatatu saa kumi na mbili jioni, mwulize Bi Lind na umlete rafiki!
+h Na wewe unafanya kazi gani? Ninafanya kazi na rangi. Inavutia! Unafanya kazi wapi? Kesho, jikoni kwako. Jikoni kwangu? Ndiyo, wewe ni Bi Berg, sivyo? Ndiyo. Kesho ninapaka rangi jiko lako. Aha! Wewe ni mpaka rangi! Ndiyo. Rangi nyeupe, si picha. Na wewe unafanya kazi gani? Ninafundisha. Mimi ni profesa chuoni. Unafundisha nini? Historia ya uchoraji.
+
+u past
+w kuja; kupa; kuchukua; kufikiri; kujua; kuonyesha; kusema kitu; kupewa; kuweka; kuwa; kusikia; kwenda zako
+w mwaka uliopita; mwezi uliopita; jana usiku; jana jioni; mwezi mmoja uliopita; tayari; muda mrefu; matembezi; -a ajabu; -baya sana; -a kuvutia; furaha ya mchezo
+g The past | Li inside the verb makes the past: alikuja, tulikula. For was: nilikuwa, alikuwa, ilikuwa. To say no in the past, use ku: hawakusema, sikujua, hatukuwa na pesa.
+s Jana usiku alirudi nyumbani amechelewa. | alirudi | anarudi, atarudi | Over and done: alirudi.
+s Bibi yangu alinipa kitabu. | alinipa | alimpa, ananipa | She gave me, over and done: alinipa.
+s Mwaka uliopita nilikuwa Italia. | nilikuwa | alikuwa, niko | I was: nilikuwa.
+s Ulikuwa wapi jana jioni? | Ulikuwa | Uko, Alikuwa | You were: ulikuwa.
+s Alichukua basi la mwisho. | mwisho | kwanza, pili | The one at the end: la mwisho.
+s Hawakusema kitu. | Hawakusema | Hawasemi, Walisema | They did not say: hawakusema.
+s Matembezi yalikuwa ya ajabu. | yalikuwa | ilikuwa, alikuwa | Matembezi takes ya: yalikuwa.
+s Hatukuwa na pesa. | na | ya, kwa | To have: kuwa na.
+r Mwaka uliopita nilikuja katika mji huu. Sikumjua mtu yeyote. Jioni ya kwanza nilikuwa na njaa, lakini sikujua neno la mkate. Nilikwenda kwenye duka dogo na kumwonyesha mwanamke picha ya mkate kwenye simu yangu. Alicheka na kunipa mkate, jibini na tofaa. Ni bei gani?, niliuliza. Hiyo ilikuwa sentensi pekee niliyoijua. Alisema namba, lakini sikuielewa. Kwa hiyo nilimpa sarafu zangu zote. Alichukua mbili na kunirudishia nyingine. Sasa ninajua neno la mkate, na ninaununua pale kila siku. Anaitwa Irina.
+r Jana ilikuwa siku mbaya sana. Niliamka nimechelewa, kwa sababu saa yangu ya kengele haikulia. Nyumbani hakukuwa na kahawa. Nilikwenda kwenye basi, lakini basi lilikuwa limeondoka. Kwa hiyo nilichukua teksi. Dereva alikuwa mwema sana, lakini hakujua njia. Saa nne nilifika ofisini, na hakukuwa na mtu. Hakuna wenzangu, hakuna mkuu. Halafu niliona kwenye kompyuta yangu: ilikuwa Jumamosi. Nilikwenda mkahawani, nikanywa kahawa kubwa na nikala vipande viwili vya keki. Mwishowe ilikuwa siku ya ajabu.
+h Matembezi ya jana yalikuwaje? Ya ajabu! Tulikuwa ziwani. Kulikuwa na joto? Hapana, kulikuwa na baridi sana. Mliogelea? Hapana, lakini Karl aliogelea. Alianguka kutoka kwenye mashua. Jamani! Na wewe ulifanya nini? Nilipiga picha. Halafu? Halafu nilimpa koti langu. Alisema asante? Hapana, alisema: Nionyeshe picha. Na? Ni picha nzuri sana. Alimwonyesha kila mtu.
+
+u dates
+w Januari; Februari; Machi; Aprili; Mei; Juni; Julai; Agosti; Septemba; Oktoba; Novemba; Desemba
+w siku ya kuzaliwa/siku za kuzaliwa; keki ya siku ya kuzaliwa/keki za siku ya kuzaliwa; kadi ya siku ya kuzaliwa/kadi za siku ya kuzaliwa; kuja duniani; heri ya siku ya kuzaliwa; Mwaka Mpya; Krismasi; Pasaka; Ramadhani; kanivali/kanivali; tarehe ya kuzaliwa/tarehe za kuzaliwa; mkesha wa Mwaka Mpya
+w wiki hii; mwezi huu; mwaka huu; wiki ijayo; mwezi ujao; mwanzo kabisa; katikati; mwishoni; muda gani; mara ngapi; mara moja; mara mbili tu
+g In May, on Monday, at five | Months and days need no small word: kozi inaanza Jumatatu. You can also say mwezi wa Mei. The clock takes saa. Ijayo and ujao mean the next one: wiki ijayo, mwezi ujao.
+s Siku yangu ya kuzaliwa ni mwezi wa Mei. | wa | ya, la | Mwezi takes w: mwezi wa.
+s Mwezi wa Agosti tuko likizoni. | tuko | niko, wako | We are, in a place or on holiday: tuko.
+s Kozi inaanza Jumatatu. | inaanza | anaanza, linaanza | Kozi takes i: inaanza.
+s Wakati wa baridi giza linaingia saa kumi na moja. | linaingia | anaingia, wanaingia | Giza takes li: linaingia.
+s Nilizaliwa mwezi wa Machi. | Nilizaliwa | Alizaliwa, Kuzaliwa | I was born: nilizaliwa.
+s Sherehe ni Ijumaa jioni. | jioni | asubuhi, mchana | In the evening: jioni.
+s Mwezi wa Novemba mvua inanyesha mara nyingi. | nyingi | mingi, wengi | Many times: mara nyingi.
+s Walifunga ndoa mwezi wa Juni. | Walifunga | Wanafunga, Alifunga | They, over and done: walifunga ndoa.
+g When, how long, how often | Lini asks for a day, saa ngapi for the hour, muda gani for a length, mara ngapi for a number of times. Ta inside the verb is for what is to come: nitakwenda, utafanya.
+s Siku yako ya kuzaliwa ni lini? | lini | wapi, nani | A question about the day: lini.
+s Unawatembelea wazazi wako mara ngapi? | ngapi | gani, moja | A number of times: mara ngapi.
+s Likizo inachukua muda gani? | muda | mara, saa | A length of time: muda gani.
+s Ninaogelea mara mbili kwa wiki. | mara | saa, siku | Two times: mara mbili.
+s Mwezi ujao nitakwenda Uhispania. | ujao | uliopita, ijayo | The one after this, and mwezi takes u: ujao.
+s Anapiga simu mara moja kwa mwaka. | kwa | na, ya | In each year: kwa mwaka.
+s Utafanya nini wiki ijayo? | Utafanya | Ulifanya, Atafanya | You, still to come: utafanya.
+s Mwana wetu atatimiza miaka kumi mwaka huu. | huu | hii, hiki | Mwaka takes u: huu.
+r Mwezi wa Januari sote tumechoka. Februari ni siku ya kuzaliwa ya dada yangu, na Machi ni ya baba yangu. Aprili hakuna mtu mwenye siku ya kuzaliwa, na sote tunaweka akiba. Mei kuna siku tatu za kuzaliwa katika wiki moja: ya mama yangu, ya mjomba wangu na ya mbwa. Kiangazi ni cha utulivu. Juni tunakwenda pwani, Julai tuko nyumbani, na Agosti kuna joto mno kwa keki. Septemba ni siku ya kuzaliwa ya kaka yangu, Oktoba ni ya bibi yangu. Novemba hatuhitaji keki, chai tu. Na Desemba kuna keki nyingi sana hivi kwamba Januari tumechoka tena.
+r Bwana Holm alizaliwa tarehe 29 Februari. Siku hii inakuja mara moja tu kila miaka minne. Miaka mingine hana siku ya kuzaliwa. Basi anafanya nini? Marafiki wengine wanampigia simu tarehe 28 Februari, wengine wanampigia tarehe 1 Machi. Watoto wake wanasema: Hakuna siku ya kuzaliwa, hakuna keki. Lakini mke wake anaoka keki kila mwaka, na anaioka usiku wa manane, katikati kabisa ya siku hizo mbili. Sasa Bwana Holm ana miaka 60, lakini amekuwa na siku za kuzaliwa kumi na tano tu za kweli. Binti yangu ni mkubwa kuliko mimi, anasema, na anaweka mishumaa kumi na mitano kwenye keki.
+h Heri ya siku ya kuzaliwa, babu! Asante, lakini siku yangu ya kuzaliwa ni kesho. Kesho? Leo ni tarehe tatu Mei. Hapana mpenzi, leo ni tarehe mbili. Aha! Basi nitakupigia tena kesho. Hapana, hapana, zungumza nami leo pia. Utatimiza miaka mingapi? Themanini. Themanini! Na unataka zawadi gani? Ngoma. Ngoma, babu? Ndiyo. Mjomba wako alikupa ngoma ulipokuwa na miaka sita. Mimi niliishi jirani. Sasa ni zamu yangu.
+
+u cash
+w mia moja; elfu moja; milioni; nambari/nambari; zaidi; pungufu; jumlisha; toa; ni sawa na; hakuna kitu; tu; kila kitu
+w euro/euro; dola/dola; senti/senti; pochi/pochi; mashine ya pesa/mashine za pesa; kaunta ya malipo/kaunta za malipo; maskini; tajiri; jumla; -ingi; chache; -ngapi
+w duka/maduka; ubani wa kutafuna; kutaka; kuhitaji; kitu fulani; kitu kingine; kishikio cha funguo/vishikio vya funguo; kiberiti cha gesi/viberiti vya gesi; shampuu/shampuu; mswaki/miswaki; karatasi ya chooni; marashi
+g Numbers and more than one | The number stands after the noun, and one to five and eight copy it: tiketi mbili, miswaki miwili, watu wawili. Ten, twenty and a hundred never change: euro ishirini. Nina means I have.
+s Mkoba ni euro mia moja. | mia | elfu, kumi | A hundred: mia moja.
+s Tatu jumlisha nne ni saba. | ni | si, na | A sum: ni.
+s Nina euro ishirini tu. | Nina | Una, Ana | I have: nina.
+s Tiketi mbili ni dola thelathini. | mbili | wawili, viwili | Tiketi: mbili.
+s Watu wangapi wanaishi hapa? | wangapi | ngapi, mingapi | How many people: wangapi.
+s Mji huu una watu milioni moja. | una | ana, ina | Mji takes u: una.
+s Tunahitaji miswaki miwili. | miwili | mawili, mbili | Miswaki takes mi: miwili.
+s Ana marafiki wengi. | wengi | nyingi, mengi | People, many: wengi.
+g This one, that one, which one | This and that copy the noun: shampuu hii, viatu hivi, mtu yule. Gani after the noun asks which one or what kind. Vyote viwili means both of them, about vitu.
+s Shampuu hii ni bei gani? | hii | hiki, huu | Shampuu takes i: hii.
+s Manukato haya ni ghali mno. | haya | hii, hivi | Manukato takes ya: haya.
+s Viatu hivi ni vya bei nafuu. | hivi | hizi, haya | Viatu takes vi: hivi.
+s Mwanamume yule ni tajiri sana. | yule | kile, ule | One person over there: yule.
+s Ningependa kitu kingine. | kingine | mwingine, nyingine | Kitu takes ki: kingine.
+s Je, unahitaji mfuko? | unahitaji | anahitaji, ninahitaji | You need: unahitaji.
+s Unataka kishikio gani? | gani | ngapi, nani | Which one: gani.
+s Nitachukua vyote viwili, tafadhali. | vyote | wote, yote | Both of them, about vishikio: vyote viwili.
+r Kwenye kona kuna duka dogo. Mlango ni mdogo, mwenye duka ni mdogo, na duka limejaa. Bwana Aziz ana shampuu, karatasi ya chooni, manukato, viberiti vya gesi na vishikio mia tatu vya funguo. Je, una mkate?, watu wanauliza. Bila shaka. Una kadi ya siku ya kuzaliwa? Bila shaka. Jana mwanamume mmoja alikuja na kuuliza: Je, una kiatu cha kushoto, cha kushoto tu? Bwana Aziz alifikiri kwa dakika moja. Halafu alikwenda nyuma na kurudi na kiatu cha kushoto. Ni bei gani?, aliuliza mwanamume. Euro kumi. Na cha kulia? Bwana Aziz alitabasamu. Hicho ni euro mia moja.
+r Jumatatu niliandika pesa ninazotumia. Kahawa ya asubuhi: euro tatu. Tiketi ya basi: euro mbili na nusu. Chakula cha mchana: euro tisa. Kahawa na mwenzangu: euro tatu, na nyingine kwa ajili yake, kwa sababu hakuwa na pesa. Jioni zawadi kwa dada yangu: euro ishirini. Halafu nilihitaji karatasi ya chooni tu, lakini duka lilikuwa na taa nzuri pia. Karatasi ya chooni: euro nne. Taa: euro thelathini na tano. Jumla ni karibu euro themanini. Jumanne nilikaa kitandani. Sikulipa kitu.
+h Habari za asubuhi. Shampuu ni euro tatu, mswaki ni euro mbili na mkate ni nne. Jumla ni euro tisa, tafadhali. Hizi hapa euro kumi. Asante. Aha, na kishikio hiki, tafadhali. Euro tatu. Basi ni euro kumi na mbili. Hizi hapa euro mbili zaidi. Asante. Aha, na kiberiti cha gesi! Euro mbili. Je, unahitaji kitu kingine? Hapana, ni hayo tu. Aha! Ndiyo? Je, una mfuko? Wa kila kitu, au wa kishikio tu?
+
+u wearing
+w suruali/suruali; shati/mashati; fulana/fulana; sketi/sketi; gauni/magauni; kiatu/viatu; jinzi/jinzi; blauzi/blauzi; tai/tai; kaptura/kaptura; kofia ya michezo/kofia za michezo; soksi ndefu/soksi ndefu
+w mkufu/mikufu; hereni/hereni; bangili/bangili; mkoba wa mkononi/mikoba ya mkononi; bikini/bikini; raba/raba; ndara za ngozi; malapa; suti/suti; koti la mvua/makoti ya mvua; chupi/chupi; gauni la kulalia/magauni ya kulalia
+w kuvalia; mavazi; mitindo; -enye rangi nyingi; -enye mirabaraba; -enye madoadoa; -a kimichezo; -siyo rasmi; buluu iliyokolea; buluu hafifu; -a mikono mirefu; -siopenya maji
+g Colours follow the noun | A colour stands after the noun. Nyeusi, nyekundu and nyeupe copy it: gauni jekundu, viatu vyeusi. Ya kijani and ya buluu change the small word: kofia ya kijani, shati la buluu.
+s Ninahitaji shati jipya. | jipya | mpya, kipya | Shati takes ji: jipya.
+s Amevaa gauni jekundu. | jekundu | nyekundu, mwekundu | Gauni takes je: jekundu.
+s Viatu vyeusi ni vizuri sana. | vyeusi | nyeusi, weusi | Viatu takes vy: vyeusi.
+s Ana kofia ya kijani. | ya | la, wa | Kofia takes y: ya.
+s Suruali hii ni ndefu mno. | ndefu | mrefu, kirefu | Suruali: ndefu.
+s Blauzi yangu nyeupe iko wapi? | nyeupe | jeupe, cheupe | Blauzi: nyeupe.
+s Sketi ya buluu ni mpya. | mpya | jipya, kipya | Sketi: mpya.
+s Hatuvai nguo za zamani. | za | ya, wa | Nguo, more than one, takes z: za.
+g It, him, her, them | The object goes inside the verb and copies the noun: nitalichukua koti, sivihitaji viatu, ninamjua mtu. Ni is me, tu is us, ku is you: nisaidie, anatupigia.
+s Koti ni zuri, nitalichukua. | nitalichukua | nitamchukua, nitavichukua | Koti takes li: nitalichukua.
+s Ninapenda viatu, lakini sivinunui. | sivinunui | silinunui, simnunui | Viatu takes vi: sivinunui.
+s Unamwona mwanamume yule? Mimi ninamjua. | ninamjua | ninakijua, ninawajua | One person, inside the verb: m.
+s Malapa yangu yako wapi? Siyaoni. | Siyaoni | Simwoni, Siioni | Malapa takes ya: siyaoni.
+s Gauni ni zuri, anataka kulinunua. | kulinunua | kumnunua, kuvinunua | Gauni takes li: kulinunua.
+s Huyu ni dada yangu. Je, unamjua? | unamjua | unawajua, unakijua | One person, inside the verb: m.
+s Je, unaweza kunisaidia? | kunisaidia | kukusaidia, kumsaidia | To help me: kunisaidia.
+s Anatupigia simu. | Anatupigia | Ananipigia, Anawapigia | He calls us: anatupigia.
+r Nina koti jeusi, na ninalivaa kila siku. Ninalivaa kazini, sinema na dukani. Rafiki yangu Zoe ana makoti arobaini, na hajui kamwe avae lipi. Jumamosi alikuja kwangu na mfuko mkubwa. Ndani kulikuwa na makoti kumi: moja la manjano, moja lenye madoadoa, moja dogo sana. Ni yako, alisema. Nilivaa lile la manjano na nikajitazama kwenye kioo. Nilifanana na ndizi. Zoe alicheka. Halafu yeye alivaa koti langu la zamani jeusi. Ni zuri kabisa!, alisema. Sasa yeye analivaa kila siku, na mimi nina kumi mapya.
+r Tuliwauliza watu wanne. Ada, miaka 29: Ninavaa blauzi, jinzi na raba, kwa sababu ninakwenda kazini kwa baiskeli. Bwana Koch, miaka 51: Suti na tai, kila siku. Nyumbani ninavaa kaptura. Ofisini hakuna anayejua hilo. Yusuf, miaka 35: Ninafanya kazi nyumbani. Juu ya meza ninavaa shati, chini ya meza ninavaa pajama. Mkuu wangu anaona shati tu. Greta, miaka 44: Mimi ndiye mkuu. Ninajua Yusuf anavaa nini. Wiki iliyopita alisimama, kwa sababu kengele ya mlango ililia. Suruali ilikuwa ya buluu hafifu, yenye picha za bata wadogo. Nilimwandikia: Suruali nzuri! Uliinunua wapi?
+h Suruali ikoje? Ni fupi mno. Na ile nyingine, nyeusi? Ni ndefu mno. Tunayo ya buluu pia. Sipendi buluu. Na gauni hili? Ni zuri, lakini ni bei gani? Euro mia mbili. Mia mbili! Kwa gauni? Ni gauni zuri sana. Na lile pale, la kijani? Hilo ni langu. Mimi ninafanya kazi hapa. Loo, samahani! Linakupendeza sana. Asante. Nililinunua sokoni. Kwa euro kumi.
+
+u fruit
+w ndizi/ndizi; pea/pea; zabibu/zabibu; limau/malimau; stroberi/stroberi; cheri/cheri; pichi/pichi; tikiti tamu/matikiti matamu; chungwa/machungwa; plamu/plamu; nanasi/mananasi; embe/maembe
+w karoti/karoti; tango/matango; saladi ya majani/saladi za majani; uyoga; harage/maharage; njegere; mchicha; kabichi/kabichi; mahindi; brokoli; boga/maboga; biringanya/biringanya
+w -enye maji matamu; -liooza; -chungu; -tamu sana; nazi/nazi; rasiberi/rasiberi; aprikoti/aprikoti; zeituni/zeituni; jozi ya kula/jozi za kula; konzi/makonzi; kingine chochote; ni hayo tu
+g How much | A measure takes a small word before the noun: kilo ya karoti, konzi la jozi. Mchele kidogo is a little rice, mapea mengi mno too many pears. Nusu is half: nusu tikiti.
+s Ningependa kilo ya karoti. | ya | la, wa | Kilo takes y: ya.
+s Bado tuna mchele kidogo. | kidogo | dogo, wachache | A little of something: kidogo.
+s Kuna pea nyingi mno hapa. | nyingi | mengi, wengi | Pea, many: nyingi.
+s Nunua malimau matatu, tafadhali. | matatu | watatu, vitatu | Malimau takes ma: matatu.
+s Ninahitaji nusu tikiti. | nusu | robo, zima | One of two equal parts: nusu.
+s Anakula chungwa kila siku. | kila | wote, yote | Each one: kila.
+s Leo hakuna mchicha. | hakuna | kuna, hana | There is none: hakuna.
+s Unataka ndizi ngapi? | ngapi | mangapi, wangapi | How many, about ndizi: ngapi.
+g Like and prefer | Ninapenda is I like, sipendi I do not like. Kupenda … kuliko compares: ninapenda embe kuliko nanasi. Zaidi at the end means the most. Hakuna mtu anayependa means nobody likes.
+s Ninapenda stroberi. | Ninapenda | Anapenda, Unapenda | I like: ninapenda.
+s Yeye hapendi uyoga. | hapendi | sipendi, anapenda | He does not like: hapendi.
+s Watoto wangu wanapenda sana zabibu. | wanapenda | anapenda, tunapenda | They like: wanapenda.
+s Je, unapenda zeituni? | unapenda | ninapenda, anapenda | You like: unapenda.
+s Ninapenda pichi kuliko plamu. | kuliko | kama, au | Comparing: kuliko.
+s Unapenda nini zaidi? | zaidi | sana, kidogo | The most: zaidi.
+s Tunapenda matofaa mekundu. | mekundu | nyekundu, wekundu | Matofaa takes me: mekundu.
+s Hapa hakuna mtu anayependa kabichi. | anayependa | wanaopenda, anapenda | One person who likes: anayependa.
+r Jirani yangu Bwana Pohl ana bustani ndogo na boga kubwa sana. Kila asubuhi analipa maji, na kila jioni anazungumza nalo. Mwezi wa Juni boga lilikuwa dogo kama tofaa. Agosti lilikuwa kubwa kama kiti. Oktoba wanaume wanne walilibeba. Walilipeleka sokoni, na lilikuwa na kilo 210. Bwana Pohl alishinda tuzo ya kwanza: kikapu cha matunda. Ndani kulikuwa na ndizi, zabibu, nanasi na boga dogo. Sasa anazungumza na lile dogo. Na sisi? Sisi tunakula supu ya boga, kila siku, mtaa mzima.
+r Je, unakula matunda na mboga za kutosha? Ni rahisi: kula rangi tano kwa siku. Nyekundu ni ya nyanya, stroberi na cheri. Rangi ya machungwa ni ya karoti, maboga na, bila shaka, machungwa. Manjano ni ya ndizi, malimau na mahindi. Kijani ni ya matango, njegere, maharage, mchicha na brokoli. Zambarau ni ya plamu, zabibu na biringanya. Hupendi mboga? Pika supu, basi huzioni. Hupendi matunda? Basi yanywe. Na hapana: divai nyekundu si rangi, na keki ya stroberi si tunda.
+h Habari za asubuhi! Unataka nini? Kilo ya nyanya, tafadhali. Hizi hapa. Kingine chochote? Ndiyo, matango mawili na saladi moja. Stroberi ni nzuri sana leo. Ni tamu? Onja moja! Mm, tamu sana. Ni bei gani? Euro nne. Basi nitazichukua pia. Je, unataka uyoga? Hapana, asante, mwanangu hapendi uyoga. Na cheri? Anazipenda sana cheri. Kilo moja? Kilo mbili. Ana urefu wa mita mbili.
+
+u moods
+w mwenye furaha; mwenye huzuni; mwenye hasira; aliyechoshwa; aliyeshangaa; mwenye msisimko; mwenye hofu; mpweke; aliyeridhika; mwenye mashaka; mwenye mfadhaiko; mwenye kichaa
+w kuvutiwa na; kuchukia; kukumbatia; kubusu; kupiga kelele; kupiga soga; chozi/machozi; kufariji; kuona raha; kumkosa mtu; kupeana mikono; kupiga mikono pamoja
+w ni bahati mbaya; pole sana; kweli; bila shaka; namshukuru Mungu; sawa; si mbaya; hata kidogo; Mungu wangu; ufurahie; nawe pia; chakula chema
+g Why you feel that way | A feeling is something you have: nina furaha, una hasira, ana huzuni. Kuchoka is a verb: nimechoka, tumechoka. Kwa sababu gives the reason, kwa nini asks for it.
+s Nina furaha kwa sababu jua linawaka. | sababu | hiyo, nini | The reason: kwa sababu.
+s Ana huzuni kwa sababu paka wake ni mgonjwa. | mgonjwa | wagonjwa, ugonjwa | One living thing: mgonjwa.
+s Je, una hasira? | una | ana, nina | You have: una.
+s Tumechoka, lakini tumeridhika. | lakini | kwa, au | The other side of it: lakini.
+s Anaogopa mbwa. | Anaogopa | Ninaogopa, Wanaogopa | He is afraid: anaogopa.
+s Kwa nini una wasiwasi hivyo? | nini | sababu, hiyo | Asking for the reason: kwa nini.
+s Watoto wamechoshwa. | wamechoshwa | amechoshwa, tumechoshwa | They are bored: wamechoshwa.
+s Sina wasiwasi. | Sina | Hana, Nina | I do not have: sina.
+g Me, you, him, her | The person who gets it goes inside the verb: ni me, ku you, m him and her, tu us, wa you all and them. Ninakupenda is I love you, wananitembelea they visit me.
+s Ninakupenda. | Ninakupenda | Ananipenda, Ninampenda | I love you: ku inside the verb.
+s Ananikosa. | Ananikosa | Anamkosa, Anakukosa | She misses me: ni inside the verb.
+s Je, unampenda? | unampenda | ananipenda, unanipenda | You like him: m inside the verb.
+s Yeye hamwelewi. | hamwelewi | hanielewi, anamwelewa | He does not understand her: hamwelewi.
+s Babu na bibi wanatutembelea mara nyingi. | wanatutembelea | wananitembelea, tunawatembelea | They visit us: tu inside the verb.
+s Je, naweza kukusaidia? | kukusaidia | kunisaidia, kumsaidia | To help you: kukusaidia.
+s Waambie ukweli. | Waambie | Mwambie, Niambie | Tell them: waambie.
+s Nitakupa nambari yangu. | Nitakupa | Nitampa, Atakupa | I will give you: nitakupa.
+r Jumatatu nimechoka na sizungumzi na mtu. Jumanne nina mfadhaiko, kwa sababu kila mtu anataka kitu kutoka kwangu. Jumatano nina hasira: mtu fulani amekula jibini langu ofisini. Alhamisi nina huzuni, kwa sababu si Ijumaa. Ijumaa nina furaha sana hivi kwamba ninamkumbatia jirani yangu. Anashangaa, lakini ananikumbatia pia. Jumamosi nina msisimko, kwa sababu ninakwenda kucheza dansi. Na Jumapili? Jumapili niko peke yangu nyumbani, ninakunywa chai, ninatazama nje dirishani na nimeridhika tu. Jioni ninafikiria Jumatatu. Mungu wangu.
+r Mpendwa shangazi Rosa, nimependa mtu, lakini ninaogopa sana. Anafanya kazi katika duka la mikate la mtaa wetu. Kila siku ninanunua mkate kwake, na kila siku ninataka kusema: ninakupenda. Lakini halafu ninasema tu: mkate mmoja, tafadhali. Sasa nina mikate arobaini nyumbani. Siwezi kulala na siwezi kula, hasa mkate. Nifanye nini? Wako Tim. Mpendwa Tim, mwulize jina lake. Si vigumu. Halafu mwambie jina lako. Halafu mpe ua, si pesa. Na uwapelekee bata mikate hiyo bustanini. Watakupenda, na huo pia ni mwanzo. Shangazi yako Rosa
+h Una nini? Unaonekana mwenye huzuni. Sina huzuni, nina njaa. Kweli? Lakini una machozi machoni. Nilikuwa ninakata vitunguu. Aha! Nilidhani una huzuni kwa sababu ya Paul. Kwa sababu ya Paul? Hapana. Kwa nini? Aa, basi tu. Paul ana nini? Anahamia Uhispania. Uhispania? Lini? Wiki ijayo. Mungu wangu. Sasa nina huzuni. Pole sana. Njoo hapa, nikukumbatie. Halafu tutakula supu yako ya vitunguu.
+
+u visitors
+w karibu ndani; keti; jisikie nyumbani; jihudumie; kwa afya yako; kwa furaha; subiri kidogo; asante sana; usijali; hakuna shida; rudi tena karibuni; kimya tafadhali
+w jagi/majagi; birika la chai/mabirika ya chai; kisahani/visahani; sinia/masinia; kitambaa cha meza/vitambaa vya meza; mrija/mirija; kipande cha barafu/vipande vya barafu; chombo cha kufungua chupa/vyombo vya kufungua chupa; bisi; krispi; biskuti/biskuti; chapati laini/chapati laini
+w kukaa; kusimama; kupiga kengele; kuandaa mezani; kulala kwa rafiki; kupitia kwa mtu; kusema kwaheri; kurudi nyumbani; kutazama vizuri; kuwasha taa; kengele ya mlango/kengele za mlango; kiango cha makoti/viango vya makoti
+g Asking politely | To one person: ingia, nipe. To several people add ni: ingieni, nipeni. Naweza asks if it is all right, unaweza asks someone to do a thing. To say no: usiwe, usijali.
+s Ingia na ukae! | Ingia | Kuingia, Anaingia | Telling one person: ingia.
+s Vueni viatu vyenu, tafadhali. | vyenu | vyetu, vyao | Of several of you, and viatu: vyenu.
+s Nipe koti lako, tafadhali. | Nipe | Mpe, Wape | Give me: nipe.
+s Naweza kutumia bafu lako? | kutumia | ninatumia, tumia | After naweza, with ku: kutumia.
+s Unaweza kufungua dirisha? | Unaweza | Anaweza, Ninaweza | Asking somebody, you can: unaweza.
+s Usiwe na aibu! | Usiwe | Uwe, Huna | Do not be: usiwe.
+s Tunaweza kukaa hapa? | Tunaweza | Wanaweza, Anaweza | We can: tunaweza.
+s Washa taa, tafadhali. | Washa | Kuwasha, Anawasha | Telling one person: washa.
+g Offers and plans | Tu with e at the end invites others: tunywe kahawa, tukae. Ni with e offers to do it: nitengeneze chai? Inabidi means we have to: inabidi twende nyumbani.
+s Tunywe kahawa. | Tunywe | Tunakunywa, Kunywa | Let us: tunywe.
+s Je, unataka biskuti? | unataka | ninataka, anataka | You want: unataka.
+s Je, nitengeneze chai? | nitengeneze | ninatengeneza, kutengeneza | Shall I: nitengeneze.
+s Tukae barazani. | Tukae | Tunakaa, Kukaa | Let us: tukae.
+s Je, unataka kulala kwetu? | kwetu | kwao, kwake | At our place: kwetu.
+s Nani anataka keki zaidi? | zaidi | sana, kidogo | Some more: zaidi.
+s Nitakuletea glasi. | Nitakuletea | Nitamletea, Atakuletea | I will bring you: nitakuletea.
+s Sasa inabidi twende nyumbani. | twende | tunakwenda, kwenda | After inabidi, we: twende.
+r Tuliwaambia wageni wetu: Njooni saa moja. Saa kumi na mbili kengele inalia. Mimi niko bafuni ninaoga, na mume wangu yuko jikoni amevaa chupi tu. Anatazama dirishani. Ni mkuu wangu na mke wake na mmea mkubwa. Subirini kidogo!, mume wangu anapiga kelele. Anavaa koti langu, kwa sababu suruali yake iko juu, na anafungua mlango. Karibuni ndani, ketini, jisikieni nyumbani! Mkuu wangu anatazama koti. Ni jekundu, lenye maua. Koti zuri sana, anasema. Asante, anasema mume wangu. Je, unataka biskuti? Ilikuwa jioni ya ajabu. Walikaa mpaka saa nane usiku.
+r Karibuni nyumbani kwetu! Tuna kanuni chache ndogo. Tafadhali vueni viatu: kuna malapa karibu na mlango. Makubwa ni yenu, madogo ni ya watoto. Paka anaruhusiwa kukaa kwenye sofa. Mbwa wenu haruhusiwi, na paka anajua hilo. Chukueni kahawa na biskuti, ziko kwenye sinia jikoni. Chokoleti nzuri iko nyuma ya mchele. Hatukuandika hivyo sisi. Bafu linahitaji dakika tatu, halafu maji yanapata joto. Je, mnataka kulala kwetu? Kwa furaha! Sofa inakuwa kitanda. Kifungua kinywa ni saa tatu, na mnaweza kuleta mikate midogo.
+h Hujambo! Karibuni ndani, karibuni ndani! Hatujambo! Je, tumechelewa? Hata kidogo, ninyi ni wa kwanza. Shika, hii ni yako. Mmea! Asante sana! Nipeni makoti. Je, mnataka kunywa kitu? Chai, tafadhali. Na wewe? Je, una bia baridi? Bila shaka. Ketini, jisikieni nyumbani. Mm, harufu hii nzuri ni ya nini? Ni piza. Uliitengeneza mwenyewe? Bila shaka! Wakati huohuo kengele inalia. Habari za jioni, piza kubwa mbili, euro ishirini na mbili, tafadhali.
+
+u country
+w kuku wa mayai/kuku wa mayai; punda/punda; trekta/matrekta; banda la nyasi/mabanda ya nyasi; shamba la nafaka/mashamba ya nafaka; nyasi/nyasi; jiwe/mawe; ua wa mbao/nyua za mbao; geti/mageti; nyasi kavu; kifaranga/vifaranga; fahali/mafahali
+w njia nyembamba/njia nyembamba; kilima/vilima; kijito/vijito; bwawa/mabwawa; bonde/mabonde; kichaka/vichaka; mzizi/mizizi; hewa; ardhi; moto/mioto; kipepeo/vipepeo; konokono/konokono
+w -enye kina; -a juu; -a chini; mashariki; magharibi; kuchuma maua; mandari/mandari; kuwasha moto; mazingira ya asili; buti la kutembea/mabuti ya kutembea; mbwa mwitu/mbwa mwitu; paa/paa
+g This is, these are | This copies the noun: hili ni shamba letu, hawa ni kuku wetu, haya ni mabuti yangu. That is lile, wale, yale. Hakuna magari means there are no cars. Nyuma ya is behind.
+s Hili ni shamba letu. | Hili | Hii, Huyu | Shamba takes li: hili.
+s Hawa ni kuku wetu. | Hawa | Huyu, Hizi | Living things, more than one: hawa.
+s Lile ni ghala la zamani. | Lile | Yule, Ile | Ghala over there takes li: lile.
+s Hapa hakuna magari. | hakuna | hawako, hana | There are none: hakuna.
+s Kuna bwawa nyuma ya nyumba. | nyuma | mbele, juu | At the back of it: nyuma ya.
+s Vilima si virefu sana. | virefu | warefu, marefu | Vilima takes vi: virefu.
+s Je, yule ni punda? | yule | lile, kile | One living thing over there: yule.
+s Yale ni mabuti yangu. | yangu | wangu, zangu | Mabuti takes y: yangu.
+g What is happening now | Na inside the verb says what is going on now: anakula, wanacheza, ninatafuta. The front copies who does it: ni I, u you, a he and she, tu we, wa they. The no form ends in i: halali.
+s Punda anakula kofia yangu. | anakula | alikula, wanakula | He, going on now: anakula.
+s Watoto wanacheza nje. | wanacheza | anacheza, walicheza | They, going on now: wanacheza.
+s Tuko kwenye mandari sasa. | sasa | jana, kesho | At this moment: sasa.
+s Unafanya nini hapo? | Unafanya | Anafanya, Ulifanya | You, going on now: unafanya.
+s Ninatafuta njia nyembamba. | Ninatafuta | Nilitafuta, Anatafuta | I, going on now: ninatafuta.
+s Mkulima anaendesha trekta lake. | lake | wake, yake | Trekta takes l: lake.
+s Fahali halali! | halali | analala, hawalali | He is not sleeping: halali.
+s Anachuma maua. | Anachuma | Alichuma, Wanachuma | She, going on now: anachuma.
+r Tunaishi katika mji mkubwa, ghorofa ya tisa. Wikendi iliyopita tulikuwa shambani kwa mara ya kwanza. Binti yangu aliona kuku na kuuliza: Yai liko wapi? Alisubiri saa moja karibu na kuku. Mwanangu alikaa kwenye trekta na hakutaka kushuka. Mimi nilitaka kulala, lakini saa kumi alfajiri jogoo alianza kuwika. Saa kumi na moja punda alimjibu. Saa kumi na mbili sote tulikuwa jikoni, na kulikuwa na mayai mapya, mkate wa moto na siagi. Kilikuwa kifungua kinywa bora zaidi maishani mwangu. Jumapili jioni tulikuwa nyumbani tena. Kulikuwa na ukimya mno hivi kwamba hakuna aliyeweza kulala. Magari tu.
+r Matembezi ya kwenda bwawani ni rahisi na yanachukua saa moja. Yanaanza kanisani. Chukua njia nyembamba kati ya mashamba mawili na upande kilima. Juu kuna mti wa zamani na mandhari nzuri. Usikae chini ya mti: punda anafikiri ni wake. Halafu shuka bondeni na uvuke daraja dogo. Jioni unaweza kuona paa hapa. Baada ya dakika kumi utafika bwawani. Maji ni baridi, lakini hayana kina, na watoto wanaweza kucheza ndani yake. Mnaweza kufanya mandari, lakini tafadhali msiwashe moto. Na mfunge geti! Fahali pia anapenda kutembea.
+h Baba, yule ni nani? Yule ni punda. Anafanya nini? Anakula nyasi. Na yule je? Yule ni fahali. Yeye pia anakula nyasi? Hapana, anatutazama. Kwa nini anatutazama? Sijui. Anakuja hapa! Ndiyo. Baba, je, geti limefungwa? Nadhani hivyo. Unadhani? Njoo, twende nyumbani. Tunatembea? Hapana. Tunakimbia!

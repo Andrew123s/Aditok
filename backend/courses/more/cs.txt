@@ -2037,3 +2037,361 @@ s Každý den pršelo, ale byla to zábava. | pršelo | prší, pršet | Over an
 r Můj bratr si koupil stan a byl na něj velmi pyšný. Ten se postaví za pět minut, řekl. Potřebovali jsme dvě hodiny a nakonec zbyl jeden díl, který jsme si nedokázali vysvětlit. První noc pršelo. Zjistili jsme, k čemu ten díl byl. Druhá noc byla suchá, ale byly tam krávy. Jedna z nich snědla bratrův klobouk a dívala se na nás, jako bychom návštěvníci byli my, a měla pravdu. Třetí večer jsme rozdělali oheň, spálili klobásy a viděli víc hvězd, než jsem kdy viděl. Můj bratr celou hodinu nic neřekl, a to se ještě nikdy nestalo. Cestou domů jsme spali jednu noc v dobrém hotelu se sprchou a měkkou postelí. Ani jeden z nás nemohl usnout. Je tu moc velké ticho, řekl bratr. Kde jsou krávy?
 r Milí hosté, vítejte v našem malém hotelu u moře! Snídaně je od sedmi do deseti v místnosti s velkým oknem. Pokud chcete vidět, jak vychází slunce, požádejte na recepci o termosku kávy, je zadarmo. Pláž je tři minuty odsud. Umyjte si prosím písek z nohou, než vejdete dovnitř; vedle dveří je kohoutek. Můžete si u nás půjčit lehátka a kola. Trajekt na ostrov odjíždí v devět a ve dvě a poslední se vrací v šest. Když ho zmeškáte, musíte přenocovat s ptáky. Prosíme, nekrmte našeho racka Oskara, i když se tváří smutně. Už jedl, to má vždycky za sebou. Poslední den potřebujeme klíč od pokoje do jedenácti hodin. Vaše kufry můžou zůstat déle a vy také, když nám pomůžete v kuchyni.
 h Dobrý večer. Rezervovali jsme si pokoj. Na jaké jméno? Bauer. Okamžik. Nemůžu vás najít. Bauer, s B. Na dnešek? Ano, dvě noci, dvoulůžkový pokoj s výhledem na moře. Je mi líto, tady nic není. Ale mám e-mail! Můžu se podívat? Tady. Aha. To je pro hotel Slunce. Ano. My jsme hotel Měsíc. Aha. A kde je hotel Slunce? Ve Španělsku. Ve Španělsku? Ale my jsme v Portugalsku! Ano. Tome! Tys to rezervoval! Tys řídil! Nemáte náhodou ještě nějaký pokoj? Máme plně obsazeno. Ale ne. Ale moje matka bydlí vedle. Má pokoj s výhledem. Na moře? Na své slepice. Bereme ho. Je snídaně v ceně? Vejce by nemohla být čerstvější.
+
+u introduce
+w Německo; Francie; Španělsko; Itálie; Velká Británie; Polsko; Turecko; Čína; Japonsko; Indie; Rusko; Brazílie
+w kdo; kde; jak; kdy; proč; který; turista/turisté; národnost/národnosti; Evropa; Afrika; Asie; svět/světy
+g To be, and saying no | Být changes with the person: jsem, jsi, je, jsme, jste, jsou. To say no, ne joins the verb: nejsem, nemám; only není is special. Z means from and changes the country: z Itálie, z Turecka.
+s Nejsem z Itálie. | Nejsem | Nejsi, Není | I am not: nejsem.
+s Ona je z Japonska. | je | jsi, jsou | She is: je.
+s Jsi turista? | Jsi | Je, Jsem | You are: jsi.
+s Teď jsme v Polsku. | jsme | jste, jsou | We are: jsme.
+s Oni jsou z Číny. | jsou | je, jsme | They are: jsou.
+s On není můj kamarád. | není | nejsou, nejsi | He is not: není.
+s Kdo je to? | Kdo | Co, Kde | A question about a person: kdo.
+s Nejste tady sami. | Nejste | Nejsme, Nejsou | You are not, several people: nejste.
+r Dobrý den! Jmenuji se Kenji a jsem z Japonska. Nejsem turista. Teď bydlím v Polsku, ve Varšavě. Mluvím japonsky a anglicky a trochu polsky. Tohle je moje kamarádka Rosa. Je z Brazílie. Není tady na dovolené, je studentka. Její město je velmi velké. Moje město je malé. Dnes je ve Varšavě zima. Rosa říká: V Brazílii nikdy není taková zima! Nejsme z Evropy, ale teď je tohle náš domov.
+r Jméno: Maria Costa. Země: Itálie. Město: Řím. Věk: 28. Jazyky: italsky, anglicky a trochu francouzsky. Telefon: 555 0142. Proč jste tady? Jsem tady, protože se chci učit jazyk a protože moje sestra bydlí v tomto městě. Jak dlouho chcete zůstat? Jeden rok. Kde bydlíte teď? Bydlím u své sestry. Její byt je malý, ale je blízko školy. Komu můžeme zavolat? Mojí sestře. Jmenuje se Laura.
+h Ahoj! Vy jste tady nový? Ano, jsem Omar. Těší mě, Omare, já jsem Eva. Odkud jste? Jsem z Turecka. A vy? Jste odtud? Ne, jsem ze Španělska, ale teď bydlím tady. Kdo je to? To je můj syn. Jmenuje se Leo. Kolik mu je let? Je mu šest. Mojí dceři je taky šest! Opravdu? Jak se jmenuje? Jmenuje se Ela. To je hezké! Tak Leo tady není sám.
+
+u family
+w rodiče; prarodiče; manžel/manželé; manželka/manželky; dvojčata; rozvedený; svobodný; zamilovaný; spolu; sám; milovat; nevlastní matka/nevlastní matky
+w milý; krásný; ošklivý; při těle; roztomilý; křeček/křečci; zlatá rybka/zlaté rybky; papoušek/papoušci; želva/želvy; uvolněný; hovorný; dramatický
+g My, your, his, her | Můj, tvůj, náš and váš change with the noun: můj manžel, moje žena, naši rodiče. Jeho and jejich never change. Její is hers. Milovat and mít change the person after them: milovat tvou sestru.
+s Moje žena je z Číny. | Moje | Můj, Moji | Žena, one woman: moje.
+s Je to tvůj manžel? | tvůj | tvoje, tvoji | One man: tvůj.
+s Její rodiče jsou rozvedení. | rozvedení | rozvedený, rozvedená | Rodiče, more than one: rozvedení.
+s Jejich pes je starý a tlustý. | starý | stará, staré | Pes, one dog: starý.
+s Naši prarodiče bydlí sami. | Naši | Naše, Náš | Prarodiče: naši.
+s Jeho papoušek mluví anglicky. | mluví | mluvím, mluvíš | One parrot: mluví.
+s Můj bratr miluje tvou sestru. | sestru | sestra, sestry | After miluje, sestra becomes: sestru.
+s Vaše děti jsou velmi milé. | Vaše | Vaši, Váš | Děti: vaše.
+r Lara a Nora jsou dvojčata. Je jim deset let. Lara je hlučná, Nora ne. Lara miluje fotbal, Nora miluje svoje knihy. Lara má křečka. Jmenuje se Král a je velmi malý. Nora má želvu. Jmenuje se Raketa a je velmi pomalá. Jejich rodiče jsou rozvedení. Od pondělí do pátku bydlí holky u maminky a o víkendu jsou u tatínka. Křeček a želva jedou taky, ve dvou malých krabicích. Tatínek říká: Mám dvě dcery a jednu zoo.
+r Mojí babičce je 74 let a bydlí sama. Můj dědeček už nežije. Babička má malý byt, papouška a hodně kamarádů. V neděli volá mojí mámě. Říká: Jsem zamilovaná! Jmenuje se Hugo. Je mu 76 let, je velmi milý a dobře vaří. Moje máma neříká nic. Můj táta neříká nic. Papoušek říká: Hugo! Hugo! Teď Huga všichni známe. Chodí k nám v neděli s velkým dortem. Moje babička je šťastná a papoušek taky. Miluje dort.
+h Je tohle tvoje rodina? Ano, to je svatba mojí sestry. Ta je krásná! A kdo je tohle? To je její manžel Jan. Je milý, ale mluví jen polsky. Tvoje sestra mluví polsky? Ani slovo. A jak spolu mluví? Rukama a láskou. A ten starý pán tady vlevo? To je náš dědeček. Je sám? Ne, babička má foťák. Ona na fotkách nikdy není.
+
+u home
+w pohovka/pohovky; skříň/skříně; lednička/ledničky; sprcha/sprchy; záchod/záchody; televizor/televizory; obývací pokoj/obývací pokoje; ložnice/ložnice; jídelna/jídelny; vana/vany; garáž/garáže; váza/vázy
+w pod; nad; uvnitř; venku; úplně nahoře; moderní; útulný; světlý; terasa/terasy; podkroví/podkroví; nábytek; praktický
+g There is, and where | Je and jsou say what there is: v pokoji je pohovka, jsou tam dvě židle. After v and na the noun changes: v kuchyni, na terase. Není means there is not and takes the second case: není tady sprcha.
+s V obývacím pokoji je pohovka. | pokoji | pokoj, pokoje | After v (where), pokoj becomes: pokoji.
+s Na terase jsou dvě židle. | jsou | je, jste | More than one: jsou.
+s Kočka je pod postelí. | postelí | postel, postele | After pod (where), postel becomes: postelí.
+s Tady není sprcha. | není | nejsou, nemá | There is not one: není.
+s Je v kuchyni lednička? | kuchyni | kuchyně, kuchyň | After v (where): v kuchyni.
+s Lampa je nad stolem. | stolem | stůl, stolu | After nad (where), stůl becomes: stolem.
+s V ložnici je hodně knih. | knih | knihy, knihu | After hodně (many): knih.
+s Náš pes spí venku. | spí | spím, spíš | He sleeps: spí.
+r Můj byt má jen jeden pokoj, ale je moderní a světlý. Je tam postel, stůl a dvě židle. Postel je zároveň pohovka. Stůl je zároveň moje kancelář. Lednička je pod oknem a televize je na ledničce. Je tam malá koupelna se sprchou. Vana tam není. Nemám skříň, moje oblečení je pod postelí. Kde je kuchyň? Vedle dveří je sporák. Ráno sedím na posteli a jsem v kuchyni, v obývacím pokoji i v kanceláři. Je to velmi praktické!
+r Dům pro velkou rodinu! Dole je obývací pokoj, jídelna a velká kuchyň s novým nábytkem. Nahoře jsou čtyři ložnice a dvě koupelny, jedna se sprchou a jedna s vanou. Je tam garáž pro dvě auta a terasa se zahradou. Dům je starý, ale okna jsou nová. Je tady velký klid: nejsou tu žádné obchody, žádný autobus a žádní sousedé. Na půdě bydlí starý pán. Je velmi milý a patří k domu.
+h Kde je můj mobil? Je na stole? Ne, na stole je jen hrnek. Je pod pohovkou? Ne, ale pod pohovkou je staré jablko. Je v koupelně? Ne. Počkej, zavolám ti. Slyšíš ho? Ano! Je v kuchyni! Kde? V ledničce, vedle sýra. V ledničce! A proč je mléko na tvém psacím stole?
+
+u food
+w džem/džemy; cukr; sůl; hrnek/hrnky; talíř/talíře; džus/džusy; šunka/šunky; párek/párky; toast/toasty; müsli; kakao; limonáda/limonády
+w oběd/obědy; večeře/večeře; ryba/ryby; těstoviny; brambora/brambory; rajče/rajčata; víno/vína; pivo/piva; restaurace/restaurace; žíznivý; hranolky; hamburger/hamburgery
+g What you eat and drink | After jím, piju and chci the noun often changes: ryba becomes rybu, voda becomes vodu. After trochu and hodně comes the second case: trochu čaje. Dám si and chtěl bych are polite ways to order.
+s Nepiju pivo. | Nepiju | Nepije, Nepít | I do not drink: nepiju.
+s Ona nejí ryby. | nejí | nejím, nejíš | She does not eat: nejí.
+s Dáte si trochu čaje? | čaje | čaj, čajem | After trochu (a little): čaje.
+s Potřebujeme brambory a rajčata. | rajčata | rajče, rajčete | More than one: rajčata.
+s V mojí kávě není cukr. | kávě | káva, kávu | After v (where), káva becomes: kávě.
+s Máte pomerančový džus? | pomerančový | pomerančová, pomerančové | Džus: pomerančový.
+s Můj syn chce každý den hranolky. | chce | chci, chtějí | He wants: chce.
+s Dám si těstoviny, prosím. | si | se, mi | To order something for yourself: dám si.
+r Ráno nemám hlad. Piju jen hrnek kávy, bez cukru a bez mléka. V jedenáct mám velký hlad a jím v kanceláři toast s džemem. K obědu jím polévku nebo sendvič. Moje kolegyně Ina jí každý den rybu a celá kancelář to ví. Večer vařím s manželem. On nejí maso a já nemám ráda rajčata. Tak jíme těstoviny se sýrem. V pátek jdeme do restaurace. Tam si on dá rajčatovou polévku a já si dám hamburger a oba jsme šťastní.
+r Oběd u Paula. Dnes: rajčatová polévka s chlebem, čtyři eura. Ryba s bramborami, jedenáct eur. Těstoviny se šunkou a sýrem, devět eur. Hamburger s hranolky, deset eur. Pro děti: malý párek s hranolky, pět eur. Dort dne, tři eura. K pití: voda, dvě eura. Limonáda nebo džus, tři eura. Pivo, čtyři eura. Sklenice vína, pět eur. Máme otevřeno od dvanácti do tří. Pizzu nemáme. Prosím, neptejte se Paula na pizzu.
+h Dobrý večer. Co si dáte k pití? Jednu vodu a jedno pivo, prosím. A k jídlu? Dám si rybu, prosím. Bohužel, dnes ryba není. Tak těstoviny se šunkou. Šunka není. Máte brambory? Ano, brambory máme. S čím? S bramborami. Dobře, tak pro mě brambory s bramborami. A pro vaši ženu? Ona jde domů. Doma má sýr.
+
+u time
+w ráno/rána; odpoledne/odpoledne; budit se; sprchovat se; čistit si zuby; česat se; začínat; přestávat; někdy; obvykle; každý den; potom
+w hodina/hodiny; minuta/minuty; sekunda/sekundy; náramkové hodinky; budík/budíky; o půl; až do; časně; přesně; tak kolem; předtím; potom hned
+g Se, si and the clock | Se and si stand second in the sentence: budím se, čistím si zuby, vždycky se budím. V goes with the clock: v šest, v půl desáté. Půl desáté is half past nine. Nikdy needs a verb with ne.
+s Vždycky se budím v šest. | se | si, mě | Budit se, to wake up: se.
+s On nikdy nesnídá. | nesnídá | snídá, nesnídám | After nikdy the verb takes ne: nesnídá.
+s Obvykle večeříme v sedm. | večeříme | večeří, večeřím | We have dinner: večeříme.
+s Pracuješ často o víkendu? | víkendu | víkend, víkendy | At the weekend: o víkendu.
+s Někdy chodí domů pozdě. | domů | doma, dům | Where to: domů.
+s Moje hodina začíná v půl desáté. | desáté | deset, desátá | Half past nine: v půl desáté.
+s Před spaním si čtu. | spaním | spát, spaní | After před (before), spaní becomes: spaním.
+s Film končí v jedenáct. | končí | končím, končíš | It ends: končí.
+r Můj den začíná, když váš den končí. Jsem zdravotní sestra a pracuju v noci. V devět večer se budím. Sprchuju se, čistím si zuby a snídám. Můj manžel ve stejnou dobu večeří. V deset jdu do práce. Obvykle je noc klidná, ale někdy nemám přestávku. V šest ráno moje práce končí. Jedu autem domů a můj manžel vstává. Pijeme spolu kávu. Pro mě je večer, pro něj je ráno. Potom jdu do postele a spím do dvou odpoledne.
+r Ben má pět budíků. První je na stole. Je šest hodin a Ben spí. Druhý je pod postelí. Je šest hodin a pět minut a Ben spí. Třetí je v kuchyni, čtvrtý je v koupelně a pátý je venku na terase. V půl sedmé zvoní všechny a celý dům se budí: jeho sousedé, děti sousedů a jeden pes. Jenom Ben spí. V sedm volá jeho máma. Bene, říká, je neděle. Dobře, říká Ben a spí do deseti.
+h Máš zítra čas? V kolik? V osm ráno. V osm? Před devátou nikdy nejsem vzhůru. Tak v devět? V devět se sprchuju a čistím si zuby. V deset? V deset snídám. Trvá to hodinu. V jedenáct? V jedenáct jsem unavený. Unavený? Po snídani? Ano, vždycky. A ve dvanáct? Ve dvanáct je to dobré. Můžeme spolu obědvat.
+
+u freetime
+w jít na procházku; dívat se na televizi; lyžovat; rybařit; chodit běhat; jezdit na kole; stanovat; jít ven; cvičit jógu; bowling; vyprávět vtipy; sauna/sauny
+w klavír/klavíry; housle; buben/bubny; šachy; hrací karty; košíková; volejbal; koncert/koncerty; písnička/písničky; rádio/rádia; hra/hry; cirkus/cirkusy
+g Rád, umět and hrát | Rád goes with the verb and changes with the person: rád vařím, ona ráda vaří. Umím is for what you have learned and takes the basic form. Hrát na goes with instruments, hrát without na with games.
+s Moje sestra ráda vaří. | ráda | rád, rádi | One woman: ráda.
+s Dnes večer chci jít ven. | jít | jdu, jde | After chci, the basic form.
+s Umíš lyžovat? | Umíš | Znáš, Umí | You know how to: umíš.
+s Chtěl by hrát na klavír. | na | v, s | With an instrument: hrát na.
+s Neradi se díváme na televizi. | televizi | televize, televizí | After dívat se na, televize becomes: televizi.
+s Umějí velmi dobře hrát šachy. | hrát | hrají, hraje | After umějí, the basic form.
+s Nechceš jít na procházku? | procházku | procházka, procházky | Where to, after na: na procházku.
+s Rád poslouchám rádio. | poslouchám | poslouchat, poslouchá | I listen: poslouchám.
+r Můj bratr Finn má každý týden nového koníčka. V pondělí chce hrát na housle. Ve středu už nemá housle rád a naši sousedé jsou šťastní. Ve čtvrtek chce lyžovat, ale je léto. V pátek deset minut cvičí jógu a dvě hodiny spí. O víkendu stanuje na zahradě s rádiem, pizzou a televizí. Já mám jen jednoho koníčka. Ráda hraju šachy. Finn šachy hrát neumí. Říká: Musí se u toho moc dlouho sedět.
+r Chcete ve volném čase dělat víc? Přijďte do našeho klubu! V pondělí hrajeme volejbal. V úterý se můžete učit tancovat. Ve středu večer hrajeme karty a šachy. Ve čtvrtek je jóga, ale přineste si teplé ponožky, v místnosti je zima. V pátek spolu pečeme dort a potom ho sníme. V sobotu je koncert: naše skupina s bubny hraje svoje tři písničky. Klub stojí deset eur měsíčně. První týden nestojí nic. Neumíte zpívat a neumíte tancovat? Nevadí. My taky ne.
+h Umíš hrát na kytaru? Ano, trochu. A na klavír? Ne, ale moje sestra umí hrát na klavír. Skvělé! Chceme založit kapelu. Kdo umí zpívat? Můj bratr rád zpívá. Zpívá dobře? Zpívá nahlas. A na co hraješ ty? Hraju na buben. Hraješ dobře? Ne, ale hraju rychle. Kdy je první koncert? Zítra. Zítra? Ale nemáme žádné písničky! Tak budeme hrát jednu písničku, dvě hodiny.
+
+u city
+w ulice/ulice; letiště/letiště; nákupní centrum/nákupní centra; policejní stanice/policejní stanice; parkoviště/parkoviště; mešita/mešity; chrám/chrámy; budova/budovy; zmrzlinářství/zmrzlinářství; diskotéka/diskotéky; bistro/bistra; turistické centrum/turistická centra
+w taxík/taxíky; tamhle; řídit; metr/metry; kilometr/kilometry; východ z budovy/východy z budovy; roh/rohy; cesta/cesty; blízko; naproti; skrz; eskalátor/eskalátory
+g Telling the way | To a stranger, the form ends in te: jděte, jeďte, zahněte. To say no, put ne on the front: nezahýbejte. Do goes into a place, na to an open one, k up to it: k mostu.
+s Jděte druhou ulicí vlevo. | Jděte | Jít, Jdete | To a stranger: jděte.
+s Jděte přes park. | přes | v, u | From one side to the other: přes.
+s Tady nezahýbejte doprava. | doprava | pravý, pravá | Which way: doprava.
+s Počkejte prosím na rohu. | rohu | roh, rohy | After na (where), roh becomes: rohu.
+s Je tady blízko parkoviště? | blízko | blízký, blízká | Not far: blízko.
+s Východ je tamhle. | je | jsou, být | Where one thing is: je.
+s Jděte pořád rovně až k mostu. | mostu | most, mostem | After k (up to), most becomes: mostu.
+s Zeptejte se v turistickém centru. | se | si, vás | Zeptat se, to ask: se.
+r Milí přátelé, moje oslava je v sobotu v osm. Tohle je cesta k mému bytu: Jeďte autobusem 12 z nádraží a vystupte u nemocnice. Nechoďte do nemocnice! Jděte rovně a potom druhou ulicí doprava. Na rohu je zmrzlinářství. Nejezte zmrzlinu, mám dort. Jděte přes park, ale opatrně: kachny mají hlad. Za parkem je žlutá budova. To není můj dům. Můj dům je ten malý vedle. Moje jméno je na dveřích. Uvidíme se v sobotu! Mia
+r Dobré ráno a vítejte! Začněte den na starém mostě. Odtud můžete vidět řeku, velkou mešitu a chrám. Potom jděte deset minut podél řeky až do Tržní ulice. Najezte se v bistru na rohu: je malé, ale velmi dobré. Odpoledne jeďte taxíkem do parku nebo jděte pěšky, je to jen jeden kilometr. Večer je hudba na starém nádraží. Dnes už to není nádraží, je to diskotéka. Poslední autobus jede v jedenáct. Turistické centrum má otevřeno do šesti a má mapy v devíti jazycích.
+h Dobrý večer, kam to bude? Na letiště, prosím. Rychle! Na které letiště? Je jich víc? Ano, dvě. Jedno je blízko, druhé je padesát kilometrů daleko. Nevím. Moje letadlo letí v devět. Podívejte se na letenku. Tady je. Aha, to je tohle letiště tady blízko. Dobře! Tak jeďte, prosím! Nepotřebujeme taxík. Proč ne? Je tamhle. Vidíte ho? Jděte přes parkoviště, je to dvě stě metrů.
+
+u travel
+w loď/lodě; člun/čluny; sedadlo/sedadla; přílet/přílety; pilot/piloti; cesta do ciziny/cesty do ciziny; mapa/mapy; odjíždět; hotelový pokoj/hotelové pokoje; řidič autobusu/řidiči autobusů; nástupiště/nástupiště; stanoviště taxi/stanoviště taxi
+w slunce; horký; teplý; jezero/jezera; řeka/řeky; strom/stromy; květina/květiny; obloha; hvězda/hvězdy; měsíc na obloze; sever; jih
+g How you travel and where to | The vehicle needs no small word, only a new ending: vlakem, lodí, letadlem. K is to the lake, do into a town: k jezeru, do Říma. Na jihu says where, na jih where to.
+s Jedeme k jezeru na kole. | jezeru | jezero, jezera | After k (to), jezero becomes: jezeru.
+s Loď připlouvá z Itálie. | Itálie | Itálii, Itálií | After z (from): z Itálie.
+s Na jihu je horko. | jihu | jih, jihem | After na (where), jih becomes: jihu.
+s Jak jezdíš do práce? | práce | práci, prací | After do (to), the second case: do práce.
+s Vlak odjíždí z druhé koleje. | koleje | kolej, kolejí | After z (from): z koleje.
+s Cestuju s rodiči. | rodiči | rodiče, rodičů | After s (with), rodiče become: rodiči.
+s Dnes svítí slunce. | svítí | svítím, svítit | It shines: svítí.
+s Letí z Berlína do Říma. | do | v, na | Into a town: do.
+r Pondělí: Konečně jsme u jezera. Cesta byla dlouhá, ale hotelový pokoj je hezký a svítí slunce. Úterý: Prší. Hrajeme karty. Středa: Prší. Hrajeme karty. Nemám ráda karty. Čtvrtek: Neprší! Jedeme lodí na ostrov. Voda je teplá, obloha je modrá a všude jsou květiny. Večer vidíme měsíc a tisíc hvězd. Pátek: Jedeme domů vlakem. Svítí slunce, samozřejmě. Je velmi horko a můj manžel říká: Příští rok pojedeme na jih.
+r Vlak na sever dnes odjíždí z deváté koleje, ne z druhé koleje. Odjezd: 10:15. Cesta trvá tři hodiny. Ve vlaku je restaurace, ale dnes je tam jen káva. Vlak k moři odjíždí v jedenáct ze čtvrté koleje. Mějte prosím svoje kufry u sebe. Venku vlevo je stanoviště taxi. Autobus na letiště jezdí každých dvacet minut. Řidič autobusu jízdenky neprodává: kupte si je prosím tady. Hodiny u východu jdou špatně. Víme to. Dvakrát denně jdou správně.
+h Dvě jízdenky k moři, prosím. Ke kterému moři? Na sever, nebo na jih? Kde je teplo? Na jihu. Tak na jih! Vlakem, nebo autobusem? Jak dlouho jede vlak? Pět hodin. A autobus? Jedenáct hodin. Kolik stojí vlak? Devadesát eur. A autobus? Třicet. Dobře, tak pojedeme autobusem. Autobus jede v šest ráno. Ráno? Tak pojedeme vlakem.
+
+u health
+w nos/nosy; ústa; chodidlo/chodidla; obličej/obličeje; ret/rty; brada/brady; čelo/čela; tvář/tváře; nehet/nehty; krev; srdce/srdce; tělo/těla
+w chřipka/chřipky; sanitka/sanitky; zubař/zubaři; náplast/náplasti; kýchat; injekce/injekce; těhotná; lepší; čekárna/čekárny; jít do postele; postel v nemocnici/postele v nemocnici; být nachlazený
+g What hurts, and good advice | Bolí mě noha means my leg hurts: the body part comes after bolí. Měl bys gives advice and takes the basic form. To a friend: nechoď; to a stranger: otevřete.
+s Bolí mě nohy. | mě | já, mi | It hurts me: bolí mě.
+s Měl bys pít hodně vody. | vody | voda, vodu | After hodně (a lot of): vody.
+s Nechoď dnes do práce. | Nechoď | Nechodit, Nechodíš | Do not, to a friend: nechoď.
+s Dnes se cítí lépe. | lépe | dobře, dobrý | More than well: lépe.
+s Je nachlazený a celý den kýchá. | celý | celá, celé | Den: celý den.
+s Otevřete prosím ústa. | Otevřete | Otevřít, Otevře | To a stranger: otevřete.
+s Neměl bys kouřit. | kouřit | kouříš, kouří | After neměl bys, the basic form.
+s Cítím se velmi unavený. | se | si, mě | Cítit se, to feel: se.
+r V čekárně sedí šest lidí. Jeden muž má červený nos a kýchá každou minutu. Jedna žena je těhotná a čte knihu o jménech. Jeden kluk má náplast na čele. Je šťastný, protože dnes nemusí do školy. Jedné staré paní nic není. Není nemocná. Chodí sem každé pondělí, protože židle jsou dobré a lidé jsou milí. A já? Bolí mě noha, ale nechci injekci. Doktorka otevírá dveře. Kdo je další? Všichni se díváme na muže s červeným nosem. On říká: Ne, ne, prosím, až po vás!
+r Jste nachlazený? Máte červený nos, horkou hlavu a je vám hrozně? Tady jsou rady mojí babičky. Zůstaňte v posteli, ale ne celý den. Pijte hodně horkého čaje s citronem. Jezte polévku ráno, v poledne i večer. Nechoďte do práce: vaši kolegové vaši rýmu nechtějí. Měl byste hodně spát a málo se dívat na mobil. Neměl byste pít studené pivo. Máte horečku víc než tři dny? Tak zavolejte doktorovi. Bez doktora trvá rýma týden. S doktorem trvá sedm dní.
+h Dobrý den. Otevřete prosím ústa. Ááá. Který zub vás bolí? Áá áá. Tenhle? Áá! Aha. Jak dlouho to bolí? Áá áá áá. Od včerejška? Áá! Dobře. Jíte hodně cukru? Áá. Málo, nebo hodně? Myslím, že hodně. Chcete injekci? Nnn! Nebojte se. Teď můžete ústa zavřít. Děkuju. Je to ten druhý zub. Vlevo.
+
+u work
+w mail/maily; složka/složky; přenosný počítač/přenosné počítače; tisknout; inženýr/inženýři; novinář/novináři; malíř/malíři; služební cesta/služební cesty; vizitka/vizitky; kancelářská sponka/kancelářské sponky; architekt/architekti; taxikář/taxikáři
+w třída/třídy; žák/žáci; profesor/profesoři; učit; snadný; slovo/slova; věta/věty; text/texty; ptát se; odpověď/odpovědi; jazyková škola/jazykové školy; gramatika/gramatiky
+g Question words | Kde, kdo, co, kdy, proč and jak do not change, and the verb follows straight after. Kolik takes the second case for more than one: kolik kolegů, kolik slov.
+s Kde pracujete? | Kde | Kdo, Kdy | A question about a place: kde.
+s Kdo je nový šéf? | Kdo | Co, Kde | A question about a person: kdo.
+s Proč se učíš tento jazyk? | Proč | Jak, Kdo | Asking for the reason: proč.
+s Kdy začíná kurz? | Kdy | Kde, Kolik | A question about the time: kdy.
+s Co dělá tvůj otec? | dělá | dělám, děláš | He does: dělá.
+s Kolik máš kolegů? | kolegů | kolegové, kolegy | After kolik, the second case: kolegů.
+s Které slovo je nové? | nové | nový, nová | Slovo: nové.
+s Jak se píše toto slovo? | se | si, to | How people write it: píše se.
+r Jsem nová inženýrka v malé firmě. V pondělí dostanu přenosný počítač, židli a sto mailů. V úterý znám čtyři jména. Ve středu chci vytisknout text, ale tiskárna nefunguje. Jeden kolega říká: Ve středu nikdy nefunguje. Ve čtvrtek se ptám šéfové: Kde je moje kancelář? Ona říká: Kde je vaše židle? Tam je vaše kancelář. V pátek je dort, protože jeden kolega má narozeniny. Teď znám všechna jména, protože když je dort, přijdou všichni. Práce není lehká, ale jsem tady ráda.
+r Chcete se učit nový jazyk? Naše jazyková škola je v centru vedle banky. Máme kurzy ráno, odpoledne i večer. Skupiny jsou malé: jen osm lidí ve třídě. Naši učitelé mluví pomalu a můžete se na všechno zeptat dvakrát. Nová slova se učíte s písničkami, hrami a krátkými texty. Gramatika? Ano, trochu, ale nebolí to. Kurz trvá deset týdnů a stojí 200 eur. První hodina je zdarma. Přijďte v pondělí v šest, zeptejte se na paní Lindovou a přiveďte kamaráda!
+h A co děláte vy? Jsem malíř. To je zajímavé! Kde pracujete? Zítra ve vaší kuchyni. V mojí kuchyni? Ano, vy jste paní Bergová, že? Ano. Zítra maluju vaši kuchyň. Aha! Takový malíř! Ano. Bílou barvou, žádné obrazy. A co děláte vy? Já učím. Jsem profesorka na univerzitě. Co učíte? Dějiny malířství.
+
+u past
+w přijít; dát; vzít; myslet; vědět; ukázat; říct; dostat; položit; začít být; slyšet; odejít
+w minulý rok; minulý měsíc; včera v noci; včera večer; před měsícem; už; dlouho; výlet/výlety; nádherný; hrozný; zajímavý; zábava
+g The past | The past ends in l and changes with the person: on přišel, ona přišla, oni přišli. I and we add jsem and jsme, second in the sentence: byl jsem, neměli jsme. For on, ona and oni add nothing.
+s Včera v noci přišel domů pozdě. | přišel | přišla, přijít | One man in the past: přišel.
+s Babička mi dala knihu. | dala | dal, dát | One woman in the past: dala.
+s Minulý rok jsem byl v Itálii. | jsem | jsi, jsme | I, in the past: jsem.
+s Kde jsi byl včera večer? | jsi | jsem, jste | You, in the past: jsi.
+s Jela posledním autobusem. | autobusem | autobus, autobusu | The vehicle, no small word: autobusem.
+s Neřekli nic. | nic | něco, nikdy | Not anything: nic.
+s Výlet byl nádherný. | byl | byla, bylo | Výlet, in the past: byl.
+s Neměli jsme peníze. | jsme | jsou, jste | We, in the past: jsme.
+r Minulý rok jsem přišel do tohoto města. Nikoho jsem neznal. První večer jsem měl hlad, ale neznal jsem slovo pro chleba. Šel jsem do malého obchodu a ukázal jsem ženě fotku chleba v mobilu. Zasmála se a dala mi chleba, sýr a jablko. Kolik to stojí?, zeptal jsem se. To byla jediná věta, kterou jsem uměl. Řekla číslo, ale nerozuměl jsem. Tak jsem jí dal všechny svoje mince. Dvě si vzala a ostatní mi vrátila. Teď slovo pro chleba znám a kupuju ho tam každý den. Jmenuje se Irina.
+r Včera byl hrozný den. Vstal jsem pozdě, protože můj budík nezvonil. Doma nebyla káva. Šel jsem na autobus, ale autobus byl pryč. Tak jsem si vzal taxík. Taxikář byl velmi milý, ale neznal cestu. V deset jsem přišel do kanceláře a nikdo tam nebyl. Žádní kolegové, žádný šéf. Potom jsem to uviděl na počítači: byla sobota. Šel jsem do kavárny, vypil jsem velkou kávu a snědl dva kusy dortu. Nakonec byl den nádherný.
+h Jaký byl včera výlet? Nádherný! Byli jsme u jezera. Bylo teplo? Ne, byla velká zima. Plavali jste? Ne, ale Karel ano. Spadl z člunu. Ale ne! A co jsi udělal ty? Udělal jsem fotku. A potom? Potom jsem mu dal svůj kabát. Řekl děkuju? Ne, řekl: Ukaž mi tu fotku. A? Je to velmi dobrá fotka. Ukázal ji všem.
+
+u dates
+w leden; únor; březen; duben; květen; červen; červenec; srpen; září; říjen; listopad; prosinec
+w narozeniny; narozeninový dort/narozeninové dorty; přání k narozeninám/přání k narozeninám; narodit se; všechno nejlepší k narozeninám; Nový rok; Vánoce; Velikonoce; ramadán; karneval/karnevaly; datum narození/data narození; Silvestr
+w tento týden; tento měsíc; letos; příští týden; příští měsíc; na začátku; uprostřed; na konci; jak dlouho; jak často; jednou; dvakrát
+g In May, on Monday, at five | V goes with months, days and the clock, but the endings differ: v květnu, v pondělí, v pět. In summer is v létě, in winter v zimě. Months and days have no capital letter.
+s Narozeniny mám v květnu. | květnu | květen, května | After v, květen becomes: květnu.
+s V srpnu jsme na dovolené. | na | v, do | On holiday: na dovolené.
+s Kurz začíná v pondělí. | v | na, o | A day: v pondělí.
+s V zimě je tma v pět hodin. | zimě | zima, zimu | After v, zima becomes: zimě.
+s Narodil jsem se v březnu. | se | si, mě | Narodit se, to be born: se.
+s Oslava je v pátek večer. | pátek | pátku, pátkem | On a day: v pátek.
+s V listopadu často prší. | listopadu | listopad, listopadem | After v, listopad becomes: listopadu.
+s Vzali se v červnu. | Vzali | Vzal, Vzít | They, in the past: vzali se.
+g When, how long, how often | Kdy asks for a point in time, jak dlouho for a length and jak často for a number of times. Budeme, půjdu and pojedu are about the future: příští měsíc pojedu do Španělska.
+s Kdy máš narozeniny? | Kdy | Kde, Kolik | A question about the time: kdy.
+s Jak často navštěvuješ rodiče? | často | dlouho, brzy | A number of times: jak často.
+s Jak dlouho trvají prázdniny? | dlouho | dlouhý, často | A length of time: jak dlouho.
+s Plavu dvakrát týdně. | týdně | týden, týdny | In each week: týdně.
+s Příští měsíc pojedu do Španělska. | pojedu | jel, jet | I am going, still to come: pojedu.
+s Volá jednou za rok. | rok | roce, roku | In each year: za rok.
+s Co budeš dělat příští týden? | budeš | jsi, budu | You, still to come: budeš.
+s Našemu synovi bude letos deset let. | bude | budou, budu | He will be: bude mu.
+r V lednu jsme všichni unavení. V únoru má narozeniny moje sestra a v březnu můj otec. V dubnu nemá narozeniny nikdo a všichni šetříme. V květnu jsou tři narozeniny v jednom týdnu: moje máma, můj strýc a pes. Léto je klidné. V červnu jezdíme k moři, v červenci jsme doma a v srpnu je na dort moc horko. V září má narozeniny můj bratr, v říjnu moje babička. V listopadu nepotřebujeme dort, jenom čaj. A v prosinci je tolik dortu, že jsme v lednu zase unavení.
+r Pan Holm se narodil 29. února. Tento den je jen jednou za čtyři roky. V ostatních letech narozeniny nemá. Co potom dělá? Někteří přátelé mu volají 28. února, jiní přátelé mu volají 1. března. Jeho děti říkají: Žádné narozeniny, žádný dort. Ale jeho žena peče dort každý rok a peče ho o půlnoci, přesně mezi těmi dvěma dny. Panu Holmovi je teď 60 let, ale opravdové narozeniny měl jen patnáctkrát. Moje dcera je starší než já, říká a dává na dort patnáct svíček.
+h Všechno nejlepší, dědo! Děkuju, ale narozeniny mám zítra. Zítra? Dnes je třetího května. Ne, miláčku, dnes je druhého. Aha! Tak ti zavolám zítra znovu. Ne, ne, mluv se mnou i dnes. Kolik ti bude? Osmdesát. Osmdesát! A co chceš jako dárek? Buben. Buben, dědo? Ano. Tvůj strýc ti dal buben, když ti bylo šest. Já jsem bydlel vedle. Teď jsem na řadě já.
+
+u cash
+w sto; tisíc; milion/miliony; číslo/čísla; víc; míň; plus; minus; rovná se; nic; jenom; všechno
+w euro/eura; dolar/dolary; cent/centy; peněženka/peněženky; bankomat/bankomaty; pokladna v obchodě/pokladny v obchodě; chudý; bohatý; celkem; mnoho; jen pár; kolik
+w obchod/obchody; žvýkačka/žvýkačky; chtít; potřebovat; něco; něco jiného; přívěsek na klíče/přívěsky na klíče; zapalovač/zapalovače; šampon/šampony; kartáček na zuby/kartáčky na zuby; toaletní papír; parfém/parfémy
+g Numbers and more than one | After two, three and four the noun has its usual form for many: dvě lístky is wrong, dva lístky is right. From five on it takes the second case: pět lístků, sto eur. The verb is then stojí, as for one.
+s Taška stojí sto eur. | eur | eura, euro | After sto: eur.
+s Tři plus čtyři je sedm. | je | jsou, jsem | A sum: je.
+s Mám jenom dvacet eur. | Mám | Má, Mít | I have: mám.
+s Dva lístky stojí třicet dolarů. | lístky | lístek, lístků | After dva: lístky.
+s Kolik lidí tady bydlí? | lidí | lidé, lidem | After kolik, the second case: lidí.
+s Město má milion obyvatel. | milion | miliony, milionů | One: milion.
+s Potřebujeme dva kartáčky na zuby. | dva | dvě, druhý | Kartáček takes dva, not dvě.
+s Ona má hodně kamarádů. | kamarádů | kamarádi, kamarády | After hodně, the second case: kamarádů.
+g This one, that one, which one | Tento, tato, toto are this; tamten, tamta, tamto are that one over there. For more than one: tyto boty. Který asks which one and changes with its noun.
+s Kolik stojí tento šampon? | tento | tato, toto | Šampon: tento.
+s Tento parfém je moc drahý. | drahý | drahá, drahé | Parfém: drahý.
+s Tyto boty jsou levné. | Tyto | Tato, Tento | Boty, more than one: tyto.
+s Tamten muž je velmi bohatý. | Tamten | Tamta, Tamto | Over there, one man: tamten.
+s Chtěla bych něco jiného. | něco | nic, někdo | Some other thing: něco jiného.
+s Potřebujete tašku? | tašku | taška, tašky | After potřebovat, taška becomes: tašku.
+s Který přívěsek chcete? | Který | Která, Které | Přívěsek: který.
+s Vezmu si oba, prosím. | oba | obě, dva | The one and the other, přívěsek: oba.
+r Na rohu je malý obchod. Dveře jsou malé, majitel je malý a obchod je plný. Pan Aziz má šampon, toaletní papír, parfém, zapalovače a tři sta přívěsků na klíče. Máte chleba?, ptají se lidé. Samozřejmě. Máte přání k narozeninám? Samozřejmě. Včera přišel jeden muž a zeptal se: Máte levou botu, jenom levou? Pan Aziz minutu přemýšlel. Potom šel dozadu a vrátil se s levou botou. Kolik stojí?, zeptal se muž. Deset eur. A pravá? Pan Aziz se usmál. Ta stojí sto.
+r V pondělí jsem si psala, kolik peněz utratím. Ranní káva: tři eura. Jízdenka na autobus: dvě eura padesát. Oběd: devět eur. Káva s kolegou: tři eura a ještě jedna pro něj, protože neměl peníze. Večer dárek pro sestru: dvacet eur. Potom jsem potřebovala jenom toaletní papír, ale v obchodě měli taky hezkou lampu. Toaletní papír: čtyři eura. Lampa: třicet pět eur. Celkem je to skoro osmdesát eur. V úterý jsem zůstala v posteli. Nestálo to nic.
+h Dobrý den. Šampon stojí tři eura, kartáček na zuby dvě eura a chleba čtyři. Celkem devět eur, prosím. Tady je deset eur. Děkuju. A ještě tento přívěsek, prosím. Tři eura. Tak dvanáct eur. Tady jsou ještě dvě eura. Děkuju. A ještě zapalovač! Dvě eura. Potřebujete ještě něco? Ne, to je všechno. Aha! Ano? Máte tašku? Na všechno, nebo jenom na přívěsek?
+
+u wearing
+w kalhoty; košile/košile; tričko/trička; sukně/sukně; šaty; bota/boty; džíny; halenka/halenky; kravata/kravaty; kraťasy; kšiltovka/kšiltovky; punčocháče
+w náhrdelník/náhrdelníky; náušnice/náušnice; náramek/náramky; kabelka/kabelky; bikiny; tenisky; sandály; bačkory; oblek/obleky; pláštěnka/pláštěnky; spodní prádlo; noční košile/noční košile
+w nosit; oblečení; móda; barevný; kostkovaný; puntíkovaný; sportovní; neformální; tmavě modrý; světle modrý; s dlouhým rukávem; nepromokavý
+g Colours and their endings | A colour takes the ending of its noun: zelený svetr, modrá sukně, bílé tričko. When nosit, mít or potřebovat comes before a woman's word, both change: novou košili, zelenou čepici.
+s Potřebuju novou košili. | novou | nová, nové | After potřebuju, nová košile becomes: novou košili.
+s Má na sobě červené šaty. | červené | červená, červený | Šaty, always more than one: červené.
+s Ty černé boty jsou velmi hezké. | černé | černá, černý | Boty: černé.
+s On má zelenou kšiltovku. | zelenou | zelená, zelený | After má, zelená kšiltovka becomes: zelenou kšiltovku.
+s Tyto kalhoty jsou moc dlouhé. | dlouhé | dlouhý, dlouhá | Kalhoty, always more than one: dlouhé.
+s Kde je moje bílá halenka? | bílá | bílý, bílé | Halenka: bílá.
+s Ta modrá sukně je nová. | modrá | modrý, modré | Sukně, one: modrá.
+s Nenosíme staré oblečení. | staré | starý, stará | Oblečení: staré.
+g It, him, her, them | Ho is him or it, ji her or it, je them. They stand second in the sentence: vezmu si ji, nepotřebuju je. Mi is to me, nám to us. The same words serve things and people.
+s Ta bunda je hezká, vezmu si ji. | ji | ho, je | Bunda, as the object: ji.
+s Boty se mi líbí, ale nepotřebuju je. | je | ji, ho | Boty, as the object: je.
+s Vidíš toho muže? Znám ho. | ho | ji, je | A man as the object: ho.
+s Kde jsou moje sandály? Nemůžu je najít. | je | ho, ji | More than one: je.
+s Ten oblek je hezký, chce ho koupit. | ho | ji, je | Oblek, as the object: ho.
+s Tohle je moje sestra. Znáš ji? | ji | ho, je | A woman as the object: ji.
+s Můžeš mi pomoct? | mi | mě, já | To help takes to me: mi.
+s On nám volá. | nám | nás, my | To call takes to us: nám.
+r Mám jednu černou bundu a nosím ji každý den. Nosím ji do práce, do kina i do supermarketu. Moje kamarádka Zoe má čtyřicet bund a nikdy neví, kterou si chce vzít. V sobotu ke mně přišla s velkou taškou. Uvnitř bylo deset bund: jedna žlutá, jedna puntíkovaná, jedna velmi malá. Jsou pro tebe, řekla. Oblékla jsem si tu žlutou a podívala jsem se do zrcadla. Vypadala jsem jako banán. Zoe se smála. Potom si oblékla moji starou černou bundu. Je perfektní!, řekla. Teď ji každý den nosí ona a já mám deset nových.
+r Zeptali jsme se čtyř lidí. Ada, 29 let: Nosím halenku, džíny a tenisky, protože jezdím do práce na kole. Pan Koch, 51 let: Oblek a kravatu, každý den. Doma nosím kraťasy. V kanceláři to nikdo neví. Yusuf, 35 let: Pracuju doma. Nad stolem mám košili, pod stolem mám pyžamo. Moje šéfová vidí jen košili. Greta, 44 let: Já jsem ta šéfová. Vím, co Yusuf nosí. Minulý týden vstal, protože někdo zvonil. Kalhoty byly světle modré s malými kachnami. Napsala jsem mu: Hezké kalhoty! Kde jste je koupil?
+h Jaké jsou ty kalhoty? Moc krátké. A ty druhé, ty černé? Moc dlouhé. Máme je taky modré. Modrá se mi nelíbí. A tyto šaty? Jsou hezké, ale kolik stojí? Dvě stě eur. Dvě stě! Za šaty? Jsou to velmi dobré šaty. A ty tamhle, ty zelené? Ty jsou moje. Já tady pracuju. Jé, promiňte! Moc vám sluší. Děkuju. Koupila jsem je na trhu. Za deset eur.
+
+u fruit
+w banán/banány; hruška/hrušky; hrozen/hrozny; citron/citrony; jahoda/jahody; třešeň/třešně; broskev/broskve; meloun/melouny; pomeranč/pomeranče; švestka/švestky; ananas/ananasy; mango/manga
+w mrkev/mrkve; okurka/okurky; hlávkový salát/hlávkové saláty; houba/houby; fazole/fazole; hrášek; špenát; zelí; kukuřice; brokolice; dýně/dýně; lilek/lilky
+w šťavnatý; shnilý; hořký; vynikající; kokos/kokosy; malina/maliny; meruňka/meruňky; oliva/olivy; ořech/ořechy; hrst/hrsti; ještě něco; to je všechno
+g How much | After a measure comes the second case: kilo mrkve, trochu rýže, moc hrušek. Půl works the same way: půl melounu. Žádný špenát means no spinach, and není does the same job.
+s Chtěl bych kilo mrkve. | mrkve | mrkev, mrkví | After kilo, the second case: mrkve.
+s Ještě máme trochu rýže. | rýže | rýži, rýží | After trochu, the second case: rýže.
+s Je tady moc hrušek. | hrušek | hrušky, hruška | After moc, the second case: hrušek.
+s Kup prosím tři citrony. | citrony | citron, citronů | After tři: citrony.
+s Potřebuju půl melounu. | melounu | meloun, melouny | After půl, the second case: melounu.
+s Jí každý den pomeranč. | každý | každá, každé | Den: každý den.
+s Dnes není žádný špenát. | žádný | žádná, žádné | Špenát: žádný.
+s Kolik banánů chceš? | banánů | banány, banán | After kolik, the second case: banánů.
+g Like and prefer | Mít rád is to like and takes the changed form: mám rád jahody. The person decides between rád, ráda and rádi. Radši than and nejradši say more and most: mám radši broskve než švestky.
+s Mám rád jahody. | rád | ráda, rádi | One man likes: rád.
+s On nemá rád houby. | nemá | nemám, nemáš | He does not have: nemá rád.
+s Moje děti milují hrozny. | milují | miluje, miluju | They love: milují.
+s Máš ráda olivy? | ráda | rád, rádi | Asking one woman: ráda.
+s Mám radši broskve než švestky. | než | jako, nebo | Comparing: než.
+s Co máš nejradši? | nejradši | radši, rád | The most: nejradši.
+s Máme rádi červená jablka. | červená | červené, červený | Jablka: červená.
+s Zelí tady nikdo nemá rád. | nikdo | někdo, nic | Not one person: nikdo.
+r Můj soused pan Pohl má malou zahradu a velmi velkou dýni. Každé ráno jí dává vodu a každý večer si s ní povídá. V červnu byla dýně malá jako jablko. V srpnu byla velká jako židle. V říjnu ji museli nést čtyři muži. Odnesli ji na trh a vážila 210 kilo. Pan Pohl vyhrál první cenu: košík ovoce. Byly v něm banány, hrozny, ananas a jedna malá dýně. Teď si povídá s tou malou. A my? My jíme dýňovou polévku, každý den, celá ulice.
+r Jíte dost ovoce a zeleniny? Je to lehké: jezte pět barev denně. Červená je pro rajčata, jahody a třešně. Oranžová je pro mrkev, dýně a samozřejmě pomeranče. Žlutá je pro banány, citrony a kukuřici. Zelená je pro okurky, hrášek, fazole, špenát a brokolici. Fialová je pro švestky, hrozny a lilky. Nemáte rádi zeleninu? Uvařte polévku, potom ji nevidíte. Nemáte rádi ovoce? Tak ho pijte. A ne: červené víno není barva a jahodový dort není ovoce.
+h Dobrý den! Co to bude? Kilo rajčat, prosím. Tady jsou. Ještě něco? Ano, dvě okurky a jeden hlávkový salát. Jahody jsou dnes velmi dobré. Jsou sladké? Ochutnejte jednu! Mm, vynikající. Kolik stojí? Čtyři eura. Tak si je taky vezmu. Chcete houby? Ne, děkuju, můj syn nemá rád houby. A třešně? Třešně miluje. Kilo? Dvě kila. Má dva metry.
+
+u moods
+w šťastný; smutný; naštvaný; znuděný; překvapený; vzrušený; vyděšený; osamělý; spokojený; ustaraný; ve stresu; šílený
+w líbit se; nenávidět; objímat; líbat; křičet; klábosit; slza/slzy; utěšovat; užívat si; stýskat si; podat si ruce; plácat rukama
+w to je škoda; to je mi líto; opravdu; samozřejmě; díkybohu; platí; ujde to; vůbec ne; proboha; bav se dobře; nápodobně; dobrou chuť
+g Why you feel that way | Jsem goes with most feelings: jsem šťastný, ona je smutná. Protože gives the reason, with a comma in front. Some feelings take mít or bát se: mám hlad, bojím se psů. Tak makes a feeling stronger.
+s Jsem šťastný, protože svítí slunce. | protože | proto, proč | The reason: protože.
+s Je smutná, protože její kočka je nemocná. | smutná | smutný, smutní | One woman: smutná.
+s Zlobíš se? | se | si, tě | Zlobit se, to be angry: se.
+s Jsme unavení, ale spokojení. | ale | protože, nebo | The other side of it: ale.
+s Bojí se psů. | psů | psi, pes | After bát se, the second case: psů.
+s Proč jsi tak ve stresu? | tak | jak, moc | To such a degree: tak.
+s Děti se nudí. | nudí | nudím, nudíš | They are bored: nudí se.
+s Nemám strach. | strach | strachu, strachem | After nemám: strach.
+g Me, you, him, her | Mě and tě are me and you as the object, ho and ji him and her. Mi, ti, mu, jí and jim mean to me, to you, to him, to her, to them. They stand second in the sentence.
+s Miluju tě. | tě | ty, ti | You as the object: tě.
+s Stýská se jí po mně. | jí | ona, ji | To her: jí.
+s Líbí se ti? | ti | tě, ty | To you: ti.
+s On jí nerozumí. | jí | ji, ona | To understand takes to her: jí.
+s Prarodiče nás často navštěvují. | nás | nám, my | Us as the object: nás.
+s Můžu vám pomoct? | vám | vás, vy | To help takes to you: vám.
+s Řekni jim pravdu. | jim | je, oni | To them: jim.
+s Dám ti svoje číslo. | ti | tě, ty | To you: ti.
+r V pondělí jsem unavený a s nikým nemluvím. V úterý jsem ve stresu, protože ode mě každý něco chce. Ve středu se zlobím: někdo mi v kanceláři snědl sýr. Ve čtvrtek jsem smutný, protože není pátek. V pátek jsem tak šťastný, že objímám souseda. Je překvapený, ale taky mě objímá. V sobotu se těším, protože jdu tancovat. A v neděli? V neděli jsem doma sám, piju čaj, dívám se z okna a jsem prostě spokojený. Večer myslím na pondělí. Proboha.
+r Milá teto Roso, jsem zamilovaný, ale moc se bojím. Ona pracuje v pekárně v naší ulici. Každý den si od ní kupuju chleba a každý den jí chci říct: líbíte se mi. Ale potom řeknu jen: jeden chleba, prosím. Teď mám doma čtyřicet chlebů. Nemůžu spát a nemůžu jíst, a chleba už vůbec ne. Co mám dělat? Tvůj Tim. Milý Time, zeptej se jí na jméno. Není to těžké. Potom jí řekni svoje jméno. Potom jí dej květinu, a ne peníze. A ty chleby dej kachnám v parku. Budou tě milovat, a to je taky začátek. Tvoje teta Rosa
+h Co je s tebou? Vypadáš smutně. Nejsem smutná, mám hlad. Opravdu? Ale máš slzy v očích. Krájela jsem cibuli. Aha! Myslel jsem, že jsi smutná kvůli Paulovi. Kvůli Paulovi? Ne. Proč? Ale nic. Co je s Paulem? Stěhuje se do Španělska. Do Španělska? Kdy? Příští týden. Proboha. Teď jsem smutná. To je mi líto. Pojď sem, obejmu tě. A potom sníme tvoji cibulovou polévku.
+
+u visitors
+w pojďte dál; posaďte se; buďte jako doma; nabídněte si; na zdraví; velmi rád; moment, prosím; děkuji mnohokrát; nedělej si starosti; žádný problém; přijďte zase brzy; ticho, prosím
+w džbán/džbány; čajová konvice/čajové konvice; podšálek/podšálky; podnos/podnosy; ubrus/ubrusy; brčko/brčka; kostka ledu/kostky ledu; otvírák/otvíráky; popcorn; bramborové lupínky; sušenka/sušenky; palačinka/palačinky
+w sedět; stát; zazvonit; obsluhovat; zůstat přes noc; zastavit se; loučit se; vracet se domů; pozorně se dívat; rozsvítit; zvonek/zvonky; věšák/věšáky
+g Asking politely | To a friend: pojď, sedni si, dej mi. To a stranger or several people: pojďte, posaďte se, dejte mi. Můžu asks if it is all right, mohl byste asks very politely. Nebuď is do not be.
+s Pojď dál a sedni si! | sedni | sedíš, sednout | Telling a friend: sedni si.
+s Prosím, sundejte si boty. | si | se, vám | Sundat si, to take off: si.
+s Dej mi prosím kabát. | mi | mě, já | To me: mi.
+s Můžu použít vaši koupelnu? | použít | použiju, použije | After můžu, the basic form.
+s Mohl byste otevřít okno? | byste | bych, by | You, very politely: mohl byste.
+s Nebuď tak stydlivý! | Nebuď | Nejsi, Nebýt | Do not be, to a friend: nebuď.
+s Můžeme si tady sednout? | Můžeme | Můžou, Může | We can: můžeme.
+s Rozsviť prosím světlo. | Rozsviť | Rozsvítíš, Rozsvítit | Telling a friend: rozsviť.
+g Offers and plans | Pojďme with the basic form invites others: pojďme si sednout. Dáte si offers food and drink. Mám plus a basic form offers to do it: mám uvařit čaj? Musíme means we have to.
+s Dáme si kávu. | kávu | káva, kávy | After dáme si, káva becomes: kávu.
+s Dáte si sušenku? | sušenku | sušenka, sušenkou | After dáte si, sušenka becomes: sušenku.
+s Mám uvařit čaj? | uvařit | uvařím, uvaří | After mám, the basic form.
+s Pojďme si sednout na terasu. | terasu | terasa, terase | Where to, after na: na terasu.
+s Chceš zůstat přes noc? | zůstat | zůstaneš, zůstane | After chceš, the basic form.
+s Kdo chce ještě dort? | ještě | už, nikdy | Some more: ještě.
+s Přinesu ti skleničku. | Přinesu | Přinese, Přinést | I will bring: přinesu.
+s Teď musíme jít domů. | domů | doma, dům | Where to: domů.
+r Řekli jsme hostům: Přijďte v sedm. V šest někdo zvoní. Já jsem ve sprše a můj manžel je v kuchyni ve spodním prádle. Dívá se z okna. Je to můj šéf se svou ženou a s velkou květinou. Moment, prosím!, křičí manžel. Oblékne si můj kabát, protože jeho kalhoty jsou nahoře, a otevře dveře. Pojďte dál, posaďte se, buďte jako doma! Můj šéf se dívá na kabát. Je červený s květinami. Velmi hezký kabát, říká. Děkuju, říká můj manžel. Dáte si sušenku? Byl to nádherný večer. Zůstali do dvou ráno.
+r Vítejte v našem domě! Máme pár malých pravidel. Prosím, sundejte si boty: vedle dveří jsou bačkory. Velké jsou pro vás, malé jsou pro děti. Kočka smí sedět na pohovce. Váš pes nesmí a kočka to ví. Vezměte si kávu a sušenky, jsou na podnosu v kuchyni. Dobrá čokoláda je za rýží. To jsme nenapsali my. Sprcha potřebuje tři minuty, potom je teplá. Chcete zůstat přes noc? Velmi rádi! Z pohovky je postel. Snídaně je v devět a můžete přinést housky.
+h Ahoj! Pojďte dál, pojďte dál! Ahoj! Jdeme pozdě? Vůbec ne, jste první. Tady, to je pro tebe. Květina! Děkuju mnohokrát! Dejte mi kabáty. Dáte si něco k pití? Čaj, prosím. A ty? Máš studené pivo? Samozřejmě. Sedněte si, buďte jako doma. Mm, co to tak voní? Pizza. Tu jsi dělala sama? Samozřejmě! V tu chvíli někdo zvoní. Dobrý večer, dvě velké pizzy, dvacet dva eur, prosím.
+
+u country
+w nosnice/nosnice; osel/oslové; traktor/traktory; stodola/stodoly; pole/pole; tráva/trávy; kámen/kameny; plot/ploty; vrata; seno; kuřátko/kuřátka; býk/býci
+w pěšina/pěšiny; kopec/kopce; potok/potoky; rybník/rybníky; údolí/údolí; keř/keře; kořen/kořeny; vzduch; zem pod nohama; oheň/ohně; motýl/motýli; hlemýžď/hlemýždi
+w hluboký; vysoko; nízko; východ; západ; trhat květiny; piknik/pikniky; rozdělat oheň; příroda; turistická bota/turistické boty; vlk/vlci; jelen/jeleni
+g This is, these are | To je and to jsou say this is and these are, for every noun: to je náš statek, to jsou naše slepice. Za is behind and changes the noun: za domem. Žádná auta means no cars.
+s To je náš statek. | náš | naše, naši | Statek: náš.
+s Tohle jsou naše slepice. | jsou | je, jste | More than one: jsou.
+s To je stará stodola. | stará | starý, staré | Stodola: stará.
+s Nejsou tady žádná auta. | žádná | žádné, žádný | Auta: žádná.
+s Za domem je rybník. | domem | dům, domu | After za (behind), dům becomes: domem.
+s Kopce nejsou moc vysoké. | vysoké | vysoký, vysoká | Kopce: vysoké.
+s Je to osel? | Je | Jsou, Jsi | One animal: je.
+s To jsou moje turistické boty. | moje | můj, moji | Boty: moje.
+g What is happening now | Czech has one present for now and for every day: osel jí is both. Právě says it is going on at this moment. Several children: děti si hrají. Hledat, dělat and jíst change the noun after them.
+s Osel mi jí klobouk. | jí | jím, jíst | He is eating: jí.
+s Děti si hrají venku. | hrají | hraje, hraju | They are playing: hrají si.
+s Právě máme piknik. | máme | mají, mám | We are having: máme.
+s Co tam děláš? | děláš | dělá, dělám | You are doing: děláš.
+s Hledám pěšinu. | pěšinu | pěšina, pěšiny | After hledám, pěšina becomes: pěšinu.
+s Farmář řídí svůj traktor. | řídí | řídím, řídit | He is driving: řídí.
+s Býk nespí! | nespí | nespím, nespat | He is not sleeping: nespí.
+s Ona trhá květiny. | trhá | trhám, trhat | She is picking: trhá.
+r Bydlíme ve velkém městě v devátém patře. Minulý víkend jsme byli poprvé na statku. Moje dcera uviděla slepici a zeptala se: Kde je vajíčko? Čekala vedle slepice hodinu. Můj syn si sedl na traktor a nechtěl dolů. Já jsem chtěl spát, ale ve čtyři ráno začal křičet kohout. V pět odpověděl osel. V šest jsme byli všichni v kuchyni a byla tam čerstvá vajíčka, teplý chleba a máslo. Byla to nejlepší snídaně v mém životě. V neděli večer jsme byli zase doma. Bylo takové ticho, že nikdo nemohl spát. Jenom auta.
+r Procházka k rybníku je lehká a trvá hodinu. Začíná u kostela. Jděte malou pěšinou mezi dvěma poli a potom na kopec. Nahoře je starý strom a krásný výhled. Nesedejte si pod strom: osel si myslí, že je jeho. Potom jděte dolů do údolí a přes malý most. Večer tady můžete vidět jeleny. Po deseti minutách jste u rybníka. Voda je studená, ale není hluboká a děti si v ní můžou hrát. Můžete si udělat piknik, ale prosím, nerozdělávejte oheň. A zavřete vrata! Býk taky rád chodí na procházky.
+h Tati, co je to? To je osel. A co dělá? Jí trávu. A co je tamto? To je býk. Taky jí trávu? Ne, dívá se na nás. Proč se na nás dívá? Nevím. Jde sem! Ano. Tati, jsou ta vrata zavřená? Myslím, že ano. Myslíš? Pojď, půjdeme domů. Půjdeme pěšky? Ne. Poběžíme!

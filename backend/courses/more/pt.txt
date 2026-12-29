@@ -2088,7 +2088,7 @@ h Onde está o meu celular? Está em cima da mesa? Não, na mesa só tem uma xí
 
 u food
 w a geleia/as geleias; o açúcar; o sal; a xícara/as xícaras; o pratinho/os pratinhos; o suco/os sucos; o presunto; a salsicha/as salsichas; a torrada/as torradas; a granola; o chocolate em pó; a limonada/as limonadas
-w o almoço/os almoços; o jantar/os jantares; o peixe/os peixes; a massa; a batata/as batatas; o tomate/os tomates; o vinho/os vinhos; a cerveja/as cervejas; o restaurante/os restaurantes; com sede; as batatas fritas; o hambúrguer/os hambúrgueres
+w o almoço/os almoços; o jantar/os jantares; o peixe/os peixes; o espaguete; a batata/as batatas; o tomate/os tomates; o vinho/os vinhos; a cerveja/as cervejas; o restaurante/os restaurantes; com sede; as batatas fritas; o hambúrguer/os hambúrgueres
 g No beer, no fish | Portuguese has no word for some or any: bebo chá, não como peixe. Eu queria is a polite way to order. Precisar takes de: precisamos de batatas.
 s Eu não bebo cerveja. | bebo | bebe, beber | I drink: bebo.
 s Ela não come peixe. | come | como, comem | She eats: come.
