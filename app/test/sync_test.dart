@@ -215,7 +215,11 @@ class Device {
 
 void main() {
   late MeetingPlace place;
-  setUpAll(loadFonts);
+  setUpAll(() async {
+    await loadFonts();
+    // Flutter's tests answer every request with 400 themselves.
+    if (_real != null) HttpOverrides.global = null;
+  });
   setUp(() => place = MeetingPlace());
 
   Future<(Device, Device)> pair({bool usedBefore = false}) async {
