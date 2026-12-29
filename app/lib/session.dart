@@ -12,6 +12,7 @@ import 'engine/melody.dart';
 import 'engine/packs.dart';
 import 'reminders.dart';
 import 'engine/course.dart' show inSentences;
+import 'line.dart';
 import 'sound.dart';
 
 /// Where the sign-in token is kept: Keychain, Keystore or the desktop's credential store.
@@ -41,6 +42,7 @@ class Session extends ChangeNotifier {
     required this.tokens,
     required this.settings,
     required this.sounds,
+    this.newLine,
     this.zone,
   });
 
@@ -49,6 +51,9 @@ class Session extends ChangeNotifier {
   final TokenStore tokens;
   final SharedPreferencesAsync settings;
   final Sounds sounds;
+
+  /// Makes the line for one call. Null where calls are not possible.
+  final CallLine Function()? newLine;
 
   /// The time zone of this device, such as Europe/Berlin, so that a day ends when it does here.
   final Future<String?> Function()? zone;
@@ -190,10 +195,26 @@ class Session extends ChangeNotifier {
   /// Yes to somebody who asked, or the end of a chat for good.
   Future<Exchange> answerPerson(int id, {required bool yes}) async =>
       Exchange(await api.call('POST', '/exchange/chats/$id', {'yes': yes}));
-  Future<List<Message>> messages(int id, {required int after}) async => [
-    for (final x in (await api.call('GET', '/exchange/chats/$id?after=$after'))['messages'])
-      Message(x),
-  ];
+  Future<News> chat(int id, {required int after}) async =>
+      News(await api.call('GET', '/exchange/chats/$id?after=$after'));
+
+  /// Calls a partner, or takes their call with [answer].
+  Future<({String url, String ticket})> call(
+    int id, {
+    required bool video,
+    required bool answer,
+  }) async {
+    final ring = await api.call('POST', '/exchange/chats/$id/call', {
+      'video': video,
+      'answer': answer,
+    });
+    return (url: ring['url'] as String, ticket: ring['ticket'] as String);
+  }
+
+  /// The call that is going on with a partner, without reading the messages.
+  Future<Ring?> callWith(int id) async => (await chat(id, after: _farAway)).call;
+  static const _farAway = 1 << 52;
+  Future<void> hangUp(int id) => api.call('DELETE', '/exchange/chats/$id/call');
 
   /// The same [key] again does not write the message twice.
   Future<void> sendMessage(int id, {required String key, required String text}) =>

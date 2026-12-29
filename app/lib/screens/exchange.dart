@@ -10,6 +10,7 @@ import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
+import 'call.dart';
 import 'corrections.dart';
 import 'nav.dart';
 import 'together.dart';
@@ -55,6 +56,42 @@ class ExchangeScreen extends StatefulWidget {
 class _ExchangeScreenState extends State<ExchangeScreen> with Working {
   late Future<_Page> _page = _load();
   bool _changing = false, _leaving = false;
+  late final Timer _timer;
+
+  @override
+  void initState() {
+    super.initState();
+    // Somebody may write or call while the page is open.
+    _timer = Timer.periodic(const Duration(seconds: 10), (_) => _look());
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    super.dispose();
+  }
+
+  Future<void> _look() async {
+    final state = WidgetsBinding.instance.lifecycleState;
+    bool here() => mounted && !busy && !_changing && ModalRoute.of(context)!.isCurrent;
+    if (!here() || (state != null && state != AppLifecycleState.resumed)) return;
+    try {
+      final before = await _page;
+      if (before.exchange?.me == null) return;
+      final exchange = await widget.session.exchange();
+      if (!here()) return;
+      setState(() {
+        _page = Future.value((
+          on: before.on,
+          exchange: exchange,
+          people: before.people,
+          names: before.names,
+        ));
+      });
+    } on ApiException {
+      // The next look may work.
+    }
+  }
 
   Future<_Page> _load() async {
     final session = widget.session;
@@ -399,6 +436,15 @@ class _IntroductionState extends State<_Introduction> {
                 ),
                 const DashedLine(),
                 IconRow(
+                  tile: IconTile(Icons.call_outlined, color: p.lilac),
+                  title: 'Calls are not recorded',
+                  detail:
+                      'Partners can call each other, with video if they want. Sound and picture go '
+                      'through the company LiveKit in the USA. Aditok only keeps the message that '
+                      'there was a call.',
+                ),
+                const DashedLine(),
+                IconRow(
                   tile: IconTile(Icons.shield_outlined, color: p.rose),
                   title: 'Stay safe',
                   detail:
@@ -469,6 +515,10 @@ class _ChatScreenState extends State<ChatScreen> with Working {
   Timer? _timer;
   bool _loaded = false, _over = false, _more = false, _reading = false;
 
+  /// Calls are possible, the learner is choosing one, and the partner's call that rings.
+  bool _calls = false, _choosing = false;
+  Ring? _ring;
+
   /// How often in a row nothing new was there.
   int _quiet = 0;
 
@@ -534,14 +584,24 @@ class _ChatScreenState extends State<ChatScreen> with Working {
   }
 
   Future<void> _read() async {
-    final news = await _session.messages(_person.id, after: _messages.lastOrNull?.id ?? 0);
+    final read = await _session.chat(_person.id, after: _messages.lastOrNull?.id ?? 0);
     if (!mounted) return;
-    _quiet = news.isEmpty ? _quiet + 1 : 0;
-    if (news.isNotEmpty || !_loaded) {
+    final news = read.messages, call = read.call;
+    _quiet = news.isEmpty && call == null ? _quiet + 1 : 0;
+    // The learner's own call has its own page. One that is left over ends by itself.
+    final ring = call == null || call.mine || call.answered ? null : call;
+    final calls = read.calls && _session.newLine != null;
+    if (news.isNotEmpty || !_loaded || ring != null || _ring != null || calls != _calls) {
       setState(() {
         _loaded = true;
+        _calls = calls;
+        _ring = calls ? ring : null;
         _messages.addAll(news);
       });
+    }
+    final here = ModalRoute.of(context)?.isCurrent ?? false;
+    if (_ring != null && here && _seconds == null && _playing == null) {
+      _session.sounds.play([() async => chime()]).ignore();
     }
   }
 
@@ -643,6 +703,34 @@ class _ChatScreenState extends State<ChatScreen> with Working {
     if (problem != null) say(problem);
   }
 
+  Future<void> _call({required bool video, required bool answer}) async {
+    await _stopRecording();
+    if (!mounted) return;
+    if (_playing != null) await _session.sounds.stop();
+    if (!mounted) return;
+    setState(() {
+      _choosing = false;
+      _playing = _ring = note = null;
+    });
+    final report = await Navigator.of(context).push<bool>(
+      MaterialPageRoute(
+        builder: (_) =>
+            CallScreen(session: _session, person: _person, video: video, answer: answer),
+      ),
+    );
+    if (!mounted) return;
+    setState(() => _more = report ?? false);
+    _quiet = 0;
+    await _look();
+  }
+
+  void _refuse() => run(() async {
+    await _session.hangUp(_person.id);
+    _ring = null;
+    await _session.sounds.stop();
+    return null;
+  });
+
   void _suggest() => run(() async {
     _checked = null;
     _ideas = await _session.openers(_person.topics);
@@ -689,10 +777,32 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                           style: display(24, color: p.ink),
                         ),
                       ),
+                      if (_calls && !_over) ...[
+                        Tappable(
+                          onTap: () {
+                            unawaited(_stopRecording());
+                            setState(() {
+                              _choosing = !_choosing;
+                              _more = false;
+                            });
+                          },
+                          button: true,
+                          label: 'Call',
+                          radius: 13,
+                          child: IconTile(
+                            _choosing ? Icons.expand_less_rounded : Icons.call_rounded,
+                            color: p.mint,
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                      ],
                       Tappable(
                         onTap: () {
                           unawaited(_stopRecording());
-                          setState(() => _more = !_more);
+                          setState(() {
+                            _more = !_more;
+                            _choosing = false;
+                          });
                         },
                         button: true,
                         label: 'Block or report',
@@ -710,6 +820,11 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                       ? SingleChildScrollView(
                           padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
                           child: _safety(context),
+                        )
+                      : _choosing
+                      ? SingleChildScrollView(
+                          padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+                          child: _callChoice(context),
                         )
                       : ListView(
                           // The newest is at the bottom and in sight.
@@ -742,7 +857,12 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                     padding: EdgeInsets.fromLTRB(20, 0, 20, 20),
                     child: Note('This chat is over.'),
                   )
-                else if (!_more)
+                else if (_ring case final ring? when !_more)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+                    child: _ringing(context, ring),
+                  )
+                else if (!_more && !_choosing)
                   Padding(
                     padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
                     child: Column(
@@ -771,6 +891,59 @@ class _ChatScreenState extends State<ChatScreen> with Working {
 
   static bool _sameDay(DateTime a, DateTime b) =>
       a.year == b.year && a.month == b.month && a.day == b.day;
+
+  Widget _callChoice(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Text('Call ${_person.name}', style: display(22, color: Palette.of(context).ink)),
+      const SizedBox(height: 6),
+      Text(
+        'It rings for a minute, and only while ${_person.name} has this chat open. Agree on a time '
+        'first. A call can be 30 minutes long.',
+      ),
+      const SizedBox(height: 12),
+      AditokButton(
+        'Voice call',
+        look: ButtonLook.learn,
+        busy: busy,
+        onPressed: () => _call(video: false, answer: false),
+      ),
+      const SizedBox(height: 10),
+      AditokButton('Video call', busy: busy, onPressed: () => _call(video: true, answer: false)),
+      const SizedBox(height: 12),
+      Text(
+        'Only a video call turns your camera on, and you can turn it off at any time. Aditok does '
+        'not record calls, but the other one could. Calls run through the company LiveKit in the '
+        'USA and are encrypted on the way there, not from end to end.',
+        style: Theme.of(context).textTheme.bodySmall,
+      ),
+    ],
+  );
+
+  Widget _ringing(BuildContext context, Ring ring) => Panel(
+    color: Palette.of(context).sky,
+    raised: true,
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('${_person.name} is calling${ring.video ? ' with video' : ''}.'),
+        const SizedBox(height: 12),
+        AditokButton(
+          'Answer',
+          look: ButtonLook.learn,
+          busy: busy,
+          onPressed: () => _call(video: false, answer: true),
+        ),
+        const SizedBox(height: 10),
+        AditokButton('Not now', busy: busy, onPressed: _refuse),
+        const SizedBox(height: 10),
+        Text(
+          'Your camera stays off until you turn it on.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+      ],
+    ),
+  );
 
   Widget _recorder(BuildContext context, int seconds) => Panel(
     child: Row(

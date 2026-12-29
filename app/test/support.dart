@@ -9,8 +9,10 @@ import 'package:aditok/engine/packs.dart';
 import 'package:aditok/main.dart';
 import 'package:aditok/screens/nav.dart';
 import 'package:aditok/server.dart';
+import 'package:aditok/line.dart';
 import 'package:aditok/session.dart';
 import 'package:aditok/sound.dart';
+import 'package:flutter/widgets.dart' show ColoredBox, Widget;
 import 'package:flutter/services.dart';
 import 'package:flutter/foundation.dart' show Listenable;
 import 'package:flutter_test/flutter_test.dart';
@@ -63,6 +65,50 @@ class FakeSounds implements Sounds {
     recording = false;
     return Recording(recorded, const Duration(seconds: 3));
   }
+}
+
+class FakeLine extends CallLine {
+  FakeLine() {
+    last = this;
+  }
+
+  static FakeLine? last;
+  static bool allowed = true;
+
+  String? ticket;
+  bool left = false;
+
+  @override
+  bool together = false, lost = false, searching = false, microphone = false, camera = false;
+
+  void change(void Function() work) {
+    work();
+    notifyListeners();
+  }
+
+  @override
+  Future<void> connect(String url, String ticket) async => this.ticket = '$url $ticket';
+
+  @override
+  Future<void> setMicrophone(bool on) async => change(() => microphone = on);
+
+  @override
+  Future<void> setCamera(bool on) async {
+    if (!allowed) throw const LineProblem('Aditok cannot use the camera.');
+    change(() => camera = on);
+  }
+
+  @override
+  Future<void> turnCamera() async {}
+
+  @override
+  Future<void> hangUp() async => left = true;
+
+  @override
+  Widget? get partnerPicture => together ? const ColoredBox(color: Color(0xFF557755)) : null;
+
+  @override
+  Widget? get myPicture => camera ? const ColoredBox(color: Color(0xFF775555)) : null;
 }
 
 /// Answers like the backend does for a two-exercise course.
@@ -323,6 +369,7 @@ Session phoneSession(Engine engine, [Packs? packs]) {
     tokens: here,
     settings: SharedPreferencesAsync(),
     sounds: FakeSounds(),
+    newLine: FakeLine.new,
   );
 }
 

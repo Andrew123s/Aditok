@@ -125,14 +125,8 @@ Uint8List? pack(Uint8List wav) {
   return bytes;
 }
 
-/// What [pack] made, as a recording that every player takes. Null if it is something else, because
-/// it comes from somebody else's device.
-Uint8List? unpack(Uint8List small) {
-  final open = _open(small);
-  if (open == null || open.format != 0x11 || open.channels != 1) return null;
-  if (open.block != _block || open.rate < 8000 || open.rate > 48000) return null;
-  final blocks = open.data.length ~/ _block, count = blocks * _samples;
-  if (blocks == 0) return null;
+/// A WAV file with [count] samples of 16 bits, from byte 44 on. All of them are zero.
+Uint8List silence(int count, int rate) {
   final bytes = Uint8List(44 + count * 2), file = ByteData.sublistView(bytes);
   _word(file, 0, 'RIFF');
   _word(file, 8, 'WAVE');
@@ -143,11 +137,35 @@ Uint8List? unpack(Uint8List small) {
     ..setUint32(16, 16, Endian.little)
     ..setUint16(20, 1, Endian.little)
     ..setUint16(22, 1, Endian.little)
-    ..setUint32(24, open.rate, Endian.little)
-    ..setUint32(28, open.rate * 2, Endian.little)
+    ..setUint32(24, rate, Endian.little)
+    ..setUint32(28, rate * 2, Endian.little)
     ..setUint16(32, 2, Endian.little)
     ..setUint16(34, 16, Endian.little)
     ..setUint32(40, count * 2, Endian.little);
+  return bytes;
+}
+
+/// Two soft tones, for a call that comes in.
+Uint8List chime() {
+  const rate = 16000, each = rate ~/ 2;
+  final bytes = silence(each * 2, rate), file = ByteData.sublistView(bytes);
+  for (var n = 0; n < each * 2; n++) {
+    final t = n % each, tone = n < each ? 659.26 : 523.25;
+    final loud = 9000 * min(1, t / 160) * (1 - t / each);
+    file.setInt16(44 + n * 2, (loud * sin(2 * pi * tone * t / rate)).round(), Endian.little);
+  }
+  return bytes;
+}
+
+/// What [pack] made, as a recording that every player takes. Null if it is something else, because
+/// it comes from somebody else's device.
+Uint8List? unpack(Uint8List small) {
+  final open = _open(small);
+  if (open == null || open.format != 0x11 || open.channels != 1) return null;
+  if (open.block != _block || open.rate < 8000 || open.rate > 48000) return null;
+  final blocks = open.data.length ~/ _block;
+  if (blocks == 0) return null;
+  final bytes = silence(blocks * _samples, open.rate), file = ByteData.sublistView(bytes);
   final data = ByteData.sublistView(open.data), coder = _Coder();
   var to = 44;
   void put(int value) {

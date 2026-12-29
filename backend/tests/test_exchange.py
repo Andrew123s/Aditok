@@ -1,6 +1,10 @@
 """The database functions for the language exchange, called as the app calls them: as `anon`."""
 
-from base64 import b64encode
+import hashlib
+import hmac
+import json
+import time
+from base64 import b64encode, urlsafe_b64decode
 from uuid import uuid4
 
 import psycopg
@@ -45,6 +49,12 @@ class Person:
 
     def hear(self, other, message):
         return self("exchange_hear", other.id, message)
+
+    def ring(self, other, video=False, answer=False):
+        return self("exchange_call", other.id, video, answer)
+
+    def ringing(self, other):
+        return self("exchange_read", other.id, 0)["call"]
 
     def read(self, other, after=0):
         return self("exchange_read", other.id, after).get("messages")
@@ -300,3 +310,102 @@ def test_a_report_keeps_what_the_reported_person_said(chat, boss):
     assert text.endswith(f"reported: Voice message {kept}")
     ben("sync_leave", True)
     assert boss("select count(*) from aditok.evidence") == [(1,)]
+
+
+SECRET = "a-secret-that-is-not-real-0123456789-abcdef"
+
+
+@pytest.fixture
+def livekit(boss):
+    boss(
+        "insert into vault.decrypted_secrets values ('livekit_url', 'wss://x.livekit.cloud '),"
+        " ('livekit_key', 'APIkey'), ('livekit_secret', %s) returning name",
+        SECRET,
+    )
+
+
+def opened(ticket):
+    """What LiveKit reads in a ticket, if the signature is right."""
+
+    def plain(part):
+        return urlsafe_b64decode(part + "=" * (-len(part) % 4))
+
+    head, body, mark = ticket.split(".")
+    right = hmac.new(SECRET.encode(), f"{head}.{body}".encode(), hashlib.sha256).digest()
+    assert plain(mark) == right
+    assert json.loads(plain(head)) == {"alg": "HS256", "typ": "JWT"}
+    return json.loads(plain(body))
+
+
+def test_without_a_key_there_are_no_calls(chat):
+    ada, ben = chat
+    assert ada("exchange_read", ben.id, 0)["calls"] is False
+    assert ada.ring(ben)["error"] == "calls_off"
+
+
+def test_partners_meet_in_one_room(chat, livekit):
+    ada, ben = chat
+    assert ada("exchange_read", ben.id, 0)["calls"] is True
+    assert ada.ringing(ben) is None
+    ring = ada.ring(ben, video=True)
+    assert ring["url"] == "wss://x.livekit.cloud"
+    assert ada.ringing(ben) == {"mine": True, "video": True, "answered": False}
+    assert ben.ringing(ada) == {"mine": False, "video": True, "answered": False}
+    hers, his = opened(ring["ticket"]), opened(ben.ring(ada, answer=True)["ticket"])
+    assert ada.ringing(ben)["answered"] is True
+    assert hers["video"] == his["video"]
+    assert (hers["sub"], his["sub"], hers["iss"]) == (str(ada.id), str(ben.id), "APIkey")
+    assert 60 < hers["exp"] - time.time() <= 121
+    grant = hers["video"]
+    assert grant["roomJoin"] is True and grant["canPublishData"] is False
+    assert grant["canPublishSources"] == ["camera", "microphone"]
+    assert hers["roomConfig"]["maxParticipants"] == 2
+    # The partner sees it later too. The next call has another room.
+    assert [m["text"] for m in ben.read(ada)] == ["Video call"]
+    assert ben("exchange_hang_up", ada.id) == {}
+    assert ada.ringing(ben) is None
+    assert ada.ring(ben, answer=True)["error"] == "call_over"
+    assert opened(ben.ring(ada)["ticket"])["video"]["room"] != grant["room"]
+    # Calling somebody who is calling takes the call.
+    assert ada.ring(ben)["ticket"]
+    assert ada.ringing(ben) == {"mine": False, "video": False, "answered": True}
+
+
+def test_only_partners_can_call(ada, ben, person, livekit):
+    assert ada.ring(ben)["error"] == "partner_gone"
+    ada("exchange_ask", ben.id)
+    assert ada.ring(ben)["error"] == ben.ring(ada)["error"] == "partner_gone"
+    ben("exchange_answer", ada.id, True)
+    ada.ring(ben)
+    cem = person("Cem", ["en"], "de")
+    assert cem.ring(ben, answer=True)["error"] == "partner_gone"
+    cem("exchange_hang_up", ben.id)
+    assert ben.ringing(ada) is not None
+    ben("exchange_answer", ada.id, False)
+    assert ada.ring(ben)["error"] == "partner_gone"
+
+
+def test_whoever_is_stopped_cannot_call_or_be_called(chat, livekit, boss):
+    ada, ben = chat
+    boss("update aditok.account set barred = true where id = %s returning id", ben.id)
+    assert ben.ring(ada)["error"] == "exchange_stopped"
+    assert ada.ring(ben)["error"] == "partner_gone"
+
+
+def test_a_call_does_not_ring_or_last_for_ever(chat, livekit, boss, call):
+    ada, ben = chat
+    ada.ring(ben)
+    boss("update aditok.call set at = at - interval '2 minutes' returning id")
+    assert ben.ringing(ada) is None
+    assert ben.ring(ada, answer=True)["error"] == "call_over"
+    ada.ring(ben)
+    ben.ring(ada, answer=True)
+    boss(
+        "update aditok.call set at = at - interval '20 minutes' where ended_at is null returning 1"
+    )
+    assert ben.ringing(ada)["answered"] is True
+    boss("update aditok.call set answered_at = now() - interval '36 minutes' returning id")
+    assert ben.ringing(ada) is None
+    boss("update aditok.call set at = now() - interval '2 days' returning id")
+    call("awake")
+    assert boss("select count(*) from aditok.call") == [(0,)]
