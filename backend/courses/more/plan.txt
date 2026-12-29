@@ -2325,3 +2325,151 @@ q How does the joiner speak about the cheap table? | Surprisingly fairly | With 
 q What solution do they find? | A simple table now and a good one later | A table without legs, A discount for both tables
 t Describe a skill that you have learned with your hands, or that you have watched someone practise, in about 250 words. Show the mistakes, the patience and the moment when it suddenly worked. Say what machines can take over from it and what they cannot.
 x interview
+
+unit hours | The riddle of time
+w Measuring time | hourglass; sundial; second hand; stopwatch; leap year; millennium; era; time zone; to tick; to elapse; simultaneous; prehistoric
+w Fast and slow | haste; idleness; standstill; slowness; pastime; time pressure; to dawdle; to kill time; to take one's time; to make up for lost time; hectic; unhurried
+w Now and forever | eternity; the here and now; foreboding; foresight; blink of an eye; future generations; to be ahead of one's time; to stand still; bygone; everlasting; finite; timeless
+s Time passes whether one uses it or not.
+s By the time the letter arrived, everything had been decided.
+s Ever since the clock stopped, I have been sleeping better.
+s It will be a long time before we understand that.
+s In ten years nobody will ask about it any more.
+s By then she will have forgotten my name.
+s As long as we are talking, it is not too late.
+s We were just about to leave when the telephone rang.
+s Time heals less than people claim.
+s He killed an hour by counting the windows.
+s An hour can be longer than a year.
+s What is now was once the future.
+s She lives as though there were no tomorrow.
+s If only one could turn the clock back!
+s Sooner or later every clock stops.
+s It is not that we have little time, but that we waste much of it.
+r The slowest experiment | In 1927 a physicist in Brisbane wanted to show his students that things are not always what they seem. Pitch, a black substance that shatters under a hammer like glass, is in truth a liquid. He filled a funnel with it, waited three years, cut the funnel open at the bottom, and waited again. After eight years the first drop fell. By 2014 there had been nine. The man who later looked after the experiment for decades, John Mainstone, never saw one fall. In 1979 it happened on a weekend. In 1988 he went out to fetch himself something to drink, for five minutes. In 2000 he was abroad, but a camera was watching; the camera failed. He died in 2013, a few months before the next drop. One can find that tragic. He himself, it is said, took it with humour, and called the experiment a kind of clock. There is still pitch in the funnel for about a hundred years. Anybody can watch over the internet, at any time, and thousands do. They see a black drop that hangs there and does nothing. It is falling.
+q What was the experiment meant to show? | A seemingly solid substance flows | Glass is really a liquid, Pitch burns very slowly
+q Why did Mr Mainstone miss the drop of 2000? | The technology let him down | He was fetching himself a drink, It was a weekend
+q How does he seem to have taken his bad luck? | With composure | With bitterness, With anger at his colleagues
+q What is the point of the last two sentences? | What looks still is nevertheless moving | The viewers are wasting their lives, The experiment has failed
+r The hour in October | Once a year I am given an hour, and every year I do something foolish with it. In the night at the end of October the clocks are put back, and what was three o'clock is two o'clock again. As a child I believed that somebody kept this hour in a drawer all summer. My grandmother worked nights at the hospital. For her the gift was an hour more work; babies, she said, do not know about it. One night she delivered twins. The first was born at ten to three, the second twenty minutes later, at ten past two. On paper the younger one is the elder. They have been arguing about it for fifty years. Since she died I have been staying up that night. I sit in the kitchen and wait until it is three, and then until it is three again. I had planned to read, to write letters, to think at last. I make tea. I watch the hand. In the second hour, which does not count, I sometimes telephone her old number. It has long been given to somebody else, and nobody answers, because at that hour sensible people sleep. In March they take it away from me again. I have never managed to notice the moment.
+q Why did the grandmother not enjoy the extra hour? | She had to work longer | She slept badly, She did not believe in it
+q Why is the younger twin older on paper? | The clocks were put back in between | The hospital made a mistake, The papers were lost
+q What does the narrator actually do with the hour? | Hardly anything that was planned | Work for the hospital, Write long letters
+q What does the call to the old number express? | Longing for somebody who is gone | Anger about the telephone company, Fear of being alone at night
+h The late clock | Your clock is wrong. I know. By twenty minutes! Twenty-two. Why do you not set it right? It belonged to the previous owner. He was never on time, and now it is a tradition. But this is a railway café. That is why it is important that people do not look at it. I nearly missed my train! Nearly? Well, I still have eighteen minutes. By your watch or by mine? By the railway's. Then you have at least half an hour. How do you work that out? It is the train to Basel. It has been running since 1998, and it has never yet left on time. You cannot run a business like that. We have been open for sixty years. Or eighty? I would have to look at the clock. What do your customers say? The hurried ones complain, and then they order a second coffee. And the others? They have been sitting there since yesterday. Then give me another coffee, too. With pleasure. That will be your third. My second! Oh, that depends on the clock.
+q What does the traveller complain about? | The clock in the café is slow | The coffee is cold, The train has been cancelled
+q How does the owner react to the criticism? | With dry humour | With an apology, With real anger
+q What does the traveller do in the end? | Stay and order again | Run to the platform, Set the clock right
+t Write an essay of about 250 words on the question whether we have too little time or use it badly. Start from a small observation, not from a definition. Consider the opposite view fairly, and end with a picture rather than with a piece of advice.
+x lecture
+
+unit wilds | Into the wilderness
+w Untouched country | gorge; ridge; marsh; heath; clearing; undergrowth; waterfall; moss; tributary; slope; impassable; untouched
+w Tracks in the snow | paw print; den; lynx; antlers; plumage; prey; claw; camouflage; to howl; to hibernate; to stalk; nocturnal
+w Under the open sky | dawn; hoarfrost; gust; drizzle; avalanche; starry sky; compass; campfire; to pitch a tent; to thaw; barren; lush
+s Before us lay a valley that was on no map.
+s Far below, a river glittered.
+s Covered in snow, the trees looked like sleeping animals.
+s The path led along the edge of the forest.
+s The higher we climbed, the quieter we became.
+s There was not a house to be seen far and wide.
+s A stag emerged from the fog.
+s The wind drove the clouds before it.
+s The forest does not need us.
+s It must have been a wolf that left these tracks.
+s Had we turned back earlier, we would have missed the storm.
+s Nobody who has heard this silence ever forgets it.
+s The mountain does not care who climbs it.
+s Whoever gets lost here should stay where he is.
+s Nothing moved except the grass.
+s One protects only what one knows.
+r A square inch of silence | In a rainforest in the north-west of the United States a small red stone lies on a mossy tree trunk. A man put it there in 2005 who had spent his life recording sounds: Gordon Hempton had travelled round the world with his microphones and noticed that there were fewer and fewer places where he could work. Not because there was nothing to hear, on the contrary. Silence, he says, is not the absence of sound but the absence of noise. In the forest one hears drops, wrens, a stag a long way off, one's own coat. His idea was simple. If one succeeded in keeping a single square inch free of human noise, all day long, then that would have to work for many kilometres around, for an aeroplane does not disturb an inch, it disturbs a landscape. So he measured, wrote down every engine, and sent letters to airlines, with a recording of what they had flown over. Some answered politely. A law that would protect the stone does not exist. One can walk there, about five kilometres from the car park. Visitors report that at first they hear nothing at all. Then their own ears. It takes a while, they say, before the forest begins to speak again, as though one had interrupted it.
+q What does Gordon Hempton mean by silence? | A place without human noise | A place without any sound, A place without visitors
+q Why does one square inch protect a whole area? | Noise spreads over a wide distance | The stone is guarded day and night, A law forbids flying there
+q What did he send to the airlines? | Evidence of what they disturbed | Bills for the damage, An invitation to the forest
+q What does the last sentence suggest about people? | They are the ones who disturb | They speak better than animals, They cannot hear well
+r Hut book | The hut stands at two thousand three hundred metres and has a book in which everyone writes something. I look after it in summer, and in the evening, when the guests are asleep, I read. The men write heights and times. The children write that there was soup. An Englishwoman described the sunrise on two pages and at the end crossed everything out except the word orange. I like the entries in which something went wrong. Got lost, found the hut from behind. Boots wet, marriage dry. In August 1974 somebody wrote: tomorrow I shall go over the ridge alone, the weather is holding. No name. Under it, in another hand: he did not arrive. And under that, in a third, years later: yes, I did, I was simply too proud to turn round and tell you. I have often thought about those three lines. For how long did the second one look for him? Up here people like to say that the mountain teaches modesty. I have not noticed that. The mountain teaches nothing. It stands there. But the book lies under the lamp, and sometimes one of them opens it, intending to write something great, reads for a while, and then writes: thank you for the soup.
+q Which entries does the narrator like best? | Those about small failures | Those with exact heights, Those that describe the sunrise
+q What do we learn from the third entry of 1974? | The missing man was alive after all | The search was dangerous, The ridge had been closed
+q What does the narrator think of the saying about the mountain? | It gives the mountain too much credit | It is confirmed every summer, It should stand in the book
+q What makes some guests modest? | Reading what others wrote | The steep path, The simple food
+h The bear | Do not move. Why are you whispering? There is something behind you. What sort of something? Something brown. Is it big? Do you want me to be honest? No. Then it is medium-sized. What does the book say? Which book? The guidebook that you have been carrying for three days! Wait. Page forty. In the event of a black bear, make yourself big. In the event of a brown bear, lie down. And what is this one? It is standing in the shade. Ask it to come into the light! It is eating our bread. The good bread? The one with nuts. That is going too far. Now it is lifting its head. Has it got a collar? Why should a bear have a collar? I mean, it has a collar. And a bell. And there comes a woman with a lead. Good morning! He will not hurt you, he only wants to play. What kind of dog is that? A Newfoundland. He is very shy. He has eaten our breakfast. Oh dear, did it have nuts in it? Yes. Then you should walk ahead of him for the next hour, not behind.
+q What do the hikers think is behind them? | A dangerous wild animal | A lost child, A thief from the village
+q Why is the guidebook of little use? | They cannot tell which kind it is | It is written in another language, It got wet in the rain
+q What turns out in the end? | The animal is a harmless pet | The bear belongs to a zoo, The woman is a ranger
+t Describe a landscape in about 250 words, so exactly that a stranger could recognise it. Use at least three senses and no word such as beautiful or wonderful. Let one small thing happen in it. Do not say what you felt; let the reader notice it.
+x describe
+
+unit elsewhere | Exile and home
+w Having to leave | exile; asylum; smuggler; border crossing; displacement; refugee camp; to expel; to seek refuge; to leave behind; persecuted; uprooted; stateless
+w Arriving | newcomer; outsider; homesickness; host country; naturalisation; language barrier; culture shock; to put down roots; to find one's feet; to blend in; unfamiliar; torn between two worlds
+w What we call home | native soil; threshold; hearth; place of birth; lullaby; wanderlust; reunion; village square; to yearn for; to be rooted in; homely; distant
+s The city where I was born no longer exists.
+s She speaks four languages and is at home in none.
+s He left without turning round.
+s They were forced to sell the house overnight.
+s Nobody leaves home without a reason.
+s All that he had saved was a key.
+s Back home nobody knows me any more.
+s I dream in a language that my children do not understand.
+s Home is where one need not explain oneself.
+s However long I live here, people ask me where I come from.
+s Had it not been for the neighbours, I would have given up.
+s The longer he stayed away, the more beautiful the village became.
+s It is easier to leave a country than to forget it.
+s She returned, only to find that everything had become smaller.
+s One can have two homes, but only one childhood.
+s You take yourself with you wherever you go.
+r A passport from nowhere | At the beginning of the twenties hundreds of thousands of people were living in Europe who, on paper, did not exist. They had fled from the Russian civil war, and in 1921 the new government took away the citizenship of most of those who were abroad. Without a passport one could not cross a border, and without crossing a border one often could not work. In 1922 a man who actually knew more about ice found a solution. Fridtjof Nansen, the polar explorer, was now responsible for refugees at the League of Nations, and he persuaded governments to recognise a simple sheet of paper that belonged to no state. It proved hardly anything except that its holder was somebody. About four hundred and fifty thousand were issued in the end, among others to the painter Chagall, the composer Stravinsky and the writer Nabokov. Nabokov did not thank him for it. The paper, he complained later, was of a sickly green, and officials looked at its holder as though at a criminal on leave. Both are true. It was a humiliation, and it was a rescue. In the same year Nansen received the Nobel Peace Prize. The prize money he gave away, to those in need.
+q Why did these people have no valid papers? | Their state no longer recognised them | They had lost them in flight, They had never applied for any
+q What was new about the document? | No country stood behind it | It was free of charge, It was valid for a lifetime
+q What did Nabokov dislike? | How its holders were treated | That it was too expensive, That it bore a false name
+q How does the author judge the paper? | As degrading and life-saving at once | As a complete success, As a pure formality
+r My mother's telephone voice | My mother has two voices. With one she speaks to us, quickly, in the language of the kitchen. With the other she telephones offices. Then she sits up straight, though nobody can see her, and speaks so correctly that it hurts. As a child I was ashamed of the first voice; today I cannot listen to the second. She has lived here for thirty-eight years. She was a teacher there. Here she cleaned a school, and in the evening, she once told me, she corrected in her head what the children had written on the blackboard. When people praise how well she speaks, she thanks them. Last summer we travelled there, for the first time together. In the market she opened her mouth, and the woman at the fruit stall laughed and asked where she came from. She spoke like an old film, said the woman, so beautifully, nobody says that any more. My mother bought a melon. On the bench she was silent for a long time. Now I have an accent everywhere, she said at last. Then she cut the melon, with the knife that she always has with her, and we ate it as one eats it there, with our hands, and without speaking either of the languages.
+q What does the second voice show? | The effort not to stand out | The joy of telephoning, An illness of the throat
+q What does the detail about the blackboard tell us? | She was still a teacher inside | She did her work carelessly, The children asked her for help
+q Why did the woman at the stall laugh? | The mother spoke in an old-fashioned way | The mother had paid too much, The mother made mistakes
+q What does the scene with the melon suggest? | There is closeness that needs no words | The two have quarrelled, The daughter does not like the country
+h The form | Next, please. Good morning. I need the certificate of residence. Then I need your certificate of registration. For that I need the certificate of residence. That is correct. What is correct? That you need it. Where do you come from? From the next room. I mean originally. From room twelve. Your nationality, please. On which date? How do you mean? The village has not moved, but it has already been in three countries. Then write down the last one. That one does not exist any more. Then the one before it. That one says that it was the other one. Do you have any kind of proof that you exist? I am standing in front of you. That is not provided for on the form. Is there a box for other? There is. Then make a cross there. And what do I write next to it? Write, comes from there, lives here, would like a coffee. We are not allowed to offer coffee. I meant that I would like to invite you to one. That takes three months. What does? No, wait. My break is in ten minutes. Bring the form with you.
+q Why is the visitor stuck? | Each document requires the other | The office is about to close, The form is in the wrong language
+q Why is the question about nationality difficult? | The borders have changed several times | The visitor refuses to answer, The visitor has two passports
+q How does the conversation end? | The official becomes human | The visitor is sent away, The certificate is issued
+t Write about a place that you have left, in about 250 words: a country, a town, a flat or a school. Say what you took with you, what stayed there, and what would be different if you went back. Avoid the word home until the last sentence.
+x story
+
+unit adieu | Farewells and what remains
+w The last goodbye | funeral; coffin; grave; cemetery; wreath; obituary; condolence; grief; to bury; to mourn; bereaved; inconsolable
+w Stepping down | retirement; successor; farewell speech; ovation; life's work; handshake; last act; to hand over; to bow out; to take one's leave; heartfelt; wistful
+w What we leave | estate; heir; posterity; footprint; new beginning; epilogue; to let go; to look back on; to leave traces; to draw a line under; irrevocable; serene
+s It is time to say goodbye.
+s I would like to thank you for everything that you have taught me.
+s We will miss you more than you suspect.
+s May the road be kind to you!
+s Words cannot express what we feel.
+s Nobody who knew her will forget her laugh.
+s He departed this life after a long illness.
+s Let us not be sad that it is over.
+s She left her books to the library.
+s All that remains of him is a coat.
+s What we do not say now will remain unsaid.
+s Were he still alive, he would laugh at us.
+s An ending is sometimes a beginning that nobody has noticed yet.
+s In the end it was the small things that counted.
+s The later the hour, the longer the goodbyes.
+s And with that, everything has been said.
+r The candles | In 1772 Prince Nikolaus Esterházy stayed at his summer palace longer than usual. He liked it there; it was brand new and very large, and it lay in the middle of a swamp. His musicians liked it less. Their wives and children had had to stay behind in Eisenstadt, a day's journey away, and the autumn was wearing on. One does not tell a prince that he should go home. So they turned to their conductor, and he, so the story goes, wrote a symphony. It begins stormily, in a key that hardly anybody used. The real thing comes at the end. The finale races along, breaks off, and there follows, quite against the rules, something slow. And then one after another stops. The first oboe and the second horn have a little solo, put out the candles on their stands, take their instruments and go. The bassoon goes, the double bass, the cellos. In the end two violins are still playing, very quietly, one of them the composer himself. Then it is dark. The prince is said to have understood at once. The next day the court set off. Whether it happened exactly like that, nobody can prove. But the notes are there, and in them it says who stops when. Joseph Haydn never had to say a word. It may be the politest strike in history.
+q What did the musicians want? | To return to their families | To be paid better, To play more modern music
+q Why did they not say so openly? | Their position did not allow it | The prince was ill, They did not agree among themselves
+q What is unusual about the end of the work? | The players leave one by one | It becomes louder and louder, The audience joins in
+q Why does the author speak of a strike? | They stopped work in order to achieve something | They had broken their instruments, They were dismissed afterwards
+r Clearing out | We had taken three days off to clear out my father's flat, and we needed eleven. My brother was in favour of throwing away. I was in favour of coffee. There were forty-one jars of screws, sorted, labelled in his small capital letters. There was a box on which it said: string, too short to use. We laughed until my brother had to go out on to the balcony. On the fifth day we found the letters. They were addressed to us, one for each year, always dated the thirty-first of December, and not one had been sent. In them it did not say that he loved us. It said that the boiler had to be serviced, that my handwriting was improving, that my brother should not drive so fast. In the letter from the year when I did not telephone he had written: all quiet here. Nothing else. My brother read it twice and put it in his jacket. I let him. We gave the screws to a neighbour, who wept. We argued about nothing, not even about the clock. On the last evening the rooms were so empty that our steps answered. Is that everything, asked my brother, with the key in his hand. I went through once more. Then I took the box with the string.
+q How do brother and narrator differ at first? | One wants to be quick and the other lingers | One is sad and the other is glad, One wants money and the other does not
+q How did the father show his affection? | Indirectly by caring about practical things | In long declarations of love, With expensive presents
+q What does the brother recognise in the short letter? | How lonely that year must have been | That the letter was not meant for him, That their father had been ill
+q Why does the narrator take the box? | Because of what it says about the father | Because string is always useful, Because the box is valuable
+h The farewell speech | So, forty years. Forty-one. I have prepared a few words. Please do not. It is only four pages. Four pages! What does it say? That you were always punctual. That is not true. That you were never ill. In 2003 I was in Italy. And that you leave a gap that nobody can fill. Who is taking over my desk? Nobody. We are putting the printer there. You see? Then say that. What? That I am being replaced by a printer. That is at least funny. People will want to cry. Then they should fill in my expense forms. What would you like to hear, then? Honestly? Honestly. That somebody knows where the key to the archive is. Where is it? You see, that is my speech. You must tell us! Under the plant in the corridor. Which plant? It died in 1996. I have been watering the key ever since. I shall write that down. Leave out the rest. All of it? You may keep the sentence with the gap. Because it is true? Because my wife is sitting in the front row. And afterwards? Afterwards there is cake, and I am going to go very quickly, before anybody asks how the printer works.
+q What does the retiring person think of the speech? | It is full of empty phrases | It is much too short, It reveals too much
+q What does the story about the key show? | How much knowledge one person takes along | How badly the plants are kept, How strict the archive is
+q Why may the sentence about the gap stay? | It is meant for somebody at home | It is the funniest one, It mentions the printer
+t Write a farewell speech of about 250 words for somebody who is leaving, real or invented. Tell one small, exact story instead of listing virtues. Avoid every phrase that would fit anybody else. End with a sentence that one can say with a glass in one's hand.
+x speech

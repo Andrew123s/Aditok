@@ -1322,3 +1322,95 @@ s What | That, Which | The thing which: what.
 s guides | guide, guiding | It follows hand: the hand that guides.
 s older | old, oldest | The pair is the older … the better.
 s doing | do, done | After worth: worth doing.
+
+u hours
+w hourglass/hourglasses; sundial/sundials; second hand/second hands; stopwatch/stopwatches; leap year/leap years; millennium/millennia; era/eras; time zone/time zones; to tick; to elapse; simultaneous; prehistoric
+w haste; idleness; standstill; slowness; pastime/pastimes; time pressure; to dawdle; to kill time; to take one's time; to make up for lost time; hectic; unhurried
+w eternity/eternities; the here and now; foreboding/forebodings; foresight; blink of an eye; future generations; to be ahead of one's time; to stand still; bygone; everlasting; finite; timeless
+g Before, after and until | Whether … or not leaves both ways open. Ever since says that it still goes on. By the time puts one past before another, and by then looks back from the future. Be about to marks the very last moment.
+s whether | if, unless | With or not after it: whether … or not.
+s been | be, being | It had been done to it: had been decided.
+s since | until, for | It began then and still goes on: ever since.
+s before | after, since | Earlier than: before.
+s any | some, no | With a no at the front: any more.
+s forgotten | forgot, forget | The third form after will have: forgotten.
+s long | soon, far | On this condition: as long as.
+s about | near, around | On the point of doing it: about to.
+g Time as a person | Time heals, flies and can be killed. As though there were and if only one could are unreal wishes. It is not that …, but that corrects a complaint.
+s less | fewer, least | Not so much, with than: less than.
+s counting | count, counted | After by, the way it is done: by counting.
+s longer | long, longest | Compared with a year: longer than.
+s once | ones, one | At some time in the past: once.
+s were | is, be | Not real, after as though: there were.
+s only | just, simply | A wish: if only.
+s later | late, latest | A fixed pair: sooner or later.
+s but | and, or | Not this but that: not that … but that.
+
+u wilds
+w gorge/gorges; ridge/ridges; marsh/marshes; heath/heaths; clearing/clearings; undergrowth; waterfall/waterfalls; moss/mosses; tributary/tributaries; slope/slopes; impassable; untouched
+w paw print/paw prints; den/dens; lynx/lynxes; antlers; plumage; prey; claw/claws; camouflage; to howl; to hibernate; to stalk; nocturnal
+w dawn/dawns; hoarfrost; gust/gusts; drizzle; avalanche/avalanches; starry sky/starry skies; compass/compasses; campfire/campfires; to pitch a tent; to thaw; barren; lush
+g Describing a landscape | The place may come first, and then the verb stands before its subject: before us lay a valley. Covered in snow hangs a picture on the noun. Far and wide and the … the widen the view.
+s lay | laid, lied | The past of to lie: lay.
+s below | under, beneath | Down there, without a noun: far below.
+s Covered | Covering, Cover | It had been done to them: covered.
+s along | among, across | Following the edge: along.
+s higher | high, highest | The pair is the higher … the quieter.
+s seen | saw, see | One could see it: to be seen.
+s emerged | merged, submerged | It came into view: emerged.
+s drove | drive, driven | The past of to drive: drove.
+g Without us | It must have been is a firm guess. Had we turned back leaves out if. Whoever and only what state rules, and except names the only exception.
+s need | needs, needed | After does not, the plain form: need.
+s must | can, shall | A firm guess about the past: must have been.
+s Had | Have, If | If we had, turned round: had we turned.
+s Nobody | Somebody, Anybody | Not one person: nobody.
+s climbs | climb, climbing | It follows who: who climbs it.
+s Whoever | Whatever, Whomever | Anybody who: whoever.
+s except | accept, expect | With one exception: except.
+s what | that, which | The thing which: what.
+
+u elsewhere
+w exile/exiles; asylum; smuggler/smugglers; border crossing/border crossings; displacement/displacements; refugee camp/refugee camps; to expel; to seek refuge; to leave behind; persecuted; uprooted; stateless
+w newcomer/newcomers; outsider/outsiders; homesickness; host country/host countries; naturalisation/naturalisations; language barrier/language barriers; culture shock/culture shocks; to put down roots; to find one's feet; to blend in; unfamiliar; torn between two worlds
+w native soil; threshold/thresholds; hearth/hearths; place of birth/places of birth; lullaby/lullabies; wanderlust; reunion/reunions; village square/village squares; to yearn for; to be rooted in; homely; distant
+g Here and there | The city where … hangs the place on a noun. Without turning says what one does not do. All that gathers everything, and forced to is followed by the plain form.
+s where | which, there | The place in which: where.
+s none | no, nobody | Not one of them, on its own: none.
+s turning | turn, turned | After without: turning.
+s forced | force, forcing | They had to: were forced to.
+s leaves | leave, leaving | After nobody, with s: leaves.
+s All | Every, Whole | Everything that: all that.
+s knows | know, knowing | After nobody, with s: knows.
+s understand | understands, understood | It follows children, after do not: understand.
+g What home is | Home is where … gives a definition. However long gives way and holds on. Had it not been for is unreal; only to find tells what came of it.
+s where | when, which | The place at which: where.
+s However | Whatever, Although | Before long: however long.
+s Had | If, Has | If it had not been for, turned round: had it not been for.
+s stayed | stay, stays | It was then: stayed.
+s easier | easy, easily | Compared with the other: easier than.
+s only | just, but | It turned out so: only to find.
+s childhood | childish, children | The time of being a child: childhood.
+s wherever | whatever, somewhere | To any place at all: wherever.
+
+u adieu
+w funeral/funerals; coffin/coffins; grave/graves; cemetery/cemeteries; wreath/wreaths; obituary/obituaries; condolence/condolences; grief; to bury; to mourn; bereaved; inconsolable
+w retirement/retirements; successor/successors; farewell speech/farewell speeches; ovation/ovations; life's work; handshake/handshakes; last act/last acts; to hand over; to bow out; to take one's leave; heartfelt; wistful
+w estate/estates; heir/heirs; posterity; footprint/footprints; new beginning/new beginnings; epilogue/epilogues; to let go; to look back on; to leave traces; to draw a line under; irrevocable; serene
+g Saying goodbye | May at the front names a solemn wish, and let us invites everybody. To depart this life is said gently in obituaries. More than you suspect compares with a whole clause.
+s say | tell, speak | One does this with goodbye: say.
+s taught | teach, learned | What a teacher has done: taught.
+s miss | lose, fail | To be sad that somebody is not there: miss.
+s May | Might, Can | A solemn wish at the front: may.
+s express | expresses, press | To put into words: express.
+s knew | knows, know | It was then: knew.
+s departed | parted, left | Said gently of a death: departed this life.
+s Let | Leave, Lets | An invitation to all: let us.
+g What remains | All that remains and what we do not say point at a remainder. Were he leaves out if. It was … that picks something out, and with that closes a text.
+s left | leaved, let | The past of to leave: left.
+s remains | remain, remaining | It follows all that, one thing: remains.
+s unsaid | unspeaking, saying | Not put into words: unsaid.
+s Were | Was, If | If he were, turned round: were he.
+s yet | still, already | Not up to now: nobody … yet.
+s counted | count, accounted | They mattered: counted.
+s later | late, latest | The pair is the later … the longer.
+s with | by, for | To close: with that.
