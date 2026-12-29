@@ -17,6 +17,11 @@ const _own = ExamStyle(
       'There is no exam that everyone takes in this language, so the parts follow the usual four.',
 );
 
+ExamStyle _above(String exam, String top) => ExamStyle(
+  'General exam',
+  note: 'The $exam ends at $top, so there is no usual exam for this level.',
+);
+
 /// The exam that fits a level. Where an exam has levels of its own, the pair is a rough one.
 ExamStyle examFor(String language, String level) {
   final high = const {'C1', 'C2'}.contains(level), low = const {'Pre-A1', 'A1'}.contains(level);
@@ -27,7 +32,7 @@ ExamStyle examFor(String language, String level) {
     'fr' => ExamStyle('${high ? 'DALF' : 'DELF'} $cefr'),
     'es' => ExamStyle('DELE $cefr'),
     'it' => ExamStyle('CILS $cefr'),
-    'cs' => ExamStyle('Czech Language Certificate Exam (CCE) $cefr'),
+    'cs' => n > 5 ? _above('CCE', 'C1') : ExamStyle('Czech Language Certificate Exam (CCE) $cefr'),
     'en' => ExamStyle(
       n >= 3 ? 'IELTS Academic' : 'Cambridge English $cefr',
       note: 'The parts are much the same in TOEFL and the Cambridge exams.',
@@ -36,9 +41,15 @@ ExamStyle examFor(String language, String level) {
       'Celpe-Bras',
       note: 'One exam for every level from intermediate up. The result says which one you reached.',
     ),
-    'nl' => ExamStyle(n >= 4 ? 'Staatsexamen Nt2, Programma II' : 'Staatsexamen Nt2, Programma I'),
+    'nl' => switch (n) {
+      6 => _above('CNaVT', 'C1'),
+      5 => const ExamStyle('CNaVT Educatief Professioneel'),
+      4 => const ExamStyle('Staatsexamen Nt2, Programma II'),
+      _ => const ExamStyle('Staatsexamen Nt2, Programma I'),
+    },
     'ru' => ExamStyle('TORFL (TRKI) near $cefr'),
-    'tr' => const ExamStyle('Türkçe Yeterlik Sınavı (TYS)'),
+    'tr' => n > 5 ? _above('TYS', 'C1') : const ExamStyle('Türkçe Yeterlik Sınavı (TYS)'),
+    'ja' when n > 5 => _above('JLPT', 'N1'),
     'ja' => ExamStyle(
       'JLPT N${(6 - n).clamp(1, 5)}',
       writes: false,
@@ -54,7 +65,7 @@ ExamStyle examFor(String language, String level) {
           : 'Speaking is a separate test, TOPIK Speaking.',
     ),
     'zh' => ExamStyle(
-      const ['HSK 1 and 2', 'HSK 3', 'HSK 4', 'HSK 5 and 6', 'HSK 7', 'HSK 8 and 9'][n - 1],
+      const ['HSK 1 and 2', 'HSK 3', 'HSK 4', 'HSK 5 and 6', 'HSK 7 to 9', 'HSK 7 to 9'][n - 1],
       writes: n >= 2,
       speaks: n >= 2,
       note: n >= 2 ? '' : 'The new HSK tests speaking from HSK 3 on.',

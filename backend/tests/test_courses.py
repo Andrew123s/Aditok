@@ -108,19 +108,21 @@ def test_other_scripts_can_be_read_in_latin_letters(code, text, latin):
     assert readings(code)(text)["latin"].lower() == latin
 
 
-def test_every_language_has_a_practice_exam_at_b1():
+def test_every_language_has_practice_exams_from_b1_up():
     parts = {"reading", "listening"}
     for code in LANGUAGES:
         base = "sw" if code == "en" else None
         course = german() if code == "de" else build(code, base)
-        [exam] = [x for x in course["mocks"] if x["cefr"] == "B1"]
-        keys = {part["key"] for part in exam["parts"]}
-        assert parts <= keys <= parts | {"language"}, code
         assert not check(course), code
-        for part in exam["parts"]:
-            assert len(part["activities"]) >= 9, (code, part["key"])
-        # The JLPT is the only one that asks for neither.
-        assert bool(exam["tasks"]) == (code != "ja"), code
+        assert [x["cefr"] for x in course["mocks"]] == ["B1", "B2", "C1", "C2"], code
+        for exam in course["mocks"]:
+            keys = {part["key"] for part in exam["parts"]}
+            assert parts <= keys <= parts | {"language"}, code
+            for part in exam["parts"]:
+                least = 8 if part["key"] == "language" else 9
+                assert len(part["activities"]) >= least, (code, exam["cefr"], part["key"])
+            # The JLPT is the only one that asks for neither.
+            assert bool(exam["tasks"]) == (not exam["name"].startswith("JLPT")), code
 
 
 def test_the_deeper_english_lessons_have_their_meanings_from_the_other_language():

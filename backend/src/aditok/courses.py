@@ -12,6 +12,7 @@ import json
 import re
 import sys
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -567,19 +568,28 @@ def change(old: Any, new: Any) -> Any:
     return [new]
 
 
+def _made(which: tuple[str, str | None]) -> tuple[dict[str, Any], dict[str, Any], list[str]]:
+    """One course, the form it is written in, and what is wrong with it."""
+    code, base = which
+    try:
+        course = german() if code == "de" else build(code, base)
+    except ValueError as error:
+        return {}, {}, [str(error)]
+    wrong = [f"{course['key']}: {p}" for p in check(course)]
+    return course, packed(course, scenes(code, base)), wrong
+
+
 def main() -> None:
     problems: list[str] = []
     first: tuple[str, Any] | None = None
     out = None if sys.argv[1:] == ["--check"] else Path(sys.argv[1])
     listed = []
-    for code, base in every():
-        try:
-            course = german() if code == "de" else build(code, base)
-        except ValueError as error:
-            problems.append(str(error))
+    with ProcessPoolExecutor() as pool:
+        made = list(pool.map(_made, every()))
+    for (code, base), (course, written, wrong) in zip(every(), made, strict=True):
+        problems += wrong
+        if not course:
             continue
-        problems += [f"{course['key']}: {p}" for p in check(course)]
-        written: dict[str, Any] = packed(course, scenes(code, base))
         known = {s["key"] for s in written["scenes"]}
         problems += [
             f"{course['key']}/{u['key']}: there is no scene {u['scene']!r}"
