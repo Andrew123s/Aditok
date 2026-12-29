@@ -1,0 +1,791 @@
+# What every course teaches, in English. One file per language says the same things in its own words,
+# in the same order. aditok.courses joins the two and builds lessons and exercises.
+#
+# level  Pre-A1 to C2
+# unit   key | title
+# w      picture English; picture English
+# s      a sentence
+# r, h   title | text to read or to hear       ({L} is the language of the course)
+# q      question | right answer | wrong answers
+# t      writing task
+# x      key of the conversation that fits
+
+level Pre-A1
+
+unit hello | Say hello
+w 👋 hello; 👋 goodbye; 🙏 thank you; 🙂 please; ✅ yes; ❌ no; 🌅 good morning; 🌙 good night
+s Good morning, Anna!
+s Yes, please.
+s No, thank you.
+s Goodbye, see you tomorrow!
+
+unit iam | You and I
+w 🙋 I; 👉 you; 👩 woman; 👨 man; 🧒 child; 👫 friend; 🏷️ name; ❓ what
+s I am Anna.
+s Are you Paul?
+s This is my friend.
+s What is your name?
+
+unit count | Count to ten
+w 1️⃣ one; 2️⃣ two; 3️⃣ three; 4️⃣ four; 5️⃣ five; 6️⃣ six; 7️⃣ seven; 8️⃣ eight; 9️⃣ nine; 🔟 ten
+s I have two children.
+s Three coffees, please.
+s How much is it?
+s It costs five euros.
+
+unit things | Things around you
+w 💧 water; ☕ coffee; 🍞 bread; 🏠 house; 🚗 car; 📖 book; 🔴 red; 🔵 blue; 🐘 big; 🐭 small
+s This is a book.
+s The house is big.
+s The car is red.
+s I would like some water, please.
+
+level A1
+
+unit introduce | Introduce yourself
+w 🌍 country; 🏙️ city; 💬 language; 🗣️ to speak; 🏡 to live; 🎂 year; 📱 phone; 🏠 address; 👵 old; 🌱 young; 📍 here; 🤏 a little
+s I live in Berlin.
+s You speak very well.
+s He comes from Spain.
+s Where do you live?
+s We are from England.
+s I am thirty years old.
+r A new student | Hello! My name is Lena and I come from Poland. I live here now. I speak Polish, English and a little {L}. My friend's name is Paul. He is twenty years old.
+q Where does Lena come from? | Poland | England, Spain
+q Which language does Lena speak only a little? | {L} | Polish, English
+q Who is Paul? | Her friend | Her teacher, Her brother
+h Two people meet | Good morning! I am Tom. What is your name? My name is Sara. Where do you come from, Sara? I come from Italy, but I live in Berlin.
+q Where is Sara from? | Italy | Spain, England
+q Where does Sara live? | In Berlin | In Rome, In London
+t Introduce yourself in three sentences: your name, where you come from and where you live.
+x meet
+
+unit family | Talk about your family
+w 👪 family; 👦 brother; 👧 sister; 👩‍🦰 mother; 🧔 father; 👴 grandfather; 👵 grandmother; 👦 son; 👧 daughter; 🐶 dog; 🐱 cat; 💍 married
+s I have a brother and a sister.
+s She has a daughter.
+s My father is very nice.
+s He does not have a dog.
+s Do you have a cat?
+s My parents live in Rome.
+r Jonas and his family | My name is Jonas. My family is big. I have two brothers and a sister. My sister's name is Mia and she is married. She has a son. My parents have a dog, but they do not have a cat.
+q How many brothers does Jonas have? | Two | One, Three
+q What does Mia have? | A son | A daughter, A dog
+q Which animal do his parents have? | A dog | A cat, None
+h A family photo | This is my mother. Her name is Karin. And this is my brother Felix. He is twenty years old. I do not have a sister, but I have a cat.
+q Who is Karin? | The speaker's mother | The speaker's sister, The speaker's cat
+q How old is Felix? | Twenty | Twelve, Thirty
+t Describe your family in three or four sentences.
+x family
+
+unit home | My home
+w 🏢 flat; 🚪 room; 🍳 kitchen; 🛁 bathroom; 🛏️ bed; 🪑 chair; 🍽️ table; 💡 lamp; 🪟 window; 🌳 garden; ✨ new; 💶 expensive
+s The table is new.
+s The kitchen is small.
+s The room has two windows.
+s Where is the bathroom?
+s The lamp is on the table.
+s Our flat does not have a garden.
+r Flat to rent | The flat has two rooms, a kitchen and a bathroom. The bathroom is small, but the kitchen is big and new. There is a garden. The flat is not expensive.
+q How many rooms does the flat have? | Two | Three, One
+q What is small? | The bathroom | The kitchen, The garden
+q What does the text say about the price? | It is not expensive | It is expensive, It is not mentioned
+h My new room | My room is small but beautiful. I have a bed, a table and two chairs. The lamp is new. The window is very big.
+q How many chairs are there? | Two | One, Three
+q What is very big? | The window | The bed, The table
+t Describe your home or your room in three or four sentences.
+x flat
+
+unit food | Food and drink
+w 🧀 cheese; 🍎 apple; 🥚 egg; 🥛 milk; 🍵 tea; 🍲 soup; 🍰 cake; 🥩 meat; 🧾 bill; 🍴 to eat; 🥤 to drink; 😋 good, tasty
+s I would like a coffee, please.
+s I do not eat meat.
+s Do you drink tea?
+s The apples cost two euros.
+s The soup is very good.
+s The bill, please!
+r Shopping | Ben is cooking soup today. He needs milk and cheese. He still has bread at home, but he has no eggs. In the supermarket the cheese costs three euros. Ben also buys a cake.
+q What is Ben cooking? | Soup | Cake, Meat
+q What does he still have at home? | Bread | Eggs, Cheese
+q How much is the cheese? | Three euros | Two euros, Four euros
+h In the café | Good morning, what would you like? I would like a tea and a cake, please. With milk? No, thank you. That is five euros.
+q What does the guest drink? | Tea without milk | Tea with milk, Coffee
+q How much does it cost? | Five euros | Four euros, Nine euros
+t Write what you like to eat and drink, and what you do not like. Three or four sentences.
+x cafe
+
+unit time | My day
+w ⏰ clock; ☀️ day; 🌇 evening; 📆 week; 🎉 weekend; 🥐 breakfast; 👉 today; ⏭️ tomorrow; 🛌 to sleep; 🥱 to get up; 💼 to work; 🐢 late
+s I get up at seven o'clock.
+s What time is it?
+s I work on Monday.
+s In the evening I read a book.
+s She sleeps until ten o'clock.
+s I am not working today.
+r Nina's Monday | On Monday Nina gets up at six o'clock. She drinks coffee, but she does not eat breakfast. She works until five o'clock. In the evening she cooks and reads a book. She sleeps at eleven o'clock.
+q When does Nina get up? | At six | At five, At eleven
+q What does she not have in the morning? | Breakfast | Coffee, Work
+q What does she do in the evening? | She cooks and reads | She works, She sleeps until ten
+h Making a plan | Do you have time on Saturday? No, I work on Saturday. And on Sunday? Yes, on Sunday I have time. Good, at three o'clock in the café.
+q On which day do they meet? | Sunday | Saturday, Monday
+q At what time? | At three | At two, At four
+t Describe a normal day: when you get up, what you do and when you go to bed. Four sentences.
+x plan
+
+unit freetime | Free time
+w ⚽ football; 🎵 music; 🎬 film; 🎸 guitar; 🏊 to swim; 💃 to dance; 👨‍🍳 to cook; 📚 to read; 🎮 to play; 🚲 bicycle; 😴 boring; 🤩 great
+s I can swim well.
+s Can you play the guitar?
+s He wants to go to the cinema.
+s I like playing football.
+s We listen to music in the evening.
+s The film is not boring.
+r Tim's weekend | On Saturday Tim plays football. In the evening he wants to dance, but he cannot dance well. On Sunday he reads a book or cooks with friends. He does not like museums. They are boring.
+q What does Tim do on Saturday? | He plays football | He reads, He cooks
+q What can he not do well? | Dance | Cook, Read
+q What does he find boring? | Museums | Books, Films
+h What shall we do? | Do you want to go to the cinema today? No, I want to swim. I cannot swim. Then we can cook together!
+q What do they decide to do? | Cook together | Go to the cinema, Go swimming
+q What can one of them not do? | Swim | Cook, Read
+t Write about your free time: what you like doing, what you can do well and what you find boring.
+x hobbies
+
+unit city | In the city
+w 🚉 station; 🏦 bank; 🏥 hospital; 🌲 park; 💊 pharmacy; 🏫 school; 🏨 hotel; 🌉 bridge; ⬅️ left; ➡️ right; ⬆️ straight on; 🔭 far
+s Where is the station?
+s Go straight on, please.
+s The bank is on the left.
+s There is a park here.
+s Is the hotel far from here?
+s Sorry, I do not understand.
+r Our street | In our street there is a school, a bank and a park. The pharmacy is on the left, the hotel is on the right. The station is not far: go straight on for ten minutes. There is no hospital here.
+q What is on the right? | The hotel | The pharmacy, The bank
+q How do you get to the station? | Ten minutes straight on | Two minutes left, By bus
+q What is not there? | A hospital | A school, A park
+h Asking the way | Excuse me, where is the bank? Go straight on and then left. Is it far? No, only five minutes. Thank you!
+q What is the person looking for? | The bank | The hotel, The station
+q How far is it? | Five minutes | Ten minutes, Nine minutes
+t A friend visits you. Write what there is near your home, and how to get to one place.
+x directions
+
+unit travel | Travel
+w 🚆 train; 🚌 bus; ✈️ plane; 🎫 ticket; 🧳 suitcase; 🛂 passport; 🏖️ holiday; 🌊 sea; ⛰️ mountain; 🌧️ rain; 🐇 fast; 🥶 cold
+s I go to work by train.
+s We are flying to Rome tomorrow.
+s When does the bus leave?
+s A ticket to Berlin, please.
+s My suitcase is too big.
+s It is cold in winter.
+r A postcard | Dear Grandma, we are in Italy by the sea. The water is warm, but today it is cold and there is rain. Tomorrow we are going to Rome by bus. On Friday we are flying home. Emma
+q How is the weather today? | Cold and rainy | Warm and sunny, Snowy
+q How do they get to Rome? | By bus | By train, By plane
+q When do they fly home? | On Friday | Tomorrow, On Sunday
+h At the station | When does the train to Berlin leave? At ten o'clock. How much is a ticket? Thirty euros. Is the train fast? Yes, only two hours.
+q When does the train leave? | At ten | At two, At three
+q How long does the trip take? | Two hours | Ten hours, Three hours
+t Write a postcard to a friend: where you are, how the weather is and what you are doing tomorrow.
+x ticket
+
+unit health | Health
+w 🤕 head; 🦵 leg; 💪 arm; ✋ hand; 👁️ eye; 🦷 tooth; 🧑‍⚕️ doctor; 🤒 fever; 💊 medicine; 📋 appointment; 🤢 ill; 🥴 tired
+s I have a fever.
+s My head hurts.
+s You must go to the doctor.
+s He has to stay in bed.
+s May I sit here?
+s I need an appointment.
+r A message to work | Good morning, Ms Weber. I am ill. I have a fever and my head hurts. I have an appointment with the doctor at eleven o'clock. I cannot work today. Ali
+q Why does Ali write? | He is ill and cannot work | He is late, He wants a holiday
+q What hurts? | His head | His arm, His leg
+q When is his appointment? | At eleven | At ten, Tomorrow
+h At the doctor's | What is wrong? My arm hurts. Since when? For three days. Do you have a fever? No. Good. Take this medicine twice a day.
+q What hurts? | The arm | The head, The tooth
+q How often must the person take the medicine? | Twice a day | Three times a day, Once a day
+t You are ill and cannot come to class. Write a short message to your teacher and say why.
+x doctor
+
+unit work | Work and study
+w 💼 work; 🏢 office; 🧑‍🏫 teacher; 🎓 university; 🧑‍🎓 student; 💻 computer; 👥 colleague; 💰 money; 📝 exam; 🧠 to learn; 📞 to call; ⏸️ break
+s I am learning because I want to work here.
+s She works in an office.
+s What is your job?
+s He is a teacher.
+s I will call you tomorrow.
+s My computer does not work.
+r Two jobs | Samira is a student. At the weekend she works in a café because she needs money. The work is not boring because her colleagues are nice. On Thursday she has an exam.
+q Why does Samira work? | She needs money | She is bored, She wants to be a cook
+q When does she work? | At the weekend | On Thursday, Every evening
+q What does she think of her colleagues? | They are nice | They are boring, They are new
+h First day | Good morning, I am the new colleague. Welcome! This is your office and this is your computer. When do we have a break? At twelve o'clock.
+q Who is speaking first? | A new colleague | A customer, A teacher
+q When is the break? | At twelve | At two, At one
+t Write about your work or your studies, or the job you want. Say why.
+x firstday
+
+unit past | What I did
+w ⏪ yesterday; 🗓️ last week; 🎁 present; 🍕 pizza; ❄️ snow; 📷 photo; 🛍️ to buy; 👀 to see; 🚶 to go; 🧑‍🤝‍🧑 to meet; 🏛️ museum; 🌙 night
+s I ate pizza yesterday.
+s We went home.
+s Did you see the film?
+s She bought a present.
+s What did you do at the weekend?
+s I did not work last week.
+r Yesterday | Yesterday Oskar got up at ten o'clock. He ate bread and drank coffee. Then he went to the city and bought a present. In the evening he watched a film with friends.
+q When did Oskar get up? | At ten | At eight, At two
+q What did he buy? | A present | Bread, A film
+q What did he do in the evening? | He watched a film | He cooked, He worked
+h After the weekend | What did you do on Saturday? I went to Rome. Great! And what did you do there? I went to a museum and took many photos.
+q Where did the person go? | To Rome | To Berlin, To the sea
+q What did the person do there? | Took many photos | Bought presents, Played football
+t Write four sentences about what you did yesterday.
+x weekend
+
+level A2
+
+unit compare | Compare things
+w cheap; heavy; light; quiet; loud; comfortable; price; size; quality; to choose
+s This flat is cheaper than the old one.
+s The train is faster than the bus.
+s This is the best restaurant in the city.
+s The red bag is as heavy as the blue one.
+s Which one do you like better?
+s The new office is quieter but smaller.
+r Two flats | We looked at two flats today. The first is cheaper and closer to the station, but the street is very loud. The second is bigger and quieter, but it costs a hundred euros more. My wife likes the second one better. I think quiet is more important than money, so we will take it.
+q What is the problem with the first flat? | The street is loud | It is too expensive, It is far from the station
+q How much more does the second flat cost? | A hundred euros | Two hundred euros, Ten euros
+q Which flat do they take? | The second | The first, Neither
+h In a shop | Do you have this jacket in a bigger size? Yes, but only in black. Is it as warm as the red one? It is even warmer, and it is cheaper today. Then I will take it.
+q What does the customer want? | A bigger size | A smaller size, Another colour
+q What is special about the black jacket? | It is warmer and cheaper | It is lighter, It is newer
+t Compare two places you know. Say which one you like better and why. Five sentences.
+x clothes
+
+unit childhood | When I was a child
+w childhood; village; neighbour; toy; holidays; memory; to remember; always; often; never
+s When I was a child, I lived in a village.
+s We often played in the garden.
+s My grandmother always told us stories.
+s I never wanted to go to bed.
+s One day we lost our dog.
+s Do you remember our old neighbour?
+r The summer of the dog | When I was eight, we spent every summer with my grandparents in a small village. We swam in the river and played outside until it was dark. One day our dog ran away. We looked for him the whole night. In the morning he was sitting in front of the door and was hungry.
+q Where did the writer spend the summers? | With the grandparents | By the sea, In the city
+q What happened one day? | The dog ran away | The writer got lost, Someone stole the dog
+q Where was the dog in the morning? | In front of the door | In the river, With a neighbour
+h An old photo | Who is this in the photo? That is me when I was five. We had a big house then. And who is the man? That was our neighbour. He always gave us apples.
+q How old was the speaker in the photo? | Five | Eight, Nine
+q What did the neighbour give them? | Apples | Toys, Cakes
+t Write about a memory from your childhood. Five or six sentences.
+x story
+
+unit plans | Plans and promises
+w plan; idea; party; invitation; to invite; to bring; to forget; maybe; soon; next year
+s Next year I am going to learn to drive.
+s I think it will rain tomorrow.
+s I have not decided yet.
+s I will bring something to drink.
+s When I have time, I will visit you.
+s Would you like to come to my party?
+r An invitation | Hi Maria, on Saturday I am going to celebrate my birthday, and I would like to invite you. We will start at seven at my place. Leo will cook and Nina will bring music. You do not have to bring a present, but maybe you can make a salad. If the weather is good, we will eat in the garden. Please write to me by Thursday. Jan
+q What is Jan celebrating? | His birthday | A new flat, An exam
+q What can Maria bring? | A salad | Music, A present
+q When will they eat outside? | If the weather is good | In any case, After ten
+h A phone call | Hi, it's Jan. Are you coming on Saturday? I would love to, but I have to work until eight. No problem, come later. Can I bring my sister? Of course!
+q Why will the caller's friend be late? | Work | The train, Illness
+q Who else is coming? | Her sister | Her brother, Her boss
+t Invite a friend to something you are planning. Say when, where and what to bring.
+x invite
+
+unit advice | Rules and advice
+w rule; problem; advice; health; stress; sport; vegetables; to smoke; to try; dangerous
+s You should drink more water.
+s You must not smoke here.
+s You do not have to wait.
+s Try to sleep eight hours.
+s If you are tired, take a break.
+s It is important to eat vegetables.
+r Ask Dr Lind | I have a new job and I am always tired. In the evening I look at my phone for hours, and then I cannot sleep. What should I do? Dr Lind answers: You should put the phone in another room an hour before you go to bed. Try to get up at the same time every day. And go for a walk at lunch: light and movement help more than coffee.
+q What is the writer's problem? | Always being tired | A headache, Losing the job
+q Where should the phone be at night? | In another room | Next to the bed, In the office
+q What does the doctor say about lunch? | Go for a walk | Drink coffee, Sleep a little
+h At the swimming pool | Excuse me, you must not eat here. Oh, I am sorry. Where can I eat? There is a café by the entrance. Do I have to wear a cap? No, you do not have to, but you must shower first.
+q What is not allowed? | Eating by the pool | Swimming without a cap, Taking photos
+q What must everyone do? | Shower first | Wear a cap, Pay again
+t A friend has too much stress. Give advice in five sentences.
+x advice
+
+unit complaint | When something goes wrong
+w mistake; order; delay; receipt; customer; to repair; to exchange; to complain; broken; wrong
+s The heating has been broken for three days.
+s I ordered soup, not salad.
+s Could you please repair it today?
+s I would like to exchange this shirt.
+s Unfortunately, I have lost the receipt.
+s The train was two hours late.
+r A message to the hotel | Dear Sir or Madam, I stayed in your hotel last weekend. Unfortunately, I was not satisfied. The shower was broken and there was no hot water. I told reception twice, but nobody came. Breakfast was good and the staff were friendly. Still, I would like to have part of my money back. Kind regards, Eva Novak
+q What was broken? | The shower | The bed, The window
+q What did reception do? | Nothing happened | They repaired it, They gave her a new room
+q What does Eva want? | Part of her money back | A free night, An apology only
+h In the restaurant | Excuse me, this is not what I ordered. Oh, what did you order? The fish with rice. I am very sorry, I will bring it right away. The drinks are free, of course.
+q What did the guest order? | Fish with rice | Soup, Meat
+q What does the waiter offer? | Free drinks | A free cake, A new table
+t Something you bought does not work. Write a polite message to the shop.
+x complain
+
+unit people | Describe people
+w character; hair; glasses; friendly; shy; funny; honest; patient; to laugh; to get to know
+s My best friend is the woman with the glasses.
+s He looks like his father.
+s She is the person who helped me.
+s I have known him for ten years.
+s We met at university.
+s He is shy, but very funny.
+r My best friend | I have known Lucia for ten years. We met at university, in a course that we both found terrible. She has short dark hair and laughs very loudly. She is honest: when I make a mistake, she tells me. She is not very patient, and she is always late. But when I was ill last year, she was the one who came every day.
+q Where did they meet? | At university | At work, In hospital
+q What is Lucia's weak point? | She is always late | She is not honest, She never laughs
+q What did she do last year? | She visited the writer every day | She moved away, She was ill
+h At the airport | How will I recognise your brother? He is tall and has a beard. He always wears a green hat. And what is he like? A bit shy, but very friendly. Ask him about football and he will talk for hours.
+q What does the brother wear? | A green hat | Glasses, A red coat
+q What does he like talking about? | Football | Music, Work
+t Describe a person who is important to you: looks, character and how you met.
+x describe
+
+level B1
+
+unit experience | Experiences
+w experience; adventure; abroad; decision; fear; courage; to travel; to miss something; to give up; suddenly
+s Have you ever lived abroad?
+s I had already left when you called.
+s I have been learning for two years.
+s I have never eaten anything so good.
+s While I was waiting, it started to rain.
+s After I had finished school, I travelled for a year.
+r A year away | After I had finished school, I did not know what I wanted to do. My parents wanted me to study, but I went to Portugal and worked on a farm. The first month was hard: I did not understand anybody and I missed my friends. But I did not give up. By spring I was dreaming in Portuguese. I had planned to stay for six months. In the end I stayed for two years.
+q What did the parents want? | That the writer study | That the writer work on a farm, That the writer travel
+q What was hard at first? | Not understanding anyone | The food, The heat
+q How long did the writer stay? | Two years | Six months, One month
+h A narrow escape | Have you ever been really afraid? Yes, once in the mountains. We had lost the path and it was already getting dark. What did you do? We stayed where we were and waited for the morning. That was the right decision.
+q What had happened? | They had lost the path | Someone had fallen, They had met a bear
+q What did they do? | Waited until morning | Walked all night, Called for help
+t Write about an experience that changed you. What had happened before, and what happened after?
+x experience
+
+unit opinion | Say what you think
+w opinion; reason; advantage; disadvantage; society; to agree; to convince; although; therefore; on the other hand
+s In my opinion, the city is too expensive.
+s Although it was raining, we went for a walk.
+s I agree with you, but there is another reason.
+s I do not think that this is true.
+s Many people work at home; therefore the streets are emptier.
+s On the one hand it is practical, on the other hand it is expensive.
+r Letters to the editor: a city without cars? | The city wants to close the centre to cars. I think that is right. The air will be better, and children will be able to play outside. Of course there are disadvantages: older people who cannot walk far need another solution, and some shops are afraid of losing customers. However, in other cities the shops earned more after the cars had gone. Therefore we should try it for a year and then decide.
+q What does the writer think of the plan? | It is right | It is wrong, It is too expensive
+q Who needs another solution? | Older people | Children, Shop owners
+q What does the writer suggest? | Trying it for a year | Asking other cities, Building new streets
+h Working from home | I like working from home because I save two hours a day. Really? I miss my colleagues, although some of them are quite loud. True, you talk less to people. For me, two days at home would be ideal.
+q What is the advantage for the first speaker? | Saving time | Saving money, Fewer colleagues
+q What would be ideal for the second speaker? | Two days at home | Every day at home, No days at home
+t Should schools ban phones? Give your opinion with two reasons and one argument against.
+x villagecity
+
+unit conditions | What if
+w condition; chance; possibility; risk; insurance; luck; to depend on; to happen; otherwise; probably
+s If I had more time, I would learn to paint.
+s What would you do in my place?
+s If it rains, we will stay at home.
+s You had better hurry, otherwise you will miss the train.
+s It depends on how much it costs.
+s I would be happy if you came.
+r What would you do with a million? | We asked people in the street. Teresa, 45, would stop working at once and buy a small house by the sea. Amir, 23, would give half of it to his parents, because without them he could never have studied. Only old Mr Holm was not excited: If I had a million, I would probably sleep badly, he said. I have a garden, a dog and good neighbours. What would I need it for?
+q What would Teresa do? | Stop working | Travel around the world, Buy a company
+q Why would Amir give money to his parents? | They made his studies possible | They are ill, They lost their house
+q What does Mr Holm think? | He does not need the money | He would buy a garden, He would give it away
+h The old car | If I were you, I would sell the car. But what if I need it for work? Then take the train. And if the train does not run? Then you would be late once a year. That is cheaper than insurance.
+q What is the advice? | Sell the car | Repair the car, Buy a new car
+q What is the speaker's argument? | Being late sometimes is cheaper | The train is always on time, The car is dangerous
+t What would you change if you were mayor of your town? Write eight sentences.
+x whatif
+
+unit media | News and media
+w news; article; source; headline; advertising; rumour; to publish; to claim; to check; reliable
+s She said that she had no time.
+s He asked me whether I had read the article.
+s The report was published yesterday.
+s Someone told me that the shop was closing.
+s I do not know who wrote this.
+s The photo that you sent me is old.
+r How a rumour starts | On Monday someone wrote online that the only cinema in our town was closing. By Tuesday three hundred people had shared the message, and a newspaper had published it. Nobody had asked the owner. When a reporter finally called her, she laughed. She said that she was only repairing the roof and that the cinema would open again in two weeks. The message is still online. The correction was shared eleven times.
+q What was the rumour? | The cinema was closing | The roof had fallen in, The owner was ill
+q What was really happening? | The roof was being repaired | The cinema was being sold, Tickets were getting cheaper
+q What does the end of the text show? | Corrections reach fewer people | The newspaper was honest, People checked the source
+h Did you hear? | Did you hear? They say the museum will be free from May. Who said that? A colleague told me. I read that it is only free on Sundays. Where did you read it? On the museum's own website.
+q What did the colleague say? | The museum will be free | The museum is closing, The museum is new
+q Who has the better source? | The second speaker | The first speaker, Neither
+t Tell a piece of news you heard lately: who said what, and how you know whether it is true.
+x news
+
+unit career | Finding work
+w application; job interview; salary; training; skill; responsibility; team; to apply; to earn; successful
+s I am applying for the job that you advertised.
+s I am interested in working with children.
+s She is responsible for five employees.
+s I would like to know how much I would earn.
+s I am used to working in a team.
+s I left my last job because I wanted to learn more.
+r An application | Dear Ms Berg, I read your advertisement and would like to apply for the job in your bookshop. For the last three years I have worked in a library, where I was responsible for the children's books. I am used to working with the public, and I speak three languages. I am looking for a new job because the library is closing in the autumn. I would be happy to tell you more in an interview. Kind regards, Milan Horak
+q Where does Milan want to work? | In a bookshop | In a library, In a school
+q What was he responsible for? | Children's books | Three employees, Foreign books
+q Why is he looking for a new job? | The library is closing | He earns too little, He is moving
+h The interview | Why do you want to work for us? Because I would like to take on more responsibility. What are you less good at? I sometimes find it hard to say no. That is honest. When could you start? In the first week of March.
+q What does the person want? | More responsibility | More money, Shorter hours
+q When can the person start? | In March | In May, Tomorrow
+t Write a short application for a job you would like to have.
+x interview
+
+unit nature | Nature and environment
+w environment; climate; forest; rubbish; energy; to protect; to waste; to reduce; harmful; sustainable
+s The more we buy, the more we throw away.
+s The forest must be protected.
+s Instead of driving, I take the bicycle.
+s We use less water in order to save money.
+s The river is cleaner than it used to be.
+s Without trees the city would be much hotter.
+r The repair café | Every first Saturday of the month, ten volunteers meet in an old school. They repair things that others would throw away: lamps, toasters, trousers. You do not pay anything, but you have to stay and help. That way, people learn how it is done, says Olga, who started the café. Last year four hundred things were repaired. The most difficult one was a clock that had not worked since 1962. Now it is only five minutes slow.
+q What do visitors have to do? | Help with the repair | Pay a little, Bring a cake
+q Why is that a rule? | So that people learn | To save time, To make money
+q What about the old clock? | It works, almost exactly | It could not be repaired, It was sold
+h Saving water | Our water bill was twice as high as last year. Did you find the reason? Yes, the toilet had been broken for months. So it was not the garden? No. We repaired it ourselves, and now we use a third less.
+q What caused the high bill? | A broken toilet | The garden, Long showers
+q Who repaired it? | They did it themselves | A company, A neighbour
+t What do you do, or not do, for the environment? Explain why.
+x environment
+
+level B2
+
+unit process | How things are done
+w process; measure; research; development; result; influence; to produce; to test; to improve; gradually
+s The bridge is being rebuilt.
+s The results have not yet been published.
+s The medicine had to be tested first.
+s It is assumed that prices will rise.
+s This wine is made by hand.
+s Nothing could be done about it.
+r From bean to cup | Before coffee is drunk, it has travelled a long way. The fruit is picked by hand, because not all of it ripens at the same time. The beans are then washed, dried in the sun for up to two weeks and sorted. Only after they have been shipped are they roasted, since roasted coffee loses its aroma within weeks. It is estimated that more than a hundred beans are needed for a single cup. The farmers who grow them receive only a small part of what is paid for it.
+q Why is the fruit picked by hand? | It does not all ripen at once | Machines are forbidden, It is cheaper
+q Why is coffee roasted so late? | It soon loses its aroma | It is heavy, It needs washing
+q What is said about the farmers? | They earn a small share | They roast the coffee, They own the ships
+h The old theatre | The theatre has been closed for a year now. I heard it was going to be pulled down. No, it is being renovated. It should have been finished in spring, but asbestos was found in the walls. So nothing can be done until it has been removed.
+q What is happening to the theatre? | It is being renovated | It is being pulled down, It is being sold
+q Why is there a delay? | A harmful material was found | The money ran out, The workers are on strike
+t Describe step by step how something is made or done in your country.
+x lecture
+
+unit regret | Regret and what might have been
+w regret; consequence; opportunity; blame; responsibility for a mistake; to avoid; to realise; to apologise; to forgive; in hindsight
+s If I had known that, I would have come earlier.
+s I should have asked you first.
+s You could have told me.
+s He behaves as if nothing had happened.
+s I wish I had more patience.
+s Without your help I would not have managed it.
+r The letter | For twenty years Henrik carried a letter with him that he had never sent. In it he apologised to his brother. If they had not argued about their father's house, he often thought, they would have seen their children grow up together. When he finally rang the bell, a young woman opened the door. She looked at him as if she had been expecting him. You must be my uncle, she said. He always said you would come.
+q What had the brothers argued about? | Their father's house | Money for a letter, Their children
+q What does Henrik regret? | The lost years with his brother | Selling the house, Sending the letter
+q Who opens the door? | His brother's daughter | His brother, A stranger who does not know him
+h The missed flight | We could have been on the beach by now. I know, I should have set two alarms. It is not only your fault. I could have checked the tickets. Well, if we had caught that flight, we would never have met those two musicians.
+q Why did they miss the flight? | Someone overslept | The traffic was bad, The flight was cancelled
+q What was good about it? | They met interesting people | They got their money back, They found a better flight
+t Describe a decision you would make differently today, and what would have happened then.
+x regret
+
+unit argue | Argue a point
+w argument; claim; evidence; objection; contradiction; compromise; to emphasise; to doubt; nevertheless; provided that
+s Even if that were true, it would not change anything.
+s I doubt that this will solve the problem.
+s Not only is it cheaper, it is also safer.
+s There is no evidence that it works.
+s We could agree, provided that everyone pays the same.
+s The study is new; nevertheless, it is already being criticised.
+r Four days are enough | Supporters of the four-day week claim that rested people work better, and several trials seem to prove them right: output remained the same, while sick days fell by a third. Critics object that such trials are mostly carried out in offices. A nurse cannot care for patients faster because she has Friday off. That is true, but it is an argument for hiring more nurses, not against shorter weeks. Even so, anyone who promises that the change will cost nothing is not telling the whole truth.
+q What did the trials show? | Fewer sick days, the same output | Higher output everywhere, More stress
+q What do critics object? | The trials were mostly in offices | The trials were too long, Workers disliked it
+q What is the author's position? | In favour, but aware of the costs | Completely against, It costs nothing
+h A radio debate | You say tourism is destroying the old town. I say uncontrolled tourism is. But without visitors half the restaurants would close. I do not deny that. What I doubt is that we need ten thousand visitors a day. Then what do you propose? A limit, provided that residents are asked first.
+q What does the second speaker criticise? | Uncontrolled tourism | All tourism, The restaurants
+q What is proposed? | A limit on visitors | Closing the restaurants, Higher prices
+t Should public transport be free? Argue for one side and answer the strongest objection.
+x debate
+
+unit negotiate | At work: meetings and deals
+w meeting; proposal; deadline; contract; budget; agreement; to negotiate; to postpone; to suggest; as soon as
+s I suggest that we postpone the meeting.
+s As soon as the contract is signed, we can begin.
+s We cannot accept that price under these conditions.
+s Could we come back to the first point?
+s It would be helpful if you could send us the figures.
+s Given the short deadline, we need more people.
+r Minutes of the meeting | Present: Ms Okafor, Mr Lind, Ms Sato. Mr Lind reported that the supplier could not keep the agreed deadline and had asked for four more weeks. Ms Sato pointed out that the customer would then be entitled to a refund. It was agreed that Ms Okafor would negotiate a partial delivery by the tenth. Should the supplier refuse, a second company will be contacted. The question of the budget was postponed to the next meeting.
+q What is the problem? | The supplier cannot deliver on time | The customer cancelled, The budget is used up
+q What will Ms Okafor do? | Negotiate a partial delivery | Refund the customer, Find a new customer
+q What was not decided? | The budget | The delivery date, Who negotiates
+h On the phone | Your offer is interesting, but the price is above our budget. How much could you spend? Ten percent less. That would be possible if you ordered for two years instead of one. I would have to discuss that with my boss. I will let you know by Friday.
+q What does the seller want in return for a lower price? | A longer contract | Faster payment, A larger order at once
+q What happens by Friday? | The buyer gives an answer | The contract is signed, The goods arrive
+t Write an e-mail to a business partner: a deadline cannot be kept. Explain, apologise and propose a solution.
+x negotiate
+
+unit society | Living together
+w generation; tradition; prejudice; equality; volunteer; minority; to belong; to integrate; to respect; increasingly
+s More and more people live alone.
+s People whose parents migrated often speak two languages.
+s It is not the money but the time that is missing.
+s Whoever moves here should learn the language.
+s The older I get, the less that bothers me.
+s Regardless of age, everyone can take part.
+r The house of generations | In the building at the end of the street, twelve pensioners live next door to thirty students. The rent is low, on one condition: every student spends thirty hours a month with the older residents. Some cook, some explain smartphones, one simply plays chess. What was planned as a solution to the housing shortage has become something else. I thought I was helping them, says Yusuf, whose own grandparents live four thousand kilometres away. It took me a year to notice that it was the other way round.
+q Why is the rent low? | The students spend time with older residents | The house is old, The city pays for it
+q What was the original aim? | More affordable housing | Teaching chess, Repairing phones
+q What did Yusuf realise? | He was the one being helped | He wanted to move out, The work was too much
+h Two languages at home | We speak two languages at home, whichever comes first. Is that not confusing for the children? People used to think so, but research has shown the opposite. My parents stopped speaking theirs with me because a teacher advised them to. That is a pity. Yes, today I am learning it in an evening class.
+q What do people used to believe? | Two languages confuse children | Children learn best at school, One parent should be silent
+q What is the second speaker doing now? | Learning the parents' language | Teaching children, Advising teachers
+t How has living together in your country changed within two generations? Give examples.
+x society
+
+unit technology | Technology and the future
+w device; data; privacy; artificial intelligence; invention; progress; to replace; to rely on; to store; so-called
+s By 2050 most cars will have been replaced.
+s The data are stored without anyone noticing.
+s It is worth reading the small print.
+s Hardly had I bought the phone when a new one came out.
+s We rely on machines that we do not understand.
+s The question is not whether, but when it will happen.
+r The doctor and the machine | The program had looked at two million X-ray images, more than any doctor will ever see in a lifetime. In the test it found more tumours than the experts did. And yet the hospital decided to let it work only as a second opinion. The reason was an embarrassing discovery: in some cases the program had not recognised the illness at all but the type of X-ray machine, which happened to be used for serious cases. It was right for the wrong reason. A doctor can be asked why. The machine could not answer.
+q How did the program do in the test? | It found more tumours than experts | It was slower than doctors, It failed
+q What had it really recognised in some cases? | The type of X-ray machine | The patient's age, The doctor's notes
+q What is the writer's main concern? | The machine cannot explain itself | The machine is too expensive, Doctors are lazy
+h The smart fridge | My fridge has just told me that I drink too much milk. You are joking. No, it stores everything I buy and sends the data to the manufacturer. Did you agree to that? Apparently, on page forty-one of the conditions. I would unplug it. Then the milk goes off.
+q What does the manufacturer receive? | Data about purchases | Money every month, Photos of the kitchen
+q Where was the permission hidden? | In the conditions | In the advertisement, On the fridge door
+t Which invention would you like to undo? Explain what the world would look like without it.
+x technology
+
+level C1
+
+unit nuance | Say it carefully
+w assumption; tendency; approximately; allegedly; to imply; to hint; considerable; ambiguous; to a certain extent; as far as I know
+s He is said to have left the country.
+s That may well be the case, but it proves little.
+s One might get the impression that nobody was asked.
+s The figures should be treated with caution.
+s She seems to have overlooked something.
+s It is by no means certain that he will agree.
+r Reading between the lines | The minister let it be known that no decision had been taken. Anyone familiar with the language of ministries pricked up their ears. No decision had been taken did not mean that there was no plan; it meant that the plan was not yet to be discussed. The opposition is said to have received a copy weeks ago. A spokesman declined to comment, which, as is well known, is also a comment.
+q How does the author understand the minister's sentence? | There is a plan that must not be discussed yet | There is no plan, The minister is resigning
+q What is alleged about the opposition? | They already had a copy | They wrote the plan, They agreed to it
+q What tone does the text have? | Ironic | Enthusiastic, Frightened
+h A careful colleague | So was the project a failure? I would not put it that way. How would you put it? Let us say that it did not entirely meet expectations. By how much? Considerably. So it was a failure. Between the two of us, yes.
+q What does the colleague avoid at first? | Calling it a failure | Naming the client, Giving a date
+q What does the colleague finally admit? | It was a failure | It was a success, It was never started
+t Report on a rumour in your profession without claiming that it is true.
+x diplomacy
+
+unit academic | Academic language
+w hypothesis; thesis; method; sample; correlation; cause; to examine; to refute; significant; with regard to
+s The present study examines how sleep affects memory.
+s From this it cannot be concluded that one causes the other.
+s With regard to the method, two objections must be raised.
+s The hypothesis was neither confirmed nor refuted.
+s As has already been mentioned, the sample was small.
+s The results are consistent with earlier findings.
+r Storks and babies | In regions with many storks, more children are born. The correlation is statistically significant, as was shown, tongue in cheek, in a much quoted paper. Of course storks do not bring babies. Large, rural regions simply have more of both: more nests and more people. What makes the example so useful is its obviousness. As soon as the subject is nutrition, education or screens, the same error is easily overlooked, all the more so when the result confirms what we already believed.
+q What explains the correlation? | The size of the regions | The storks, An error in counting
+q Why is the example useful? | The error is obvious | It is recent, It is about nutrition
+q When do we overlook the error most easily? | When the result suits our beliefs | When the sample is large, When a table is missing
+h After the lecture | Your sample consisted of twenty-four students. Is that not rather few? It is, and I say so in the discussion section. Then why draw such general conclusions in the title? The title was the journal's idea. Mine had a question mark.
+q What is criticised first? | The small sample | The missing sources, The language
+q How did the author's own title differ? | It was a question | It was longer, It was a joke
+t Summarise a study or a report you know in one paragraph and point out one weakness.
+x seminar
+
+unit politics | Politics and responsibility
+w election; government; law; tax; majority; opposition; to vote; to abolish; to demand; in favour of
+s Had the law been passed, thousands would have lost their homes.
+s The government is accused of having ignored the warnings.
+s However one looks at it, someone has to pay.
+s They demanded that the tax be abolished.
+s The party won, not least because of the young voters.
+s It remains to be seen whether the promise will be kept.
+r The empty chair | The council meets on Tuesdays at three, when most of those it decides for are at work. For years an empty chair stood in the hall, meant as a joke by a former mayor: a seat for the citizen. Last spring a baker sat down on it and asked for the floor. Since there was no rule against it, she was allowed to speak. Since then the chair has been occupied every Tuesday, the meetings last an hour longer, and two decisions have been reversed. A motion to remove the chair failed by one vote.
+q Why do few citizens attend? | They are at work at that time | It is forbidden, It costs money
+q Why was the baker allowed to speak? | No rule forbade it | She was a member, The mayor invited her
+q What happened to the motion? | It was narrowly rejected | It was passed, It was postponed
+h On election night | Turnout was the lowest in thirty years. Whoever wins tonight has been elected by barely a quarter of the population. That is no reason to doubt the result. The result, no. The enthusiasm, yes.
+q What is worrying about the election? | Few people voted | The count was wrong, The winner is unknown
+q What does the speaker doubt? | The voters' enthusiasm | The result, The number of voters
+t Write a speech of one minute in favour of a change in your town.
+x council
+
+unit idioms | Idioms and everyday speech
+w saying; slang; joke; misunderstanding; literally; figuratively; to tease; to exaggerate; to break the ice; it is up to you
+s Sooner or later it will come to light.
+s I am fed up with waiting.
+s Do not beat about the bush, tell me the truth.
+s He got away with it once again.
+s It is not worth making a fuss about it.
+s Speak of the devil, here he comes!
+r Lost in translation | When I moved here, I had passed every exam there was. In my first week a colleague said something about the weather and dogs, and I looked out of the window for the dogs. Textbooks teach you the language people write. Nobody tells you that how are you is not a question, or that interesting can mean terrible. I kept a list of sentences that did not mean what they said. After a year it had three hundred entries. After two years I had stopped noticing them, and that, I suppose, was the real exam.
+q What was the writer's problem? | Taking expressions literally | Bad grammar, Rude colleagues
+q What did the writer keep? | A list of expressions | A diary of the weather, A list of mistakes
+q What was the real exam? | No longer noticing the idioms | Finishing the list, Passing a language test
+h Under colleagues | How was the party? Let us say the ice was broken quickly: Marek dropped the cake. No! On whom? On the boss. And? He laughed till he cried. Then he took the biggest piece from the floor.
+q What broke the ice? | A dropped cake | A speech, A game
+q How did the boss react? | With humour | With anger, He left
+t Explain three sayings from your own language to someone who does not know it.
+x smalltalk
+
+unit formal | Formal letters
+w request; complaint in writing; enclosure; obligation; regulation; applicant; to inform; to confirm; to reject; in accordance with
+s I hereby confirm receipt of your letter.
+s We regret to inform you that your application was rejected.
+s Please do not hesitate to contact me.
+s I would be grateful for a prompt reply.
+s The documents must be submitted by 1 March at the latest.
+s Should you have any questions, please call us.
+r Objection to a decision | Dear Sir or Madam, I hereby object to your decision of 4 May, in which my application for a parking permit was rejected. The reason given was that my address lies outside the zone. According to the map on your own website, however, house numbers 1 to 30 belong to the zone; I live at number 28. I enclose a copy of the map and of my rental contract. I request that you review the decision and confirm receipt of this letter in writing. Yours faithfully, Clara Moreau
+q Why was the application rejected? | The address was said to be outside the zone | A document was missing, It came too late
+q What is Clara's strongest evidence? | The authority's own map | A neighbour's statement, Her old permit
+q What does she request besides a review? | Written confirmation | Money back, A personal meeting
+h At the authority | Your application is incomplete. What is missing? Form 12b. Nobody mentioned that form. It is stated in the letter of the third. I never received that letter. That is why we sent you another one. When? The day after tomorrow.
+q What is missing? | A form | A signature, A photo
+q What is absurd about the end? | The letter will be sent in the future | The office is closed, The form does not exist
+t Object in writing to a bill that is too high. Give reasons and set a deadline.
+x authority
+
+unit arts | Art and culture
+w exhibition; novel; plot; author; audience; stage; to interpret; to move someone; remarkable; superficial
+s Hardly any other novel has influenced me so much.
+s What is remarkable about the film is its silence.
+s The play is set in a hotel on the edge of a war.
+s Far from being boring, the second half is brilliant.
+s The author succeeds in making us laugh at ourselves.
+s It leaves the audience to decide who is guilty.
+r A review | For ninety minutes almost nothing happens in this film: an elderly couple empties a house. Each object they pick up is granted a few seconds, a cup, a school report, a key that no longer fits any lock. The director trusts us to put together the story of a lost child from what the two of them do not say. That will bore some people. Those who are prepared to look will leave the cinema and call someone they have not spoken to for a long time. A flaw should not be concealed: the music explains what the pictures have long since told us.
+q What is the film's hidden subject? | A lost child | A divorce, A robbery
+q What does the critic dislike? | The music | The actors, The length
+q For whom is the film? | Viewers who look closely | Lovers of action, Children
+h After the theatre | I did not understand the ending. That was exactly what I liked. So who was the man at the window? Perhaps nobody. Perhaps he was us, watching. That is a bit far-fetched. Then why did the light go on above our seats at that moment?
+q What did one of them like? | The open ending | The costumes, The actor at the window
+q What supports the interpretation? | The light went on over the audience | The programme says so, The actor bowed
+t Review a book, a film or an exhibition. Say what succeeds and what does not.
+x review
+
+level C2
+
+unit register | Register and tone
+w irony; sarcasm; understatement; euphemism; connotation; condescending; blunt; to insinuate; to mince words; tongue in cheek
+s With all due respect, that is nonsense.
+s I could not possibly comment on that.
+s He was, to put it mildly, not amused.
+s That is all very well, but who is going to pay for it?
+s You have really excelled yourself this time.
+s Far be it from me to criticise, but the roof is missing.
+r The art of the reference | In our company nobody is ever criticised. An employee who achieves nothing has always made an effort. One who drinks was popular for his sociability, and one who contradicts knew how to express his opinion. The language of references is so polite that it has become a secret code, and like every secret code it was cracked long ago. Honest praise has thereby become impossible. When I recently wrote of a colleague that she was simply good, the personnel department rang to ask what she had done wrong.
+q What does made an effort mean in a reference? | Achieved nothing | Worked hard, Was often ill
+q Why did the personnel department call? | They took plain praise for hidden criticism | They wanted to promote her, A form was missing
+q What does the author criticise? | A politeness that makes honesty impossible | Lazy employees, Too much criticism
+h A compliment | What a brave hat. Brave? Most people would have asked someone first. I did ask someone. And they let you go out like that? It was you, last week. Then I must have been very polite.
+q What does brave really mean here? | Ugly | Warm, Expensive
+q What is the punchline? | The critic had recommended the hat | The hat is borrowed, The hat was a present
+t Write the same refusal three times: to a friend, to a superior and with irony.
+x irony
+
+unit rhetoric | Rhetoric and persuasion
+w rhetoric; metaphor; premise; fallacy; credibility; to persuade; to appeal to; to concede; compelling; so to speak
+s What use is freedom to someone who has nothing to eat?
+s Not because it is easy, but because it is right.
+s Granted, the plan has weaknesses; doing nothing has more.
+s The argument stands or falls with its premise.
+s Whoever says that must also say what follows from it.
+s Never before have so few owned so much.
+r Against the example | Nothing persuades like an example, and nothing deceives like one. Whoever wants to show that smoking is harmless need only introduce us to his grandfather, ninety-four years old, two packets a day. The grandfather is real; his cough is charming; and against him stand only numbers, which never offer anyone a chair. A good speaker knows this and gives the numbers a face. An honest one adds how many faces there are on the other side. It is a pity that the second kind is so rarely invited.
+q What role does the grandfather play in the argument? | A misleading single case | Scientific proof, A witness in court
+q What distinguishes the honest speaker? | Mentioning how many cases speak against it | Avoiding examples, Using more numbers
+q Which device does the text itself use? | It makes its point through an example | It quotes studies, It addresses the reader as you
+h Coaching a speaker | You begin with thank you for coming. Everyone does that. Precisely. Begin with the sentence they should remember tomorrow. And the thanks? At the end, when they are glad that you have finished. And if I forget my text? Pause. The audience will take it for depth.
+q How should the speech begin? | With the main message | With thanks, With a joke
+q What does the coach say about pauses? | They look profound | They are embarrassing, They should be avoided
+t Write an opening of six sentences for a speech that wins over a sceptical audience.
+x speech
+
+unit law | Law and ethics
+w justice; verdict; evidence in court; conscience; dilemma; precedent; to sue; to justify; to be liable for; notwithstanding
+s Ignorance of the law is no excuse.
+s The accused is presumed innocent until proven guilty.
+s Had he remained silent, he would have been acquitted.
+s The end does not justify the means.
+s The landlord is liable for damage unless he can prove otherwise.
+s What is legal is not necessarily just.
+r The ferryman | A ferryman refuses to take a passenger across because he recognises him: years ago the man denounced his father. The next bridge is two hours away; the passenger's wife is giving birth on the other side. The law obliges the ferryman to carry anyone who pays. In the exam almost all students decide in favour of the passenger, and rightly so. Then the professor asks the second question: and what would you do if you sat in the boat? In thirty years, she says, nobody has ever answered it quickly.
+q Why does the ferryman refuse? | The passenger once betrayed his father | The river is dangerous, The man cannot pay
+q What does the law say? | He must carry any paying passenger | He may choose his passengers, It says nothing
+q What is the point of the second question? | Being right and acting rightly are different things | The law is wrong, Students are too slow
+h In the witness box | You say you saw the accused clearly. Yes. At night, from forty metres? There was a street lamp. The lamp has been out of order since August. Then there was a moon. According to the calendar it was a new moon. Then I must have a very good memory.
+q What does the lawyer shake? | The witness's credibility | The calendar, The accused's alibi
+q Why could the witness hardly have seen anything? | It was completely dark | It was raining, He was too short-sighted
+t Is it ever right to break a law? Discuss a case and take a position.
+x ethics
+
+unit literature | Literary language
+w narrator; stanza; rhythm; allusion; melancholy; twilight; to evoke; to fade; fleeting; as it were
+s The house had been waiting, or so it seemed to him.
+s No sooner had the snow fallen than it was gone.
+s She spoke of the war as others speak of the weather.
+s There was nothing left but the smell of rain.
+s He knew, without knowing how, that it was over.
+s Time does not pass; it is we who pass.
+r The clockmaker's window | In the evenings, when the street emptied, the clockmaker wound up his clocks, forty-one of them, and no two showed the same time. Strangers thought him careless. In truth each clock had been left to him by someone who had not come back for it, and he had stopped it, or slowed it, or let it run ahead, just as he remembered them: the impatient widow, the boy who was always late. Only one clock was exact. It hung with its face to the wall, and when he was asked, he said it belonged to a customer who was still to come.
+q Why do the clocks show different times? | Each one recalls a person | He is careless, They are broken
+q Whom does the exact clock probably stand for? | Himself or death | The widow, The boy
+q What mood does the text create? | Quiet melancholy | Cheerful haste, Anger
+h About a first sentence | How long did you work on the first sentence? Four years. And on the rest of the book? One summer. What was wrong with the first sentence? Nothing. There was simply no book behind it yet.
+q How long did the rest of the book take? | One summer | Four years, Ten years
+q What had been missing for four years? | The story | The title, A publisher
+t Describe an ordinary room so that the reader guesses who lived there, without saying it.
+x author
+
+unit science | Science and doubt
+w uncertainty; phenomenon; theory; experiment; margin of error; consensus; to verify; to contradict; counterintuitive; inasmuch as
+s The absence of evidence is not evidence of absence.
+s The theory is as elegant as it is hard to verify.
+s Were it otherwise, the planets would not remain in their orbits.
+s The more precisely one measures, the more one doubts.
+s What was long considered certain turned out to be false.
+s It is precisely the exceptions that interest us.
+r In praise of error | A museum of failed experiments would have to be the largest building in the world. In the entrance hall there would hang a warning: nothing here was in vain. For whoever published nothing but successes would condemn the rest of us to repeat all the failures. That is precisely what happens, however, since hardly any journal prints a result that reads: it did not work. Thus the same blind alley is walked down in ten laboratories at once, each believing itself alone. Doubt has a good reputation in science. What it lacks is an address.
+q What would the museum show? | That failures are useful | The greatest discoveries, That science is useless
+q What is the consequence of journals' behaviour? | The same failures are repeated | Fewer laboratories, Better experiments
+q What does the last sentence demand? | A place to publish failures | More doubt, A new building
+h A prize-winner speaks | When did you know that you were right? I still do not. But you have the prize. The prize is for the question. And if someone refutes you tomorrow? Then I hope they invite me to the party.
+q What does the scientist think the prize honours? | The question | The answer, The speech
+q How would the scientist react to being refuted? | With pleasure | With anger, By returning the prize
+t Explain a scientific idea that surprised you to a clever child, and then to a sceptical expert.
+x expert
+
+unit wisdom | Proverbs and culture
+w proverb; wisdom; custom; heritage; identity; homeland; to pass on; to preserve; to take root; from time immemorial
+s Every language sees the world a little differently.
+s Strange as it may sound, I dream in both languages.
+s You can leave a village, but the village does not leave you.
+s What is not written down is easily lost.
+s Nobody is a stranger who can laugh along.
+s The journey does not end here; it only becomes quieter.
+r What cannot be translated | There are words that travel badly. One names the light that falls through leaves, another the longing for a place one has never been. Collectors like to list them as proof that each people feels differently. I believe the opposite. Whoever has had the word explained to them nods; they have long known the feeling and merely lacked the handle by which to pick it up. To learn a language, then, is not to move into another world. It is to find in one's own house a room whose door one had always taken for a wall.
+q What do collectors believe? | Each people feels differently | Words can always be translated, Feelings do not exist
+q What does the author believe? | Everyone knows the feelings, some lack the word | Translation is useless, Some peoples feel more
+q What does the image of the room mean? | A language opens something already in us | Houses need renovation, Foreign worlds are closed
+h The last speaker | My grandmother was the last one in the valley who spoke it. Did you record her? For three summers. What did she say? Recipes, mostly, and insults. And what did you learn from it? That one can only curse properly in the language in which one was small.
+q What did the speaker record? | The grandmother's dying language | Old songs, The sounds of the valley
+q What is the lesson? | Childhood language goes deepest | Recipes should be written down, Cursing is wrong
+t Take a proverb you grew up with. Explain where it holds and where it does harm.
+x heritage

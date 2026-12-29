@@ -4,9 +4,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'language.dart';
 import 'theme.dart';
-
-const german = Locale('de');
 
 /// A headline with one word in italic and colour.
 class Headline extends StatelessWidget {
@@ -285,6 +284,8 @@ class IconRow extends StatelessWidget {
                   Text(
                     detail!,
                     locale: detailLocale,
+                    textDirection: detailLocale == null ? null : directionOf(detail!),
+                    textAlign: TextAlign.left,
                     style: text.bodySmall!.copyWith(height: 1.35),
                   ),
                 if (trailing != null && below)
@@ -361,13 +362,17 @@ class WordTile extends StatelessWidget {
     super.key,
     required this.onTap,
     this.placed = false,
-    this.locale = german,
+    this.foreign = true,
   });
 
   final String word;
   final VoidCallback? onTap;
   final bool placed;
-  final Locale? locale;
+
+  /// Whether it is a word of the language that is learned, and not a meaning.
+  final bool foreign;
+
+  static const _style = TextStyle(fontSize: 18, fontWeight: FontWeight.w700);
 
   @override
   Widget build(BuildContext context) {
@@ -383,11 +388,7 @@ class WordTile extends StatelessWidget {
           border: Border.all(color: p.ink, width: 2),
           borderRadius: BorderRadius.circular(14),
         ),
-        child: Text(
-          word,
-          locale: locale,
-          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
-        ),
+        child: foreign ? Spoken(word, style: _style) : Text(word, style: _style),
       ),
     );
   }
@@ -404,7 +405,7 @@ class DisplayScale extends StatelessWidget {
       MediaQuery.withClampedTextScaling(maxScaleFactor: 1.3, child: child);
 }
 
-/// A German sentence with a missing piece drawn as an open line.
+/// A sentence with a missing piece drawn as an open line.
 class GapSentence extends StatelessWidget {
   const GapSentence({
     super.key,
@@ -422,9 +423,10 @@ class GapSentence extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final style = display(size, color: color);
+    final study = Speaking.of(context);
+    final style = study.fit(display(size, color: color))!;
     // The gap stays on the same line as the letters it belongs to.
-    final cut = before.lastIndexOf(' ') + 1;
+    final cut = study.joined ? before.length : before.lastIndexOf(' ') + 1;
     return Semantics(
       container: true,
       label: '$before${filled ?? ', missing part,'}$after',
@@ -442,6 +444,7 @@ class GapSentence extends StatelessWidget {
                 child: MediaQuery.withNoTextScaling(
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
+                    textDirection: study.direction,
                     crossAxisAlignment: CrossAxisAlignment.baseline,
                     textBaseline: TextBaseline.alphabetic,
                     children: [
@@ -460,7 +463,8 @@ class GapSentence extends StatelessWidget {
               TextSpan(text: after),
             ],
           ),
-          locale: german,
+          locale: study.locale,
+          textDirection: study.direction,
         ),
       ),
     );

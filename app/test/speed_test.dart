@@ -2,17 +2,17 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:typed_data';
 
+import 'package:aditok/engine/course.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/gateway.dart';
 import 'package:aditok/engine/spacing.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:aditok/engine/voice.dart';
-import 'package:aditok/session.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'engine_test.dart' show MemoryKeys, readCourse;
+import 'engine_test.dart' show MemoryKeys, germanA1, readCourse, readCourseFile;
 
 const _schema = {
   'type': 'object',
@@ -34,6 +34,9 @@ http.Response _says(Object data) => http.Response(
 );
 
 class _SlowEars implements Ears {
+  @override
+  bool get ready => true;
+
   final heard = Completer<String?>();
 
   @override
@@ -47,7 +50,10 @@ class _Voice implements Voice {
   int said = 0;
 
   @override
-  Future<Uint8List> say(String text, {bool slow = false}) async {
+  bool speaks(String language) => true;
+
+  @override
+  Future<Uint8List> say(String text, String language, {bool slow = false, int speaker = 1}) async {
     said++;
     return Uint8List(1);
   }
@@ -100,7 +106,8 @@ void main() {
     final ears = _SlowEars();
     final engine = Engine(
       store: Store(''),
-      course: readCourse(),
+      shelf: [germanA1],
+      read: readCourseFile,
       http: MockClient((request) async {
         if (request.url.path.endsWith('/transcriptions')) {
           return http.Response(
@@ -109,7 +116,7 @@ void main() {
             headers: {'content-type': 'application/json; charset=utf-8'},
           );
         }
-        return _says({'german': 'Schön!', 'english': 'Nice!', 'goal_reached': false});
+        return _says({'target': 'Schön!', 'meaning': 'Nice!', 'goal_reached': false});
       }),
       keys: MemoryKeys({'groq': 'test'}),
       ears: ears,
@@ -133,7 +140,7 @@ void main() {
         ..fields['spoken_ms'] = '2000'
         ..files.add(http.MultipartFile.fromBytes('sound', Uint8List(16))),
     ).timeout(const Duration(seconds: 2));
-    expect(turn['german'], 'Schön!');
+    expect(turn['target'], 'Schön!');
     ears.heard.complete('ich habe ein bruder');
     await Future<void>.delayed(Duration.zero);
     expect(
@@ -150,9 +157,9 @@ void main() {
       final voice = QuickVoice(
         own,
         Future.value(pace),
-        (text, {required slow}) async => german ? Uint8List(2) : null,
+        (text, language, {required slow}) async => german ? Uint8List(2) : null,
       );
-      await voice.say('Hallo');
+      await voice.say('Hallo', 'de');
       return own.said;
     }
 

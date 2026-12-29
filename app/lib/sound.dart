@@ -23,6 +23,9 @@ abstract interface class Sounds {
   /// False if the learner has not allowed the microphone.
   Future<bool> record();
 
+  /// How loud the microphone hears it now, in decibels below the loudest possible.
+  Stream<double> get loudness;
+
   /// Null if nothing was being recorded.
   Future<Recording?> finish();
 }
@@ -93,6 +96,10 @@ class DeviceSounds implements Sounds {
       ..start();
     return true;
   }
+
+  @override
+  Stream<double> get loudness =>
+      _recorder.onAmplitudeChanged(const Duration(milliseconds: 150)).map((a) => a.current);
 
   @override
   Future<Recording?> finish() async {

@@ -1,0 +1,531 @@
+# Swahili. The order follows plan.txt, the kinds of line are explained in fr.txt.
+
+u hello | Hello and goodbye | Habari is a hello that asks how things are; the answer is nzuri. Jambo is short and friendly. Asante is thank you, tafadhali is please.
+w habari; kwaheri; asante; tafadhali; ndiyo; hapana; habari za asubuhi; usiku mwema
+s Habari za asubuhi, Anna! | asubuhi | usiku, jioni | In the morning, the greeting is habari za asubuhi.
+s Ndiyo, tafadhali. | Ndiyo | Hapana, Na | Yes is ndiyo.
+s Hapana, asante. | Hapana | Ndiyo, Hakuna | No is hapana.
+s Kwaheri, tutaonana kesho! | kesho | leo, jana | Tomorrow is kesho.
+c Younger people greet older people with shikamoo, and the answer is marahaba. It is a sign of respect.
+
+u iam | Ni means am, are and is | Ni works for everyone: mimi ni Anna, wewe ni Paul, huyu ni rafiki. My is wangu after a person: rafiki yangu for a friend.
+w mimi; wewe; mwanamke/wanawake; mwanamume/wanaume; mtoto/watoto; rafiki/marafiki; jina/majina; nini
+s Mimi ni Anna. | Mimi | Wewe, Yeye | I is mimi.
+s Wewe ni Paul? | Wewe | Mimi, Sisi | You is wewe.
+s Huyu ni rafiki yangu. | yangu | yako, yake | My is yangu here.
+s Jina lako ni nani? | lako | langu, lake | Your name is jina lako.
+
+u count | Numbers and people | The number comes after the noun: kahawa tatu. With people, some numbers get wa: watoto wawili, watoto watatu.
+w moja; mbili; tatu; nne; tano; sita; saba; nane; tisa; kumi
+s Nina watoto wawili. | wawili | mbili, mawili | With people, two is wawili.
+s Kahawa tatu, tafadhali. | tatu | tano, watatu | Three is tatu.
+s Bei gani? | gani | nani, nini | What price is bei gani.
+s Ni euro tano. | tano | tatu, watano | Five is tano.
+
+u things | Adjectives come after the noun | The adjective follows and often copies the beginning of its group: kitabu kikubwa, watoto wakubwa. Nyumba and gari stay easy: nyumba kubwa, gari jekundu.
+w maji; kahawa; mkate/mikate; nyumba/nyumba; gari/magari; kitabu/vitabu; nyekundu; bluu; kubwa; ndogo
+s Hiki ni kitabu. | Hiki | Huyu, Hii | This, for kitabu, is hiki.
+s Nyumba ni kubwa. | kubwa | wakubwa, kikubwa | Big, for nyumba, is kubwa.
+s Gari ni jekundu. | jekundu | nyekundu, chekundu | Red, for one gari, is jekundu.
+s Ningependa maji, tafadhali. | Ningependa | Ungependa, Angependa | I would like is ningependa.
+
+u introduce | Little parts make the verb | Ni is I, u is you, a is he or she, and na says it is happening now: ninaishi, unaishi, anaishi. Miaka means years: nina miaka thelathini, I have thirty years.
+w nchi/nchi; mji/miji; lugha/lugha; kusema; kuishi; mwaka/miaka; simu/simu; anwani/anwani; mzee; kijana; hapa; kidogo
+s Ninaishi Berlin. | Ninaishi | Unaishi, Anaishi | For I, the verb starts with ni.
+s Unasema vizuri sana. | Unasema | Ninasema, Anasema | For you, the verb starts with u.
+s Yeye anatoka Hispania. | anatoka | ninatoka, unatoka | For he or she, the verb starts with a.
+s Unaishi wapi? | wapi | nini, nani | Where is wapi.
+s Sisi tunatoka Uingereza. | tunatoka | ninatoka, wanatoka | For we, the verb starts with tu.
+s Nina miaka thelathini. | Nina | Una, Ana | I have is nina.
+r Habari! Jina langu ni Lena na ninatoka Polandi. Sasa ninaishi hapa. Ninasema Kipolandi, Kiingereza na Kiswahili kidogo. Rafiki yangu anaitwa Paul. Ana miaka ishirini.
+h Habari za asubuhi! Mimi ni Tom. Jina lako ni nani? Jina langu ni Sara. Unatoka wapi, Sara? Ninatoka Italia, lakini ninaishi Berlin.
+o Habari! Mimi ni Mara. Jina lako ni nani?
+
+u family | Nina, una, ana | I have is nina, you have una, he or she has ana. To not have is sina, huna, hana. My is wangu for a person in the wa group and yangu for close family words.
+w familia/familia; kaka/kaka; dada/dada; mama/mama; baba/baba; babu/babu; bibi/bibi; mwana/wana; binti/mabinti; mbwa/mbwa; paka/paka; ameoa
+s Nina kaka na dada. | Nina | Una, Ana | I have is nina.
+s Ana binti. | Ana | Nina, Una | She has is ana.
+s Baba yangu ni mwema sana. | yangu | yako, yake | My is yangu here.
+s Yeye hana mbwa. | hana | ana, sina | He does not have is hana.
+s Una paka? | Una | Nina, Ana | You have is una.
+s Wazazi wangu wanaishi Roma. | wanaishi | anaishi, tunaishi | For they, the verb starts with wa.
+r Jina langu ni Jonas. Familia yangu ni kubwa. Nina kaka wawili na dada mmoja. Dada yangu anaitwa Mia na ameolewa. Ana mtoto wa kiume. Wazazi wangu wana mbwa, lakini hawana paka.
+h Huyu ni mama yangu. Anaitwa Karin. Na huyu ni kaka yangu Felix. Ana miaka ishirini. Sina dada, lakini nina paka.
+o Una kaka au dada?
+
+u home | Where things are | There is is kuna, there is not hakuna. The room has is chumba kina. On is juu ya, in is ndani ya or the ending ni: jikoni, in the kitchen.
+w fleti/fleti; chumba/vyumba; jiko/majiko; bafu/mabafu; kitanda/vitanda; kiti/viti; meza/meza; taa/taa; dirisha/madirisha; bustani/bustani; mpya; ghali
+s Meza ni mpya. | mpya | jipya, kipya | New, for meza, is mpya.
+s Jiko ni dogo. | dogo | ndogo, kidogo | Small, for jiko, is dogo.
+s Chumba kina madirisha mawili. | madirisha | dirisha, vyumba | More than one window is madirisha.
+s Bafu liko wapi? | wapi | nini, lini | Where is wapi.
+s Taa iko juu ya meza. | juu | chini, ndani | On top of is juu ya.
+s Fleti yetu haina bustani. | haina | ina, hana | It does not have, for fleti, is haina.
+r Fleti ina vyumba viwili, jiko na bafu. Bafu ni dogo, lakini jiko ni kubwa na jipya. Kuna bustani. Fleti si ghali.
+h Chumba changu ni kidogo lakini kizuri. Nina kitanda, meza na viti viwili. Taa ni mpya. Dirisha ni kubwa sana.
+o Habari! Hii ndiyo fleti. Ungependa kujua nini?
+
+u food | Not: si, hu, ha | To say not, the beginning changes and the last a becomes i: ninakula, sili; unakunywa, hunywi. To order politely, use ningependa.
+w jibini; tufaha/matufaha; yai/mayai; maziwa; chai; supu; keki/keki; nyama; bili/bili; kula; kunywa; tamu
+s Ningependa kahawa, tafadhali. | Ningependa | Ungependa, Ninakula | I would like is ningependa.
+s Sili nyama. | Sili | Ninakula, Huli | I do not eat is sili.
+s Unakunywa chai? | Unakunywa | Ninakunywa, Anakunywa | For you, the verb starts with u.
+s Matufaha ni euro mbili. | Matufaha | Tufaha, Mayai | More than one apple is matufaha.
+s Supu ni tamu sana. | sana | kidogo, nyingi | Very is sana, and it comes last.
+s Bili, tafadhali! | Bili | Bei, Biri | The bill is bili.
+r Leo Ben anapika supu. Anahitaji maziwa na jibini. Bado ana mkate nyumbani, lakini hana mayai. Dukani jibini ni euro tatu. Ben ananunua keki pia.
+h Habari za asubuhi, ungependa nini? Ningependa chai na keki, tafadhali. Na maziwa? Hapana, asante. Ni euro tano.
+o Karibu! Ungependa nini?
+
+u time | Swahili clock time | The day starts at sunrise, so seven in the morning is the first hour: saa moja asubuhi. Ten in the morning is saa nne. Take six away from the clock you know.
+w saa/saa; siku/siku; jioni/jioni; wiki/wiki; wikendi/wikendi; kifungua kinywa; leo; kesho; kulala; kuamka; kufanya kazi; kuchelewa
+s Ninaamka saa moja asubuhi. | moja | saba, tatu | Seven in the morning is the first hour: saa moja.
+s Ni saa ngapi? | ngapi | gani, nini | Swahili asks how many hours: ngapi.
+s Ninafanya kazi Jumatatu. | kazi | saa, siku | To work is kufanya kazi.
+s Jioni ninasoma kitabu. | ninasoma | unasoma, anasoma | For I, the verb starts with ni.
+s Analala hadi saa nne. | hadi | na, kwa | Until is hadi.
+s Leo sifanyi kazi. | sifanyi | ninafanya, hufanyi | I do not do is sifanyi.
+r Jumatatu Nina anaamka saa kumi na mbili asubuhi. Anakunywa kahawa, lakini hali kifungua kinywa. Anafanya kazi hadi saa kumi na moja jioni. Jioni anapika na kusoma kitabu. Analala saa tano usiku.
+h Una nafasi Jumamosi? Hapana, Jumamosi ninafanya kazi. Na Jumapili? Ndiyo, Jumapili nina nafasi. Sawa, saa tisa mchana kwenye mgahawa.
+o Una nafasi wikendi?
+
+u freetime | Can, want, like | I can is ninaweza, I want ninataka, I like ninapenda. The second verb starts with ku: ninaweza kuogelea.
+w mpira wa miguu; muziki; filamu/filamu; gitaa/magitaa; kuogelea; kucheza ngoma; kupika; kusoma; kucheza; baiskeli/baiskeli; ya kuchosha; nzuri sana
+s Ninaweza kuogelea vizuri. | kuogelea | ninaogelea, ogelea | After ninaweza, the verb starts with ku.
+s Unaweza kupiga gitaa? | Unaweza | Ninaweza, Anaweza | You can is unaweza.
+s Anataka kwenda sinema. | kwenda | anaenda, nenda | After anataka, to go is kwenda.
+s Ninapenda kucheza mpira wa miguu. | Ninapenda | Unapenda, Anapenda | I like is ninapenda.
+s Jioni tunasikiliza muziki. | tunasikiliza | ninasikiliza, wanasikiliza | For we, the verb starts with tu.
+s Filamu si ya kuchosha. | si | ni, sio na | Is not is si.
+r Jumamosi Tim anacheza mpira wa miguu. Jioni anataka kucheza ngoma, lakini hawezi kucheza vizuri. Jumapili anasoma kitabu au anapika na marafiki. Hapendi makumbusho. Yanachosha.
+h Unataka kwenda sinema leo? Hapana, ninataka kuogelea. Mimi siwezi kuogelea. Basi tunaweza kupika pamoja!
+o Unapenda kufanya nini?
+
+u city | Asking the way | Ask with iko wapi. Go straight is nenda moja kwa moja. Turn left is pinda kushoto. From here is kutoka hapa.
+w kituo/vituo; benki/benki; hospitali/hospitali; bustani ya mji/bustani za mji; duka la dawa/maduka ya dawa; shule/shule; hoteli/hoteli; daraja/madaraja; kushoto; kulia; moja kwa moja; mbali
+s Kituo kiko wapi? | kiko | yuko, iko | Where kituo is takes kiko.
+s Nenda moja kwa moja, tafadhali. | Nenda | Ninaenda, Kwenda | Go, as a command, is nenda.
+s Benki iko upande wa kushoto. | kushoto | kulia, mbele | Left is kushoto.
+s Kuna bustani hapa. | Kuna | Hakuna, Nina | There is, is kuna.
+s Je, hoteli iko mbali na hapa? | mbali | karibu, mbele | Far is mbali.
+s Samahani, sielewi. | sielewi | ninaelewa, huelewi | I do not understand is sielewi.
+r Katika mtaa wetu kuna shule, benki na bustani. Duka la dawa liko upande wa kushoto, hoteli iko upande wa kulia. Kituo hakiko mbali: nenda moja kwa moja kwa dakika kumi. Hakuna hospitali hapa.
+h Samahani, benki iko wapi? Nenda moja kwa moja, kisha pinda kushoto. Je, ni mbali? Hapana, dakika tano tu. Asante sana!
+o Habari! Nikusaidie?
+
+u travel | By train: kwa treni | By train is kwa treni. The future is ta: tutaenda, we will go. When is lini for a day and saa ngapi for a time.
+w treni/treni; basi/mabasi; ndege/ndege; tiketi/tiketi; sanduku/masanduku; pasipoti/pasipoti; likizo/likizo; bahari/bahari; mlima/milima; mvua/mvua; ya haraka; baridi
+s Ninaenda kazini kwa treni. | kwa | na, ya | By train is kwa treni.
+s Kesho tutasafiri kwa ndege kwenda Roma. | tutasafiri | tunasafiri, tulisafiri | For tomorrow, use ta: tutasafiri.
+s Basi linaondoka saa ngapi? | linaondoka | anaondoka, inaondoka | With basi, the verb starts with li.
+s Tiketi ya Berlin, tafadhali. | ya | wa, cha | A ticket of Berlin takes ya.
+s Sanduku langu ni kubwa mno. | langu | yangu, changu | My, for sanduku, is langu.
+s Wakati wa majira ya baridi kuna baridi. | baridi | joto, mvua | Cold is baridi.
+r Bibi mpendwa, tuko Italia kando ya bahari. Maji ni ya joto, lakini leo kuna baridi na mvua. Kesho tutaenda Roma kwa basi. Ijumaa tutarudi nyumbani kwa ndege. Emma
+h Treni ya Berlin inaondoka saa ngapi? Saa nne asubuhi. Tiketi ni bei gani? Euro thelathini. Je, treni ni ya haraka? Ndiyo, saa mbili tu.
+o Habari! Ungependa kwenda wapi?
+
+u health | Ninaumwa and lazima | My head hurts is kichwa kinaniuma: it hurts me. Must is lazima, and the verb after it ends in e: lazima uende. I need is ninahitaji.
+w kichwa/vichwa; mguu/miguu; mkono/mikono; kiganja/viganja; jicho/macho; jino/meno; daktari/madaktari; homa; dawa/dawa; miadi/miadi; mgonjwa; amechoka
+s Nina homa. | Nina | Una, Ana | I have is nina.
+s Kichwa kinaniuma. | kinaniuma | ananiuma, inaniuma | With kichwa, the verb starts with ki.
+s Lazima uende kwa daktari. | uende | unaenda, kwenda | After lazima, the verb ends in e: uende.
+s Lazima akae kitandani. | akae | anakaa, kukaa | After lazima, the verb ends in e: akae.
+s Naweza kukaa hapa? | kukaa | ninakaa, kaa | After naweza, the verb starts with ku.
+s Ninahitaji miadi. | Ninahitaji | Unahitaji, Anahitaji | I need is ninahitaji.
+r Habari za asubuhi, Bi Weber. Mimi ni mgonjwa. Nina homa na kichwa kinaniuma. Nina miadi na daktari saa tano asubuhi. Leo siwezi kufanya kazi. Ali
+h Una shida gani? Mkono unaniuma. Tangu lini? Kwa siku tatu. Una homa? Hapana. Sawa. Kunywa dawa hii mara mbili kwa siku.
+o Habari! Una shida gani?
+
+u work | Because and the future | Because is kwa sababu. For tomorrow, use ta: nitakupigia simu, I will call you. Your job is kazi yako.
+w kazi/kazi; ofisi/ofisi; mwalimu/walimu; chuo kikuu/vyuo vikuu; mwanafunzi/wanafunzi; kompyuta/kompyuta; mfanyakazi mwenzangu/wafanyakazi wenzangu; pesa; mtihani/mitihani; kujifunza; kupiga simu; mapumziko
+s Ninajifunza kwa sababu ninataka kufanya kazi hapa. | sababu | hivyo, lakini | Because is kwa sababu.
+s Anafanya kazi ofisini. | ofisini | ofisi, ofisa | In the office is ofisini.
+s Kazi yako ni nini? | yako | yangu, wako | Your job is kazi yako.
+s Yeye ni mwalimu. | mwalimu | walimu, elimu | One teacher is mwalimu.
+s Nitakupigia simu kesho. | Nitakupigia | Ninakupigia, Nilikupigia | For tomorrow, use ta: nitakupigia.
+s Kompyuta yangu haifanyi kazi. | haifanyi | inafanya, hafanyi | It does not work, for kompyuta, is haifanyi kazi.
+r Samira ni mwanafunzi. Wikendi anafanya kazi kwenye mgahawa kwa sababu anahitaji pesa. Kazi haichoshi kwa sababu wafanyakazi wenzake ni wema. Alhamisi ana mtihani.
+h Habari za asubuhi, mimi ni mfanyakazi mpya. Karibu! Hii ni ofisi yako na hii ni kompyuta yako. Tunapumzika saa ngapi? Saa sita mchana.
+o Habari! Wewe ni mgeni hapa, sivyo?
+
+u past | The past in li | For what happened, put li after the person: nilikula, I ate; ulikula, you ate; alikula, he ate. To say it did not, use ku: sikufanya, I did not do.
+w jana; wiki iliyopita; zawadi/zawadi; piza/piza; theluji; picha/picha; kununua; kuona; kwenda; kukutana; makumbusho/makumbusho; usiku/usiku
+s Jana nilikula piza. | nilikula | ninakula, nitakula | For yesterday, use li: nilikula.
+s Tulienda nyumbani. | Tulienda | Tunaenda, Nilienda | We went is tulienda.
+s Uliona filamu? | Uliona | Unaona, Niliona | You saw is uliona.
+s Alinunua zawadi. | Alinunua | Ananunua, Nilinunua | She bought is alinunua.
+s Ulifanya nini wikendi? | Ulifanya | Unafanya, Nilifanya | You did is ulifanya.
+s Wiki iliyopita sikufanya kazi. | sikufanya | nilifanya, sifanyi | I did not do is sikufanya.
+r Jana Oskar aliamka saa nne asubuhi. Alikula mkate na kunywa kahawa. Kisha alienda mjini na kununua zawadi. Jioni aliangalia filamu na marafiki.
+h Ulifanya nini Jumamosi? Nilienda Roma. Vizuri sana! Na ulifanya nini huko? Nilienda makumbusho na kupiga picha nyingi.
+o Ulifanya nini wikendi?
+
+u compare | Kuliko and zaidi | Than is kuliko: rahisi kuliko, cheaper than. The best is bora zaidi. As ... as is kama: mzito kama. Swahili has no special ending for more.
+w rahisi; mzito; mwepesi; kimya; yenye kelele; ya starehe; bei/bei; ukubwa; ubora; kuchagua
+s Fleti hii ni rahisi kuliko ile ya zamani. | kuliko | kama, zaidi | Than is kuliko.
+s Treni ni ya haraka kuliko basi. | haraka | polepole, mapema | Fast is ya haraka.
+s Huu ni mgahawa bora zaidi mjini. | zaidi | kuliko, sana | The best is bora zaidi.
+s Mfuko mwekundu ni mzito kama ule wa bluu. | kama | kuliko, zaidi | As heavy as is mzito kama.
+s Unapenda upi zaidi? | upi | nini, nani | Which one is upi here.
+s Ofisi mpya ni tulivu zaidi lakini ndogo zaidi. | lakini | na, kwa sababu | But is lakini.
+r Leo tuliangalia fleti mbili. Ya kwanza ni rahisi zaidi na iko karibu zaidi na kituo, lakini mtaa una kelele nyingi. Ya pili ni kubwa zaidi na tulivu zaidi, lakini ni euro mia moja zaidi. Mke wangu anapenda zaidi ya pili. Nadhani utulivu ni muhimu kuliko pesa, kwa hiyo tutaichukua hiyo.
+h Mna koti hili la ukubwa mkubwa zaidi? Ndiyo, lakini jeusi tu. Je, lina joto kama lile jekundu? Lina joto zaidi, na leo ni rahisi zaidi. Basi nitalichukua.
+
+u childhood | How it was: nilikuwa | For what was going on, use nilikuwa and a second verb: nilikuwa ninaishi. When is the little part po: nilipokuwa mtoto, when I was a child. Every day is kila siku.
+w utoto; kijiji/vijiji; jirani/majirani; kitu cha kuchezea/vitu vya kuchezea; siku za likizo; kumbukumbu/kumbukumbu; kukumbuka; daima; mara nyingi; kamwe
+s Nilipokuwa mtoto, niliishi kijijini. | Nilipokuwa | Nilikuwa, Nitakapokuwa | When I was is nilipokuwa.
+s Mara nyingi tulicheza bustanini. | tulicheza | tunacheza, nilicheza | We played is tulicheza.
+s Bibi yangu daima alitusimulia hadithi. | alitusimulia | alinisimulia, anatusimulia | He or she told us: a, li, tu.
+s Sikutaka kamwe kwenda kulala. | Sikutaka | Nilitaka, Sitaki | I did not want is sikutaka.
+s Siku moja tulimpoteza mbwa wetu. | wetu | yetu, wangu | Our, for an animal, is wetu.
+s Unamkumbuka jirani yetu wa zamani? | Unamkumbuka | Unakumbuka, Ninamkumbuka | You remember him: u, na, m.
+r Nilipokuwa na miaka minane, tulikaa kila likizo na babu na bibi yangu katika kijiji kidogo. Tuliogelea mtoni na kucheza nje hadi giza lilipoingia. Siku moja mbwa wetu alikimbia. Tulimtafuta usiku kucha. Asubuhi alikuwa ameketi mbele ya mlango na alikuwa na njaa.
+h Nani huyu kwenye picha? Huyo ni mimi nilipokuwa na miaka mitano. Wakati huo tulikuwa na nyumba kubwa. Na mwanamume huyu ni nani? Alikuwa jirani yetu. Daima alitupa matufaha.
+
+u plans | The future: ta | The future is ta: nitajifunza, I will learn. Not in the future: sitajifunza. When, for the future, is takapo: nitakapokuwa na muda, when I have time. Not yet is bado.
+w mpango/mipango; wazo/mawazo; sherehe/sherehe; mwaliko/mialiko; kualika; kuleta; kusahau; labda; hivi karibuni; mwaka ujao
+s Mwaka ujao nitajifunza kuendesha gari. | nitajifunza | ninajifunza, nilijifunza | For next year, use ta: nitajifunza.
+s Nadhani mvua itanyesha kesho. | itanyesha | inanyesha, ilinyesha | For tomorrow, use ta: itanyesha.
+s Bado sijaamua. | sijaamua | nimeamua, sikuamua | I have not decided yet is sijaamua.
+s Nitaleta kitu cha kunywa. | cha | ya, wa | With kitu, use cha.
+s Nitakapokuwa na muda, nitakutembelea. | Nitakapokuwa | Nilipokuwa, Ninakuwa | When, for the future, is nitakapokuwa.
+s Ungependa kuja kwenye sherehe yangu? | Ungependa | Ningependa, Unapenda | Would you like is ungependa.
+r Habari Maria, Jumamosi nitasherehekea siku yangu ya kuzaliwa na ningependa kukualika. Tutaanza saa moja jioni nyumbani kwangu. Leo atapika na Nina ataleta muziki. Si lazima ulete zawadi, lakini labda unaweza kutengeneza saladi. Hali ya hewa ikiwa nzuri, tutakula bustanini. Tafadhali niandikie kabla ya Alhamisi. Jan
+h Habari, ni Jan. Utakuja Jumamosi? Ningependa sana, lakini lazima nifanye kazi hadi saa mbili usiku. Hakuna shida, njoo baadaye. Naweza kumleta dada yangu? Bila shaka!
+o Habari! Unaonekana una furaha. Unapanga nini?
+
+u advice | Should: unapaswa | You should is unapaswa ku or inafaa, and the verb ends in e. Forbidden is huruhusiwi. You do not have to is si lazima. Try is jaribu. If is kama or ukiwa.
+w kanuni/kanuni; tatizo/matatizo; ushauri; afya; msongo wa mawazo; michezo; mboga/mboga; kuvuta sigara; kujaribu; hatari
+s Unapaswa kunywa maji zaidi. | Unapaswa | Ninapaswa, Unaweza | You should is unapaswa.
+s Huruhusiwi kuvuta sigara hapa. | Huruhusiwi | Unaruhusiwa, Siruhusiwi | You are not allowed is huruhusiwi.
+s Si lazima usubiri. | lazima | hatari, mbaya | It is not necessary is si lazima.
+s Jaribu kulala saa nane. | Jaribu | Ninajaribu, Kujaribu | Try, as a command, is jaribu.
+s Kama umechoka, pumzika. | Kama | Lakini, Kwa | If is kama.
+s Ni muhimu kula mboga. | muhimu | hatari, mbali | Important is muhimu.
+r Nina kazi mpya na nimechoka kila wakati. Jioni ninaangalia simu yangu kwa saa nyingi, kisha siwezi kulala. Nifanye nini? Daktari Lind anajibu: Unapaswa kuweka simu katika chumba kingine saa moja kabla ya kulala. Jaribu kuamka wakati uleule kila siku. Na utembee wakati wa mchana: mwanga na mwendo husaidia kuliko kahawa.
+h Samahani, huruhusiwi kula hapa. Lo, samahani. Naweza kula wapi? Kuna mgahawa karibu na mlango. Je, lazima nivae kofia? Hapana, si lazima, lakini kwanza lazima uoge.
+o Nimechoka sana. Nililala vibaya tena. Nifanye nini?
+
+u complaint | It has been broken: me | Me says that something has happened and still matters: imeharibika, it is broken. For three days is kwa siku tatu. Could you is unaweza or, more politely, ungeweza.
+w kosa/makosa; oda/oda; ucheleweshaji; risiti/risiti; mteja/wateja; kutengeneza; kubadilisha; kulalamika; iliyoharibika; si sahihi
+s Kipasha joto kimeharibika kwa siku tatu. | kimeharibika | ameharibika, limeharibika | With kipasha joto, the verb starts with ki.
+s Niliagiza supu, si saladi. | si | ni, na | Not, before a thing, is si.
+s Unaweza kuitengeneza leo, tafadhali? | kuitengeneza | unaitengeneza, itengeneze | After unaweza, the verb starts with ku.
+s Ningependa kubadilisha shati hili. | hili | hii, hiki | This, for shati, is hili.
+s Kwa bahati mbaya, nimepoteza risiti. | nimepoteza | ninapoteza, amepoteza | I have lost is nimepoteza.
+s Treni ilichelewa kwa saa mbili. | ilichelewa | alichelewa, inachelewa | With treni, the past starts with ili.
+r Ndugu Mheshimiwa, wikendi iliyopita nilikaa katika hoteli yenu. Kwa bahati mbaya, sikuridhika. Bafu la kuogea lilikuwa limeharibika na hapakuwa na maji ya moto. Niliwaambia watu wa mapokezi mara mbili, lakini hakuna aliyekuja. Kifungua kinywa kilikuwa kizuri na wafanyakazi walikuwa wakarimu. Hata hivyo, ningependa kurudishiwa sehemu ya pesa zangu. Wako mwaminifu, Eva Novak
+h Samahani, hiki sicho nilichoagiza. Lo, uliagiza nini? Samaki na wali. Samahani sana, nitamleta sasa hivi. Vinywaji ni bure, bila shaka.
+o Habari. Naweza kukusaidiaje?
+
+u people | The person who: aliye and aliyenisaidia | Who is a little part inside the verb: mtu aliyenisaidia, the person who helped me. With glasses is mwenye miwani. To look like is kufanana na.
+w tabia/tabia; nywele; miwani; mkarimu; mwenye haya; mcheshi; mwaminifu; mvumilivu; kucheka; kufahamiana
+s Rafiki yangu wa karibu ni mwanamke mwenye miwani. | mwenye | yenye, wenye | With, or having, for one person, is mwenye.
+s Anafanana na baba yake. | na | kama, kwa | To look like is kufanana na.
+s Yeye ni mtu aliyenisaidia. | aliyenisaidia | alinisaidia, anayenisaidia | Who helped me is aliyenisaidia.
+s Nimemjua kwa miaka kumi. | miaka | mwaka, siku | More than one year is miaka.
+s Tulikutana chuo kikuu. | Tulikutana | Tunakutana, Nilikutana | We met is tulikutana.
+s Ana haya, lakini ni mcheshi sana. | mcheshi | wacheshi, kicheko | One funny person is mcheshi.
+r Nimemjua Lucia kwa miaka kumi. Tulikutana chuo kikuu, katika somo ambalo sote wawili tuliliona baya sana. Ana nywele fupi nyeusi na hucheka kwa sauti kubwa. Ni mwaminifu: nikifanya kosa, ananiambia. Si mvumilivu sana, na daima huchelewa. Lakini nilipokuwa mgonjwa mwaka jana, yeye ndiye aliyekuja kila siku.
+h Nitamtambuaje kaka yako? Ni mrefu na ana ndevu. Daima huvaa kofia ya kijani. Na yukoje? Ana haya kidogo, lakini ni mkarimu sana. Muulize kuhusu mpira wa miguu naye atazungumza kwa saa nyingi.
+o Kesho nitampokea rafiki yako. Nitamtambuaje?
+
+u experience | Already, never, after | I had already left is nilikuwa nimeshaondoka: sha says already. After finishing is baada ya kumaliza. While is wakati, with a verb: wakati ninasubiri. For two years is kwa miaka miwili.
+w uzoefu; safari ya kusisimua/safari za kusisimua; ng'ambo; uamuzi/maamuzi; hofu; ujasiri; kusafiri; kukosa; kukata tamaa; ghafla
+s Umewahi kuishi ng'ambo? | Umewahi | Nimewahi, Unaweza | Have you ever is umewahi.
+s Nilikuwa nimeshaondoka ulipopiga simu. | nimeshaondoka | ninaondoka, nitaondoka | Already left is nimeshaondoka.
+s Nimekuwa nikijifunza kwa miaka miwili. | miwili | mbili, wawili | With miaka, two is miwili.
+s Sijawahi kula kitu kizuri hivi. | Sijawahi | Nimewahi, Hujawahi | I have never is sijawahi.
+s Nilipokuwa nikisubiri, mvua ilianza kunyesha. | Nilipokuwa | Nitakapokuwa, Ninakuwa | While I was is nilipokuwa.
+s Baada ya kumaliza shule, nilisafiri kwa mwaka mmoja. | Baada | Kabla, Wakati | After is baada ya.
+r Baada ya kumaliza shule, sikujua nilitaka kufanya nini. Wazazi wangu walitaka nisome, lakini nilienda Ureno na kufanya kazi shambani. Mwezi wa kwanza ulikuwa mgumu: sikumwelewa mtu yeyote na niliwakumbuka sana marafiki zangu. Lakini sikukata tamaa. Baada ya miezi michache nilikuwa ninaota kwa Kireno. Nilikuwa nimepanga kukaa miezi sita. Mwishowe nilikaa miaka miwili.
+h Umewahi kuogopa kweli? Ndiyo, mara moja milimani. Tulikuwa tumepoteza njia na giza lilikuwa linaingia. Mlifanya nini? Tulibaki pale tulipokuwa na kusubiri asubuhi. Ulikuwa uamuzi sahihi.
+o Umewahi kuogopa kweli?
+
+u opinion | Ingawa, kwa hiyo | Although is ingawa. Therefore is kwa hiyo; because is kwa sababu. In my opinion is kwa maoni yangu. To agree with is kukubaliana na: ninakubaliana nawe.
+w maoni; sababu/sababu; faida/faida; hasara/hasara; jamii/jamii; kukubaliana; kushawishi; ingawa; kwa hiyo; kwa upande mwingine
+s Kwa maoni yangu, mji ni ghali mno. | maoni | sababu, faida | In my opinion is kwa maoni yangu.
+s Ingawa mvua ilikuwa inanyesha, tulienda kutembea. | Ingawa | Kwa sababu, Kama | Although is ingawa.
+s Ninakubaliana nawe, lakini kuna sababu nyingine. | nawe | naye, nami | With you is nawe.
+s Sidhani kwamba hii ni kweli. | Sidhani | Nadhani, Hudhani | I do not think is sidhani.
+s Watu wengi wanafanya kazi nyumbani; kwa hiyo barabara ni tupu zaidi. | hiyo | sababu, hivi | Therefore is kwa hiyo.
+s Kwa upande mmoja ni rahisi kutumia, kwa upande mwingine ni ghali. | mwingine | mmoja, wengi | On the other side is kwa upande mwingine.
+r Mji unataka kufunga katikati ya mji kwa magari. Nadhani hilo ni sahihi. Hewa itakuwa bora, na watoto wataweza kucheza nje. Bila shaka kuna hasara: wazee wasioweza kutembea mbali wanahitaji suluhisho lingine, na baadhi ya maduka yanaogopa kupoteza wateja. Hata hivyo, katika miji mingine maduka yalipata zaidi baada ya magari kuondoka. Kwa hiyo tunapaswa kujaribu kwa mwaka mmoja kisha tuamue.
+h Ninapenda kufanya kazi nyumbani kwa sababu ninaokoa saa mbili kwa siku. Kweli? Mimi ninawakumbuka wenzangu, ingawa baadhi yao wana kelele. Kweli, unazungumza na watu kidogo. Kwangu, siku mbili nyumbani zingefaa kabisa.
+o Wanataka kufunga katikati ya mji kwa magari. Unafikiri nini?
+
+u conditions | If: ki and nge | For something possible, use ki: mvua ikinyesha, if it rains. For something unreal, use nge in both halves: ningekuwa na muda, ningejifunza. Otherwise is la sivyo.
+w sharti/masharti; nafasi/nafasi; uwezekano; hatari ya hasara; bima/bima; bahati; kutegemea; kutokea; la sivyo; pengine
+s Kama ningekuwa na muda zaidi, ningejifunza kuchora. | ningejifunza | nitajifunza, nilijifunza | Something unreal takes nge: ningejifunza.
+s Ungefanya nini kama ungekuwa mimi? | Ungefanya | Utafanya, Ulifanya | You would do is ungefanya.
+s Mvua ikinyesha, tutabaki nyumbani. | ikinyesha | ilinyesha, itanyesha | If it rains is ikinyesha.
+s Afadhali uharakishe, la sivyo utakosa treni. | sivyo | hivyo, sasa | Otherwise is la sivyo.
+s Inategemea ni bei gani. | Inategemea | Anategemea, Ilitegemea | It depends on is inategemea.
+s Ningefurahi kama ungekuja. | ungekuja | utakuja, ulikuja | For something unreal, use nge: ungekuja.
+r Tuliwauliza watu barabarani. Teresa, miaka 45, angeacha kazi mara moja na kununua nyumba ndogo kando ya bahari. Amir, miaka 23, angewapa wazazi wake nusu, kwa sababu bila wao hangeweza kamwe kusoma. Mzee Holm pekee hakufurahishwa: Kama ningekuwa na milioni moja, pengine ningelala vibaya, alisema. Nina bustani, mbwa na majirani wema. Ningeihitaji kwa nini?
+h Kama ningekuwa wewe, ningeuza gari. Lakini je, nikilihitaji kwa kazi? Basi panda treni. Na treni isipokuja? Basi ungechelewa mara moja kwa mwaka. Hiyo ni rahisi kuliko bima.
+o Fikiria umeshinda milioni moja. Ungefanya nini kwanza?
+
+u media | What others said | That is kwamba: alisema kwamba hana muda. Swahili keeps the time of the original words. Whether is kama. Was published is ilichapishwa: wa at the end makes the passive.
+w habari za siku; makala/makala; chanzo/vyanzo; kichwa cha habari/vichwa vya habari; matangazo; uvumi; kuchapisha; kudai; kuhakiki; ya kuaminika
+s Alisema kwamba hana muda. | kwamba | kama, lakini | That, joining two parts, is kwamba.
+s Aliniuliza kama nilisoma makala hiyo. | kama | kwamba, kwa | Whether is kama.
+s Ripoti ilichapishwa jana. | ilichapishwa | ilichapisha, inachapishwa | Was published is ilichapishwa.
+s Mtu fulani aliniambia kwamba duka linafungwa. | aliniambia | alimwambia, ananiambia | He or she told me: a, li, ni.
+s Sijui nani aliandika hii. | nani | nini, lini | Who is nani.
+s Picha uliyonitumia ni ya zamani. | uliyonitumia | ulinitumia, niliyokutumia | That you sent me is uliyonitumia.
+r Jumatatu mtu fulani aliandika mtandaoni kwamba sinema pekee katika mji wetu inafungwa. Kufikia Jumanne watu mia tatu walikuwa wameshiriki ujumbe huo, na gazeti moja lilikuwa limeuchapisha. Hakuna aliyemuuliza mwenye sinema. Mwandishi wa habari alipompigia simu hatimaye, alicheka. Alisema kwamba alikuwa anatengeneza paa tu na kwamba sinema itafunguliwa tena baada ya wiki mbili. Ujumbe huo bado uko mtandaoni. Sahihisho lilishirikiwa mara kumi na moja.
+h Umesikia? Wanasema makumbusho yatakuwa bure kuanzia Mei. Nani alisema hivyo? Mwenzangu kazini aliniambia. Mimi nilisoma kwamba ni bure Jumapili tu. Ulisoma wapi? Kwenye tovuti ya makumbusho yenyewe.
+o Unaonekana umeshangaa. Umesikia habari gani?
+
+u career | Verbs that need their partner | To apply for is kuomba: ninaomba kazi. Responsible for is anawajibika kwa. Used to is nimezoea, with a ku verb: nimezoea kufanya kazi.
+w ombi la kazi/maombi ya kazi; mahojiano ya kazi; mshahara/mishahara; mafunzo; ujuzi; wajibu; timu/timu; kuomba kazi; kupata pesa; mwenye mafanikio
+s Ninaomba kazi mliyoitangaza. | mliyoitangaza | mliitangaza, niliyoitangaza | That you advertised is mliyoitangaza.
+s Ningependa kufanya kazi na watoto. | na | kwa, ya | With is na.
+s Anawajibika kwa wafanyakazi watano. | watano | tano, mitano | With people, five is watano.
+s Ningependa kujua nitapata mshahara kiasi gani. | gani | nani, wapi | How much is kiasi gani.
+s Nimezoea kufanya kazi katika timu. | Nimezoea | Ninazoea, Umezoea | I am used to is nimezoea.
+s Niliacha kazi yangu ya mwisho kwa sababu nilitaka kujifunza zaidi. | nilitaka | ninataka, alitaka | I wanted is nilitaka.
+r Mpendwa Bi Berg, nimesoma tangazo lako na ningependa kuomba kazi katika duka lako la vitabu. Kwa miaka mitatu iliyopita nimefanya kazi katika maktaba, ambako niliwajibika kwa vitabu vya watoto. Nimezoea kufanya kazi na watu, na ninazungumza lugha tatu. Ninatafuta kazi mpya kwa sababu maktaba itafungwa. Ningefurahi kukuambia zaidi katika mahojiano. Wako mwaminifu, Milan Horak
+h Kwa nini unataka kufanya kazi nasi? Kwa sababu ningependa kuchukua wajibu mkubwa zaidi. Ni jambo gani hulifanyi vizuri sana? Wakati mwingine ninaona vigumu kusema hapana. Huo ni ukweli. Ungeweza kuanza lini? Katika wiki ya kwanza ya Machi.
+o Habari! Tafadhali niambie kidogo kuhusu wewe.
+
+u nature | Kadri, badala ya, ili | The more, the more is kadri ... ndivyo. In order to is ili, with a verb in e. Instead of is badala ya. Must be protected is lazima ulindwe: wa makes the passive.
+w mazingira; tabianchi; msitu/misitu; taka; nishati; kulinda; kupoteza bure; kupunguza; yenye madhara; endelevu
+s Kadri tunavyonunua zaidi, ndivyo tunavyotupa zaidi. | ndivyo | hivyo, lakini | The pair is kadri ... ndivyo.
+s Msitu lazima ulindwe. | ulindwe | ulinde, unalinda | Must be protected is ulindwe.
+s Badala ya kuendesha gari, ninatumia baiskeli. | Badala | Baada, Kabla | Instead of is badala ya.
+s Tunatumia maji kidogo ili kuokoa pesa. | ili | kwa hiyo, ingawa | In order to is ili.
+s Mto ni safi kuliko zamani. | kuliko | kama, zaidi | Than is kuliko.
+s Bila miti mji ungekuwa na joto zaidi. | ungekuwa | utakuwa, ulikuwa | It would be is ungekuwa.
+r Kila Jumamosi ya kwanza ya mwezi, wajitolea kumi hukutana katika shule ya zamani. Wanatengeneza vitu ambavyo wengine wangevitupa: taa, vibaniko vya mkate, suruali. Hulipi chochote, lakini lazima ubaki na kusaidia. Kwa njia hiyo watu hujifunza inavyofanywa, anasema Olga, aliyeanzisha mgahawa huo. Mwaka jana vitu mia nne vilitengenezwa. Kigumu zaidi kilikuwa saa ambayo haikuwa imefanya kazi tangu 1962. Sasa inachelewa kwa dakika tano tu.
+h Bili yetu ya maji ilikuwa mara mbili ya mwaka jana. Mlipata sababu? Ndiyo, choo kilikuwa kimeharibika kwa miezi mingi. Kwa hiyo haikuwa bustani? Hapana. Tulikitengeneza wenyewe, na sasa tunatumia theluthi moja kidogo.
+o Tunatupa vitu vingi mno katika jengo hili. Una wazo lolote?
+
+u process | The passive: wa | Put w before the last a for the passive: kutengeneza, kutengenezwa; kuchapisha, kuchapishwa. By hand is kwa mkono. It is assumed is inadhaniwa.
+w mchakato/michakato; hatua/hatua; utafiti; maendeleo; matokeo; athari/athari; kuzalisha; kupima; kuboresha; hatua kwa hatua
+s Daraja linajengwa upya. | linajengwa | linajenga, anajengwa | Is being built is linajengwa.
+s Matokeo bado hayajachapishwa. | hayajachapishwa | hayajachapisha, yamechapishwa | Have not yet been published is hayajachapishwa.
+s Dawa ilibidi ipimwe kwanza. | ipimwe | ipime, inapima | Had to be tested is ilibidi ipimwe.
+s Inadhaniwa kwamba bei zitapanda. | kwamba | kama, ili | That, joining two parts, is kwamba.
+s Divai hii inatengenezwa kwa mkono. | inatengenezwa | inatengeneza, anatengenezwa | Is made is inatengenezwa.
+s Hakuna lililoweza kufanywa kuhusu jambo hilo. | kufanywa | kufanya, inafanywa | To be done is kufanywa.
+r Kabla kahawa haijanywewa, imesafiri safari ndefu. Matunda yake huchumwa kwa mkono, kwa sababu yote hayaivi kwa wakati mmoja. Kisha buni huoshwa, hukaushwa juani kwa hadi wiki mbili na kuchaguliwa. Hukaangwa tu baada ya kusafirishwa, kwa kuwa kahawa iliyokaangwa hupoteza harufu yake ndani ya wiki chache. Inakadiriwa kwamba buni zaidi ya mia moja zinahitajika kwa kikombe kimoja tu. Wakulima wanaoilima hupata sehemu ndogo tu ya pesa zinazolipwa.
+h Ukumbi wa michezo umefungwa kwa mwaka mmoja sasa. Nilisikia kwamba utabomolewa. Hapana, unakarabatiwa. Ulipaswa kumalizika mapema mwaka huu, lakini asbesto ilipatikana kwenye kuta. Kwa hiyo hakuna kinachoweza kufanywa hadi iondolewe.
+o Tafadhali lieleze kundi jinsi mchakato wako unavyofanya kazi.
+
+u regret | If I had known: ngali | For an unreal past, use ngali: ningalijua, ningalikuja, if I had known, I would have come. I should have is nilipaswa. As if is kana kwamba.
+w majuto; tokeo/matokeo yake; fursa/fursa; lawama; hatia; kuepuka; kutambua; kuomba msamaha; kusamehe; nikitazama nyuma
+s Kama ningalijua hilo, ningalikuja mapema. | ningalijua | nitajua, ninajua | If I had known is ningalijua.
+s Nilipaswa kukuuliza kwanza. | Nilipaswa | Ninapaswa, Ulipaswa | I should have is nilipaswa.
+s Ungaliweza kuniambia. | kuniambia | kumwambia, uliniambia | To tell me is kuniambia.
+s Anatenda kana kwamba hakuna kilichotokea. | kana | kama, kwa | As if is kana kwamba.
+s Natamani ningekuwa na subira zaidi. | ningekuwa | nitakuwa, nilikuwa | After natamani, use nge: ningekuwa.
+s Bila msaada wako nisingaliweza. | Bila | Kwa, Baada | Without is bila.
+r Kwa miaka ishirini Henrik alibeba barua ambayo hakuwahi kuituma. Ndani yake alimwomba kaka yake msamaha. Kama wasingaligombana juu ya nyumba ya baba yao, alifikiri mara nyingi, wangaliwaona watoto wao wakikua pamoja. Hatimaye alipobonyeza kengele, mwanamke kijana alifungua mlango. Alimtazama kana kwamba alikuwa akimtarajia. Lazima wewe ni mjomba wangu, alisema. Daima alisema kwamba ungekuja.
+h Sasa hivi tungaliweza kuwa ufukweni. Najua, nilipaswa kuweka kengele mbili. Si kosa lako peke yako. Ningaliweza kuangalia tiketi. Naam, kama tungaliipata ndege hiyo, tusingalikutana kamwe na wale wanamuziki wawili.
+o Je, kuna uamuzi ambao leo ungeufanya kwa njia tofauti?
+
+u argue | Concede and doubt | Even if is hata kama. I doubt that is nina shaka kwamba. Not only ... but also is si tu ... bali pia. Provided that is mradi, with a verb in e.
+w hoja/hoja; dai/madai; ushahidi; pingamizi/mapingamizi; mkinzano/mikinzano; maafikiano; kusisitiza; kutilia shaka; hata hivyo; mradi
+s Hata kama hilo lingekuwa kweli, halingebadilisha chochote. | Hata | Kwa, Ila | Even if is hata kama.
+s Nina shaka kwamba hii itatatua tatizo. | shaka | hakika, sababu | Doubt is shaka.
+s Si tu rahisi zaidi, bali pia salama zaidi. | bali | na, au | The pair is si tu ... bali pia.
+s Hakuna ushahidi kwamba inafanya kazi. | Hakuna | Kuna, Hakika | There is no is hakuna.
+s Tungeweza kukubaliana, mradi kila mtu alipe sawa. | mradi | ingawa, bila | Provided that is mradi.
+s Utafiti ni mpya; hata hivyo, tayari unakosolewa. | hivyo | kama, sasa | Nevertheless is hata hivyo.
+r Wanaounga mkono wiki ya siku nne wanadai kwamba watu waliopumzika hufanya kazi vizuri zaidi, na majaribio kadhaa yanaonekana kuwathibitisha: uzalishaji ulibaki uleule, huku siku za ugonjwa zikipungua kwa theluthi moja. Wakosoaji wanapinga kwamba majaribio hayo hufanywa zaidi maofisini. Muuguzi hawezi kuwahudumia wagonjwa haraka zaidi kwa sababu ana mapumziko Ijumaa. Hiyo ni kweli, lakini ni hoja ya kuajiri wauguzi zaidi, si dhidi ya wiki fupi. Hata hivyo, yeyote anayeahidi kwamba mabadiliko hayatagharimu chochote hasemi ukweli wote.
+h Unasema utalii unaharibu mji mkongwe. Mimi ninasema utalii usiodhibitiwa ndio unaoharibu. Lakini bila wageni nusu ya migahawa ingefungwa. Sikatai hilo. Ninachotilia shaka ni kwamba tunahitaji wageni elfu kumi kwa siku. Basi unapendekeza nini? Kikomo, mradi wakazi waulizwe kwanza.
+o Mimi naona maisha ya kijijini ni bora kuliko ya mjini. Wewe unaonaje?
+
+u negotiate | Formal proposals | I suggest that we is ninapendekeza tu, with a verb in e: tuahirishe. As soon as is mara tu. Given is kutokana na. Under these conditions is kwa masharti haya.
+w mkutano/mikutano; pendekezo/mapendekezo; tarehe ya mwisho/tarehe za mwisho; mkataba/mikataba; bajeti/bajeti; makubaliano; kujadiliana; kuahirisha; kupendekeza; mara tu
+s Ninapendekeza tuahirishe mkutano. | tuahirishe | tunaahirisha, kuahirisha | After ninapendekeza, the verb ends in e: tuahirishe.
+s Mara tu mkataba utakapotiwa saini, tunaweza kuanza. | tu | mbili, moja | As soon as is mara tu.
+s Hatuwezi kukubali bei hiyo kwa masharti haya. | haya | hii, hizi | These, for masharti, is haya.
+s Tunaweza kurudi kwenye jambo la kwanza? | kwanza | moja, mwisho | The first is la kwanza.
+s Ingesaidia kama mngetutumia takwimu. | mngetutumia | mtatutumia, mlitutumia | If you would send us is mngetutumia.
+s Kutokana na muda mfupi, tunahitaji watu zaidi. | mfupi | fupi, kifupi | Short, for muda, is mfupi.
+r Waliohudhuria: Bi Okafor, Bwana Lind, Bi Sato. Bwana Lind aliripoti kwamba msambazaji hawezi kutimiza tarehe iliyokubaliwa na ameomba wiki nne zaidi. Bi Sato alieleza kwamba hapo mteja atakuwa na haki ya kurudishiwa pesa. Ilikubaliwa kwamba Bi Okafor atajadili uwasilishaji wa sehemu kufikia tarehe kumi. Msambazaji akikataa, kampuni ya pili itaombwa. Suala la bajeti liliahirishwa hadi mkutano ujao.
+h Ofa yenu inavutia, lakini bei imezidi bajeti yetu. Mnaweza kutumia kiasi gani? Asilimia kumi kidogo. Hilo lingewezekana kama mngeagiza kwa miaka miwili badala ya mmoja. Itabidi nijadiliane na bosi wangu. Nitakujulisha kufikia Ijumaa.
+o Je, umepata nafasi ya kuangalia ofa yetu?
+
+u society | Whoever and whose | Whoever is yeyote, with a who verb: yeyote anayehamia. Whose is ambao plus their: watu ambao wazazi wao. More and more is zaidi na zaidi.
+w kizazi/vizazi; mila/mila; ubaguzi wa mawazo; usawa; mjitolea/wajitolea; walio wachache; kuwa sehemu ya; kujumuika; kuheshimu; zaidi na zaidi
+s Watu zaidi na zaidi wanaishi peke yao. | wanaishi | anaishi, tunaishi | For they, the verb starts with wa.
+s Watu ambao wazazi wao walihama mara nyingi huzungumza lugha mbili. | wao | wake, wangu | Their parents is wazazi wao.
+s Kinachokosekana si pesa bali ni wakati. | bali | na, au | Not this but that is si ... bali.
+s Yeyote anayehamia hapa anapaswa kujifunza lugha. | Yeyote | Kila, Hakuna | Whoever is yeyote.
+s Kadri ninavyozeeka, ndivyo jambo hilo linavyonisumbua kidogo. | ndivyo | hivyo, ingawa | The pair is kadri ... ndivyo.
+s Bila kujali umri, kila mtu anaweza kushiriki. | kila | yeyote mtu, baadhi | Everyone is kila mtu.
+r Katika jengo la mwisho wa mtaa, wastaafu kumi na wawili wanaishi jirani na wanafunzi thelathini. Kodi ni ndogo, kwa sharti moja: kila mwanafunzi hutumia saa thelathini kwa mwezi pamoja na wakazi wazee. Baadhi hupika, baadhi hueleza simu janja, mmoja hucheza sataranji tu. Kilichopangwa kama suluhisho la uhaba wa nyumba kimekuwa kitu kingine. Nilidhani ninawasaidia wao, anasema Yusuf, ambaye babu na bibi yake wanaishi kilomita elfu nne mbali. Ilinichukua mwaka mmoja kugundua kwamba ilikuwa kinyume chake.
+h Nyumbani tunazungumza lugha mbili, yoyote inayokuja kwanza. Je, hiyo haiwachanganyi watoto? Zamani watu walidhani hivyo, lakini utafiti umeonyesha kinyume. Wazazi wangu waliacha kuzungumza lugha yao nami kwa sababu mwalimu aliwashauri hivyo. Inasikitisha. Ndiyo, leo ninajifunza lugha hiyo katika darasa la jioni.
+o Wakati mwingine nadhani vijana na wazee wanaishi katika dunia tofauti. Unakubali?
+
+u technology | Without noticing | Without anyone noticing is bila mtu yeyote kutambua. It is worth it is inafaa. Hardly ... when is ndiyo kwanza ... mara. To rely on is kutegemea. Whether is kama.
+w kifaa/vifaa; data; faragha; akili bandia; uvumbuzi; maendeleo mapya; kuchukua nafasi ya; kutegemea kabisa; kuhifadhi; kinachoitwa
+s Kufikia 2050 magari mengi yatakuwa yamebadilishwa. | yamebadilishwa | yamebadilisha, yanabadilisha | Have been replaced is yamebadilishwa.
+s Data huhifadhiwa bila mtu yeyote kutambua. | bila | kwa, baada | Without is bila.
+s Inafaa kusoma maandishi madogo. | madogo | ndogo, kidogo | Small, for maandishi, is madogo.
+s Nilikuwa ndiyo kwanza nimenunua simu, mara mpya ikatoka. | ikatoka | akatoka, inatoka | And then it came out, for simu, is ikatoka.
+s Tunategemea mashine tusizozielewa. | tusizozielewa | tunazielewa, tunazozielewa | That we do not understand is tusizozielewa.
+s Swali si kama itatokea, bali ni lini. | lini | wapi, nani | When is lini.
+r Programu ilikuwa imeangalia picha milioni mbili za eksirei, zaidi ya daktari yeyote atakazoona maishani mwake. Katika jaribio iligundua uvimbe mwingi kuliko wataalamu. Hata hivyo, hospitali iliamua kuitumia kama maoni ya pili tu. Sababu ilikuwa ugunduzi wa aibu: katika baadhi ya kesi programu haikutambua ugonjwa kabisa, bali aina ya mashine ya eksirei, ambayo kwa bahati ilitumiwa kwa wagonjwa mahututi. Ilikuwa sahihi kwa sababu isiyo sahihi. Daktari anaweza kuulizwa kwa nini. Mashine haikuweza kujibu.
+h Friji yangu imeniambia sasa hivi kwamba ninakunywa maziwa mengi mno. Unatania. Hapana, inahifadhi kila ninachonunua na kutuma data kwa mtengenezaji. Je, ulikubali hilo? Inaonekana hivyo, kwenye ukurasa wa arobaini na moja wa masharti. Mimi ningeichomoa kwenye umeme. Basi maziwa yataharibika.
+o Mimi nasema mashine inayokosea kidogo ndiyo iamue. Unapinga?
+
+u nuance | Careful statements | Inasemekana marks news you do not vouch for: it is said that. Huenda means perhaps: huenda ikawa kweli. Inaonekana softens a claim. By no means is si ... hata kidogo.
+w dhana/dhana; mwelekeo/mielekeo; takriban; inadaiwa; kudokeza maana; kugusia; kubwa ya kutosha; yenye utata; kwa kiasi fulani; kwa ninavyojua
+s Inasemekana ameondoka nchini. | Inasemekana | Anasema, Nilisema | It is said is inasemekana.
+s Huenda ikawa hivyo, lakini haithibitishi mengi. | Huenda | Lazima, Kamwe | Perhaps is huenda.
+s Mtu anaweza kupata picha kwamba hakuna aliyeulizwa. | aliyeulizwa | aliyeuliza, anauliza | Who was asked is aliyeulizwa.
+s Takwimu hizi zichukuliwe kwa tahadhari. | tahadhari | haraka, furaha | Caution is tahadhari.
+s Inaonekana amesahau jambo fulani. | amesahau | anasahau, atasahau | She has overlooked is amesahau.
+s Si hakika hata kidogo kwamba atakubali. | hakika | shaka, kweli | Certain is hakika.
+r Waziri alijulisha kwamba hakuna uamuzi uliokuwa umefanywa. Yeyote anayeijua lugha ya wizara alitega masikio. Hakuna uamuzi uliofanywa haikumaanisha kwamba hakukuwa na mpango; ilimaanisha kwamba mpango huo haukupaswa kuzungumziwa bado. Inasemekana upinzani ulipokea nakala wiki kadhaa zilizopita. Msemaji alikataa kutoa maoni, jambo ambalo, kama ijulikanavyo, nalo ni maoni.
+h Kwa hiyo mradi ulishindwa? Nisingesema hivyo. Ungesemaje? Tuseme haukutimiza matarajio kikamilifu. Kwa kiasi gani? Kikubwa. Kwa hiyo ulishindwa. Kati yetu sisi wawili, ndiyo.
+o Inasemekana mradi wako umeshindwa. Je, ni kweli?
+
+u academic | Impersonal academic style | Scholarly Swahili uses the passive and avoids mimi: inachunguzwa, haiwezi kuhitimishwa. Neither ... nor is wala: haikuthibitishwa wala kukanushwa. With regard to is kuhusu.
+w nadharia tete/nadharia tete; tasnifu/tasnifu; mbinu/mbinu; sampuli/sampuli; uwiano; kisababishi/visababishi; kuchunguza; kukanusha; yenye umuhimu wa kitakwimu; kwa kuzingatia
+s Utafiti huu unachunguza jinsi usingizi unavyoathiri kumbukumbu. | unachunguza | anachunguza, unachunguzwa | The study examines is unachunguza.
+s Kutokana na hili haiwezi kuhitimishwa kwamba kimoja husababisha kingine. | kuhitimishwa | kuhitimisha, inahitimisha | To be concluded is kuhitimishwa.
+s Kuhusu mbinu, mapingamizi mawili lazima yatolewe. | Kuhusu | Bila, Badala | With regard to is kuhusu.
+s Nadharia tete haikuthibitishwa wala kukanushwa. | wala | na, au | Neither ... nor joins with wala.
+s Kama ilivyokwisha kutajwa, sampuli ilikuwa ndogo. | ndogo | kubwa, kidogo | Small, for sampuli, is ndogo.
+s Matokeo yanalingana na matokeo ya awali. | na | kwa, ya | To agree with is kulingana na.
+r Katika maeneo yenye korongo wengi, watoto wengi zaidi huzaliwa. Uwiano huu una umuhimu wa kitakwimu, kama ilivyoonyeshwa kwa utani katika makala moja inayonukuliwa sana. Bila shaka korongo hawaleti watoto. Maeneo makubwa ya mashambani yana zaidi ya vyote viwili: viota zaidi na watu zaidi. Kinachoufanya mfano huu uwe na manufaa ni uwazi wake. Mara tu mada inapokuwa lishe, elimu au skrini, kosa lilelile hupuuzwa kwa urahisi, hasa matokeo yanapothibitisha tulichoamini tayari.
+h Sampuli yako ilikuwa na wanafunzi ishirini na wanne. Je, hao si wachache? Ni wachache, na ninasema hivyo katika sehemu ya mjadala. Basi kwa nini unatoa hitimisho la jumla hivyo katika kichwa? Kichwa kilikuwa wazo la jarida. Changu kilikuwa na alama ya kuuliza.
+o Sampuli yako ni ndogo kiasi. Unatetea vipi hitimisho lako?
+
+u politics | Demands and unreal pasts | They demanded that is walidai, with a verb in e: walidai kodi ifutwe. If the law had been passed is kama sheria ingalipitishwa. However you look at it is hata ukiangalia vipi.
+w uchaguzi/chaguzi; serikali/serikali; sheria/sheria; kodi/kodi; wengi; upinzani; kupiga kura; kufuta; kudai haki; kwa ajili ya
+s Kama sheria ingalipitishwa, maelfu wangalipoteza makazi yao. | ingalipitishwa | itapitishwa, ilipitishwa | If it had been passed is ingalipitishwa.
+s Serikali inashutumiwa kwa kupuuza maonyo. | inashutumiwa | inashutumu, anashutumiwa | Is accused is inashutumiwa.
+s Hata ukiangalia vipi, lazima mtu alipe. | alipe | analipa, kulipa | After lazima, the verb ends in e: alipe.
+s Walidai kodi ifutwe. | ifutwe | ifute, inafuta | That it be abolished is ifutwe.
+s Chama kilishinda, hasa kwa sababu ya wapiga kura vijana. | kilishinda | alishinda, walishinda | With chama, the past starts with kili.
+s Bado haijulikani kama ahadi itatimizwa. | itatimizwa | itatimiza, inatimiza | Will be kept is itatimizwa.
+r Baraza hukutana Jumanne saa tisa mchana, wakati wengi wa wale linaowaamulia wako kazini. Kwa miaka mingi kiti kitupu kilikaa ukumbini, mzaha wa meya wa zamani: nafasi ya mwananchi. Mwaka jana mwokaji mikate mmoja alikaa juu yake na kuomba kuzungumza. Kwa kuwa hakukuwa na kanuni iliyokataza, aliruhusiwa. Tangu hapo kiti hicho kinakaliwa kila Jumanne, mikutano hudumu saa moja zaidi, na maamuzi mawili yamebatilishwa. Hoja ya kukiondoa kiti ilishindwa kwa kura moja.
+h Idadi ya wapiga kura ilikuwa ndogo kuliko zote kwa miaka thelathini. Yeyote atakayeshinda usiku huu atakuwa amechaguliwa na robo tu ya wananchi. Hiyo si sababu ya kutilia shaka matokeo. Matokeo, hapana. Shauku, ndiyo.
+o Kama kila mtu ataruhusiwa kuzungumza, hatutamaliza kamwe. Nishawishi.
+
+u idioms | Fixed expressions | Idioms are learned whole. Nimechoshwa na is I am fed up with, kuzunguka mbuyu (to go around the baobab) is to beat about the bush, kupona (to get off) is to get away with it.
+w msemo/misemo; lugha ya mitaani; kichekesho/vichekesho; kutoelewana; neno kwa neno; kwa mafumbo; kutania; kutia chumvi; kuvunja ukimya; ni juu yako
+s Mapema au baadaye itajulikana. | baadaye | mapema, sasa | Sooner or later is mapema au baadaye.
+s Nimechoshwa na kusubiri. | Nimechoshwa | Nimechosha, Amechoshwa | I am fed up is nimechoshwa.
+s Usizunguke mbuyu, niambie ukweli. | mbuyu | mwembe, mnazi | Swahili goes around the baobab: mbuyu.
+s Aliponyoka tena bila adhabu. | bila | kwa, na | Without punishment is bila adhabu.
+s Haifai kufanya jambo dogo kuwa kubwa. | kubwa | mrefu, nyingi | Swahili makes a small matter big.
+s Ukimtaja shetani, anatokea! | shetani | simba, malaika | Swahili speaks of the devil, too: shetani.
+r Nilipohamia hapa, nilikuwa nimefaulu kila mtihani uliokuwepo. Katika wiki yangu ya kwanza mwenzangu alisema ninatia chumvi, nami nikatazama sahani yangu kutafuta chumvi. Vitabu vya masomo hufundisha lugha ambayo watu huandika. Hakuna anayekuambia kwamba habari gani si swali, au kwamba inavutia inaweza kumaanisha mbaya sana. Niliweka orodha ya sentensi ambazo hazikumaanisha zilichosema. Baada ya mwaka mmoja ilikuwa na maneno mia tatu. Baada ya miaka miwili sikuyatambua tena, na huo, nadhani, ndio uliokuwa mtihani wa kweli.
+h Sherehe ilikuwaje? Tuseme ukimya ulivunjwa haraka: Marek aliangusha keki. Hapana! Juu ya nani? Juu ya bosi. Kisha? Alicheka hadi akalia. Halafu akachukua kipande kikubwa zaidi kutoka sakafuni.
+o Unamfahamu mtu yeyote hapa, au nawe unajificha karibu na chakula?
+
+u formal | Official letters | Official letters open with Ndugu Mheshimiwa and use fixed phrases: kwa barua hii, tunasikitika kukujulisha, ningeshukuru. They close with wako mwaminifu. Should you have questions is ukiwa na maswali.
+w ombi/maombi; malalamiko ya maandishi; kiambatisho/viambatisho; jukumu/majukumu; kanuni rasmi/kanuni rasmi; mwombaji/waombaji; kujulisha; kuthibitisha; kukataa ombi; kwa mujibu wa
+s Kwa barua hii ninathibitisha kupokea barua yako. | ninathibitisha | nilithibitisha, anathibitisha | I confirm is ninathibitisha.
+s Tunasikitika kukujulisha kwamba ombi lako limekataliwa. | limekataliwa | limekataa, amekataliwa | Has been rejected, for ombi, is limekataliwa.
+s Tafadhali usisite kuwasiliana nami. | usisite | sita, unasita | Do not hesitate is usisite.
+s Ningeshukuru kwa jibu la haraka. | Ningeshukuru | Nilishukuru, Ungeshukuru | I would be grateful is ningeshukuru.
+s Nyaraka lazima ziwasilishwe kabla ya tarehe 1 Machi. | kabla | baada, tangu | Before is kabla ya.
+s Ukiwa na maswali, tafadhali tupigie simu. | Ukiwa | Ulikuwa, Utakuwa | Should you have is ukiwa na.
+r Ndugu Mheshimiwa, kwa barua hii ninapinga uamuzi wenu wa tarehe 4 Mei, ambapo ombi langu la kibali cha kuegesha gari lilikataliwa. Sababu iliyotolewa ilikuwa kwamba anwani yangu iko nje ya eneo. Hata hivyo, kwa mujibu wa ramani kwenye tovuti yenu wenyewe, nyumba namba 1 hadi 30 ziko ndani ya eneo; mimi ninaishi namba 28. Ninaambatisha nakala ya ramani na ya mkataba wangu wa upangaji. Ninaomba mpitie upya uamuzi huo na mthibitishe kwa maandishi kupokea barua hii. Wako mwaminifu, Clara Moreau
+h Ombi lako halijakamilika. Nini kinakosekana? Fomu 12b. Hakuna aliyeniambia kuhusu fomu hiyo. Imeandikwa katika barua ya tarehe tatu. Sikupokea barua hiyo kamwe. Ndiyo maana tulikutumia nyingine. Lini? Keshokutwa.
+o Ombi lako limekataliwa. Linahusu nini?
+
+u arts | Judge a work | What is remarkable is kinachovutia. Far from is mbali na: mbali na kuchosha. To succeed in is kufaulu ku. Hardly any other is ni nadra ... nyingine.
+w maonyesho; riwaya/riwaya; ploti/ploti; mwandishi/waandishi; hadhira; jukwaa/majukwaa; kufasiri; kugusa moyo; ya kipekee; ya juujuu
+s Hakuna riwaya nyingine iliyonigusa hivyo. | iliyonigusa | aliyenigusa, inanigusa | That touched me, for riwaya, is iliyonigusa.
+s Kinachovutia katika filamu hii ni ukimya wake. | Kinachovutia | Anayevutia, Kuvutia | What is remarkable is kinachovutia.
+s Mchezo huu unafanyika katika hoteli kando ya vita. | unafanyika | anafanyika, unafanya | It is set, for mchezo, is unafanyika.
+s Mbali na kuchosha, nusu ya pili ni ya kupendeza sana. | Mbali | Karibu, Kabla | Far from is mbali na.
+s Mwandishi anafaulu kutufanya tujicheke wenyewe. | anafaulu | anafeli, tunafaulu | He succeeds is anafaulu.
+s Unaiachia hadhira iamue nani ana hatia. | nani | nini, wapi | Who is nani.
+r Kwa dakika tisini karibu hakuna kinachotokea katika filamu hii: wanandoa wazee wanaondoa vitu ndani ya nyumba. Kila kitu wanachokishika hupewa sekunde chache, kikombe, ripoti ya shule, ufunguo usiofungua tena kufuli lolote. Mwongozaji anatuamini tuunganishe hadithi ya mtoto aliyepotea kutokana na yale ambayo wawili hao hawasemi. Hilo litawachosha baadhi ya watu. Walio tayari kutazama watatoka sinema na kumpigia simu mtu ambaye hawajazungumza naye kwa muda mrefu. Dosari moja isifichwe: muziki unaeleza kile ambacho picha zimeshatuambia zamani.
+h Sikuelewa mwisho. Hicho ndicho nilichopenda. Basi yule mwanamume dirishani alikuwa nani? Labda hakuna mtu. Labda alikuwa sisi, tukitazama. Hiyo imevutwa sana. Basi kwa nini taa juu ya viti vyetu iliwaka wakati huohuo?
+o Bado sina la kusema. Una maoni gani kuhusu mwisho?
+
+u register | Tone between the lines | Kwa heshima zote announces a disagreement. Kwa lugha ya upole warns that it was worse. Yote ni sawa, lakini dismisses an idea. Swahili often says hard things through a proverb rather than directly.
+w kejeli; dhihaka/dhihaka; kupunguza makali; tafsida/tafsida; maana ya ziada; yenye dharau; bila kuficha; kusingizia kwa mafumbo; kung'ata maneno; kwa mzaha
+s Kwa heshima zote, huo ni upuuzi. | heshima | dharau, haraka | Respect is heshima.
+s Siwezi kabisa kutoa maoni kuhusu hilo. | Siwezi | Naweza, Hawezi | I cannot is siwezi.
+s Hakufurahi, kwa lugha ya upole. | upole | ukali, haraka | To put it mildly is kwa lugha ya upole.
+s Yote ni sawa, lakini nani atalipa? | atalipa | analipa, alilipa | Will pay is atalipa.
+s Safari hii umejishinda kweli. | umejishinda | umenishinda, amejishinda | You have outdone yourself takes ji: umejishinda.
+s Si juu yangu kukosoa, lakini paa halipo. | halipo | lipo, hayupo | It is not there, for paa, is halipo.
+r Katika kampuni yetu hakuna mtu anayekosolewa kamwe. Mfanyakazi asiyefanikisha chochote daima amejitahidi. Anayekunywa pombe alipendwa kwa ucheshi wake, na anayebisha alijua kutoa maoni yake. Lugha ya barua za mapendekezo ni ya adabu kiasi kwamba imekuwa msimbo wa siri, na kama kila msimbo wa siri, ulivunjwa zamani. Hivyo sifa za kweli zimekuwa haziwezekani. Hivi karibuni nilipoandika kuhusu mwenzangu kwamba yeye ni mzuri tu, idara ya wafanyakazi ilipiga simu kuuliza amekosea nini.
+h Kofia ya kijasiri kweli. Ya kijasiri? Watu wengi wangemuuliza mtu kwanza. Nilimuuliza mtu. Naye akakuacha utoke hivyo? Ulikuwa wewe, wiki iliyopita. Basi lazima nilikuwa na adabu sana.
+o Kofia ya kijasiri kweli. Uliichagua mwenyewe?
+
+u rhetoric | Figures that persuade | A question can make a point: uhuru una faida gani? Contrast works in pairs: si kwa sababu ni rahisi, bali kwa sababu ni sahihi. Granted is nakubali.
+w balagha; sitiari/sitiari; msingi wa hoja/misingi ya hoja; hoja potofu/hoja potofu; uaminikaji; kushawishi kwa maneno; kuvuta hisia za; kukiri; yenye nguvu; kwa namna ya kusema
+s Uhuru una faida gani kwa mtu asiye na chakula? | asiye | aliye, mwenye | Who does not have is asiye na.
+s Si kwa sababu ni rahisi, bali kwa sababu ni sahihi. | bali | na, au | Not this but that is si ... bali.
+s Nakubali, mpango una udhaifu; kutofanya chochote kuna zaidi. | zaidi | kidogo, kuliko | More is zaidi.
+s Hoja husimama au huanguka pamoja na msingi wake. | huanguka | anaanguka, ilianguka | A general truth takes hu: huanguka.
+s Anayesema hivyo lazima aseme pia kinachofuata. | aseme | anasema, kusema | After lazima, the verb ends in e: aseme.
+s Kamwe hapo awali watu wachache hivi hawajamiliki vingi hivi. | wachache | chache, machache | Few, for people, is wachache.
+r Hakuna kinachoshawishi kama mfano, na hakuna kinachodanganya kama mfano. Anayetaka kuonyesha kwamba kuvuta sigara hakuna madhara anahitaji tu kututambulisha kwa babu yake, miaka tisini na minne, pakiti mbili kwa siku. Babu ni wa kweli; kikohozi chake kinapendeza; na dhidi yake kuna takwimu tu, ambazo kamwe hazimpi mtu kiti. Msemaji mzuri anajua hili na huzipa takwimu sura. Msemaji mkweli huongeza ni sura ngapi zilizo upande wa pili. Inasikitisha kwamba wa pili hualikwa mara chache sana.
+h Unaanza na asanteni kwa kuja. Kila mtu hufanya hivyo. Hasa. Anza na sentensi ambayo wanapaswa kuikumbuka kesho. Na shukrani? Mwishoni, watakapofurahi kwamba umemaliza. Na nikisahau maneno yangu? Tulia kidogo. Hadhira itaiona kama busara ya kina.
+o Anza. Una sekunde thelathini za kunishawishi.
+
+u law | The language of law | Legal Swahili uses fixed forms: kutojua sheria si utetezi, hadi ithibitishwe. Unless is isipokuwa. What is legal is kilicho halali.
+w haki; hukumu/hukumu; ushahidi mahakamani; dhamiri; mtanziko/mitanziko; kesi ya mfano/kesi za mfano; kushtaki; kuhalalisha; kuwajibika kisheria kwa; bila kujali
+s Kutojua sheria si utetezi. | Kutojua | Kujua, Hajui | Not knowing is kutojua.
+s Mshtakiwa huhesabiwa hana hatia hadi ithibitishwe. | hadi | baada, bila | Until is hadi.
+s Kama angalinyamaza, angaliachiliwa huru. | angalinyamaza | atanyamaza, alinyamaza | Had he remained silent is angalinyamaza.
+s Lengo halihalalishi njia. | halihalalishi | linahalalisha, hahalalishi | It does not justify, for lengo, is halihalalishi.
+s Mwenye nyumba anawajibika kwa uharibifu isipokuwa athibitishe vinginevyo. | isipokuwa | ingawa, mradi | Unless is isipokuwa.
+s Kilicho halali si lazima kiwe cha haki. | haki | hatia, sheria | Just is cha haki.
+r Mvushaji anakataa kumvusha abiria kwa sababu anamtambua: miaka mingi iliyopita mtu huyo alimsaliti baba yake. Daraja la karibu liko umbali wa saa mbili; upande wa pili mke wa abiria anajifungua. Sheria inamlazimu mvushaji kumbeba yeyote anayelipa. Katika mtihani karibu wanafunzi wote huamua kwa faida ya abiria, na ni sahihi. Kisha profesa huuliza swali la pili: na wewe ungefanya nini kama ungekuwa umekaa ndani ya mashua? Kwa miaka thelathini, anasema, hakuna mtu aliyewahi kulijibu haraka.
+h Unasema ulimwona mshtakiwa waziwazi. Ndiyo. Usiku, kutoka mita arobaini? Kulikuwa na taa ya barabarani. Taa hiyo imeharibika tangu Agosti. Basi kulikuwa na mwezi. Kwa mujibu wa kalenda mwezi ulikuwa haujaonekana. Basi lazima nina kumbukumbu nzuri sana.
+o Je, inafaa kuvunja sheria ili kumsaidia mtu?
+
+u literature | Literary Swahili | Stories join events with ka: akaenda, akaona, akarudi, and he went and saw and came back. No sooner ... than is mara tu. Without knowing is bila kujua. Nothing but is ila.
+w msimulizi/wasimulizi; ubeti/beti; mdundo/midundo; dokezo/madokezo; huzuni; machweo; kuamsha hisia; kufifia; ya kupita; kana kwamba ni
+s Nyumba ilikuwa ikingoja, au ndivyo alivyoona. | ikingoja | akingoja, itangoja | It was waiting, for nyumba, is ilikuwa ikingoja.
+s Mara tu theluji ilipoanguka, ikayeyuka. | ikayeyuka | akayeyuka, itayeyuka | And then it melted is ikayeyuka.
+s Alizungumza kuhusu vita kama wengine wanavyozungumza kuhusu hali ya hewa. | kama | kuliko, bila | As, in a comparison, is kama.
+s Hakukuwa na kilichobaki ila harufu ya mvua. | ila | na, kwa | Nothing but is ila.
+s Alijua, bila kujua vipi, kwamba yamekwisha. | bila | kwa, baada | Without is bila.
+s Wakati haupiti; ni sisi tunaopita. | sisi | wao, mimi | We is sisi.
+r Jioni, mtaa ulipokuwa mtupu, fundi saa alizijaza saa zake, arobaini na moja kwa jumla, na hakukuwa na mbili zilizoonyesha wakati mmoja. Wageni walimwona mzembe. Kwa kweli kila saa aliachiwa na mtu ambaye hakurudi kuichukua, naye akaisimamisha, au akaipunguza kasi, au akaiacha ikimbilie mbele, kama alivyowakumbuka: mjane asiye na subira, mvulana aliyechelewa daima. Saa moja tu ilikuwa sahihi. Ilitundikwa ikitazama ukuta, na alipoulizwa alisema ni ya mteja ambaye bado hajaja.
+h Ulifanyia kazi sentensi ya kwanza kwa muda gani? Miaka minne. Na kitabu kizima? Miezi mitatu. Sentensi ya kwanza ilikuwa na kosa gani? Hakuna. Ni kwamba hakukuwa bado na kitabu nyuma yake.
+o Umesoma hadithi yangu. Saa inayotazama ukuta ni ya nani?
+
+u science | Precision and doubt | To turn out is kudhihirika or kuonekana kuwa: ilionekana kuwa si kweli. The more ... the more is kadri ... ndivyo. It is precisely is ni ... hasa. If it were otherwise is kama ingekuwa vinginevyo.
+w kutokuwa na hakika; tukio la asili/matukio ya asili; nadharia/nadharia; jaribio/majaribio; ukingo wa makosa; makubaliano ya pamoja; kuthibitisha kwa majaribio; kupingana na; kinyume na matarajio; kwa kadiri ambavyo
+s Kukosekana kwa ushahidi si ushahidi wa kukosekana. | ushahidi | shahidi, mashahidi | Evidence is ushahidi; shahidi is a witness.
+s Nadharia hii ni nzuri kama ilivyo ngumu kuithibitisha. | ngumu | rahisi, mgumu | Hard, for nadharia, is ngumu.
+s Kama ingekuwa vinginevyo, sayari zisingebaki katika mizingo yake. | zisingebaki | zingebaki, hazibaki | They would not remain is zisingebaki.
+s Kadri mtu anavyopima kwa usahihi, ndivyo anavyotilia shaka zaidi. | ndivyo | hivyo, kama | The pair is kadri ... ndivyo.
+s Kilichodhaniwa kuwa hakika kwa muda mrefu kilionekana kuwa si kweli. | kilionekana | alionekana, kinaona | It turned out, for ki words, is kilionekana.
+s Ni mambo yasiyo ya kawaida hasa yanayotuvutia. | yanayotuvutia | anayetuvutia, yanatuvutia | That interest us, for mambo, is yanayotuvutia.
+r Makumbusho ya majaribio yaliyoshindwa yangelazimika kuwa jengo kubwa zaidi duniani. Mlangoni kungetundikwa onyo: hapa hakuna kilichokuwa bure. Kwani anayechapisha mafanikio peke yake angetuhukumu sisi wengine kurudia kushindwa kote. Lakini hicho ndicho hasa kinachotokea, kwa kuwa karibu hakuna jarida linalochapisha matokeo yanayosema: haikufanya kazi. Hivyo njia ileile isiyo na mwisho hupitiwa katika maabara kumi kwa wakati mmoja, kila moja ikiamini iko peke yake. Shaka ina sifa nzuri katika sayansi. Inachokosa ni anwani.
+h Ulijua lini kwamba uko sahihi? Bado sijui. Lakini una tuzo. Tuzo ni kwa ajili ya swali. Na mtu akikukanusha kesho? Basi natumaini watanialika kwenye sherehe.
+o Nimesikia nadharia nyingi. Ni nini kinachoifanya yako iwe bora?
+
+u wisdom | Say it like a proverb | Proverbs are at the heart of Swahili: haraka haraka haina baraka, hurry hurry has no blessing. Hu says what is always so: hupotea, it gets lost. Strange as it may sound is ingawa inasikika ajabu.
+w methali/methali; hekima; desturi/desturi; urithi; utambulisho; nchi ya asili; kurithisha; kuhifadhi mila; kuota mizizi; tangu jadi
+s Kila lugha huiona dunia kwa namna tofauti kidogo. | Kila | Baadhi, Yote | Every is kila.
+s Ingawa inasikika ajabu, ninaota katika lugha zote mbili. | zote | wote, yote | Both, for lugha, is zote mbili.
+s Unaweza kuondoka kijijini, lakini kijiji hakikuachi wewe. | hakikuachi | hakuachi, kinakuacha | It does not leave you, for kijiji, is hakikuachi.
+s Kisichoandikwa hupotea kwa urahisi. | hupotea | alipotea, hupoteza | A general truth takes hu: hupotea.
+s Anayeweza kucheka na wengine si mgeni. | mgeni | wageni, mwenyeji | One stranger is mgeni.
+s Safari haiishii hapa; inakuwa tulivu tu zaidi. | haiishii | inaishia, haishii | It does not end, for safari, is haiishii.
+r Kuna maneno yasiyosafiri vizuri. Moja huitaja nuru inayopenya kati ya majani, lingine hamu ya mahali ambapo mtu hajawahi kufika. Wakusanyaji hupenda kuyaorodhesha kama uthibitisho kwamba kila watu huhisi kwa namna tofauti. Mimi ninaamini kinyume. Yeyote anayeelezwa neno hilo hutikisa kichwa kukubali; ameijua hisia hiyo kwa muda mrefu na alikosa tu mpini wa kuishika. Kwa hiyo kujifunza lugha si kuhamia dunia nyingine. Ni kupata katika nyumba yako mwenyewe chumba ambacho mlango wake daima uliudhania kuwa ukuta.
+h Bibi yangu alikuwa wa mwisho bondeni aliyeizungumza lugha hiyo. Ulimrekodi? Kwa miaka mitatu. Alisema nini? Mapishi zaidi, na matusi. Na ulijifunza nini? Kwamba mtu anaweza kutukana vizuri tu katika lugha aliyokuwa mdogo ndani yake.
+o Je, kuna neno katika lugha yako ambalo unalikosa katika lugha nyingine zote?
+
+m desk | Habari za asubuhi! Jina lako ni nani?
+m clothes | Karibu! Unatafuta nini?
+m hotel | Habari za jioni! Umeweka nafasi?
+m emergency | Huduma za dharura. Nini kimetokea?
+m office | Habari za asubuhi! Una miadi?
+m class | Karibuni kwenye kozi! Unasoma nini?
+m story | Ni usiku. Uko peke yako mjini. Unaona mlango ulio wazi. Unafanya nini?
+m free | Habari! Hujambo leo?
+m phone | Huduma kwa wateja, habari za asubuhi. Nikusaidie vipi?
+m meeting | Sote tuko hapa. Utaanza?

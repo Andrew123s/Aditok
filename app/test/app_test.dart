@@ -24,7 +24,9 @@ void main() {
   testWidgets('a new learner signs up and reaches Home', (tester) async {
     final session = server.session(token: null);
     await openApp(tester, session);
-    await press(tester, 'Start with German');
+    await press(tester, 'Choose a language');
+    await press(tester, 'German');
+    await press(tester, 'Beginner');
     await press(tester, 'Start learning');
     expect(find.text('Tell Aditok what to call you.'), findsOneWidget);
     await tester.enterText(find.byType(TextField), 'Ada');
@@ -100,7 +102,7 @@ void main() {
     server.deleted = true;
     final session = server.session();
     await openApp(tester, session);
-    expect(find.text('Start with German'), findsOneWidget);
+    expect(find.text('Choose a language'), findsOneWidget);
     expect((session.tokens as MemoryTokens).token, isNull);
   });
 
@@ -111,7 +113,7 @@ void main() {
     expect(server.calls, isNot(contains('DELETE /v1/me')));
     await press(tester, 'Delete for good');
     expect(server.calls, contains('DELETE /v1/me'));
-    expect(find.text('Start with German'), findsOneWidget);
+    expect(find.text('Choose a language'), findsOneWidget);
   });
 
   testWidgets('dark mode is remembered on the device', (tester) async {
@@ -162,7 +164,9 @@ void main() {
     });
     testWidgets('the first pages fit: $name', (tester) async {
       await openApp(tester, server.session(token: null), size: size, textScale: scale);
-      await press(tester, 'Start with German');
+      await press(tester, 'Choose a language');
+      await press(tester, 'German');
+      await press(tester, 'Beginner');
       expect(find.byType(TextField), findsOneWidget);
     });
   }
@@ -198,6 +202,16 @@ void main() {
       await press(tester, 'End');
       await check();
       await press(tester, 'Done');
+      await go(tester, Area.profile);
+      await press(tester, 'Change language or level');
+      await check();
+      await press(tester, 'Change the level');
+      await check();
+      await back(tester);
+      await press(tester, 'Learn another language');
+      await check();
+      await back(tester);
+      await back(tester);
       await go(tester, Area.home);
       await press(tester, 'Start, 5 minutes');
       await check();

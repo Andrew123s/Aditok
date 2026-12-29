@@ -34,12 +34,28 @@ const _wording = {
       'Mara cannot answer now. The free AI service may have reached its limit, or there is no '
       'internet. Try again in a few minutes.',
   'cannot_hear': 'Aditok could not listen this time. You can type instead.',
+  'word_unknown':
+      'This word is not in the course list. With an AI key Aditok can look at the sentence.',
+  'bad_backup': 'This file is not a backup from Aditok, or it is damaged. Nothing has changed.',
+  'say_more': 'Write a little more, between 3 and 500 letters.',
+  'not_good_enough':
+      'The two AI models did not agree on enough exercises this time. Try once more.',
   'no_voice': "Mara's voice is not installed here.",
   'conversation_not_found': 'This conversation is over.',
   'bad_picture': 'Use a JPEG or PNG photo of at most 3 MB.',
   'too_long': 'That recording is too long. Try a shorter answer.',
   'key_refused': 'The service did not accept this key. Copy it again and check that it is whole.',
   'no_internet': 'The service did not answer. Check your internet connection.',
+  'sync_not_now': 'Sync does not work at the moment. Everything is safe on this device.',
+  'sync_unknown':
+      'This device is no longer part of your sync. Everything is still here. You can join again.',
+  'sync_is_off': 'Turn on sync first.',
+  'sync_full': 'There is no more room for sync at the moment. Everything is safe on this device.',
+  'wrong_code': 'This code does not work. Check it, or make a new one.',
+  'too_many_tries': 'That was tried too often. Wait an hour, then try again.',
+  'own_code': 'This is your own code. Ask your friend for theirs.',
+  'bad_name': 'Write a name with at most 40 letters.',
+  'too_many_friends': 'You have reached 100 friends.',
 };
 
 class Api {
@@ -116,6 +132,39 @@ class Api {
   }
 }
 
+/// A course the learner can take, and how far they are if they have begun it.
+class Study {
+  Study(Json j)
+    : id = j['id'],
+      code = j['language_code'] ?? 'de',
+      name = j['name'] ?? 'German',
+      ownName = j['own_name'] ?? '',
+      taughtInName = j['taught_in_name'] ?? 'English',
+      taughtInOwn = j['taught_in_own'] ?? 'English',
+      levels = [...?(j['levels'] as List?)?.cast<String>()],
+      articles = [
+        ...(j['articles'] as List? ?? const ['der', 'die', 'das']).cast<String>(),
+      ],
+      current = j['current'] ?? true,
+      begun = j['begun'] ?? true,
+      level = j['level'] ?? '',
+      variety = j['variety'],
+      varieties = [...?(j['varieties'] as List?)?.cast<String>()],
+      lessonsDone = j['lessons_done'] ?? 0,
+      lessonsTotal = j['lessons_total'] ?? 0;
+
+  /// The country whose way of speaking Mara uses, if the learner chose one.
+  final String? variety;
+  final List<String> varieties;
+  final String id, code, name, ownName, taughtInName, taughtInOwn, level;
+  final List<String> levels, articles;
+  final bool current, begun;
+  final int lessonsDone, lessonsTotal;
+
+  /// Says which English course it is, because there is one for each language to learn it from.
+  String get title => taughtInName == 'English' ? name : '$name from $taughtInName';
+}
+
 class Missed {
   Missed(Json j)
     : activityId = j['activity_id'],
@@ -158,9 +207,11 @@ class HomeData {
       missed = j['missed'] == null ? null : Missed(j['missed']),
       next = j['next_lesson'] == null ? null : NextLesson(j['next_lesson']),
       lessonsDone = j['lessons_done'],
-      lessonsTotal = j['lessons_total'];
+      lessonsTotal = j['lessons_total'],
+      level = j['level'] ?? 'A1';
 
   final Today today;
+  final String level;
   final int wordsDue;
   final List<String> weak;
   final Missed? missed;
@@ -180,13 +231,15 @@ class Unit {
   Unit(Json j)
     : title = j['title'],
       example = j['example'],
+      id = j['id'] ?? '',
       cefr = j['cefr'],
+      culture = j['culture'] ?? '',
       state = j['state'],
       scene = j['scene_key'] ?? '',
       writingTask = j['writing_task'] ?? '',
       lessons = [for (final x in j['lessons']) LessonLink(x)];
 
-  final String title, example, cefr, state, scene, writingTask;
+  final String id, title, example, cefr, culture, state, scene, writingTask;
   final List<LessonLink> lessons;
 }
 
@@ -202,31 +255,49 @@ class Exercise {
       after = j['body']['after'] ?? '',
       title = j['body']['title'] ?? '',
       text = j['body']['text'] ?? '',
+      meaning = j['body']['meaning'] ?? '',
+      join = j['body']['join'] ?? ' ',
+      unit = j['unit'] ?? 0,
       picture = j['body']['picture'] ?? '',
-      sound = j['body']['sound'] ?? false,
+      sounds = j['body']['sounds'] ?? 0,
+      task = j['body']['task'] ?? '',
       word = j['body']['word']?['text'],
       ipa = j['body']['word']?['ipa'];
 
-  final String id, versionId, kind, prompt, before, after, title, text, picture;
+  final String id, versionId, kind, prompt, before, after, title, text, meaning, join, picture;
+
+  /// What to do with a text in an exam.
+  final String task;
+
+  /// In how many pieces the recording comes, so that a long one starts at once.
+  final int sounds;
+
+  /// Which unit a question of the placement test belongs to.
+  final int unit;
   final String? word, ipa;
   final List<String> words;
-  final bool done, sound;
+  final bool done;
 
+  bool get sound => sounds > 0;
   bool get builds => kind == 'build';
   bool get typed => kind == 'type' || kind == 'dictate';
 
-  /// Options that are German words, and not English meanings.
-  bool get germanOptions => const {'build', 'choose', 'picture'}.contains(kind);
+  /// Options that are words of the language, and not their meanings.
+  bool get foreignOptions => const {'build', 'choose', 'picture', 'sign'}.contains(kind);
 }
 
 class NewWord {
   NewWord(Json j)
-    : german = j['german'],
-      english = j['english'],
+    : target = j['target'],
+      meaning = j['meaning'],
       plural = j['plural'] ?? '',
-      picture = j['picture'] ?? '';
+      picture = j['picture'] ?? '',
+      sound = j['latin'] ?? j['ipa'] ?? '';
 
-  final String german, english, plural, picture;
+  final String target, meaning, plural, picture;
+
+  /// How it is said: in Latin letters for another script, and otherwise in sound signs.
+  final String sound;
 }
 
 class Lesson {
@@ -235,10 +306,15 @@ class Lesson {
       unitTitle = j['unit_title'],
       newWords = [for (final x in j['intro']?['words'] ?? const []) NewWord(x)],
       note = j['intro']?['text'] ?? '',
+      signs = [
+        for (final x in j['intro']?['signs'] ?? const [])
+          (sign: x[0] as String, sound: x[1] as String),
+      ],
       exercises = [for (final x in j['activities']) Exercise(x)];
 
   final String title, unitTitle, note;
   final List<NewWord> newWords;
+  final List<({String sign, String sound})> signs;
   final List<Exercise> exercises;
 }
 
@@ -299,9 +375,9 @@ class Scene {
 
 /// Something Mara said, or a suggestion, with what it means.
 class Line {
-  Line(Json j) : german = j['german'], english = j['english'] ?? '';
+  Line(Json j) : target = j['target'], meaning = j['meaning'] ?? '';
 
-  final String german, english;
+  final String target, meaning;
 }
 
 /// One answer of the learner and Mara's reply. An unclear one was not counted.
@@ -324,10 +400,16 @@ class Correction {
     : said = j['said'],
       reason = j['reason'] ?? '',
       maybe = j['maybe'] ?? false,
+      doubt = j['doubt'] ?? false,
       parts = [for (final x in j['parts']) (text: x['text'] as String, was: x['was'] as String?)];
 
   final String said, reason;
+
+  /// The recognisers differ about what was said.
   final bool maybe;
+
+  /// Only two of three AI models would change the sentence.
+  final bool doubt;
   final List<({String text, String? was})> parts;
 
   String get better => parts.map((p) => p.text).join();
@@ -338,11 +420,11 @@ class Said {
   Said(Json j)
     : mara = j['speaker'] == 'mara',
       text = j['text'],
-      english = j['english'] ?? '',
+      meaning = j['meaning'] ?? '',
       corrections = [for (final x in j['corrections']) Correction(x)];
 
   final bool mara;
-  final String text, english;
+  final String text, meaning;
   final List<Correction> corrections;
 }
 
@@ -387,24 +469,23 @@ class PastTalk {
 class Word {
   Word(Json j)
     : id = j['id'],
-      german = j['german'],
-      english = j['english'],
+      target = j['target'],
+      meaning = j['meaning'],
       source = j['source'],
       status = j['status'],
       plural = j['plural'],
       picture = j['picture'],
+      sound = j['latin'] ?? j['ipa'] ?? '',
       returns = {...?(j['returns_in_minutes'] as Json?)?.cast<String, int>()};
 
-  final String id, german, english, source, status, plural, picture;
+  final String id, target, meaning, source, status, plural, picture, sound;
 
   /// Minutes until the word comes back, for each answer.
   final Map<String, int> returns;
 
-  static const articles = ['der', 'die', 'das'];
-
-  /// The article of a noun, or null for any other word.
-  String? get article {
-    final parts = german.split(' ');
+  /// The article of a noun, or null for any other word and in a language without [articles].
+  String? article(List<String> articles) {
+    final parts = target.split(' ');
     return parts.length == 2 && articles.contains(parts.first) ? parts.first : null;
   }
 }
@@ -423,7 +504,7 @@ class TextFeedback {
 class PhotoWords {
   PhotoWords(Json j)
     : words = [for (final x in j['words']) Line(x)],
-      sentence = Line({'german': j['sentence'], 'english': j['sentence_english']});
+      sentence = Line({'target': j['sentence'], 'meaning': j['sentence_meaning']});
 
   final List<Line> words;
   final Line sentence;
@@ -472,6 +553,7 @@ class ProgressData {
       minutesTotal = j['minutes_total'],
       lessonsDone = j['lessons_done'],
       lessonsTotal = j['lessons_total'],
+      level = j['level'] ?? 'A1',
       recordings = j['recordings'],
       skills = [for (final x in j['skills']) Skill(x)],
       weak = [for (final x in j['weak']) x['name']],
@@ -489,10 +571,184 @@ class ProgressData {
   final List<({DateTime day, int minutes})> week;
   final int monthDays, monthMinutes, monthTalks, monthReviews, minutesTotal;
   final int lessonsDone, lessonsTotal, recordings;
+  final String level;
   final List<Skill> skills;
   final List<String> weak;
   final List<Challenge> challenges, achievements;
   final String goal;
   final DateTime? goalDate, endAtGoal, endAtPace;
   final int? minutesNeeded;
+}
+
+/// What a word in a text means there.
+class Meaning {
+  Meaning(Json j) : target = j['target'], meaning = j['meaning'], note = j['note'], ai = j['ai'];
+
+  final String target, meaning, note;
+  final bool ai;
+}
+
+class GoalPath {
+  GoalPath(Json j)
+    : wish = j['wish'],
+      units = [
+        for (final x in j['units'])
+          (
+            title: x['title'] as String,
+            level: x['cefr'] as String,
+            why: x['why'] as String,
+            lesson: x['lesson_id'] as String,
+            done: x['done'] as bool,
+          ),
+      ],
+      situations = [
+        for (final x in j['situations']) (title: x['title'] as String, wish: x['wish'] as String),
+      ];
+
+  final String wish;
+  final List<({String title, String level, String why, String lesson, bool done})> units;
+  final List<({String title, String wish})> situations;
+}
+
+class ExamInfo {
+  ExamInfo(Json j)
+    : name = j['name'],
+      level = j['level'],
+      note = j['note'],
+      writes = j['writes'],
+      speaks = j['speaks'],
+      parts = [
+        for (final x in j['parts'])
+          (key: x['key'] as String, title: x['title'] as String, questions: x['questions'] as int),
+      ],
+      mocks = [for (final x in j['mocks']) MockExam(x)],
+      results = [for (final x in j['results']) ExamResult(x)];
+
+  final String name, level, note;
+
+  /// Whether the exam has a writing and a speaking part.
+  final bool writes, speaks;
+  final List<({String key, String title, int questions})> parts;
+  final List<MockExam> mocks;
+  final List<ExamResult> results;
+}
+
+/// A whole practice exam in the shape of a real one.
+class MockExam {
+  MockExam(Json j)
+    : id = j['id'],
+      name = j['name'],
+      note = j['note'],
+      parts = [
+        for (final x in j['parts'])
+          (
+            key: x['key'] as String,
+            title: x['title'] as String,
+            questions: x['questions'] as int,
+            minutes: x['minutes'] as int,
+          ),
+      ],
+      tasks = [
+        for (final x in j['tasks'])
+          (
+            writes: x['kind'] == 'write',
+            title: x['title'] as String,
+            amount: x['amount'] as int,
+            text: x['text'] as String,
+          ),
+      ];
+
+  final String id, name;
+
+  /// How it differs from the real one. Empty when it is as long and has the same parts.
+  final String note;
+  final List<({String key, String title, int questions, int minutes})> parts;
+
+  /// The amount is words to write or minutes to speak.
+  final List<({bool writes, String title, int amount, String text})> tasks;
+}
+
+class ExamPart {
+  ExamPart(Json j)
+    : key = j['key'],
+      title = j['title'],
+      time = Duration(minutes: j['minutes']),
+      questions = [for (final x in j['activities']) Exercise(x)];
+
+  final String key, title;
+  final Duration time;
+  final List<Exercise> questions;
+}
+
+class ExamAnswer {
+  ExamAnswer(this.question, this.answer, this.took) : at = DateTime.now();
+
+  final Exercise question;
+
+  /// Empty when there was none.
+  final List<String> answer;
+  final Duration took;
+  final DateTime at;
+}
+
+class ExamResult {
+  ExamResult(Json j)
+    : name = j['name'],
+      takenAt = j['taken_at'] == null ? null : DateTime.parse(j['taken_at']).toLocal(),
+      parts = [
+        for (final x in j['parts'])
+          (title: x['title'] as String, right: x['right'] as int, of: x['of'] as int),
+      ],
+      mistakes = [
+        for (final x in j['mistakes'] ?? const [])
+          (
+            prompt: x['prompt'] as String,
+            sentence: x['sentence'] as String,
+            yours: x['yours'] as String,
+            right: x['right'] as String,
+            why: x['why'] as String,
+          ),
+      ];
+
+  final String name;
+  final DateTime? takenAt;
+  final List<({String title, int right, int of})> parts;
+  final List<({String prompt, String sentence, String yours, String right, String why})> mistakes;
+}
+
+/// An extra lesson that an AI made. [made] is what to remove it by.
+typedef ExtraLesson = ({String id, String title, String made});
+
+/// The learner among their friends. Without a code they have not turned friends on.
+class Friends {
+  Friends(Json j)
+    : name = j['name'],
+      code = j['code'],
+      week = j['week'],
+      all = [for (final x in j['friends']) Friend(x)];
+
+  final String name;
+  final String? code;
+  final int week;
+  final List<Friend> all;
+
+  /// Friends who said yes and the learner, best week first.
+  List<({String name, int week, Friend? friend})> get ranked => [
+    (name: name, week: week, friend: null),
+    for (final f in all)
+      if (f.state == 'friend') (name: f.name, week: f.week!, friend: f),
+  ]..sort((a, b) => b.week != a.week ? b.week - a.week : a.name.compareTo(b.name));
+}
+
+class Friend {
+  Friend(Json j) : id = j['id'], name = j['name'], state = j['state'], week = j['week'];
+
+  final int id;
+  final String name;
+
+  /// `friend`, `asked` when the learner waits for an answer, `asks` when the other one does.
+  final String state;
+
+  /// This week's points. Null until both said yes.
+  final int? week;
 }

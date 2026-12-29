@@ -1,4 +1,3 @@
-import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -10,7 +9,9 @@ import 'package:path_provider/path_provider.dart';
 import 'api.dart';
 import 'engine/course.dart';
 import 'engine/engine.dart';
+import 'engine/packs.dart';
 import 'engine/store.dart';
+import 'engine/sync.dart';
 import 'engine/voice.dart';
 import 'session.dart';
 
@@ -18,6 +19,12 @@ import 'session.dart';
 abstract interface class Server {
   /// Whether it runs on this device, for this learner alone. Then it needs the learner's own keys.
   bool get isOwn;
+
+  /// The speech models that this device downloads. Null where they came with the app.
+  Packs? get packs;
+
+  /// Speaks up when something from another device of this learner has arrived.
+  Listenable? get news;
 
   Future<Uri> find();
 }
@@ -30,6 +37,12 @@ class FixedServer implements Server {
 
   @override
   bool get isOwn => false;
+
+  @override
+  Packs? get packs => null;
+
+  @override
+  Listenable? get news => null;
 
   @override
   Future<Uri> find() async => address;
@@ -50,15 +63,24 @@ class SecureKeys implements KeyRing {
 ///
 /// It stands where the connection to a server would be, and nobody has to sign in to it.
 class OnDevice extends http.BaseClient implements Server, TokenStore {
-  OnDevice(this._internet);
+  OnDevice(this._internet, {this._home});
 
   static const _files = MethodChannel('aditok/files');
 
   final http.Client _internet;
+
+  /// Where the record is kept. Null for the usual place of this device.
+  final Directory? _home;
   Engine? _engine;
 
   @override
   bool get isOwn => true;
+
+  @override
+  Packs? packs;
+
+  @override
+  Listenable? get news => _engine?.sync;
 
   @override
   Future<Uri> find() async {
@@ -75,36 +97,55 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
   }
 
   Future<Engine> _open() async {
-    final folder = await getApplicationSupportDirectory();
-    final models = await _models();
+    final folder = _home ?? await getApplicationSupportDirectory();
+    await folder.create(recursive: true);
+    final shelf = CourseInfo.read(await rootBundle.loadString('assets/course/courses.json'));
+    final (voice, ears) = await _speech({for (final course in shelf) course.languageCode});
     final engine = Engine(
       store: Store('${folder.path}/aditok.db'),
-      course: Course.read(await rootBundle.loadString('assets/course/de-a1.json')),
+      shelf: shelf,
+      read: (file) => rootBundle.loadString('assets/course/$file', cache: false),
       http: _internet,
       keys: SecureKeys(),
-      voice: _voice(DeviceVoice.from(models)),
-      ears: DeviceEars.from(models),
+      voice: voice,
+      ears: ears,
+      meeting: Meeting.built,
     );
     await engine.open();
     return engine;
   }
 
-  static Voice? _voice(DeviceVoice? own) =>
-      own != null && Platform.isAndroid ? QuickVoice(own, own.pace, _systemVoice) : own;
-
-  static Future<Uint8List?> _systemVoice(String text, {required bool slow}) async {
-    try {
-      return await _files.invokeMethod<Uint8List>('say', {'text': text, 'slow': slow});
-    } on PlatformException catch (error) {
-      debugPrint('$error');
-      return null;
+  /// On a computer the models are beside the program. A phone downloads them, and speaks with the
+  /// voice it came with until then.
+  Future<(Voice?, Ears?)> _speech(Set<String> languages) async {
+    if (!Platform.isAndroid && !Platform.isIOS) {
+      final folder = '${File(Platform.resolvedExecutable).parent.path}/voice';
+      return (DeviceVoice.from(folder), DeviceEars.from(folder));
     }
+    final folder =
+        await _ask<String>('folder') ?? '${(await getApplicationSupportDirectory()).path}/voice';
+    final own = DeviceVoice(folder), ears = DeviceEars(folder);
+    packs = Packs(
+      folder,
+      _internet,
+      changed: () {
+        own.look();
+        ears.look();
+      },
+    );
+    final installed = await _ask<List<Object?>>('voices', {
+      'languages': [...languages],
+    }).timeout(const Duration(seconds: 3), onTimeout: () => null);
+    return (QuickVoice(own, own.pace, _systemVoice, {...?installed?.cast<String>()}), ears);
   }
 
-  /// Where the voice is after unpacking it, which happens once. Null in a build without it.
-  Future<String?> _models() async {
+  static Future<Uint8List?> _systemVoice(String text, String language, {required bool slow}) =>
+      _ask('say', {'text': text, 'language': language, 'slow': slow});
+
+  /// Null when this phone cannot do it.
+  static Future<T?> _ask<T>(String what, [Object? how]) async {
     try {
-      return await _files.invokeMethod<String>('voice');
+      return await _files.invokeMethod<T>(what, how);
     } on MissingPluginException {
       return null;
     } on PlatformException catch (error) {
@@ -122,66 +163,4 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
 
   @override
   Future<void> save(String? token) async {}
-}
-
-Future<bool> _answers(http.Client client, Uri address) async {
-  try {
-    final reply = await client
-        .get(address.resolve('/v1/health'))
-        .timeout(const Duration(seconds: 5));
-    return reply.statusCode == 200 && reply.body.contains('"ok"');
-  } on Exception {
-    return false;
-  }
-}
-
-/// The backend that comes with the desktop app. It stops by itself when the app closes.
-class BundledServer implements Server {
-  BundledServer(this._client);
-
-  static final _here = File(Platform.resolvedExecutable).parent.path;
-  static final _program = File('$_here/server/aditok-server${Platform.isWindows ? '.exe' : ''}');
-
-  static const _port = 8317;
-
-  static bool get exists => _program.existsSync();
-
-  final http.Client _client;
-  // Kept for as long as the app runs, because letting go would close its input and stop it.
-  // ignore: unused_field
-  Process? _process;
-
-  @override
-  bool get isOwn => true;
-
-  @override
-  Future<Uri> find() async {
-    final address = Uri.parse('http://127.0.0.1:$_port');
-    if (await _answers(_client, address)) return address;
-    final home = Platform.environment[Platform.isWindows ? 'LOCALAPPDATA' : 'HOME']!;
-    final data = '$home/Aditok';
-    var stopped = false;
-    try {
-      final process = _process = await Process.start(_program.path, [
-        '$_here/server/postgres',
-        data,
-      ]);
-      unawaited(process.stdout.drain<void>());
-      unawaited(process.stderr.drain<void>());
-      unawaited(process.exitCode.then((_) => stopped = true));
-    } on ProcessException catch (error) {
-      debugPrint('$error');
-      stopped = true;
-    }
-    final patience = Stopwatch()..start();
-    while (!stopped && patience.elapsed < const Duration(minutes: 2)) {
-      if (await _answers(_client, address)) return address;
-      await Future<void>.delayed(const Duration(milliseconds: 300));
-    }
-    throw ApiException(
-      'server_not_started',
-      'Aditok could not start its lessons on this computer. Close it and open it again. If that '
-          'does not help, the file server-problem.txt in $data says why.',
-    );
-  }
 }

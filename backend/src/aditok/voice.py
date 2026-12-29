@@ -1,9 +1,10 @@
 """Mara's voice and her second pair of ears. Both run on the server itself and cost nothing.
 
-    aditok-voice FOLDER      downloads both models (232 MB)
+    aditok-voice FOLDER      downloads all models (about 270 MB)
 
 The voice is Supertonic 3 (OpenRAIL-M licence). The ears are NVIDIA's German FastConformer
-(CC BY 4.0), which writes down endings as they were said. Both are run by sherpa-onnx.
+(CC BY 4.0), which writes down endings as they were said. Chinese and Swahili have small Piper
+voices of their own, which only the app uses. All are run by sherpa-onnx.
 """
 
 import hashlib
@@ -38,6 +39,20 @@ FILES = {
     "unicode_indexer": "unicode_indexer.bin",
     "voice_style": "voice.bin",
 }
+CHINESE = (
+    f"{RELEASES}/tts-models/vits-piper-zh_CN-chaowen-medium-int8.tar.bz2",
+    "f5f7c8628427fbb259ea4b7ec1a9a822a0c04e3f267071f0abfa0610371d9e0c",
+)
+SWAHILI = (
+    f"{RELEASES}/tts-models/vits-piper-sw_CD-lanfrica-medium-int8.tar.bz2",
+    "eee0eda5a850e21169ebd79105a914d95d4aa34cccc49b417f071f05a0e2fa45",
+)
+CHINESE_FILES = {
+    "zh_CN-chaowen-medium.onnx": "zh-model.onnx",
+    **{name: f"zh-{name}" for name in ("tokens.txt", "lexicon.txt")},
+    **{name: f"zh-{name}" for name in ("phone.fst", "date.fst", "number.fst")},
+}
+SWAHILI_FILES = {"sw_CD-lanfrica-medium.onnx": "sw-model.onnx", "tokens.txt": "sw-tokens.txt"}
 SPEAKER, SPEED, SLOW = 1, 0.95, 0.7
 KEPT = 300
 
@@ -129,7 +144,8 @@ def to_wav(samples: Any, rate: int) -> bytes:
     return out.getvalue()
 
 
-def install(folder: Path, source: str, sha256: str, names: set[str]) -> None:
+def install(folder: Path, source: str, sha256: str, names: dict[str, str]) -> None:
+    """Unpacks some files of a download and gives them the names the app looks for."""
     packed = httpx.get(source, follow_redirects=True, timeout=600).raise_for_status().content
     if hashlib.sha256(packed).hexdigest() != sha256:
         sys.exit(f"{source} is not the expected file. It was not installed.")
@@ -138,14 +154,16 @@ def install(folder: Path, source: str, sha256: str, names: set[str]) -> None:
             name = Path(member.name).name
             content = archive.extractfile(member)
             if content and name in names:
-                (folder / name).write_bytes(content.read())
+                (folder / names[name]).write_bytes(content.read())
 
 
 def main() -> None:
     folder = Path(sys.argv[1])
     folder.mkdir(parents=True, exist_ok=True)
-    install(folder, *VOICE, {*FILES.values(), "LICENSE", "README.md"})
-    install(folder, *EARS, set(EAR_FILES.values()))
+    install(folder, *VOICE, {n: n for n in (*FILES.values(), "LICENSE", "README.md")})
+    install(folder, *EARS, {n: n for n in EAR_FILES.values()})
+    install(folder, *CHINESE, CHINESE_FILES)
+    install(folder, *SWAHILI, SWAHILI_FILES)
     print(f"Voice and ears installed in {folder}")
 
 

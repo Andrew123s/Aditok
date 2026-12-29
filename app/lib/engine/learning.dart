@@ -30,9 +30,46 @@ Known estimate(List<Evidence> events) {
   );
 }
 
+/// Works out again how well an item is known, from everything that was seen of it.
+void rebuild(Store store, String enrolment, String item) {
+  final events = store.rows(
+    'select success, weight, source_kind, occurred_at from learning_event '
+    'where enrolment_id = ? and item_id = ? order by occurred_at, id',
+    [enrolment, item],
+  );
+  if (events.isEmpty) {
+    store.run('delete from item_state where enrolment_id = ? and item_id = ?', [enrolment, item]);
+    return;
+  }
+  final state = estimate([
+    for (final e in events)
+      (
+        success: e['success'],
+        weight: (e['weight'] as num).toDouble(),
+        source: e['source_kind'],
+        at: e['occurred_at'],
+      ),
+  ]);
+  store.insert(
+    'item_state',
+    {
+      'enrolment_id': enrolment,
+      'item_id': item,
+      'mastery': state.mastery,
+      'confidence': state.confidence,
+      'status': state.status,
+      'last_seen_at': state.last,
+    },
+    otherwise:
+        'on conflict (enrolment_id, item_id) do update set mastery = excluded.mastery, '
+        'confidence = excluded.confidence, status = excluded.status, '
+        'last_seen_at = excluded.last_seen_at',
+  );
+}
+
 const _kinds = {
   'listening': ['listen', 'dictate', 'hear'],
-  'reading': ['read'],
+  'reading': ['read', 'sign'],
   'grammar': ['choose', 'build'],
   'writing': ['type'],
   'pictures': ['picture'],
@@ -48,30 +85,96 @@ class Learning {
   final Progress _progress;
 
   Row enrol(String profile, Row body) {
-    if (body['course_id'] != _course.id) throw const Refusal(404, 'course_not_found');
-    _store.insert(
-      'enrolment',
-      {
-        'id': Store.newId(),
-        'profile_id': profile,
-        'course_id': _course.id,
-        'goal': body['goal'],
-        'daily_minutes': body['daily_minutes'] ?? 15,
-        'goal_date': body['goal_date'],
-        'created_at': _store.now,
-      },
-      otherwise:
-          'on conflict (profile_id, course_id) do update set goal = excluded.goal, '
-          'daily_minutes = excluded.daily_minutes, goal_date = excluded.goal_date',
+    final first = switch (body) {
+      {'unit': final String unit} => _course.units.indexWhere((u) => u.id == unit),
+      {'level': final String level} => _course.units.indexWhere((u) => u.cefr == level),
+      _ => null,
+    };
+    if (first == -1) throw const Refusal(404, 'level_not_found');
+    final usual = _store.row(
+      'select goal, daily_minutes from enrolment order by created_at desc limit 1',
     );
+    _store.insert('enrolment', {
+      'id': Store.newId(),
+      'profile_id': profile,
+      'course_id': _course.id,
+      'goal': usual?['goal'],
+      'daily_minutes': usual?['daily_minutes'] ?? 15,
+      'created_at': _store.now,
+    }, otherwise: 'on conflict do nothing');
+    final here = enrolment['id'];
+    for (final MapEntry(:key, :value) in {
+      for (final k in const ['goal', 'daily_minutes', 'goal_date', 'variety'])
+        if (body.containsKey(k)) k: body[k],
+      if (first != null) 'start': _course.units[first].id,
+    }.entries) {
+      _store.run('update enrolment set $key = ? where id = ?', [value, here]);
+    }
     return enrolment..remove('first_unit');
   }
 
-  Row get enrolment =>
-      _store.row(
-        'select id, course_id, goal, daily_minutes, first_unit, goal_date from enrolment',
-      ) ??
-      (throw const Refusal(409, 'not_enrolled'));
+  /// The record for this course. Every language has its own.
+  Row get enrolment {
+    final here = _store.row(
+      'select id, course_id, goal, daily_minutes, first_unit, goal_date, start from enrolment '
+      'where course_id = ?',
+      [_course.id],
+    );
+    if (here == null) throw const Refusal(409, 'not_enrolled');
+    final String? start = here.remove('start');
+    if (start == null) {
+      final first = here['first_unit'] = _moved(here['first_unit']);
+      _store.run('update enrolment set start = ? where id = ?', [
+        _course.units[first].id,
+        here['id'],
+      ]);
+    } else {
+      here['first_unit'] = max(0, _course.units.indexWhere((u) => u.id == start));
+    }
+    return here;
+  }
+
+  /// Where a position from version 0.11.0 or older is now: four units came at the end of Pre-A1 and
+  /// seven at the end of A1, which had twelve units in German and eleven elsewhere.
+  int _moved(int old) {
+    final more = switch (old) {
+      < 4 => 0,
+      _ when old < (_course.tongue.code == 'de' ? 16 : 15) => 4,
+      _ => 11,
+    };
+    return min(old + more, _course.units.length - 1);
+  }
+
+  /// The unit to work on: the first from the starting point with a lesson left to finish. At the
+  /// end of the course it is the last one.
+  CourseUnit get unit {
+    final int first = enrolment['first_unit'];
+    final done = solved;
+    return _course.units
+            .where((u) => u.position >= first && !u.lessons.every((x) => x.finished(done)))
+            .firstOrNull ??
+        _course.units.last;
+  }
+
+  /// The unit with this id, or the current one if the course has changed since.
+  CourseUnit unitNamed(String id) => _course.units.where((u) => u.id == id).firstOrNull ?? unit;
+
+  String get level => unit.cefr;
+
+  /// How far this course is, in short.
+  Row get standing {
+    final done = solved, now = level;
+    final lessons = _course.lessons.where((x) => x.unit.cefr == now);
+    return {
+      'level': now,
+      'unit': unit.title,
+      'variety': _store.row('select variety from enrolment where id = ?', [
+        enrolment['id'],
+      ])!['variety'],
+      'lessons_done': lessons.where((x) => x.finished(done)).length,
+      'lessons_total': lessons.length,
+    };
+  }
 
   /// Marks one answer and records it once, however often it is sent.
   Row submit(Row sent) {
@@ -80,7 +183,7 @@ class Learning {
     final String id = sent['id'], here = enrolment['id'];
     final answer = (sent['answer'] as List).cast<String>();
     final bool helped = sent['help_used'] ?? false;
-    final marked = mark(activity.kind, activity.body, answer);
+    final marked = mark(activity.kind, activity.body, answer, _course.tongue);
     final correct = marked.outcome == 'correct';
     final sentAt = DateTime.parse(sent['device_time']).toUtc(), now = _store.now;
     final at = sentAt.isBefore(now) ? sentAt : now;
@@ -119,8 +222,9 @@ class Learning {
       }
       final known =
           _store.row(
-            "select 1 from attempt where activity_id = ? and id <> ? and outcome = 'correct'",
-            [activity.id, id],
+            "select 1 from attempt where enrolment_id = ? and activity_id = ? and id <> ? "
+            "and outcome = 'correct'",
+            [here, activity.id, id],
           ) !=
           null;
       // Repeating something easy earns almost nothing.
@@ -141,7 +245,8 @@ class Learning {
       'outcome': marked.outcome,
       'message': marked.message,
       if (helped && !correct)
-        'solution': '${(activity.body['answer'] as List).join(' ')}${activity.body['end'] ?? ''}',
+        'solution':
+            '${(activity.body['answer'] as List).join(activity.body['join'] ?? ' ')}${activity.body['end'] ?? ''}',
     };
   }
 
@@ -169,7 +274,7 @@ class Learning {
       'weight': weight,
       'occurred_at': at,
     });
-    _rebuild(enrolment, item);
+    rebuild(_store, enrolment, item);
   }
 
   /// Takes back the latest mistake counted against something, because it was none.
@@ -180,53 +285,16 @@ class Learning {
       "where enrolment_id = ? and item_id = ? and source_kind = 'speaking' and not success)",
       [here, item],
     );
-    _rebuild(here, item);
-  }
-
-  void _rebuild(String enrolment, String item) {
-    final events = _store.rows(
-      'select success, weight, source_kind, occurred_at from learning_event '
-      'where enrolment_id = ? and item_id = ? order by id',
-      [enrolment, item],
-    );
-    if (events.isEmpty) {
-      _store.run('delete from item_state where enrolment_id = ? and item_id = ?', [
-        enrolment,
-        item,
-      ]);
-      return;
-    }
-    final state = estimate([
-      for (final e in events)
-        (
-          success: e['success'],
-          weight: (e['weight'] as num).toDouble(),
-          source: e['source_kind'],
-          at: e['occurred_at'],
-        ),
-    ]);
-    _store.insert(
-      'item_state',
-      {
-        'enrolment_id': enrolment,
-        'item_id': item,
-        'mastery': state.mastery,
-        'confidence': state.confidence,
-        'status': state.status,
-        'last_seen_at': state.last,
-      },
-      otherwise:
-          'on conflict (enrolment_id, item_id) do update set mastery = excluded.mastery, '
-          'confidence = excluded.confidence, status = excluded.status, '
-          'last_seen_at = excluded.last_seen_at',
-    );
+    rebuild(_store, here, item);
   }
 
   /// What went wrong lately and is not firm yet.
   List<String> weakest([int limit = 4]) {
     final rows = _store.rows(
-      'select item_id, mastery from item_state s where mastery < 0.6 and exists '
-      '(select 1 from learning_event e where e.item_id = s.item_id and not e.success)',
+      'select item_id, mastery from item_state s where enrolment_id = ? and mastery < 0.6 and '
+      'exists (select 1 from learning_event e where e.enrolment_id = s.enrolment_id '
+      'and e.item_id = s.item_id and not e.success)',
+      [enrolment['id']],
     );
     final found = [
       for (final r in rows)
@@ -242,7 +310,8 @@ class Learning {
 
   Set<String> get solved => {
     for (final r in _store.rows(
-      "select distinct activity_id from attempt where outcome = 'correct'",
+      "select distinct activity_id from attempt where enrolment_id = ? and outcome = 'correct'",
+      [enrolment['id']],
     ))
       r['activity_id'],
   };
@@ -274,13 +343,12 @@ class Learning {
         ],
       });
     }
-    return {'id': _course.id, 'units': units};
+    return {'id': _course.id, 'level': level, 'units': units};
   }
 
   Row lesson(String id) {
-    final lesson = _course.lessons.where((x) => x.id == id).firstOrNull;
+    final lesson = _course.lesson(id);
     if (lesson == null) throw const Refusal(404, 'lesson_not_found');
-    enrolment;
     final done = solved;
     return {
       'id': lesson.id,
@@ -297,23 +365,30 @@ class Learning {
 
   /// Eight exercises for one skill: weak points first, then what was not seen for longest.
   Row practice(String skill) {
-    enrolment;
-    final done = solved;
+    final done = solved, here = enrolment['id'];
     final reached = {
       for (final u in map()['units'] as List)
         if (u['state'] != 'open') u['id'],
     };
     final kinds = _kinds[skill] ?? [for (final each in _kinds.values) ...each];
     final mastery = {
-      for (final r in _store.rows('select item_id, mastery from item_state'))
+      for (final r in _store.rows(
+        'select item_id, mastery from item_state where enrolment_id = ?',
+        [here],
+      ))
         r['item_id']: r['mastery'] as double,
     };
     final seen = {
       for (final r in _store.rows(
-        'select activity_id, max(occurred_at) as seen_at from attempt group by activity_id',
+        'select activity_id, max(occurred_at) as seen_at from attempt where enrolment_id = ? '
+        'group by activity_id',
+        [here],
       ))
         r['activity_id']: r['seen_at'] as DateTime,
     };
+    // Someone who starts at B1 first practises B1, and then what is just below it.
+    final now = _course.levels.indexOf(level);
+    int below(Activity a) => now - _course.levels.indexOf(a.lesson.unit.cefr);
     final all = [
       for (final a in _course.activities)
         if (kinds.contains(a.kind) && reached.contains(a.lesson.unit.id))
@@ -330,6 +405,7 @@ class Learning {
     ];
     all.sort((x, y) {
       if ((x.seen == null) != (y.seen == null)) return x.seen == null ? 1 : -1;
+      if (x.seen == null && below(x.a) != below(y.a)) return below(x.a).compareTo(below(y.a));
       final weak = x.mastery.compareTo(y.mastery);
       if (weak != 0) return weak;
       final old = x.seen == null ? 0 : x.seen!.compareTo(y.seen!);
@@ -377,30 +453,58 @@ class Learning {
 
   Row placement() => {
     'questions': [
-      for (final (unit, a) in _questions) {'unit': unit, 'done': false, ...a.shown},
+      for (final (unit, a) in _questions)
+        {'unit': unit, 'cefr': _course.units[unit].cefr, 'done': false, ...a.shown},
     ],
+    'first_unit': enrolment['first_unit'],
   };
 
-  /// Starts at the first unit that was not fully right. Every unit stays open.
+  /// Starts at the first unit that was not fully right, or after the hardest one that was. Units
+  /// without an answer were not asked about. Every unit stays open.
   Row place(Map<String, dynamic> answers) {
+    final asked = _asked(answers);
+    final missed = [
+      for (final MapEntry(key: unit, value: right) in asked.entries)
+        if (!right) unit,
+    ];
+    final first = missed.isNotEmpty
+        ? missed.reduce(min)
+        : asked.isEmpty
+        ? enrolment['first_unit'] as int
+        : min(asked.keys.reduce(max) + 1, _course.units.length - 1);
+    _store.run('update enrolment set start = ? where id = ?', [
+      _course.units[first].id,
+      enrolment['id'],
+    ]);
+    return {
+      'first_unit': first,
+      'title': _course.units[first].title,
+      'cefr': _course.units[first].cefr,
+    };
+  }
+
+  /// Whether these answers are right, so that the test can go on with harder or easier units.
+  Row allRight(Map<String, dynamic> answers) {
+    final asked = _asked(answers);
+    return {'right': asked.isNotEmpty && asked.values.every((right) => right)};
+  }
+
+  /// For each unit asked about, whether every answer was right.
+  Map<int, bool> _asked(Map<String, dynamic> answers) {
     final asked = <int, bool>{};
     for (final (unit, a) in _questions) {
       final given = answers[a.versionId];
-      final right = given != null && same(a.body['answer'], [given]);
-      asked[unit] = (asked[unit] ?? true) && right;
+      if (given == null) continue;
+      asked[unit] = (asked[unit] ?? true) && same(a.body['answer'], [given]);
     }
-    var first = 0;
-    while (first < _course.units.length - 1 && (asked[first] ?? false)) {
-      first++;
-    }
-    _store.run('update enrolment set first_unit = ? where id = ?', [first, enrolment['id']]);
-    return {'first_unit': first, 'title': _course.units[first].title};
+    return asked;
   }
 
   Row home() {
     final here = enrolment, done = solved;
-    final lessons = _course.lessons;
-    final following = lessons
+    final now = level;
+    final lessons = _course.lessons.where((x) => x.unit.cefr == now);
+    final following = _course.lessons
         .where((x) => x.unit.position >= here['first_unit'] && !x.finished(done))
         .firstOrNull;
     return {
@@ -420,17 +524,28 @@ class Learning {
             },
       'lessons_done': lessons.where((x) => x.finished(done)).length,
       'lessons_total': lessons.length,
+      'level': now,
     };
   }
 
   Row progress() {
-    final here = enrolment, done = solved;
+    final done = solved, now = level;
+    final lessons = _course.lessons.where((x) => x.unit.cefr == now);
     var finished = 0, left = 0;
-    for (final lesson in _course.lessons) {
+    for (final lesson in lessons) {
       lesson.finished(done) ? finished++ : left += lesson.minutes;
     }
     return {
-      ..._progress.overview(here, finished, _course.lessons.length, left),
+      ..._progress.overview(
+        enrolment,
+        lessonsDone: finished,
+        lessonsTotal: lessons.length,
+        minutesLeft: left,
+        everFinished: _course.lessons.where((x) => x.finished(done)).length,
+        language: _course.name,
+        level: now,
+      ),
+      'level': now,
       'weak': [
         for (final name in weakest()) {'name': name},
       ],
@@ -444,8 +559,9 @@ class Learning {
     final latest = _store.rows(
       'select activity_id, outcome, occurred_at from (select *, row_number() over '
       '(partition by activity_id order by occurred_at desc, created_at desc) as n '
-      "from attempt where not help_used) where n = 1 and outcome = 'form' "
+      "from attempt where enrolment_id = ? and not help_used) where n = 1 and outcome = 'form' "
       'order by occurred_at desc',
+      [enrolment['id']],
     );
     for (final row in latest) {
       final activity = _course.byId[row['activity_id']];
@@ -455,8 +571,9 @@ class Learning {
       final times = _store.row(
         'select count(distinct e.attempt_id) as n from learning_event e '
         'join attempt t on t.id = e.attempt_id '
-        "where t.outcome = 'form' and e.occurred_at > ? and e.item_id in ($marks)",
-        [_store.now.subtract(const Duration(days: 7)), ...activity.items],
+        "where e.enrolment_id = ? and t.outcome = 'form' and e.occurred_at > ? "
+        'and e.item_id in ($marks)',
+        [enrolment['id'], _store.now.subtract(const Duration(days: 7)), ...activity.items],
       )!;
       return {
         'activity_id': activity.id,

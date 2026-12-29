@@ -20,11 +20,19 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest", "ruff", "mypy", "types-jsonschema"]
+# Only to build the courses: how words sound, written in letters.
+courses = [
+    "espeakng-loader",
+    "pypinyin",
+    "korean-romanizer",
+    "fugashi>=1.5.2",
+    "unidic-lite>=1.0.8",
+]
 
 [project.scripts]
 aditok-migrate = "aditok.migrate:main"
 aditok-content = "aditok.content:main"
-aditok-server = "aditok.desktop:main"
+aditok-courses = "aditok.courses:main"
 aditok-voice = "aditok.voice:main"
 
 [build-system]

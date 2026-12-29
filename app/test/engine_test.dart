@@ -25,6 +25,9 @@ class MemoryKeys implements KeyRing {
 }
 
 class ScriptedEars implements Ears {
+  @override
+  bool get ready => true;
+
   String? next;
 
   @override
@@ -34,7 +37,20 @@ class ScriptedEars implements Ears {
   Future<String?> hear(Uint8List wav) async => next;
 }
 
-Course readCourse() => Course.read(File('assets/course/de-a1.json').readAsStringSync());
+/// The German A1 course that the server teaches, which the recording was made with.
+Course readCourse() => Course.read(File('test/de-a1.json').readAsStringSync());
+final germanA1 = CourseInfo({
+  'id': readCourse().id,
+  'language_code': 'de',
+  'name': 'German',
+  'own_name': 'Deutsch',
+  'taught_in': 'en',
+  'taught_in_name': 'English',
+  'levels': ['A1'],
+  'file': 'de-a1.json',
+});
+Future<String> readCourseFile(String file) async =>
+    File(file == 'de-a1.json' ? 'test/$file' : 'assets/course/$file').readAsStringSync();
 
 /// The AI services of the recording. Each reply is given once, and only to the same request.
 class RecordedModels {
@@ -76,7 +92,8 @@ void main() {
     var now = DateTime.now();
     final engine = Engine(
       store: Store('', clock: () => now),
-      course: readCourse(),
+      shelf: [germanA1],
+      read: readCourseFile,
       http: MockClient(models.answer),
       keys: MemoryKeys({'groq': 'test'}),
       ears: ears,
@@ -90,7 +107,8 @@ void main() {
     void compare(Object? theirs, Object? ours, String where) {
       switch (theirs) {
         case Map():
-          expect((ours as Map).keys.toSet(), theirs.keys.toSet(), reason: where);
+          // The app knows more, such as levels, which the server does not have.
+          expect((ours as Map).keys, containsAll(theirs.keys), reason: where);
           theirs.forEach((k, v) => compare(v, ours[k], '$where.$k'));
         case List():
           expect((ours as List).length, theirs.length, reason: '$where: $theirs\n$ours');

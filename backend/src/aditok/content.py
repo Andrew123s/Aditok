@@ -18,7 +18,7 @@ from aditok.config import ROOT, get_settings
 from aditok.course import extend
 
 FOLDER = ROOT / "content"
-ENDINGS = (".", "?", "!")
+ENDINGS = (".", "?", "!", "。", "？", "！", "؟", "।")
 
 
 def courses() -> list[dict[str, Any]]:
@@ -43,7 +43,8 @@ def check(course: dict[str, Any]) -> list[str]:
     problems: list[str] = []
     seen: set[str] = set()
     items = {item["key"] for item in course["items"]}
-    for unit in course["units"]:
+    exams = [{"key": m["key"], "lessons": m["parts"]} for m in course.get("mocks", [])]
+    for unit in course["units"] + exams:
         for lesson in unit["lessons"]:
             for a in lesson["activities"]:
                 where = f"{unit['key']}/{lesson['key']}/{a['key']}"
@@ -81,7 +82,7 @@ def check_answer(kind: str, body: dict[str, Any]) -> list[str]:
         end = str(body.get("end", ""))
         if end not in ENDINGS:
             problems.append("the sentence needs an end mark")
-        whole = " ".join(answer) + end
+        whole = body.get("join", " ").join(answer) + end
     elif kind in ("type", "dictate"):
         whole = answer[0]
         if whole[-1:] not in ENDINGS:
@@ -234,10 +235,17 @@ def bundle() -> dict[str, Any]:
     problems = check(course)
     if problems:
         raise ValueError("Course not written:\n" + "\n".join(problems))
+    text = (FOLDER / "scenes.json").read_text(encoding="utf-8")
+    return packed(course, json.loads(text)["scenes"])
+
+
+def packed(course: dict[str, Any], scenes: list[dict[str, str]]) -> dict[str, Any]:
+    """A course as the app reads it."""
 
     def activity(lesson_id: UUID, a: dict[str, Any]) -> dict[str, Any]:
         activity_id = stable_id(str(lesson_id), a["key"])
         return {
+            "key": a["key"],
             "id": str(activity_id),
             "version_id": str(stable_id(str(activity_id), "1")),
             "kind": a["kind"],
@@ -256,15 +264,30 @@ def bundle() -> dict[str, Any]:
             "activities": [activity(lesson_id, a) for a in x["activities"]],
         }
 
+    mocks = [
+        {
+            "id": str(stable_id(course["key"], mock["key"])),
+            "cefr": mock["cefr"],
+            "name": mock["name"],
+            **({"note": mock["note"]} if mock["note"] else {}),
+            "parts": [lesson(mock, part) for part in mock["parts"]],
+            "tasks": mock["tasks"],
+        }
+        for mock in course.get("mocks", [])
+    ]
     return {
         "id": str(stable_id(course["key"])),
         "language_code": course["language"],
         "name": course["name"],
+        "taught_in": course.get("taught_in", "en"),
+        "taught_in_name": course.get("taught_in_name", "English"),
+        "articles": course.get("articles", ["der", "die", "das"]),
         "items": [
             {
                 "id": str(stable_id(course["language"], "item", item["key"])),
                 "kind": item["kind"],
                 "name": item["name"],
+                **({"cefr": item["cefr"]} if item["cefr"] != "A1" else {}),
                 "detail": item.get("detail") or {},
             }
             for item in course["items"]
@@ -278,11 +301,25 @@ def bundle() -> dict[str, Any]:
                 "writing_task": unit.get("writing_task"),
                 "scene_key": unit.get("scene"),
                 "lessons": [lesson(unit, x) for x in unit["lessons"]],
+                **({"culture": unit["culture"]} if unit.get("culture") else {}),
             }
             for unit in course["units"]
         ],
-        "scenes": json.loads((FOLDER / "scenes.json").read_text(encoding="utf-8"))["scenes"],
+        "scenes": scenes,
+        **({"mocks": mocks} if mocks else {}),
     }
+
+
+def small(course: dict[str, Any]) -> dict[str, Any]:
+    """A packed course without the ids that the app can work out itself. They are random letters,
+    which no compression makes smaller: they were half of what a course took in the app."""
+    places = {item["id"]: n for n, item in enumerate(course["items"])}
+    lessons = [x for unit in course["units"] for x in unit["lessons"]]
+    for lesson in lessons + [x for mock in course.get("mocks", []) for x in mock["parts"]]:
+        for a in lesson["activities"]:
+            del a["id"], a["version_id"]
+            a["items"] = [places[item] for item in a["items"]]
+    return course
 
 
 def main() -> None:

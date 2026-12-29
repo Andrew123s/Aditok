@@ -233,20 +233,44 @@ def placement(conn: Conn, course_id: UUID, statuses: list[str]) -> dict[str, Any
 def place(
     conn: Conn, course_id: UUID, statuses: list[str], answers: dict[UUID, str]
 ) -> dict[str, Any]:
-    """Starts the course at the first unit that was not fully right. Every unit stays open."""
+    """Starts at the first unit that was not fully right, or after the hardest one that was.
+
+    Units without an answer were not asked about. Every unit stays open.
+    """
     enrolment = enrolment_for(conn, course_id)
-    first = 0
     units = curriculum.units(conn, course_id)
-    asked: dict[int, list[bool]] = {}
-    for question in placement(conn, course_id, statuses)["questions"]:
-        activity = curriculum.version(conn, question["version_id"], statuses)
-        given = answers.get(question["version_id"])
-        right = bool(activity and given is not None and activity["body"]["answer"] == [given])
-        asked.setdefault(question["unit"], []).append(right)
-    while first < len(units) - 1 and all(asked.get(first, [False])):
-        first += 1
+    asked = _asked(conn, course_id, statuses, answers)
+    missed = [unit for unit, right in asked.items() if not right]
+    first = enrolment["first_unit"]
+    if missed:
+        first = min(missed)
+    elif asked:
+        first = min(max(asked) + 1, len(units) - 1)
     conn.execute("update enrolment set first_unit = %s where id = %s", [first, enrolment["id"]])
     return {"first_unit": first, "title": units[first]["title"]}
+
+
+def all_right(
+    conn: Conn, course_id: UUID, statuses: list[str], answers: dict[UUID, str]
+) -> dict[str, bool]:
+    """Whether these answers are right, so that the test can go on with harder or easier units."""
+    asked = _asked(conn, course_id, statuses, answers)
+    return {"right": bool(asked) and all(asked.values())}
+
+
+def _asked(
+    conn: Conn, course_id: UUID, statuses: list[str], answers: dict[UUID, str]
+) -> dict[int, bool]:
+    """For each unit asked about, whether every answer was right."""
+    asked: dict[int, bool] = {}
+    for question in placement(conn, course_id, statuses)["questions"]:
+        given = answers.get(question["version_id"])
+        if given is None:
+            continue
+        activity = curriculum.version(conn, question["version_id"], statuses)
+        right = bool(activity and activity["body"]["answer"] == [given])
+        asked[question["unit"]] = asked.get(question["unit"], True) and right
+    return asked
 
 
 def rebuild(conn: Conn, enrolment_id: UUID, item_id: UUID) -> None:

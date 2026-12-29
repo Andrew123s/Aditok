@@ -1,9 +1,17 @@
-import 'package:flutter/foundation.dart';
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:flutter/foundation.dart' hide Uint8List;
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:uuid/uuid.dart';
 
 import 'api.dart';
 import 'server.dart';
+import 'engine/melody.dart';
+import 'engine/packs.dart';
+import 'reminders.dart';
+import 'engine/course.dart' show inSentences;
 import 'sound.dart';
 
 /// Where the sign-in token is kept: Keychain, Keystore or the desktop's credential store.
@@ -48,19 +56,41 @@ class Session extends ChangeNotifier {
   Stage stage = Stage.starting;
   String problem = '';
   String name = '';
-  String? _courseId;
+  Study? _study;
+
+  /// Whether the placement test comes first now. The screens clear it once they show the test.
+  bool placeFirst = false;
   bool? dark;
+
+  /// Habits of this device, not of the learner's record.
+  int voice = 1;
+  bool handsFree = false, street = false;
+
+  /// The hour of the daily reminder, or null without one.
+  int? remindAt;
+  late final reminders = Reminders(() async => await zone?.call());
   Abilities can = Abilities.none;
   late Preferences preferences;
 
-  String get courseId => _courseId!;
+  /// The course in use.
+  Study get study => _study!;
+  String get courseId => study.id;
 
   Future<void> start() async {
     stage = Stage.starting;
     notifyListeners();
     try {
       dark ??= await settings.getBool('dark');
+      voice = await settings.getInt('voice') ?? voice;
+      handsFree = await settings.getBool('hands_free') ?? handsFree;
+      street = await settings.getBool('street') ?? street;
+      remindAt = await settings.getInt('remind_at');
       api.base = await server.find();
+      packs?.removeListener(_packsChanged);
+      packs?.addListener(_packsChanged);
+      server.news?.removeListener(_newsCame);
+      server.news?.addListener(_newsCame);
+      offersSync = usesOwnKeys && (await together())['offered'];
       api.token = await tokens.saved();
       if (api.token == null) {
         stage = Stage.signedOut;
@@ -81,6 +111,59 @@ class Session extends ChangeNotifier {
   /// Whether the learner's own keys open the AI services.
   bool get usesOwnKeys => server.isOwn;
 
+  /// The speech models that this device downloads. Null where they came with the app.
+  Packs? get packs => server.packs;
+
+  /// Mara's own voice for this language is still to be downloaded.
+  bool get voiceMissing => !(packs?.has(voicePackOf(study.code)) ?? true);
+
+  Future<void> _packsChanged() async {
+    if (packs!.busy || stage != Stage.ready) return;
+    can = Abilities(await api.call('GET', '/abilities'));
+    notifyListeners();
+  }
+
+  /// Whether this app knows a place where devices and friends can meet.
+  bool offersSync = false;
+
+  /// Counts what came from other devices, so that the page on the screen is read again.
+  int news = 0;
+
+  Future<void> _newsCame() async {
+    if (stage != Stage.ready) return;
+    _use(await api.call('GET', '/me') as Json);
+    await _loadStudy();
+    news++;
+    notifyListeners();
+  }
+
+  // Together with other devices and other people
+
+  Future<Json> together() async => await api.call('GET', '/sync') as Json;
+
+  /// Returns the recovery code.
+  Future<String> startSync() async => (await api.call('POST', '/sync'))['recovery'];
+
+  Future<void> joinSync(String code) async {
+    await api.call('POST', '/sync/join', {'code': code});
+    await start();
+  }
+
+  Future<String> inviteDevice() async => (await api.call('POST', '/sync/invite'))['code'];
+  Future<String> newRecovery() async => (await api.call('POST', '/sync/recovery'))['recovery'];
+  Future<Json> syncNow() async => await api.call('POST', '/sync/now') as Json;
+  Future<Json> leaveSync({bool everything = false}) async =>
+      await api.call('DELETE', '/sync', {'everything': everything}) as Json;
+
+  Future<Friends> friends() async => Friends(await api.call('GET', '/friends'));
+  Future<Friends> showToFriends(String name) async =>
+      Friends(await api.call('PUT', '/friends', {'name': name}));
+  Future<Friends> leaveFriends() async => Friends(await api.call('DELETE', '/friends'));
+  Future<Friends> addFriend(String code) async =>
+      Friends(await api.call('POST', '/friends', {'code': code}));
+  Future<Friends> answerFriend(int id, {required bool yes}) async =>
+      Friends(await api.call('POST', '/friends/$id', {'yes': yes}));
+
   Future<void> _load() async {
     final me = await api.call('GET', '/me') as Json;
     _use(me);
@@ -92,9 +175,28 @@ class Session extends ChangeNotifier {
         // The server does not know this zone. The one it has stays.
       }
     }
+    await _loadStudy();
+  }
+
+  Future<void> _loadStudy() async {
+    final all = await studies();
+    _study = all.where((s) => s.current).firstOrNull;
     can = Abilities(await api.call('GET', '/abilities'));
-    _courseId = (await api.call('GET', '/courses'))[0]['id'];
-    stage = Stage.ready;
+    // Whoever closed the app before choosing a language chooses one now.
+    stage = _study == null ? Stage.signedOut : Stage.ready;
+  }
+
+  Future<List<Study>> studies() async => [
+    for (final x in await api.call('GET', '/courses')) Study(x),
+  ];
+
+  /// Changes the language, the level or both. Without a level it stays where it was, unless the
+  /// language is new or a [test] is wanted: then the placement test comes first.
+  Future<void> choose(Study study, {String? level, String? unit, bool test = false}) async {
+    await api.call('POST', '/enrolments', {'course_id': study.id, 'level': ?level, 'unit': ?unit});
+    await _loadStudy();
+    placeFirst = level == null && unit == null && (test || !study.begun);
+    notifyListeners();
   }
 
   void _use(Json me) {
@@ -112,6 +214,8 @@ class Session extends ChangeNotifier {
     required String goal,
     required int minutes,
     DateTime? by,
+    Study? study,
+    String? level,
   }) async {
     // A second try after a failure continues with the account the first one made.
     if (api.token == null) {
@@ -119,24 +223,81 @@ class Session extends ChangeNotifier {
       api.token = guest['token'];
       await tokens.save(api.token);
     }
-    _courseId = (await api.call('GET', '/courses'))[0]['id'];
-    await setGoal(goal: goal, minutes: minutes, by: by);
+    final chosen = study ?? (await studies()).first;
+    await api.call('POST', '/enrolments', {
+      'course_id': chosen.id,
+      'goal': goal,
+      'daily_minutes': minutes,
+      'goal_date': _date(by),
+      'level': ?level,
+    });
+    placeFirst = level == null && chosen.levels.length > 1;
     await _load();
     notifyListeners();
   }
 
-  Future<void> setGoal({required String goal, required int minutes, DateTime? by}) =>
-      api.call('POST', '/enrolments', {
-        'course_id': courseId,
-        'goal': goal,
-        'daily_minutes': minutes,
-        'goal_date': by?.toIso8601String().substring(0, 10),
-      });
+  Future<void> setGoal({required String goal, required int minutes, DateTime? by}) => api.call(
+    'POST',
+    '/enrolments',
+    {'course_id': courseId, 'goal': goal, 'daily_minutes': minutes, 'goal_date': _date(by)},
+  );
+
+  static String? _date(DateTime? day) => day?.toIso8601String().substring(0, 10);
 
   Future<void> setDark(bool value) async {
     dark = value;
     notifyListeners();
     await settings.setBool('dark', value);
+  }
+
+  Future<void> setVoice(int value) async {
+    voice = value;
+    notifyListeners();
+    await settings.setInt('voice', value);
+  }
+
+  Future<void> setHandsFree(bool value) async {
+    handsFree = value;
+    notifyListeners();
+    await settings.setBool('hands_free', value);
+  }
+
+  Future<void> setStreet(bool value) async {
+    street = value;
+    notifyListeners();
+    await settings.setBool('street', value);
+  }
+
+  /// False when this device does not let Aditok remind.
+  Future<bool> setReminder(int? hour) async {
+    final fine = hour == null || await reminders.daily(hour, study.name);
+    if (hour == null) await reminders.off();
+    if (!fine) return false;
+    remindAt = hour;
+    notifyListeners();
+    hour == null ? await settings.remove('remind_at') : await settings.setInt('remind_at', hour);
+    return true;
+  }
+
+  Future<void> setVariety(String variety) async {
+    await api.call('POST', '/enrolments', {'course_id': courseId, 'variety': variety});
+    await _loadStudy();
+    notifyListeners();
+  }
+
+  /// Everything in one file, without the AI keys.
+  Future<Uint8List> backup() async => utf8.encode(jsonEncode(await export()));
+
+  /// Takes such a file in place of what is here now.
+  Future<void> restore(Uint8List file) async {
+    Object? data;
+    try {
+      data = jsonDecode(utf8.decode(file));
+    } on FormatException {
+      // Refused below like any other wrong file.
+    }
+    await api.call('POST', '/restore', data is Json ? data : const <String, Object>{});
+    await start();
   }
 
   Future<dynamic> export() => api.call('GET', '/me/export');
@@ -186,7 +347,7 @@ class Session extends ChangeNotifier {
 
   // Sound
 
-  /// Mara reads a German text. Finishes when she has.
+  /// Mara reads a text aloud. Finishes when she has.
   Future<void> say(String text, {bool slow = false}) async {
     if (!can.speaks || text.isEmpty) return;
     final pace = slow || preferences.slow;
@@ -196,7 +357,7 @@ class Session extends ChangeNotifier {
       for (final sentence in inSentences(text))
         () async {
           final wav = await api.bytes(
-            '/speech?text=${Uri.encodeQueryComponent(sentence)}&slow=$pace',
+            '/speech?text=${Uri.encodeQueryComponent(sentence)}&slow=$pace&voice=$voice',
           );
           if (clock.isRunning) voiceTook = (clock..stop()).elapsed;
           return wav;
@@ -206,7 +367,15 @@ class Session extends ChangeNotifier {
 
   Future<void> sayExercise(Exercise exercise, {bool slow = false}) async {
     final pace = slow || preferences.slow;
-    await sounds.play([() => api.bytes('/exercises/${exercise.versionId}/sound?slow=$pace')]);
+    await sounds.play([
+      for (var n = 0; n < exercise.sounds; n++)
+        () async {
+          final wav = await api.bytes(
+            '/exercises/${exercise.versionId}/sound?part=$n&slow=$pace&voice=$voice',
+          );
+          return street ? inTheStreet(wav) : wav;
+        },
+    ]);
   }
 
   // Mara
@@ -283,19 +452,88 @@ class Session extends ChangeNotifier {
 
   Future<void> forget(String memory) => api.call('DELETE', '/memories/$memory');
 
+  Future<Scene> makeScene(String wish) async =>
+      Scene(await api.call('POST', '/scenes', {'wish': wish}));
+
+  Future<void> removeMade(String id) => api.call('DELETE', '/made/$id');
+
+  // Made for the learner
+
+  Future<Meaning> meaning(String text, int at) async =>
+      Meaning(await api.call('POST', '/meaning', {'text': text, 'at': at}));
+
+  Future<List<ExtraLesson>> extraLessons() async => [
+    for (final x in await api.call('GET', '/lessons'))
+      (id: x['id'], title: x['title'], made: x['made']),
+  ];
+
+  /// New exercises, about a grammar point or about what is weak. Returns the lesson's id.
+  Future<String> makeLesson({String? about}) async =>
+      (await api.call('POST', '/lessons', {'about': about}))['id'];
+
+  Future<GoalPath?> path() async {
+    final j = (await api.call('GET', '/path'))['path'];
+    return j == null ? null : GoalPath(j);
+  }
+
+  Future<void> makePath(String wish) => api.call('POST', '/path', {'wish': wish});
+
+  // Exam practice
+
+  Future<ExamInfo> exam() async => ExamInfo(await api.call('GET', '/exam'));
+
+  Future<List<ExamPart>> startExam([MockExam? mock]) async => [
+    for (final x in (await api.call('POST', '/exam', {'mock': ?mock?.id}))['parts']) ExamPart(x),
+  ];
+
+  Future<ExamResult> finishExam(List<ExamAnswer> answers) async => ExamResult(
+    await api.call('POST', '/exam/answers', {
+      'attempts': [
+        for (final x in answers)
+          {
+            'id': const Uuid().v7(),
+            'activity_version_id': x.question.versionId,
+            'answer': x.answer,
+            'duration_ms': x.took.inMilliseconds,
+            'device_time': x.at.toUtc().toIso8601String(),
+          },
+      ],
+    }),
+  );
+
+  Future<String> examTask() async => (await api.call('POST', '/exam/task'))['task'];
+
+  /// With [about] Mara takes this task, and otherwise one that she thinks of.
+  Future<Scene> examScene([String? about]) async =>
+      Scene(await api.call('POST', '/exam/scene', {'about': ?about}));
+
   // Practice
 
   Future<Lesson> practice(String skill) async =>
       Lesson(await api.call('GET', '/practice?course_id=$courseId&skill=$skill'));
 
-  Future<List<Exercise>> placement() async => [
-    for (final x in (await api.call('GET', '/placement?course_id=$courseId'))['questions'])
-      Exercise(x),
-  ];
+  /// Questions for every unit, and the unit to begin asking at.
+  Future<({List<Exercise> questions, int from})> placement() async {
+    final j = await api.call('GET', '/placement?course_id=$courseId');
+    return (
+      questions: [for (final x in j['questions']) Exercise(x)],
+      from: (j['first_unit'] ?? 0) as int,
+    );
+  }
 
-  /// The title of the unit to start with.
-  Future<String> place(Map<String, String> answers) async =>
-      (await api.call('POST', '/placement', {'course_id': courseId, 'answers': answers}))['title'];
+  /// Whether these answers of the placement test are right.
+  Future<bool> allRight(Map<String, String> answers) async => (await api.call(
+    'POST',
+    '/placement/check',
+    {'course_id': courseId, 'answers': answers},
+  ))['right'];
+
+  /// The unit to start with and its level.
+  Future<({String title, String level})> place(Map<String, String> answers) async {
+    final j = await api.call('POST', '/placement', {'course_id': courseId, 'answers': answers});
+    await _loadStudy();
+    return (title: j['title'] as String, level: (j['cefr'] ?? '') as String);
+  }
 
   Future<TextFeedback> write(String task, String text) async => TextFeedback(
     await api.call('POST', '/writings', {'course_id': courseId, 'task': task, 'text': text}),
@@ -304,6 +542,17 @@ class Session extends ChangeNotifier {
   Future<PhotoWords> look(Uint8List picture) async => PhotoWords(
     await api.upload('/photos', fields: {'course_id': courseId}, name: 'picture', file: picture),
   );
+
+  /// How Mara and the learner say a sentence. Null when there is too little voice in one of them.
+  Future<(Melody, Melody)?> melodies(String sentence, Recording mine) async {
+    final hers = await api.bytes('/speech?text=${Uri.encodeQueryComponent(sentence)}&voice=$voice');
+    return compute(_melodies, (hers, mine.wav));
+  }
+
+  static (Melody, Melody)? _melodies((Uint8List, Uint8List) sounds) {
+    final hers = Melody.of(sounds.$1), mine = Melody.of(sounds.$2);
+    return hers == null || mine == null ? null : (hers, mine);
+  }
 
   Future<void> compared(Duration length) => api.call('POST', '/recordings', {
     'course_id': courseId,
@@ -323,10 +572,10 @@ class Session extends ChangeNotifier {
     for (final x in await api.call('GET', '/words/due?course_id=$courseId')) Word(x),
   ];
 
-  Future<void> saveWord(String german, String english, String source) => api.call(
+  Future<void> saveWord(String target, String meaning, String source) => api.call(
     'POST',
     '/words',
-    {'course_id': courseId, 'german': german, 'english': english, 'source': source},
+    {'course_id': courseId, 'target': target, 'meaning': meaning, 'source': source},
   );
 
   Future<void> review(String word, String answer) =>
@@ -346,18 +595,4 @@ class Session extends ChangeNotifier {
     can = Abilities(await api.call('GET', '/abilities'));
     notifyListeners();
   }
-}
-
-/// A text in sentences. Very short ones stay with the next, because they sound better together.
-List<String> inSentences(String text) {
-  final out = <String>[];
-  var held = '';
-  for (final piece in text.trim().split(RegExp(r'(?<=[.!?…])\s+'))) {
-    held = held.isEmpty ? piece : '$held $piece';
-    if (held.length < 12) continue;
-    out.add(held);
-    held = '';
-  }
-  if (held.isNotEmpty) out.isEmpty ? out.add(held) : out.last += ' $held';
-  return out;
 }

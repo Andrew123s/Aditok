@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../theme.dart';
 
@@ -32,7 +33,8 @@ class BetterSentence extends StatelessWidget {
               ),
           ],
         ),
-        locale: german,
+        locale: Speaking.of(context).locale,
+        textDirection: Speaking.of(context).direction,
       ),
     );
   }
@@ -55,10 +57,16 @@ class CorrectionText extends StatelessWidget {
       Text.rich(
         TextSpan(
           children: [
-            TextSpan(text: correction.maybe ? 'I may have heard ' : '$verb '),
+            TextSpan(
+              text: correction.doubt
+                  ? 'Perhaps. Two of three AI models would change '
+                  : correction.maybe
+                  ? 'I may have heard '
+                  : '$verb ',
+            ),
             TextSpan(
               text: correction.wrong.isEmpty ? correction.said : correction.wrong,
-              locale: german,
+              locale: Speaking.of(context).locale,
               style: const TextStyle(fontWeight: FontWeight.w700),
             ),
             const TextSpan(text: '. '),

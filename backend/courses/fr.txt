@@ -1,0 +1,539 @@
+# French. The order follows plan.txt.
+#
+# u key | grammar title | explanation
+# w words; a slash separates the plural
+# s sentence | word in focus | wrong forms | hint
+# r, h texts to read and to hear
+# o Mara's first words in the unit's conversation
+# c a note on culture
+# m Mara's first words in a conversation that belongs to no unit: key and words
+
+u hello | Hello and goodbye | Bonjour works all day with everyone. Salut is only for friends. Say s'il vous plaît to a stranger and s'il te plaît to a friend.
+w salut; au revoir; merci; s'il te plaît; oui; non; bonjour; bonne nuit
+s Bonjour Anna! | Bonjour | Merci, Bonsoir | In the daytime, the greeting is bonjour.
+s Oui, merci. | Oui | Non, Bonjour | Yes is oui.
+s Non, merci. | Non | Oui, Salut | No is non.
+s Au revoir, à demain! | demain | matin, nuit | Tomorrow is demain.
+c In France you say bonjour when you enter a shop. Leaving it out sounds rude.
+
+u iam | Je suis, tu es | To be changes with the person: je suis (I am), tu es (you are), c'est (this is). Mon goes with a man or a le word, ma with a woman or a la word.
+w je; tu; la femme/les femmes; l'homme/les hommes; l'enfant/les enfants; l'ami/les amis; le nom/les noms; quoi
+s Je suis Anna. | suis | es, est | I am is je suis.
+s Tu es Paul? | es | suis, est | You are is tu es.
+s C'est mon ami. | mon | ma, mes | Ami takes mon.
+s Comment tu t'appelles? | tu | je, il | You is tu.
+
+u count | Numbers and prices | The number comes before the noun: deux enfants. Most nouns add an s for more than one, which you do not hear. To ask a price, say c'est combien.
+w un; deux; trois; quatre; cinq; six; sept; huit; neuf; dix
+s J'ai deux enfants. | enfants | enfant, enfante | After deux, the noun gets an s.
+s Trois cafés, s'il vous plaît. | cafés | café, cafée | After trois, the noun gets an s.
+s C'est combien? | combien | comment, quoi | How much is combien.
+s Ça coûte cinq euros. | euros | euro, eures | Five euros: more than one gets an s.
+
+u things | Le and la | Every noun is a le word or a la word: le livre, la maison. The adjective often follows: with a la word it usually adds an e, petit, petite.
+w l'eau; le café/les cafés; le pain/les pains; la maison/les maisons; la voiture/les voitures; le livre/les livres; rouge; bleu; grand; petit
+s C'est un livre. | un | une, des | Livre is a le word, so it is un.
+s La maison est grande. | grande | grand, grands | Maison is a la word, so grand gets an e.
+s La voiture est rouge. | La | Le, Les | Voiture is a la word.
+s Je voudrais de l'eau, s'il vous plaît. | voudrais | voudrait, voudrez | I would like is je voudrais.
+
+u introduce | Verbs in -er | Most verbs end in er: parler, habiter. After je the ending is e, after tu es, after il or elle e, after nous ons. Je becomes j' before a vowel or a silent h: j'habite.
+w le pays/les pays; la ville/les villes; la langue/les langues; parler; habiter; l'an/les ans; le téléphone/les téléphones; l'adresse/les adresses; vieux; jeune; ici; un peu
+s J'habite à Berlin. | habite | habites, habitons | After je, this verb ends in e.
+s Tu parles très bien. | parles | parle, parlez | After tu, this verb ends in es.
+s Il vient d'Espagne. | vient | viens, viennent | He comes is il vient.
+s Où est-ce que tu habites? | habites | habite, habitez | After tu, this verb ends in es.
+s Nous sommes d'Angleterre. | sommes | sont, êtes | We are is nous sommes.
+s J'ai trente ans. | ai | suis, as | In French you have years: j'ai.
+r Bonjour! Je m'appelle Lena et je viens de Pologne. J'habite ici maintenant. Je parle polonais, anglais et un peu français. Mon ami s'appelle Paul. Il a vingt ans.
+h Bonjour! Je suis Tom. Comment tu t'appelles? Je m'appelle Sara. Tu viens d'où, Sara? Je viens d'Italie, mais j'habite à Berlin.
+o Salut! Je suis Mara. Comment tu t'appelles?
+
+u family | Mon, ma, mes | My is mon with a le word, ma with a la word and mes with more than one: mon frère, ma sœur, mes parents. Not is ne ... pas around the verb, and after it un becomes de: je n'ai pas de chien.
+w la famille/les familles; le frère/les frères; la sœur/les sœurs; la mère/les mères; le père/les pères; le grand-père/les grands-pères; la grand-mère/les grands-mères; le fils/les fils; la fille/les filles; le chien/les chiens; le chat/les chats; marié
+s J'ai un frère et une sœur. | une | un, des | Sœur is a la word, so it is une.
+s Elle a une fille. | a | as, ai | She has is elle a.
+s Mon père est très gentil. | Mon | Ma, Mes | Père is a le word, so it is mon.
+s Il n'a pas de chien. | de | un, le | After ne ... pas, un becomes de.
+s Tu as un chat? | as | a, ai | You have is tu as.
+s Mes parents habitent à Rome. | Mes | Mon, Ma | Parents are more than one, so it is mes.
+r Je m'appelle Jonas. Ma famille est grande. J'ai deux frères et une sœur. Ma sœur s'appelle Mia et elle est mariée. Elle a un fils. Mes parents ont un chien, mais ils n'ont pas de chat.
+h C'est ma mère. Elle s'appelle Karin. Et c'est mon frère Felix. Il a vingt ans. Je n'ai pas de sœur, mais j'ai un chat.
+o Tu as des frères et sœurs?
+
+u home | Adjectives and il y a | An adjective agrees with its noun: le lit est petit, la cuisine est petite. There is and there are are both il y a. On is sur, in is dans.
+w l'appartement/les appartements; la chambre/les chambres; la cuisine/les cuisines; la salle de bains/les salles de bains; le lit/les lits; la chaise/les chaises; la table/les tables; la lampe/les lampes; la fenêtre/les fenêtres; le jardin/les jardins; nouveau; cher
+s La table est nouvelle. | nouvelle | nouveau, nouveaux | Table is a la word, so nouveau becomes nouvelle.
+s La cuisine est petite. | petite | petit, petits | Cuisine is a la word, so petit gets an e.
+s La chambre a deux fenêtres. | fenêtres | fenêtre, fenêtra | After deux, the noun gets an s.
+s Où est la salle de bains? | la | le, les | Salle is a la word.
+s La lampe est sur la table. | sur | dans, de | On the table is sur la table.
+s Notre appartement n'a pas de jardin. | de | un, le | After ne ... pas, un becomes de.
+r L'appartement a deux chambres, une cuisine et une salle de bains. La salle de bains est petite, mais la cuisine est grande et nouvelle. Il y a un jardin. L'appartement n'est pas cher.
+h Ma chambre est petite mais belle. J'ai un lit, une table et deux chaises. La lampe est nouvelle. La fenêtre est très grande.
+o Bonjour! Voici l'appartement. Que voulez-vous savoir?
+
+u food | Du, de la, des | For an amount you do not count, French says du with le words, de la with la words and des with more than one: du pain, de la soupe, des œufs. After ne ... pas all of them become de.
+w le fromage/les fromages; la pomme/les pommes; l'œuf/les œufs; le lait; le thé/les thés; la soupe/les soupes; le gâteau/les gâteaux; la viande; l'addition/les additions; manger; boire; bon
+s Je voudrais un café, s'il vous plaît. | un | une, du | Café is a le word, so one coffee is un café.
+s Je ne mange pas de viande. | de | la, une | After ne ... pas, use de.
+s Tu bois du thé? | bois | boit, buvez | You drink is tu bois.
+s Les pommes coûtent deux euros. | coûtent | coûte, coûtes | More than one apple, so the verb ends in ent.
+s La soupe est très bonne. | bonne | bon, bons | Soupe is a la word, so bon becomes bonne.
+s L'addition, s'il vous plaît! | addition | adresse, eau | The bill is l'addition.
+r Aujourd'hui, Ben fait une soupe. Il a besoin de lait et de fromage. Il a encore du pain à la maison, mais il n'a pas d'œufs. Au supermarché, le fromage coûte trois euros. Ben achète aussi un gâteau.
+h Bonjour, vous désirez? Je voudrais un thé et un gâteau, s'il vous plaît. Avec du lait? Non, merci. Ça fait cinq euros.
+o Bonjour! Vous désirez?
+
+u time | Se lever and clock times | Some verbs carry a small word for the person: je me lève (I get up), tu te lèves, il se lève. For clock times use à: à sept heures. For days use only le or nothing: lundi, le lundi.
+w l'horloge/les horloges; le jour/les jours; le soir/les soirs; la semaine/les semaines; le week-end/les week-ends; le petit-déjeuner/les petits-déjeuners; aujourd'hui; demain; dormir; se lever; travailler; tard
+s Je me lève à sept heures. | me | te, se | After je, the small word is me.
+s Il est quelle heure? | heure | heures, temps | What time is quelle heure.
+s Je travaille lundi. | travaille | travailles, travaillent | After je, this verb ends in e.
+s Le soir, je lis un livre. | lis | lit, lire | I read is je lis.
+s Elle dort jusqu'à dix heures. | dort | dors, dorment | She sleeps is elle dort.
+s Je ne travaille pas aujourd'hui. | pas | de, non | Not goes around the verb: ne ... pas.
+r Le lundi, Nina se lève à six heures. Elle boit un café, mais elle ne prend pas de petit-déjeuner. Elle travaille jusqu'à cinq heures. Le soir, elle cuisine et lit un livre. Elle dort à onze heures.
+h Tu as le temps samedi? Non, samedi je travaille. Et dimanche? Oui, dimanche j'ai le temps. Bien, à trois heures au café.
+o Tu as le temps ce week-end?
+
+u freetime | Pouvoir, vouloir, savoir | After je peux (I can), je veux (I want), je sais (I know how to) and j'aime (I like), the second verb keeps its basic form: je sais nager. For a learned skill use savoir.
+w le football; la musique; le film/les films; la guitare/les guitares; nager; danser; cuisiner; lire; jouer; le vélo/les vélos; ennuyeux; génial
+s Je sais bien nager. | nager | nage, nagé | After je sais, the second verb keeps its basic form.
+s Tu sais jouer de la guitare? | sais | sait, savoir | You know how to is tu sais.
+s Il veut aller au cinéma. | veut | veux, veulent | He wants is il veut.
+s J'aime jouer au football. | jouer | joue, joué | After j'aime, the second verb keeps its basic form.
+s Le soir, nous écoutons de la musique. | écoutons | écoutez, écoutent | After nous, the verb ends in ons.
+s Le film n'est pas ennuyeux. | ennuyeux | ennuyeuse, ennui | Film is a le word, so it is ennuyeux.
+r Samedi, Tim joue au football. Le soir, il veut danser, mais il ne sait pas bien danser. Dimanche, il lit un livre ou cuisine avec des amis. Il n'aime pas les musées. Ils sont ennuyeux.
+h Tu veux aller au cinéma aujourd'hui? Non, je veux nager. Je ne sais pas nager. Alors nous pouvons cuisiner ensemble!
+o Qu'est-ce que tu aimes faire?
+
+u city | Asking the way | Ask with où est: où est la gare? With vous, polite commands end in ez: allez tout droit. À and le join to au: au parc. De and le join to du.
+w la gare/les gares; la banque/les banques; l'hôpital/les hôpitaux; le parc/les parcs; la pharmacie/les pharmacies; l'école/les écoles; l'hôtel/les hôtels; le pont/les ponts; à gauche; à droite; tout droit; loin
+s Où est la gare? | la | le, les | Gare is a la word.
+s Allez tout droit, s'il vous plaît. | Allez | Vas, Allons | The polite command ends in ez.
+s La banque est à gauche. | gauche | droite, droit | Left is à gauche.
+s Il y a un parc ici. | a | est, as | There is is il y a.
+s L'hôtel est loin d'ici? | loin | long, près | Far is loin.
+s Désolé, je ne comprends pas. | comprends | comprend, comprenez | I understand is je comprends.
+r Dans notre rue, il y a une école, une banque et un parc. La pharmacie est à gauche, l'hôtel est à droite. La gare n'est pas loin : allez tout droit pendant dix minutes. Il n'y a pas d'hôpital ici.
+h Pardon, où est la banque? Allez tout droit, puis à gauche. C'est loin? Non, seulement cinq minutes. Merci beaucoup!
+o Bonjour! Je peux vous aider?
+
+u travel | En, à, au | By train is en train, by bus en bus. To a city is à: à Rome. To a country it is en with la countries and au with le countries: en Italie, au Portugal. In winter is en hiver.
+w le train/les trains; le bus/les bus; l'avion/les avions; le billet/les billets; la valise/les valises; le passeport/les passeports; les vacances; la mer/les mers; la montagne/les montagnes; la pluie; rapide; froid
+s Je vais au travail en train. | en | à, dans | By train is en train.
+s Demain, nous prenons l'avion pour Rome. | prenons | prenez, prennent | After nous, the verb ends in ons.
+s Le bus part à quelle heure? | part | pars, partent | One bus leaves: il part.
+s Un billet pour Berlin, s'il vous plaît. | pour | à, de | A ticket to a place is un billet pour.
+s Ma valise est trop grande. | Ma | Mon, Mes | Valise is a la word, so it is ma.
+s Il fait froid en hiver. | fait | est, a | For the weather, French says il fait.
+r Chère mamie, nous sommes en Italie, au bord de la mer. L'eau est chaude, mais aujourd'hui il fait froid et il pleut. Demain, nous allons à Rome en bus. Vendredi, nous rentrons en avion. Emma
+h Le train pour Berlin part à quelle heure? À dix heures. Combien coûte un billet? Trente euros. Le train est rapide? Oui, seulement deux heures.
+o Bonjour! Vous allez où?
+
+u health | Avoir mal and devoir | My head hurts is j'ai mal à la tête: I have pain in the head. À and le join to au: j'ai mal au bras. Must is devoir: je dois, tu dois, il doit, then a verb in its basic form.
+w la tête/les têtes; la jambe/les jambes; le bras/les bras; la main/les mains; l'œil/les yeux; la dent/les dents; le médecin/les médecins; la fièvre; le médicament/les médicaments; le rendez-vous/les rendez-vous; malade; fatigué
+s J'ai de la fièvre. | ai | suis, a | You have a fever: j'ai.
+s J'ai mal à la tête. | à | au, de | Tête is a la word, so it is à la.
+s Tu dois aller chez le médecin. | dois | doit, devez | You must is tu dois.
+s Il doit rester au lit. | rester | reste, resté | After il doit, the second verb keeps its basic form.
+s Je peux m'asseoir ici? | peux | peut, pouvez | I can is je peux.
+s J'ai besoin d'un rendez-vous. | besoin | faim, envie | I need is j'ai besoin de.
+r Bonjour Madame Weber. Je suis malade. J'ai de la fièvre et mal à la tête. J'ai rendez-vous chez le médecin à onze heures. Je ne peux pas travailler aujourd'hui. Ali
+h Qu'est-ce qui ne va pas? J'ai mal au bras. Depuis quand? Depuis trois jours. Vous avez de la fièvre? Non. Bien. Prenez ce médicament deux fois par jour.
+o Bonjour! Qu'est-ce qui ne va pas?
+
+u work | Jobs, because, tomorrow | For a job, French uses no article: il est professeur. Because is parce que, or parce qu' before a vowel. For plans, use aller and a verb: je vais t'appeler, I am going to call you.
+w le travail; le bureau/les bureaux; le professeur/les professeurs; l'université/les universités; l'étudiant/les étudiants; l'ordinateur/les ordinateurs; le collègue/les collègues; l'argent; l'examen/les examens; apprendre; appeler; la pause/les pauses
+s J'apprends parce que je veux travailler ici. | parce | mais, quand | Because is parce que.
+s Elle travaille dans un bureau. | dans | sur, à | In an office is dans un bureau.
+s Quel est votre métier? | Quel | Quelle, Quoi | Métier is a le word, so it is quel.
+s Il est professeur. | est | a, es | He is is il est, and the job has no article.
+s Je vais t'appeler demain. | appeler | appelle, appelé | After je vais, the second verb keeps its basic form.
+s Mon ordinateur ne marche pas. | marche | marches, marchent | One computer works: il marche.
+r Samira est étudiante. Le week-end, elle travaille dans un café parce qu'elle a besoin d'argent. Le travail n'est pas ennuyeux, parce que ses collègues sont gentils. Jeudi, elle a un examen.
+h Bonjour, je suis la nouvelle collègue. Bienvenue! Voici votre bureau et voici votre ordinateur. Quand est-ce que nous faisons une pause? À midi.
+o Salut! Tu es nouveau ici, non?
+
+u past | The passé composé | To say what you did, use avoir and a past form: j'ai mangé. Verbs in er take é. Verbs of going and coming use être, and the form agrees with the person: il est allé, elle est allée, nous sommes allés.
+w hier; la semaine dernière; le cadeau/les cadeaux; la pizza/les pizzas; la neige; la photo/les photos; acheter; voir; aller; rencontrer; le musée/les musées; la nuit/les nuits
+s Hier, j'ai mangé une pizza. | mangé | manger, mange | The past form of manger is mangé.
+s Nous sommes rentrés à la maison. | sommes | avons, êtes | Rentrer uses être.
+s Tu as vu le film? | vu | voir, vois | The past form of voir is vu.
+s Elle a acheté un cadeau. | a | est, ai | Acheter uses avoir: elle a.
+s Qu'est-ce que tu as fait ce week-end? | fait | faire, fais | The past form of faire is fait.
+s Je n'ai pas travaillé la semaine dernière. | travaillé | travailler, travaille | The past form of travailler is travaillé.
+r Hier, Oskar s'est levé à dix heures. Il a mangé du pain et bu un café. Puis il est allé en ville et a acheté un cadeau. Le soir, il a regardé un film avec des amis.
+h Qu'est-ce que tu as fait samedi? Je suis allé à Rome. Super! Et qu'est-ce que tu as fait là-bas? Je suis allé au musée et j'ai pris beaucoup de photos.
+o Qu'est-ce que tu as fait ce week-end?
+
+u compare | Plus, moins, aussi ... que | Compare with plus ... que (more), moins ... que (less) and aussi ... que (as). The most is le plus or la plus. Good is special: bon, meilleur, le meilleur. For a verb, better is mieux.
+w bon marché; lourd; léger; calme; bruyant; confortable; le prix/les prix; la taille/les tailles; la qualité/les qualités; choisir
+s Cet appartement est moins cher que l'ancien. | que | de, comme | Than is que.
+s Le train est plus rapide que le bus. | plus | très, aussi | More, or faster, needs plus.
+s C'est le meilleur restaurant de la ville. | meilleur | mieux, bon | The best, before a noun, is le meilleur.
+s Le sac rouge est aussi lourd que le bleu. | aussi | plus, tant | As heavy as is aussi lourd que.
+s Lequel est-ce que tu préfères? | Lequel | Quel, Quoi | Which one, without a noun, is lequel.
+s Le nouveau bureau est plus calme mais plus petit. | nouveau | nouvelle, nouvel | Bureau is a le word that starts with a consonant.
+r Aujourd'hui, nous avons visité deux appartements. Le premier est moins cher et plus près de la gare, mais la rue est très bruyante. Le deuxième est plus grand et plus calme, mais il coûte cent euros de plus. Ma femme préfère le deuxième. Je trouve que le calme est plus important que l'argent, alors nous allons le prendre.
+h Vous avez cette veste dans une taille plus grande? Oui, mais seulement en noir. Elle est aussi chaude que la rouge? Elle est encore plus chaude, et elle est moins chère aujourd'hui. Alors je la prends.
+
+u childhood | The imparfait | For how things were or what you used to do, use the imparfait: je jouais, tu jouais, il jouait, nous jouions. For one event in that time, use the passé composé: un jour, nous avons perdu le chien.
+w l'enfance; le village/les villages; le voisin/les voisins; le jouet/les jouets; les vacances; le souvenir/les souvenirs; se souvenir; toujours; souvent; jamais
+s Quand j'étais enfant, j'habitais dans un village. | étais | ai été, suis | Describing how it was takes the imparfait: j'étais.
+s Nous jouions souvent dans le jardin. | jouions | jouons, avons joué | A habit in the past takes the imparfait, which ends in ions after nous.
+s Ma grand-mère nous racontait toujours des histoires. | racontait | raconte, raconté | A habit in the past takes the imparfait.
+s Je ne voulais jamais aller au lit. | jamais | pas, rien | Never is ne ... jamais.
+s Un jour, nous avons perdu notre chien. | perdu | perdre, perdions | One event takes the passé composé: avons perdu.
+s Tu te souviens de notre ancien voisin? | te | me, se | After tu, the small word is te.
+r Quand j'avais huit ans, nous passions chaque été chez mes grands-parents dans un petit village. Nous nagions dans la rivière et jouions dehors jusqu'à la nuit. Un jour, notre chien s'est enfui. Nous l'avons cherché toute la nuit. Le matin, il était assis devant la porte et il avait faim.
+h C'est qui sur la photo? C'est moi à cinq ans. Nous avions une grande maison à l'époque. Et l'homme, c'est qui? C'était notre voisin. Il nous donnait toujours des pommes.
+
+u plans | The future | For near plans use aller and a verb: je vais apprendre. The simple future adds endings to the verb: je viendrai, tu viendras, il viendra. After quand, French uses the future too: quand j'aurai le temps.
+w le projet/les projets; l'idée/les idées; la fête/les fêtes; l'invitation/les invitations; inviter; apporter; oublier; peut-être; bientôt; l'année prochaine
+s L'année prochaine, je vais apprendre à conduire. | vais | va, aller | I am going to is je vais.
+s Je pense qu'il va pleuvoir demain. | pleuvoir | pleut, plu | After il va, the second verb keeps its basic form.
+s Je n'ai pas encore décidé. | encore | toujours, déjà | Not yet is pas encore.
+s J'apporterai quelque chose à boire. | apporterai | apporteras, apporté | The future after je ends in ai.
+s Quand j'aurai le temps, je te rendrai visite. | aurai | ai, aurais | After quand, French uses the future here.
+s Tu aimerais venir à ma fête? | aimerais | aimes, aimeras | Would you like is tu aimerais.
+r Salut Maria, samedi je vais fêter mon anniversaire et je voudrais t'inviter. Nous commencerons à sept heures chez moi. Leo cuisinera et Nina apportera de la musique. Tu n'as pas besoin d'apporter un cadeau, mais tu peux peut-être faire une salade. S'il fait beau, nous mangerons dans le jardin. Écris-moi avant jeudi, s'il te plaît. Jan
+h Salut, c'est Jan. Tu viens samedi? J'aimerais bien, mais je dois travailler jusqu'à huit heures. Pas de problème, viens plus tard. Je peux amener ma sœur? Bien sûr!
+o Salut! Tu as l'air content. Qu'est-ce que tu prépares?
+
+u advice | Devoir, il faut, commands | You should is tu devrais. You must not is il ne faut pas. For advice you can also use the command form: essaie, bois, prends. It is important to is il est important de.
+w la règle/les règles; le problème/les problèmes; le conseil/les conseils; la santé; le stress; le sport/les sports; le légume/les légumes; fumer; essayer; dangereux
+s Tu devrais boire plus d'eau. | devrais | dois, devras | You should is tu devrais.
+s Il ne faut pas fumer ici. | faut | fait, doit | One must not is il ne faut pas.
+s Vous n'êtes pas obligé d'attendre. | obligé | besoin, fallu | You do not have to is vous n'êtes pas obligé de.
+s Essaie de dormir huit heures. | de | à, pour | Try to is essayer de.
+s Si tu es fatigué, fais une pause. | Si | Quand, Que | If is si.
+s Il est important de manger des légumes. | de | à, pour | Important to is important de.
+r J'ai un nouveau travail et je suis toujours fatigué. Le soir, je regarde mon téléphone pendant des heures, et après je ne peux pas dormir. Qu'est-ce que je dois faire? Le docteur Lind répond : Vous devriez mettre le téléphone dans une autre pièce une heure avant d'aller au lit. Essayez de vous lever tous les jours à la même heure. Et allez vous promener à midi : la lumière et le mouvement aident plus que le café.
+h Pardon, il ne faut pas manger ici. Oh, je suis désolé. Où est-ce que je peux manger? Il y a un café à l'entrée. Je dois porter un bonnet? Non, vous n'êtes pas obligé, mais il faut d'abord prendre une douche.
+o Je suis si fatiguée. J'ai encore mal dormi. Qu'est-ce que je dois faire?
+
+u complaint | Depuis and polite requests | For something that is still going on, use depuis and the present: le chauffage est en panne depuis trois jours. Polite requests use the conditional: pourriez-vous, je voudrais.
+w l'erreur/les erreurs; la commande/les commandes; le retard/les retards; le ticket/les tickets; le client/les clients; réparer; échanger; se plaindre; cassé; faux
+s Le chauffage est en panne depuis trois jours. | depuis | pendant, pour | It is still broken, so it is depuis.
+s J'ai commandé une soupe, pas une salade. | commandé | commander, commande | The past form of commander is commandé.
+s Pourriez-vous le réparer aujourd'hui? | Pourriez | Pouvez, Pourrais | The very polite form is pourriez-vous.
+s Je voudrais échanger cette chemise. | cette | ce, cet | Chemise is a la word, so this is cette.
+s Malheureusement, j'ai perdu le ticket. | perdu | perdre, perdé | The past form of perdre is perdu.
+s Le train avait deux heures de retard. | avait | était, fait | A train has a delay: il avait du retard.
+r Madame, Monsieur, j'ai séjourné dans votre hôtel le week-end dernier. Malheureusement, je n'étais pas satisfaite. La douche était cassée et il n'y avait pas d'eau chaude. Je l'ai dit deux fois à la réception, mais personne n'est venu. Le petit-déjeuner était bon et le personnel était aimable. Je voudrais tout de même récupérer une partie de mon argent. Cordialement, Eva Novak
+h Excusez-moi, ce n'est pas ce que j'ai commandé. Oh, qu'est-ce que vous avez commandé? Le poisson avec du riz. Je suis vraiment désolé, je vous l'apporte tout de suite. Les boissons sont offertes, bien sûr.
+o Bonjour. Comment puis-je vous aider?
+
+u people | Qui and que | Qui stands for the one who does something: la personne qui m'a aidé. Que stands for the one it is done to: la personne que j'ai vue. To know a person is connaître, to know a fact is savoir.
+w le caractère/les caractères; les cheveux; les lunettes; aimable; timide; drôle; honnête; patient; rire; faire connaissance
+s Ma meilleure amie est la femme aux lunettes. | aux | à, des | With the glasses, as a feature, is aux lunettes.
+s Il ressemble à son père. | à | de, comme | To look like is ressembler à.
+s C'est la personne qui m'a aidé. | qui | que, quoi | The person does the helping, so it is qui.
+s Je le connais depuis dix ans. | connais | sais, connaît | You know a person with connaître.
+s Nous nous sommes rencontrés à l'université. | sommes | avons, êtes | Se rencontrer uses être.
+s Il est timide, mais très drôle. | drôle | drôles, drôlement | One man: drôle, without an s.
+r Je connais Lucia depuis dix ans. Nous nous sommes rencontrées à l'université, dans un cours que nous trouvions toutes les deux affreux. Elle a les cheveux courts et bruns et rit très fort. Elle est honnête : quand je fais une erreur, elle me le dit. Elle n'est pas très patiente et elle est toujours en retard. Mais quand j'étais malade l'année dernière, c'est elle qui est venue tous les jours.
+h Comment est-ce que je vais reconnaître ton frère? Il est grand et il a une barbe. Il porte toujours un chapeau vert. Et il est comment? Un peu timide, mais très sympa. Demande-lui de parler de football et il parlera pendant des heures.
+o Je vais chercher ton ami demain. Comment est-ce que je vais le reconnaître?
+
+u experience | The plus-que-parfait | For what had happened before something else, use avait or était and the past form: j'étais déjà parti quand tu as appelé. After après, use avoir or être and the past form: après avoir fini.
+w l'expérience/les expériences; l'aventure/les aventures; à l'étranger; la décision/les décisions; la peur/les peurs; le courage; voyager; manquer; abandonner; soudain
+s Tu as déjà vécu à l'étranger? | vécu | vivre, vivé | The past form of vivre is vécu.
+s J'étais déjà parti quand tu as appelé. | étais | suis, avais | It happened before, and partir uses être: j'étais parti.
+s J'apprends depuis deux ans. | depuis | pendant, il y a | It is still going on, so it is depuis.
+s Je n'ai jamais rien mangé d'aussi bon. | jamais | pas, plus | Never is ne ... jamais.
+s Pendant que j'attendais, il a commencé à pleuvoir. | attendais | attends, attendu | What was going on takes the imparfait.
+s Après avoir fini l'école, j'ai voyagé pendant un an. | avoir | être, avais | After après, use avoir and the past form.
+r Après avoir fini l'école, je ne savais pas ce que je voulais faire. Mes parents voulaient que je fasse des études, mais je suis allée au Portugal et j'ai travaillé dans une ferme. Le premier mois a été dur : je ne comprenais personne et mes amis me manquaient. Mais je n'ai pas abandonné. Au printemps, je rêvais en portugais. J'avais prévu de rester six mois. Finalement, je suis restée deux ans.
+h Tu as déjà eu vraiment peur? Oui, une fois à la montagne. Nous avions perdu le chemin et il commençait déjà à faire nuit. Qu'est-ce que vous avez fait? Nous sommes restés où nous étions et nous avons attendu le matin. C'était la bonne décision.
+o Est-ce que tu as déjà eu vraiment peur?
+
+u opinion | Opinions and the subjunctive | After je pense que use the normal form, but after je ne pense pas que and bien que use the subjunctive: bien qu'il pleuve, je ne pense pas que ce soit vrai. Therefore is donc or c'est pourquoi.
+w l'opinion/les opinions; la raison/les raisons; l'avantage/les avantages; l'inconvénient/les inconvénients; la société/les sociétés; être d'accord; convaincre; bien que; donc; d'un autre côté
+s À mon avis, la ville est trop chère. | avis | idée, opinion | In my opinion is à mon avis.
+s Bien qu'il pleuve, nous sommes allés nous promener. | pleuve | pleut, pleuvait | After bien que, use the subjunctive.
+s Je suis d'accord avec toi, mais il y a une autre raison. | accord | avis, raison | To agree is être d'accord.
+s Je ne pense pas que ce soit vrai. | soit | est, sera | After je ne pense pas que, use the subjunctive.
+s Beaucoup de gens travaillent à la maison, donc les rues sont plus vides. | donc | car, mais | Therefore is donc.
+s D'un côté c'est pratique, de l'autre c'est cher. | autre | autres, côté | On the other hand is de l'autre.
+r La ville veut fermer le centre aux voitures. Je trouve que c'est juste. L'air sera meilleur et les enfants pourront jouer dehors. Bien sûr, il y a des inconvénients : les personnes âgées qui ne peuvent pas marcher longtemps ont besoin d'une autre solution, et certains magasins ont peur de perdre des clients. Pourtant, dans d'autres villes, les magasins ont gagné plus après le départ des voitures. C'est pourquoi nous devrions essayer pendant un an et décider ensuite.
+h J'aime travailler à la maison parce que je gagne deux heures par jour. Vraiment? Moi, mes collègues me manquent, même si certains sont assez bruyants. C'est vrai qu'on parle moins aux gens. Pour moi, deux jours à la maison seraient l'idéal.
+o Ils veulent fermer le centre aux voitures. Qu'est-ce que tu en penses?
+
+u conditions | Si and the conditional | For something unreal, use si and the imparfait, then the conditional: si j'avais le temps, j'apprendrais. For something possible, use si and the present, then the future: s'il pleut, nous resterons. Never put the conditional right after si.
+w la condition/les conditions; la chance/les chances; la possibilité/les possibilités; le risque/les risques; l'assurance/les assurances; le bonheur; dépendre de; arriver; sinon; probablement
+s Si j'avais plus de temps, j'apprendrais à peindre. | avais | aurais, ai | After si, never the conditional: si j'avais.
+s Qu'est-ce que tu ferais à ma place? | ferais | feras, fais | Would do is ferais.
+s S'il pleut, nous resterons à la maison. | pleut | pleuvra, pleuvrait | After si, use the present for a real possibility.
+s Dépêche-toi, sinon tu vas rater le train. | sinon | donc, si | Otherwise is sinon.
+s Ça dépend du prix. | dépend | dépens, dépendre | It depends is ça dépend.
+s Je serais content si tu venais. | venais | viendrais, viens | After si, use the imparfait here.
+r Nous avons interrogé des gens dans la rue. Teresa, 45 ans, arrêterait tout de suite de travailler et achèterait une petite maison au bord de la mer. Amir, 23 ans, donnerait la moitié à ses parents, parce que sans eux il n'aurait jamais pu faire d'études. Seul le vieux monsieur Holm n'était pas enthousiaste : Si j'avais un million, je dormirais probablement mal, a-t-il dit. J'ai un jardin, un chien et de bons voisins. Pour quoi faire?
+h Si j'étais toi, je vendrais la voiture. Mais si j'en ai besoin pour le travail? Alors prends le train. Et si le train ne circule pas? Alors tu arriverais en retard une fois par an. C'est moins cher que l'assurance.
+o Imagine que tu as gagné un million. Qu'est-ce que tu ferais d'abord?
+
+u media | Reported speech | When you report what someone said, the tense moves back: J'ai le temps becomes elle a dit qu'elle avait le temps. Yes or no questions are reported with si: il m'a demandé si j'avais lu l'article.
+w l'actualité; l'article/les articles; la source/les sources; le titre/les titres; la publicité/les publicités; la rumeur/les rumeurs; publier; affirmer; vérifier; fiable
+s Elle a dit qu'elle n'avait pas le temps. | avait | a, aurait | In reported speech, a becomes avait.
+s Il m'a demandé si j'avais lu l'article. | si | que, quand | A yes or no question is reported with si.
+s Le rapport a été publié hier. | été | était, est | Was published is a été publié.
+s Quelqu'un m'a dit que le magasin fermait. | fermait | ferme, fermé | In reported speech, ferme becomes fermait.
+s Je ne sais pas qui a écrit ça. | qui | que, quoi | Who, doing the action, is qui.
+s La photo que tu m'as envoyée est vieille. | que | qui, dont | You sent the photo, so it is que.
+r Lundi, quelqu'un a écrit sur internet que le seul cinéma de notre ville allait fermer. Mardi, trois cents personnes avaient partagé le message et un journal l'avait publié. Personne n'avait demandé à la propriétaire. Quand une journaliste l'a enfin appelée, elle a ri. Elle a dit qu'elle faisait seulement réparer le toit et que le cinéma rouvrirait dans deux semaines. Le message est toujours en ligne. La correction a été partagée onze fois.
+h Tu es au courant? On dit que le musée sera gratuit à partir de mai. Qui a dit ça? Un collègue me l'a raconté. J'ai lu qu'il est gratuit seulement le dimanche. Où est-ce que tu l'as lu? Sur le site du musée.
+o Tu as l'air surpris. Tu as appris une nouvelle?
+
+u career | Verbs with their prepositions | Many expressions have a fixed small word: s'intéresser à, être responsable de, avoir l'habitude de, postuler à. À and le become au, de and le become du. For a wish, use je voudrais or j'aimerais.
+w la candidature/les candidatures; l'entretien/les entretiens; le salaire/les salaires; la formation/les formations; la compétence/les compétences; la responsabilité/les responsabilités; l'équipe/les équipes; postuler; gagner; réussi
+s Je postule au poste que vous avez publié. | au | à, le | Postuler à and le poste join to au.
+s Travailler avec des enfants m'intéresse. | intéresse | intéressé, intéressent | One activity interests me: elle m'intéresse.
+s Elle est responsable de cinq employés. | de | pour, à | Responsible for is responsable de.
+s J'aimerais savoir combien je gagnerais. | gagnerais | gagnais, gagner | Would earn is gagnerais.
+s J'ai l'habitude de travailler en équipe. | habitude | habituel, envie | To be used to is avoir l'habitude de.
+s J'ai quitté mon dernier emploi parce que je voulais apprendre plus. | voulais | voudrais, voulu | A reason in the past takes the imparfait.
+r Madame Berg, j'ai lu votre annonce et je souhaite poser ma candidature pour le poste dans votre librairie. Ces trois dernières années, j'ai travaillé dans une bibliothèque, où j'étais responsable des livres pour enfants. J'ai l'habitude du contact avec le public et je parle trois langues. Je cherche un nouvel emploi parce que la bibliothèque ferme en automne. Je serais heureux de vous en dire plus lors d'un entretien. Cordialement, Milan Horak
+h Pourquoi voulez-vous travailler chez nous? Parce que j'aimerais prendre plus de responsabilités. Qu'est-ce que vous faites moins bien? J'ai parfois du mal à dire non. C'est honnête. Quand pourriez-vous commencer? La première semaine de mars.
+o Bonjour! Parlez-moi un peu de vous, s'il vous plaît.
+
+u nature | Plus ... plus and en | The more, the more is plus ... plus. In order to is pour or afin de. While doing something, or by doing it, is en and the ing form: en roulant. Instead of is au lieu de.
+w l'environnement; le climat/les climats; la forêt/les forêts; les déchets; l'énergie/les énergies; protéger; gaspiller; réduire; nuisible; durable
+s Plus nous achetons, plus nous jetons. | Plus | Le plus, Tant | The more is plus, without le.
+s Il faut protéger la forêt. | protéger | protège, protégé | After il faut, the verb keeps its basic form.
+s Au lieu de conduire, je prends le vélo. | lieu | place, façon | Instead of is au lieu de.
+s Nous utilisons moins d'eau pour économiser de l'argent. | pour | par, afin | In order to is pour.
+s La rivière est plus propre qu'avant. | avant | devant, hier | Than before is qu'avant.
+s Sans arbres, il ferait beaucoup plus chaud en ville. | ferait | fera, faisait | Would be, for the weather, is il ferait.
+r Chaque premier samedi du mois, dix bénévoles se retrouvent dans une ancienne école. Ils réparent des choses que d'autres jetteraient : des lampes, des grille-pain, des pantalons. On ne paie rien, mais il faut rester et aider. Comme ça, les gens apprennent comment on fait, dit Olga, qui a fondé le café. L'année dernière, quatre cents objets ont été réparés. Le plus difficile était une horloge qui ne marchait plus depuis 1962. Maintenant, elle n'a que cinq minutes de retard.
+h Notre facture d'eau était deux fois plus élevée que l'année dernière. Vous avez trouvé la raison? Oui, les toilettes étaient en panne depuis des mois. Donc ce n'était pas le jardin? Non. Nous les avons réparées nous-mêmes, et maintenant nous utilisons un tiers de moins.
+o On jette beaucoup trop dans cet immeuble. Vous avez des idées?
+
+u process | The passive and on | The passive is être and the past form, which agrees: la porte est fermée. Everyday French often prefers on: on fabrique ce vin à la main. For something in progress: être en train de or en cours de.
+w le processus/les processus; la mesure/les mesures; la recherche/les recherches; le développement/les développements; le résultat/les résultats; l'influence/les influences; produire; tester; améliorer; peu à peu
+s Le pont est en train d'être reconstruit. | être | avoir, est | Being rebuilt is en train d'être reconstruit.
+s Les résultats n'ont pas encore été publiés. | été | étés, étaient | Have been published is ont été publiés.
+s Le médicament a dû être testé d'abord. | dû | devoir, doit | Had to is a dû.
+s On suppose que les prix vont augmenter. | suppose | supposons, supposent | After on, the verb is the same as after il.
+s Ce vin est fait à la main. | fait | faite, faire | Vin is a le word, so it is fait.
+s On n'a rien pu y faire. | rien | pas, personne | Nothing is ne ... rien.
+r Avant d'être bu, le café a fait un long voyage. Les fruits sont cueillis à la main, car ils ne mûrissent pas tous en même temps. Les grains sont ensuite lavés, séchés au soleil pendant deux semaines au plus, puis triés. Ce n'est qu'après leur transport qu'ils sont torréfiés, car le café torréfié perd son arôme en quelques semaines. On estime qu'il faut plus de cent grains pour une seule tasse. Les paysans qui les cultivent ne reçoivent qu'une petite part de ce qu'on paie.
+h Le théâtre est fermé depuis un an maintenant. J'ai entendu qu'il allait être démoli. Non, il est en cours de rénovation. Il aurait dû être terminé au printemps, mais on a trouvé de l'amiante dans les murs. Donc on ne peut rien faire avant qu'elle soit enlevée.
+o Expliquez au groupe comment fonctionne votre processus, s'il vous plaît.
+
+u regret | What might have been | For an unreal past, use si and the plus-que-parfait, then the past conditional: si j'avais su, je serais venu. I should have is j'aurais dû, you could have is tu aurais pu.
+w le regret/les regrets; la conséquence/les conséquences; l'occasion/les occasions; le reproche/les reproches; la faute/les fautes; éviter; se rendre compte; s'excuser; pardonner; avec le recul
+s Si j'avais su cela, je serais venu plus tôt. | avais | aurais, ai | After si, never the conditional: si j'avais su.
+s J'aurais dû te demander d'abord. | dû | devoir, devais | I should have is j'aurais dû.
+s Tu aurais pu me le dire. | aurais | avais, auras | You could have is tu aurais pu.
+s Il se comporte comme si rien ne s'était passé. | était | est, serait | After comme si, use the plus-que-parfait here.
+s J'aimerais avoir plus de patience. | aimerais | aimais, aime | A wish uses the conditional: j'aimerais.
+s Sans ton aide, je n'y serais pas arrivé. | serais | aurais, étais | Arriver uses être: je serais arrivé.
+r Pendant vingt ans, Henrik a porté sur lui une lettre qu'il n'avait jamais envoyée. Il y présentait ses excuses à son frère. S'ils ne s'étaient pas disputés à propos de la maison de leur père, pensait-il souvent, ils auraient vu leurs enfants grandir ensemble. Quand il a enfin sonné, une jeune femme a ouvert la porte. Elle l'a regardé comme si elle l'attendait. Vous devez être mon oncle, a-t-elle dit. Il a toujours dit que vous viendriez.
+h On pourrait déjà être à la plage. Je sais, j'aurais dû mettre deux réveils. Ce n'est pas seulement ta faute. J'aurais pu vérifier les billets. Enfin, si nous avions eu ce vol, nous n'aurions jamais rencontré ces deux musiciens.
+o Y a-t-il une décision que tu prendrais autrement aujourd'hui?
+
+u argue | Concede and object | Even if is même si with the imparfait. I doubt that takes the subjunctive: je doute que cela résolve. Provided that is à condition que, also with the subjunctive. Not only ... but also is non seulement ... mais aussi.
+w l'argument/les arguments; l'affirmation/les affirmations; la preuve/les preuves; l'objection/les objections; la contradiction/les contradictions; le compromis/les compromis; souligner; douter; néanmoins; à condition que
+s Même si c'était vrai, cela ne changerait rien. | était | serait, soit | After même si, use the imparfait here.
+s Je doute que cela résolve le problème. | résolve | résout, résoudra | After douter que, use the subjunctive.
+s Non seulement c'est moins cher, mais c'est aussi plus sûr. | seulement | seul, juste | Not only is non seulement.
+s Il n'y a aucune preuve que cela fonctionne. | aucune | aucun, pas | Preuve is a la word, so none is aucune.
+s Nous pourrions accepter, à condition que tout le monde paie autant. | condition | cas, moins | Provided that is à condition que.
+s L'étude est récente; néanmoins, elle est déjà critiquée. | néanmoins | donc, ainsi | Nevertheless is néanmoins.
+r Les partisans de la semaine de quatre jours affirment que des gens reposés travaillent mieux, et plusieurs essais semblent leur donner raison : la production est restée la même, tandis que les jours de maladie ont baissé d'un tiers. Les critiques objectent que ces essais ont surtout lieu dans des bureaux. Une infirmière ne peut pas soigner plus vite parce qu'elle a son vendredi. C'est vrai, mais c'est un argument pour embaucher plus d'infirmières, pas contre des semaines plus courtes. Cela dit, celui qui promet que le changement ne coûtera rien ne dit pas toute la vérité.
+h Vous dites que le tourisme détruit la vieille ville. Je dis que c'est le tourisme sans contrôle. Mais sans visiteurs, la moitié des restaurants fermeraient. Je ne le nie pas. Ce dont je doute, c'est qu'il nous faille dix mille visiteurs par jour. Alors que proposez-vous? Une limite, à condition que les habitants soient d'abord consultés.
+o Moi, je trouve que la vie au village est meilleure qu'en ville. Qu'est-ce que tu en penses?
+
+u negotiate | Formal proposals | After je propose que use the subjunctive: je propose que nous reportions. After dès que, French uses the future: dès que le contrat sera signé. Étant donné means given.
+w la réunion/les réunions; la proposition/les propositions; le délai/les délais; le contrat/les contrats; le budget/les budgets; l'accord/les accords; négocier; reporter; proposer; dès que
+s Je propose que nous reportions la réunion. | reportions | reportons, reporterons | After je propose que, use the subjunctive.
+s Dès que le contrat sera signé, nous pourrons commencer. | sera | est, serait | After dès que, French uses the future.
+s Nous ne pouvons pas accepter ce prix dans ces conditions. | dans | sous, avec | Under these conditions is dans ces conditions.
+s Pourrions-nous revenir au premier point? | Pourrions | Pouvons, Pourrons | The polite form of could we is pourrions-nous.
+s Il serait utile que vous nous envoyiez les chiffres. | envoyiez | envoyez, enverrez | After il serait utile que, use the subjunctive.
+s Étant donné le court délai, il nous faut plus de monde. | donné | donner, donnée | Given is étant donné.
+r Présents : Mme Okafor, M. Lind, Mme Sato. M. Lind a signalé que le fournisseur ne pouvait pas respecter le délai convenu et avait demandé quatre semaines supplémentaires. Mme Sato a fait remarquer que le client aurait alors droit à un remboursement. Il a été convenu que Mme Okafor négocierait une livraison partielle avant le dix. Si le fournisseur refuse, une deuxième entreprise sera contactée. La question du budget a été reportée à la prochaine réunion.
+h Votre offre est intéressante, mais le prix dépasse notre budget. Combien pourriez-vous dépenser? Dix pour cent de moins. Ce serait possible si vous commandiez pour deux ans au lieu d'un. Il faudrait que j'en parle à mon chef. Je vous donnerai une réponse avant vendredi.
+o Avez-vous pu regarder notre offre?
+
+u society | Dont and emphasis | Dont stands for de and a noun: les gens dont les parents, people whose parents. To stress something, use ce n'est pas ... mais: ce n'est pas l'argent, mais le temps qui manque. More and more is de plus en plus.
+w la génération/les générations; la tradition/les traditions; le préjugé/les préjugés; l'égalité; le bénévole/les bénévoles; la minorité/les minorités; appartenir; s'intégrer; respecter; de plus en plus
+s De plus en plus de gens vivent seuls. | seuls | seul, seules | People are more than one, so it is seuls.
+s Les gens dont les parents ont émigré parlent souvent deux langues. | dont | que, qui | Whose is dont.
+s Ce n'est pas l'argent, mais le temps qui manque. | qui | que, dont | Time does the missing, so it is qui.
+s Celui qui vient vivre ici devrait apprendre la langue. | Celui | Ce, Celle | Whoever, the one who, is celui qui.
+s Plus je vieillis, moins cela me dérange. | moins | plus, peu | The less is moins, without le.
+s Quel que soit son âge, chacun peut participer. | soit | est, sera | Quel que takes the subjunctive.
+r Dans l'immeuble au bout de la rue, douze retraités vivent à côté de trente étudiants. Le loyer est bas, à une condition : chaque étudiant passe trente heures par mois avec les plus âgés. Certains cuisinent, d'autres expliquent les smartphones, l'un d'eux joue simplement aux échecs. Ce qui était prévu comme une solution à la crise du logement est devenu autre chose. Je croyais que je les aidais, dit Yusuf, dont les grands-parents vivent à quatre mille kilomètres. Il m'a fallu un an pour remarquer que c'était l'inverse.
+h À la maison, nous parlons deux langues, celle qui vient en premier. Ce n'est pas déroutant pour les enfants? On le croyait autrefois, mais la recherche a montré le contraire. Mes parents ont arrêté de me parler la leur parce qu'une enseignante le leur avait conseillé. C'est dommage. Oui, aujourd'hui je l'apprends dans un cours du soir.
+o Je me dis parfois que les jeunes et les vieux vivent dans des mondes différents. Tu es d'accord?
+
+u technology | Future perfect and sans que | What will be finished by a point in time takes the future perfect: les voitures auront été remplacées. Without someone doing something is sans que and the subjunctive. It is worth it is cela vaut la peine de.
+w l'appareil/les appareils; les données; la vie privée; l'intelligence artificielle; l'invention/les inventions; le progrès/les progrès; remplacer; compter sur; stocker; soi-disant
+s D'ici 2050, la plupart des voitures auront été remplacées. | auront | ont, seront | Finished by then: auront été.
+s Les données sont stockées sans que personne s'en aperçoive. | aperçoive | aperçoit, apercevra | After sans que, use the subjunctive.
+s Cela vaut la peine de lire les petits caractères. | vaut | vaux, valait | It is worth it is cela vaut.
+s À peine avais-je acheté le téléphone qu'un nouveau est sorti. | peine | pas, presque | Hardly is à peine.
+s Nous comptons sur des machines que nous ne comprenons pas. | que | qui, dont | We understand the machines, so it is que.
+s La question n'est pas de savoir si, mais quand cela arrivera. | quand | que, dont | Not whether but when is quand.
+r Le programme avait regardé deux millions de radiographies, plus qu'aucun médecin n'en verra dans sa vie. Lors du test, il a trouvé plus de tumeurs que les experts. Pourtant, l'hôpital a décidé de ne l'utiliser que comme deuxième avis. La raison était une découverte gênante : dans certains cas, le programme n'avait pas reconnu la maladie, mais le type d'appareil, qui servait justement aux cas graves. Il avait raison pour une mauvaise raison. À un médecin, on peut demander pourquoi. La machine ne savait pas répondre.
+h Mon réfrigérateur vient de me dire que je bois trop de lait. Tu plaisantes. Non, il enregistre tout ce que j'achète et envoie les données au fabricant. Tu as accepté ça? Apparemment, à la page quarante et un des conditions. Moi, je le débrancherais. Alors le lait tourne.
+o Moi, je dis qu'une machine qui fait moins d'erreurs doit décider. Tu as une objection?
+
+u nuance | Keep your distance | The conditional marks news you do not vouch for: il aurait quitté le pays, he is said to have left. Il se peut que takes the subjunctive. Sembler and an infinitive softens a statement: elle semble avoir oublié.
+w l'hypothèse/les hypothèses; la tendance/les tendances; environ; prétendument; sous-entendre; laisser entendre; considérable; ambigu; dans une certaine mesure; autant que je sache
+s Il aurait quitté le pays. | aurait | avait, a | The conditional marks an unconfirmed report.
+s Il se peut que ce soit le cas, mais cela ne prouve pas grand-chose. | soit | est, serait | After il se peut que, use the subjunctive.
+s On pourrait avoir l'impression que personne n'a été consulté. | pourrait | peut, pourra | Might is pourrait.
+s Ces chiffres sont à prendre avec prudence. | à | pour, de | Should be taken is sont à prendre.
+s Elle semble avoir oublié quelque chose. | avoir | a, avait | After sembler, use the basic form: avoir oublié.
+s Il n'est nullement certain qu'il accepte. | nullement | nul, rien | By no means is ne ... nullement.
+r Le ministre a fait savoir qu'aucune décision n'avait été prise. Quiconque connaît la langue des ministères a dressé l'oreille. Aucune décision n'avait été prise ne voulait pas dire qu'il n'y avait pas de projet; cela voulait dire qu'il ne fallait pas encore en parler. L'opposition en aurait reçu une copie il y a des semaines. Un porte-parole n'a pas souhaité commenter, ce qui, comme chacun sait, est aussi un commentaire.
+h Alors, le projet a été un échec? Je ne le formulerais pas ainsi. Comment le formuleriez-vous? Disons qu'il n'a pas entièrement répondu aux attentes. De combien? Considérablement. C'était donc un échec. Entre nous, oui.
+o On dit que votre projet a échoué. Est-ce vrai?
+
+u academic | Impersonal, precise style | Scholarly French uses il and on, not je: il convient de, on ne saurait conclure. Neither nor is ni ... ni. With regard to is en ce qui concerne or quant à.
+w l'hypothèse/les hypothèses; la thèse/les thèses; la méthode/les méthodes; l'échantillon/les échantillons; la corrélation/les corrélations; la cause/les causes; examiner; réfuter; significatif; en ce qui concerne
+s La présente étude examine l'effet du sommeil sur la mémoire. | présente | présent, présentée | Étude is a la word, so it is présente.
+s On ne peut pas en conclure que l'un cause l'autre. | en | y, le | From this, de cela, is en.
+s En ce qui concerne la méthode, deux objections s'imposent. | concerne | concernant, concernent | With regard to is en ce qui concerne.
+s L'hypothèse n'a été ni confirmée ni réfutée. | ni | pas, ou | Neither nor is ni ... ni.
+s Comme il a déjà été mentionné, l'échantillon était petit. | été | était, eu | Has been mentioned is a été mentionné.
+s Les résultats concordent avec des travaux antérieurs. | antérieurs | antérieur, antérieures | Travaux is a plural of a le word.
+r Dans les régions où il y a beaucoup de cigognes, il naît plus d'enfants. La corrélation est statistiquement significative, comme l'a montré, avec un clin d'œil, un article souvent cité. Bien sûr, les cigognes n'apportent pas les bébés. Les grandes régions rurales ont simplement plus des deux : plus de nids et plus d'habitants. Ce qui rend l'exemple si utile, c'est son évidence. Dès qu'il s'agit d'alimentation, d'éducation ou d'écrans, la même erreur passe facilement inaperçue, surtout quand le résultat confirme ce que nous croyions déjà.
+h Votre échantillon comptait vingt-quatre étudiants. N'est-ce pas un peu juste? Si, et je le dis dans la discussion. Alors pourquoi tirer des conclusions si générales dans le titre? Le titre était une idée de la revue. Le mien avait un point d'interrogation.
+o Votre échantillon est plutôt petit. Comment justifiez-vous votre conclusion?
+
+u politics | Formal conditions and the subjunctive | In formal French, si can be replaced by inversion: la loi eût-elle été adoptée, or more simply si la loi avait été adoptée. After exiger que use the subjunctive: ils ont exigé que l'impôt soit supprimé.
+w l'élection/les élections; le gouvernement/les gouvernements; la loi/les lois; l'impôt/les impôts; la majorité/les majorités; l'opposition; voter; abolir; exiger; en faveur de
+s Si la loi avait été adoptée, des milliers de gens auraient perdu leur maison. | auraient | avaient, ont | The result that did not happen takes the conditional.
+s On reproche au gouvernement d'avoir ignoré les avertissements. | avoir | a, avait | After de, use the basic form: d'avoir ignoré.
+s Quoi qu'on en dise, quelqu'un doit payer. | Quoi | Que, Quel | Whatever is quoi que.
+s Ils ont exigé que l'impôt soit supprimé. | soit | est, sera | After exiger que, use the subjunctive.
+s Le parti a gagné, notamment grâce aux jeunes électeurs. | grâce | cause, malgré | Thanks to is grâce à.
+s Reste à savoir si la promesse sera tenue. | si | que, quand | Whether is si.
+r Le conseil se réunit le mardi à trois heures, quand la plupart de ceux pour qui il décide sont au travail. Pendant des années, une chaise vide a trôné dans la salle, plaisanterie d'un ancien maire : la place du citoyen. Au printemps dernier, une boulangère s'y est assise et a demandé la parole. Comme aucune règle ne l'interdisait, on l'a laissée parler. Depuis, la chaise est occupée chaque mardi, les séances durent une heure de plus et deux décisions ont été annulées. Une motion visant à retirer la chaise a échoué à une voix près.
+h La participation a été la plus faible depuis trente ans. Le vainqueur de ce soir aura été élu par à peine un quart de la population. Ce n'est pas une raison pour douter du résultat. Du résultat, non. De l'enthousiasme, si.
+o Si tout le monde peut parler, nous n'en finirons jamais. Convainquez-moi.
+
+u idioms | Fixed expressions | Idioms are learned whole. En avoir marre means to be fed up; tourner autour du pot, to turn around the pot, is to beat about the bush. The small words y and en in them cannot be left out.
+w le dicton/les dictons; l'argot; la blague/les blagues; le malentendu/les malentendus; littéralement; au sens figuré; taquiner; exagérer; briser la glace; c'est à toi de voir
+s Tôt ou tard, cela se saura. | tard | tôt, bientôt | Sooner or later is tôt ou tard.
+s J'en ai marre d'attendre. | en | y, le | To be fed up is en avoir marre.
+s Ne tourne pas autour du pot, dis-moi la vérité. | pot | tour, lit | The French turn around the pot.
+s Il s'en est encore bien tiré. | en | y, le | To get away with it is s'en tirer.
+s Ça ne vaut pas la peine d'en faire toute une histoire. | histoire | affaires, scène | To make a fuss is en faire toute une histoire.
+s Quand on parle du loup, on en voit la queue! | loup | diable, chien | The French speak of the wolf.
+r Quand je me suis installé ici, j'avais réussi tous les examens possibles. La première semaine, un collègue a dit quelque chose sur un temps de chien, et j'ai cherché le chien par la fenêtre. Les manuels t'apprennent la langue qu'on écrit. Personne ne te dit que ça va n'est pas une question, ou qu'intéressant peut vouloir dire affreux. Je tenais une liste de phrases qui ne voulaient pas dire ce qu'elles disaient. Au bout d'un an, elle avait trois cents entrées. Au bout de deux ans, je ne les remarquais plus, et c'était là, je suppose, le vrai examen.
+h C'était comment, la fête? Disons que la glace a vite été brisée : Marek a fait tomber le gâteau. Non! Sur qui? Sur le chef. Et alors? Il a ri aux larmes. Puis il a pris le plus gros morceau par terre.
+o Vous connaissez quelqu'un ici, ou vous vous cachez aussi près du buffet?
+
+u formal | Letters to authorities | Official letters open with Madame, Monsieur and use fixed phrases: par la présente, nous avons le regret de, je vous prie de. Veuillez with a basic verb is a polite command.
+w la demande/les demandes; la réclamation/les réclamations; la pièce jointe/les pièces jointes; l'obligation/les obligations; le règlement/les règlements; le demandeur/les demandeurs; informer; confirmer; rejeter; conformément à
+s Par la présente, je confirme la réception de votre lettre. | présente | présent, lettre | Hereby is par la présente.
+s Nous avons le regret de vous informer que votre demande a été rejetée. | rejetée | rejeté, rejeter | Demande is a la word, so it is rejetée.
+s N'hésitez pas à me contacter. | à | de, pour | To hesitate to is hésiter à.
+s Je vous serais reconnaissant de bien vouloir me répondre rapidement. | serais | suis, serai | The polite form is je vous serais.
+s Les documents doivent être remis au plus tard le 1er mars. | tard | tôt, moins | At the latest is au plus tard.
+s Si vous avez des questions, veuillez nous appeler. | veuillez | voulez, voudriez | The polite command is veuillez.
+r Madame, Monsieur, par la présente, je conteste votre décision du 4 mai, par laquelle ma demande de carte de stationnement a été rejetée. Le motif indiqué est que mon adresse se trouve hors de la zone. D'après le plan publié sur votre propre site, les numéros 1 à 30 font pourtant partie de la zone; j'habite au numéro 28. Vous trouverez ci-joint une copie du plan et de mon contrat de location. Je vous prie de réexaminer la décision et de me confirmer par écrit la réception de cette lettre. Veuillez agréer mes salutations distinguées, Clara Moreau
+h Votre dossier est incomplet. Qu'est-ce qui manque? Le formulaire 12b. Personne ne m'a parlé de ce formulaire. C'est indiqué dans la lettre du trois. Je n'ai jamais reçu cette lettre. C'est pourquoi nous vous en avons envoyé une autre. Quand? Après-demain.
+o Votre demande a été rejetée. De quoi s'agit-il?
+
+u arts | Judge and stress | Ce qui and ce que put a point first: ce qui est remarquable, c'est son silence. Loin de and an infinitive means far from. After a unique judgement such as le seul or aucun autre, the subjunctive is common.
+w l'exposition/les expositions; le roman/les romans; l'intrigue/les intrigues; l'auteur/les auteurs; le public; la scène/les scènes; interpréter; émouvoir; remarquable; superficiel
+s Presque aucun autre roman ne m'a autant marqué. | aucun | aucune, pas | Roman is a le word, so it is aucun.
+s Ce qui est remarquable dans ce film, c'est son silence. | qui | que, dont | The thing is remarkable, so it is ce qui.
+s La pièce se déroule dans un hôtel au bord d'une guerre. | déroule | déroulent, dérouler | One play is set: elle se déroule.
+s Loin d'être ennuyeuse, la deuxième partie est brillante. | être | est, étant | After loin de, use the basic form.
+s L'auteur réussit à nous faire rire de nous-mêmes. | à | de, pour | To succeed in is réussir à.
+s Il laisse au public le soin de décider qui est coupable. | qui | que, quoi | Who is guilty is qui est coupable.
+r Pendant quatre-vingt-dix minutes, il ne se passe presque rien dans ce film : un couple âgé vide une maison. Chaque objet qu'ils prennent en main a droit à quelques secondes, une tasse, un bulletin scolaire, une clé qui n'ouvre plus aucune serrure. La réalisatrice nous fait confiance pour reconstituer, à partir de ce que les deux taisent, l'histoire d'un enfant perdu. Certains s'ennuieront. Ceux qui acceptent de regarder sortiront du cinéma et appelleront quelqu'un à qui ils n'ont pas parlé depuis longtemps. Un défaut ne doit pas être passé sous silence : la musique explique ce que les images nous ont dit depuis longtemps.
+h Je n'ai pas compris la fin. C'est justement ce qui m'a plu. Alors qui était l'homme à la fenêtre? Peut-être personne. Peut-être que c'était nous, en train de regarder. C'est un peu tiré par les cheveux. Alors pourquoi la lumière s'est-elle allumée au-dessus de nos sièges à ce moment-là?
+o Je suis encore sans voix. Qu'est-ce que tu as pensé de la fin?
+
+u register | Tone between the lines | Politeness can be sharp: sauf votre respect announces a disagreement, and c'est bien beau, mais dismisses an idea. Pour ne pas dire and le moins qu'on puisse dire let you say more than you say.
+w l'ironie; le sarcasme/les sarcasmes; la litote/les litotes; l'euphémisme/les euphémismes; la connotation/les connotations; condescendant; direct; insinuer; mâcher ses mots; avec un clin d'œil
+s Sauf votre respect, c'est absurde. | Sauf | Avec, Selon | With all due respect is sauf votre respect.
+s Je me garderai bien de commenter. | garderai | garde, garderais | I will take care not to is je me garderai bien de.
+s Il n'était pas ravi, c'est le moins qu'on puisse dire. | puisse | peut, pourra | After le moins que, use the subjunctive.
+s Tout cela est bien beau, mais qui va payer? | beau | bon, belle | The fixed phrase is c'est bien beau.
+s Cette fois, tu t'es vraiment surpassé. | es | as, étais | Se surpasser uses être.
+s Loin de moi l'idée de critiquer, mais il manque le toit. | Loin | Près, Hors | Far be it from me is loin de moi l'idée de.
+r Dans notre entreprise, personne n'est jamais critiqué. Un employé qui n'arrive à rien s'est toujours donné du mal. Celui qui boit était apprécié pour sa convivialité, et celui qui contredit savait exprimer son opinion. La langue des certificats de travail est si polie qu'elle est devenue un code secret, et comme tout code secret, elle a été déchiffrée depuis longtemps. L'éloge sincère est ainsi devenu impossible. Quand j'ai récemment écrit d'une collègue qu'elle était tout simplement bonne, le service du personnel a appelé pour savoir ce qu'elle avait fait de mal.
+h Quel chapeau courageux. Courageux? La plupart des gens auraient d'abord demandé à quelqu'un. J'ai demandé à quelqu'un. Et on t'a laissé sortir comme ça? C'était toi, la semaine dernière. Alors j'ai dû être très poli.
+o Quel chapeau courageux. Tu l'as choisi toi-même?
+
+u rhetoric | Figures that persuade | A rhetorical question needs no answer: à quoi sert la liberté? Repetition carries a speech: non pas parce que c'est facile, mais parce que c'est juste. Certes concedes a point before you turn it.
+w la rhétorique; la métaphore/les métaphores; la prémisse/les prémisses; le sophisme/les sophismes; la crédibilité; persuader; faire appel à; concéder; convaincant; pour ainsi dire
+s À quoi sert la liberté à qui n'a rien à manger? | quoi | que, qui | What use is is à quoi sert.
+s Non pas parce que c'est facile, mais parce que c'est juste. | Non | Ne, Pas | Not because, in a contrast, is non pas parce que.
+s Certes, le projet a des faiblesses; ne rien faire en a davantage. | Certes | Donc, Car | Granted is certes.
+s L'argument repose tout entier sur sa prémisse. | sur | à, dans | To rest on is reposer sur.
+s Qui dit cela doit aussi dire ce qui en découle. | ce | cela, celui | What follows is ce qui en découle.
+s Jamais si peu de gens n'ont possédé autant. | autant | tant de, aussi | So much, after a verb, is autant.
+r Rien ne persuade comme un exemple, et rien ne trompe autant. Qui veut montrer que fumer est inoffensif n'a qu'à nous présenter son grand-père, quatre-vingt-quatorze ans, deux paquets par jour. Le grand-père est réel; sa toux est charmante; et contre lui, il n'y a que des chiffres, qui n'offrent jamais de chaise à personne. Un bon orateur le sait et donne un visage aux chiffres. Un orateur honnête ajoute combien de visages se trouvent de l'autre côté. Dommage qu'on invite si rarement le second.
+h Vous commencez par merci d'être venus. Tout le monde fait ça. Précisément. Commencez par la phrase dont ils doivent se souvenir demain. Et les remerciements? À la fin, quand ils sont contents que vous ayez terminé. Et si j'oublie mon texte? Faites une pause. Le public prendra ça pour de la profondeur.
+o Commencez. Vous avez trente secondes pour me convaincre.
+
+u law | The language of law | Legal French likes nul: nul n'est censé ignorer la loi, nobody is supposed not to know the law. À moins que takes the subjunctive, often with a small ne that does not mean not.
+w la justice; le verdict/les verdicts; la pièce à conviction/les pièces à conviction; la conscience/les consciences; le dilemme/les dilemmes; le précédent/les précédents; poursuivre en justice; justifier; répondre de; nonobstant
+s Nul n'est censé ignorer la loi. | Nul | Aucun, Rien | Nobody, in legal language, is nul.
+s L'accusé est présumé innocent jusqu'à preuve du contraire. | présumé | présume, présumée | Accusé is a le word, so it is présumé.
+s S'il s'était tu, il aurait été acquitté. | tu | taire, tait | The past form of se taire is tu.
+s La fin ne justifie pas les moyens. | fin | fini, but | The end is la fin.
+s Le propriétaire répond des dommages, à moins qu'il ne prouve le contraire. | moins | plus, point | Unless is à moins que.
+s Ce qui est légal n'est pas forcément juste. | forcément | forcé, force | Necessarily is forcément.
+r Un passeur refuse de faire traverser un voyageur parce qu'il le reconnaît : il y a des années, cet homme a dénoncé son père. Le pont suivant est à deux heures; de l'autre côté, la femme du voyageur est en train d'accoucher. La loi oblige le passeur à transporter quiconque paie. À l'examen, presque tous les étudiants tranchent en faveur du voyageur, et à juste titre. Puis la professeure pose la deuxième question : et que feriez-vous, si vous étiez dans la barque? En trente ans, dit-elle, personne n'y a jamais répondu vite.
+h Vous dites avoir clairement vu l'accusé. Oui. La nuit, à quarante mètres? Il y avait un réverbère. Le réverbère est en panne depuis août. Alors il y avait la lune. D'après le calendrier, c'était la nouvelle lune. Alors je dois avoir une très bonne mémoire.
+o A-t-on le droit d'enfreindre une loi pour aider quelqu'un?
+
+u literature | The passé simple | Written stories use a tense you rarely hear, the passé simple: il fut, elle parla, ils virent. You need to recognise it. Il ne restait que means there was nothing left but.
+w le narrateur/les narrateurs; la strophe/les strophes; le rythme/les rythmes; l'allusion/les allusions; la mélancolie; le crépuscule/les crépuscules; évoquer; s'estomper; éphémère; en quelque sorte
+s La maison avait attendu, du moins lui semblait-il. | semblait | semble, sembla | How it seemed to him takes the imparfait.
+s À peine la neige était-elle tombée qu'elle avait disparu. | tombée | tombé, tomber | Neige is a la word, so it is tombée.
+s Elle parlait de la guerre comme d'autres parlent du temps. | comme | que, quand | As, in a comparison, is comme.
+s Il ne restait que l'odeur de la pluie. | que | qui, pas | Nothing but is ne ... que.
+s Il savait, sans savoir comment, que c'était fini. | savoir | sachant, su | After sans, use the basic form.
+s Le temps ne passe pas; c'est nous qui passons. | passons | passe, passent | After nous qui, the verb follows nous.
+r Le soir, quand la rue se vidait, l'horloger remontait ses horloges, quarante et une en tout, et il n'y en avait pas deux qui montraient la même heure. Les étrangers le prenaient pour un négligent. En vérité, chacune lui avait été laissée par quelqu'un qui n'était pas revenu la chercher, et il l'avait arrêtée, ou ralentie, ou laissée avancer, selon le souvenir qu'il en gardait : la veuve impatiente, le garçon toujours en retard. Une seule horloge était exacte. Elle était accrochée face au mur, et quand on l'interrogeait, il disait qu'elle appartenait à un client qui devait encore venir.
+h Combien de temps avez-vous travaillé à la première phrase? Quatre ans. Et au reste du livre? Un été. Qu'est-ce qui n'allait pas dans la première phrase? Rien. Il n'y avait simplement pas encore de livre derrière.
+o Vous avez lu mon histoire. À qui est l'horloge tournée vers le mur?
+
+u science | Precision and doubt | Il s'est avéré means it turned out. Aussi ... que and d'autant plus que build exact comparisons. Precisely this, and nothing else, is stressed with ce sont justement ... qui.
+w l'incertitude/les incertitudes; le phénomène/les phénomènes; la théorie/les théories; l'expérience/les expériences; la marge d'erreur/les marges d'erreur; le consensus; vérifier; contredire; contre-intuitif; dans la mesure où
+s L'absence de preuve n'est pas la preuve de l'absence. | preuve | preuves, prouver | Evidence is preuve here.
+s La théorie est aussi élégante que difficile à vérifier. | aussi | si, plus | As elegant as is aussi élégante que.
+s S'il en était autrement, les planètes ne resteraient pas sur leur orbite. | était | serait, est | After si, use the imparfait.
+s Plus on mesure avec précision, plus on doute. | Plus | Le plus, Autant | The more is plus, without le.
+s Ce que l'on tenait pour certain s'est avéré faux. | avéré | avérer, avère | It turned out is s'est avéré.
+s Ce sont justement les exceptions qui nous intéressent. | qui | que, dont | The exceptions interest us, so it is qui.
+r Un musée des expériences ratées devrait être le plus grand bâtiment du monde. Dans l'entrée, un avertissement : ici, rien n'a été vain. Car celui qui ne publierait que des succès condamnerait les autres à répéter tous les échecs. Or c'est exactement ce qui se passe, puisque presque aucune revue n'imprime un résultat qui dit : cela n'a pas marché. Ainsi, la même impasse est parcourue dans dix laboratoires à la fois, chacun se croyant seul. Le doute a bonne réputation dans les sciences. Ce qui lui manque, c'est une adresse.
+h Quand avez-vous su que vous aviez raison? Je ne le sais toujours pas. Mais vous avez le prix. Le prix est pour la question. Et si quelqu'un vous réfute demain? Alors j'espère qu'on m'invitera à la fête.
+o J'ai entendu beaucoup de théories. En quoi la vôtre est-elle meilleure?
+
+u wisdom | Say it like a proverb | Proverbs like short balanced forms: qui vivra verra. Si ... que and the subjunctive means however or strange as: si étrange que cela paraisse. Ce qui n'est pas écrit se perd: reflexive verbs often replace the passive.
+w le proverbe/les proverbes; la sagesse; la coutume/les coutumes; le patrimoine; l'identité/les identités; la patrie/les patries; transmettre; préserver; prendre racine; depuis la nuit des temps
+s Chaque langue voit le monde un peu autrement. | autrement | autre, autres | Differently is autrement.
+s Si étrange que cela paraisse, je rêve dans les deux langues. | paraisse | paraît, paraîtra | After si ... que, use the subjunctive.
+s On peut quitter un village, mais le village ne nous quitte pas. | nous | on, vous | Us is nous.
+s Ce qui n'est pas écrit se perd facilement. | perd | perdre, perdu | Is lost is se perd.
+s Nul n'est étranger s'il sait rire avec les autres. | sait | sache, savoir | After si, use the normal form.
+s Le voyage ne s'arrête pas ici; il devient seulement plus silencieux. | devient | deviens, devenir | It becomes is il devient.
+r Il y a des mots qui voyagent mal. L'un désigne la lumière qui tombe à travers les feuilles, un autre la nostalgie d'un lieu où l'on n'est jamais allé. Les collectionneurs aiment les citer comme preuve que chaque peuple ressent les choses autrement. Je crois le contraire. Celui à qui l'on explique le mot hoche la tête; il connaît le sentiment depuis longtemps, il ne lui manquait que la poignée pour le saisir. Apprendre une langue, ce n'est donc pas déménager dans un autre monde. C'est trouver dans sa propre maison une pièce dont on avait toujours pris la porte pour un mur.
+h Ma grand-mère était la dernière de la vallée à la parler. Tu l'as enregistrée? Pendant trois étés. Qu'est-ce qu'elle a dit? Des recettes, surtout, et des insultes. Et qu'est-ce que tu en as appris? Qu'on ne sait bien jurer que dans la langue où l'on a été petit.
+o Y a-t-il dans ta langue un mot qui te manque dans toutes les autres?
+
+m desk | Bonjour! Comment vous appelez-vous?
+m clothes | Bonjour! Vous cherchez quelque chose?
+m hotel | Bonsoir! Vous avez une réservation?
+m emergency | Urgences, 112. Que s'est-il passé?
+m office | Bonjour! Vous avez rendez-vous?
+m class | Bienvenue au cours! Qu'est-ce que vous étudiez?
+m story | Il fait nuit. Tu es seul dans la ville. Tu vois une porte ouverte. Qu'est-ce que tu fais?
+m free | Salut! Comment ça va aujourd'hui?
+m phone | Service client, bonjour. Que puis-je faire pour vous?
+m meeting | Tout le monde est là. Vous commencez?

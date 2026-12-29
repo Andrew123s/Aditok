@@ -1,0 +1,537 @@
+# Mandarin in simplified characters. The order follows plan.txt, the kinds of line are explained in fr.txt.
+# Sentences have spaces between their words, which the course uses for exercises and then leaves out.
+
+u hello | Hello and goodbye | 你好 is hello for anyone. 您好 is more polite. Thank you is 谢谢, please is 请 and stands at the beginning of the sentence.
+letters The four tones | The same sound with another melody is another word. mā is high and flat, má rises, mǎ dips low, mà falls. Say them after the voice. | 妈=mā; 麻=má; 马=mǎ; 骂=mà; 八=bā; 拔=bá; 把=bǎ; 爸=bà
+letters First characters: numbers | One, two and three are one, two and three strokes. | 一=yī; 二=èr; 三=sān; 四=sì; 五=wǔ; 六=liù; 七=qī; 八=bā; 九=jiǔ; 十=shí
+letters Characters that were pictures | A mouth, a tree, a mountain with three peaks: many simple characters began as drawings. | 人=rén; 口=kǒu; 日=rì; 月=yuè; 山=shān; 水=shuǐ; 火=huǒ; 木=mù; 手=shǒu; 目=mù, eye
+letters Sounds that need care | q is a ch said with a smile, x a sh said with a smile, zh is like j in jump, c is ts. | 去=qù; 小=xiǎo; 中=zhōng; 车=chē; 是=shì; 日=rì; 在=zài; 茶=chá; 家=jiā; 菜=cài
+letters Small words you meet everywhere | 的 links the owner to the thing, 不 says not, 吗 makes a question. | 我=wǒ; 你=nǐ; 他=tā; 的=de; 不=bù; 吗=ma; 好=hǎo; 大=dà; 有=yǒu; 很=hěn
+w 你好; 再见; 谢谢; 请; 对; 不对; 早上好; 晚安
+s 早上 好， 安娜！ | 早上 | 晚上, 下午 | Morning is 早上 (zǎoshang).
+s 好 的， 谢谢。 | 好 | 不, 再 | Yes, when you accept something, is 好的.
+s 不用， 谢谢。 | 不用 | 不是, 好的 | No, thank you is 不用，谢谢.
+s 再见， 明天 见！ | 明天 | 今天, 昨天 | Tomorrow is 明天 (míngtiān).
+c Older people are often greeted with their family name and a title, and the family name comes first: 王老师, Teacher Wang.
+
+u iam | 是 and 的 | 是 means am, are and is and never changes. 吗 at the end makes a question. 的 links the owner: 我的名字, my name. With close people 的 can be left out: 我朋友.
+w 我; 你; 女人; 男人; 孩子; 朋友; 名字; 什么
+s 我 是 安娜。 | 是 | 有, 在 | Am, are and is are all 是.
+s 你 是 保罗 吗？ | 吗 | 呢, 的 | 吗 at the end makes a yes or no question.
+s 这 是 我 的 朋友。 | 的 | 是, 吗 | 的 links the owner to the friend.
+s 你 叫 什么 名字？ | 什么 | 谁, 哪儿 | What is 什么.
+
+u count | Numbers need a counting word | Between the number and the noun stands a counting word: 三杯咖啡, three cups of coffee; 两个孩子, two children. Two before a counting word is 两, not 二.
+w 一; 二; 三; 四; 五; 六; 七; 八; 九; 十
+s 我 有 两 个 孩子。 | 两 | 二, 三 | Two before a counting word is 两.
+s 请 来 三 杯 咖啡。 | 杯 | 个, 本 | Drinks are counted in cups: 杯.
+s 这个 多少 钱？ | 多少 | 几点, 什么 | How much is 多少.
+s 五 欧元。 | 五 | 三, 十 | Five is 五 (wǔ).
+
+u things | 很 before describing words | This is 这. A describing word follows the noun directly with 很 and without 是: 房子很大, the house is big.
+w 水; 咖啡; 面包; 房子; 汽车; 书; 红色; 蓝色; 大; 小
+s 这 是 一 本 书。 | 本 | 个, 杯 | Books are counted with 本.
+s 房子 很 大。 | 很 | 是, 有 | A describing word takes 很, not 是.
+s 汽车 是 红色 的。 | 红色 | 蓝色, 大 | Red is 红色 (hóngsè).
+s 我 想 要 水， 谢谢。 | 要 | 是, 在 | I would like is 我想要.
+
+u introduce | One form for every person | Verbs never change: 我住, 你住, 他住. Where you live takes 在 after the verb: 我住在柏林. Age has no verb at all: 我三十岁.
+w 国家; 城市; 语言; 说; 住; 年; 手机; 地址; 老; 年轻; 这里; 一点儿
+s 我 住 在 柏林。 | 在 | 是, 去 | Living in a place is 住在.
+s 你 说 得 很 好。 | 得 | 的, 地 | How well you do something follows 得.
+s 他 是 从 西班牙 来 的。 | 从 | 在, 到 | From is 从 (cóng).
+s 你 住 在 哪儿？ | 哪儿 | 什么, 谁 | Where is 哪儿.
+s 我们 是 从 英国 来 的。 | 我们 | 他们, 我 | We is 我们: 我 plus 们.
+s 我 三十 岁。 | 岁 | 年, 个 | Years of age is 岁.
+r 你好！我叫莱娜，我是从波兰来的。现在我住在这里。我说波兰语、英语和一点儿中文。我的朋友叫保罗。他二十岁。
+h 早上好！我是汤姆。你叫什么名字？我叫萨拉。萨拉，你是从哪儿来的？我是从意大利来的，不过我住在柏林。
+o 你好！我是马拉。你叫什么名字？
+
+u family | 有 and 没有 | To have is 有, not to have is 没有. Never use 不 with 有. Chinese has separate words for older and younger: 哥哥 older brother, 弟弟 younger brother.
+w 家庭; 哥哥; 姐姐; 妈妈; 爸爸; 爷爷; 奶奶; 儿子; 女儿; 狗; 猫; 结婚了
+s 我 有 一 个 哥哥 和 一 个 姐姐。 | 和 | 是, 很 | And, between things, is 和.
+s 她 有 一 个 女儿。 | 有 | 是, 在 | To have is 有.
+s 我 爸爸 人 很 好。 | 很 | 是, 有 | A describing word takes 很.
+s 他 没有 狗。 | 没有 | 不有, 不是 | Not to have is 没有, never 不有.
+s 你 有 猫 吗？ | 吗 | 呢, 的 | 吗 at the end makes a question.
+s 我 父母 住 在 罗马。 | 父母 | 爷爷, 孩子 | Parents is 父母 (fùmǔ).
+r 我叫约纳斯。我家人很多。我有两个弟弟和一个妹妹。我妹妹叫米娅，她结婚了，有一个儿子。我父母有一只狗，但是没有猫。
+h 这是我妈妈，她叫卡琳。这是我弟弟费利克斯，他二十岁。我没有姐姐，但是我有一只猫。
+o 你有兄弟姐妹吗？
+
+u home | 在 and 有 for places | Where something is takes 在: 灯在桌子上. What a place has takes 有: 房间有两个窗户. On is 上, in is 里, and they stand after the noun.
+w 公寓; 房间; 厨房; 浴室; 床; 椅子; 桌子; 灯; 窗户; 花园; 新; 贵
+s 桌子 是 新 的。 | 新 | 旧, 贵 | New is 新 (xīn).
+s 厨房 很 小。 | 小 | 大, 少 | Small is 小 (xiǎo).
+s 房间 有 两 个 窗户。 | 有 | 在, 是 | What a room has takes 有.
+s 浴室 在 哪儿？ | 在 | 有, 是 | Where something is takes 在.
+s 灯 在 桌子 上。 | 上 | 下, 里 | On is 上, after the noun.
+s 我们 的 公寓 没有 花园。 | 没有 | 不是, 不在 | Not to have is 没有.
+r 公寓有两个房间、一个厨房和一个浴室。浴室很小，但是厨房又大又新。有一个花园。公寓不贵。
+h 我的房间很小，但是很漂亮。我有一张床、一张桌子和两把椅子。灯是新的。窗户非常大。
+o 你好！这就是那套公寓。你想知道什么？
+
+u food | 不 says not | 不 before a verb says not: 我不吃肉. I would like is 我想要 or, when ordering, 请来. Good to eat is 好吃, good to drink is 好喝.
+w 奶酪; 苹果; 鸡蛋; 牛奶; 茶; 汤; 蛋糕; 肉; 账单; 吃; 喝; 好吃
+s 我 想 要 一 杯 咖啡。 | 杯 | 本, 只 | Coffee is counted in cups: 杯.
+s 我 不 吃 肉。 | 不 | 没有, 很 | Not, for a habit, is 不.
+s 你 喝 茶 吗？ | 喝 | 吃, 看 | To drink is 喝 (hē).
+s 苹果 两 欧元。 | 苹果 | 鸡蛋, 面包 | Apple is 苹果.
+s 汤 很 好喝。 | 好喝 | 好吃, 好看 | Soup is good to drink: 好喝.
+s 请 买单！ | 请 | 很, 不 | Please is 请 and comes first.
+r 今天本做汤。他需要牛奶和奶酪。家里还有面包，但是没有鸡蛋。商店里的奶酪三欧元。本还买了一个蛋糕。
+h 早上好，您想要什么？我想要一杯茶和一块蛋糕，谢谢。要加牛奶吗？不用，谢谢。一共五欧元。
+o 欢迎光临！您想吃点儿什么？
+
+u time | Time comes before the verb | When stands before what you do: 我七点起床. It never comes at the end. Until is 到: 睡到十点. Weekdays are numbered: 星期一 is Monday.
+w 钟; 天; 晚上; 星期; 周末; 早饭; 今天; 明天; 睡觉; 起床; 工作; 晚
+s 我 七 点 起床。 | 点 | 天, 个 | O'clock is 点.
+s 现在 几 点？ | 几 | 什么, 谁 | Which number is 几: 几点.
+s 我 星期一 工作。 | 星期一 | 星期天, 周末 | Monday is 星期一.
+s 晚上 我 看 书。 | 看 | 听, 说 | To read a book is 看书.
+s 她 睡 到 十 点。 | 到 | 从, 在 | Until is 到.
+s 我 今天 不 工作。 | 不 | 没有, 很 | Not is 不.
+r 星期一尼娜早上六点起床。她喝咖啡，但是不吃早饭。她工作到下午五点。晚上她做饭、看书。她十一点睡觉。
+h 你星期六有时间吗？没有，星期六我工作。那星期天呢？有，星期天我有时间。好，三点在咖啡馆见。
+o 你周末有时间吗？
+
+u freetime | 会, 能, 想, 喜欢 | 会 is can for things you have learned: 我会游泳. 想 is want to, 喜欢 is like to. The second verb follows directly, without to.
+w 足球; 音乐; 电影; 吉他; 游泳; 跳舞; 做饭; 看书; 玩; 自行车; 无聊; 太棒了
+s 我 会 游泳。 | 会 | 是, 有 | Can, for something learned, is 会.
+s 你 会 弹 吉他 吗？ | 弹 | 看, 踢 | To play the guitar is 弹吉他.
+s 他 想 去 电影院。 | 想 | 会, 是 | Want to is 想.
+s 我 喜欢 踢 足球。 | 踢 | 弹, 听 | Football is kicked: 踢足球.
+s 晚上 我们 听 音乐。 | 听 | 看, 说 | To listen is 听 (tīng).
+s 这 部 电影 不 无聊。 | 不 | 没, 很 | Not boring is 不无聊.
+r 星期六蒂姆踢足球。晚上他想去跳舞，但是他跳得不好。星期天他看书，或者跟朋友一起做饭。他不喜欢博物馆，他觉得很无聊。
+h 你今天想去电影院吗？不想，我想去游泳。我不会游泳。那我们一起做饭吧！
+o 你喜欢做什么？
+
+u city | Asking the way | Ask with 在哪儿 or 怎么走. Straight on is 一直走, turn left is 往左拐. Far from here is 离这里远: 离 marks the distance.
+w 车站; 银行; 医院; 公园; 药店; 学校; 酒店; 桥; 左边; 右边; 一直走; 远
+s 车站 在 哪儿？ | 哪儿 | 什么, 几点 | Where is 哪儿.
+s 请 一直 走。 | 一直 | 一起, 一点 | Straight on is 一直走.
+s 银行 在 左边。 | 左边 | 右边, 上边 | On the left is 左边 (zuǒbian).
+s 这里 有 一 个 公园。 | 有 | 在, 是 | There is is 有.
+s 酒店 离 这里 远 吗？ | 离 | 从, 到 | The distance from a place takes 离.
+s 对不起， 我 听 不 懂。 | 懂 | 说, 看 | To understand is 懂.
+r 我们这条街上有一所学校、一家银行和一个公园。药店在左边，酒店在右边。车站不远：一直走十分钟。这里没有医院。
+h 请问，银行在哪儿？一直走，然后往左拐。远吗？不远，只要五分钟。非常感谢！
+o 你好！需要帮忙吗？
+
+u travel | By train: 坐 | You sit in a train, bus or plane: 坐火车去, go by train. How you travel stands before where you go. Too big is 太大了.
+w 火车; 公共汽车; 飞机; 票; 行李箱; 护照; 假期; 大海; 山; 雨; 快; 冷
+s 我 坐 火车 去 上班。 | 坐 | 走, 开 | By train is 坐火车.
+s 我们 明天 坐 飞机 去 罗马。 | 明天 | 昨天, 去年 | Tomorrow is 明天.
+s 公共汽车 几 点 开？ | 几 | 什么, 多少 | What time is 几点.
+s 我 要 一 张 去 柏林 的 票。 | 张 | 个, 本 | Tickets are counted with 张.
+s 我 的 行李箱 太 大 了。 | 太 | 很, 不 | Too big is 太大了.
+s 冬天 很 冷。 | 冷 | 热, 快 | Cold is 冷 (lěng).
+r 亲爱的奶奶：我们在意大利海边。水很暖和，但是今天很冷，还下雨。明天我们坐公共汽车去罗马。星期五我们坐飞机回家。艾玛
+h 去柏林的火车几点开？上午十点。票多少钱？三十欧元。这趟火车快吗？快，只要两个小时。
+o 你好！您想去哪儿？
+
+u health | 疼, 得 and 可以 | What hurts comes first: 我头疼. Must is 得 (děi) or 必须. May I is 我可以 ... 吗. Here 得 is read děi, not de.
+w 头; 腿; 胳膊; 手; 眼睛; 牙; 医生; 发烧; 药; 预约; 生病; 累
+s 我 发烧 了。 | 了 | 吗, 的 | 了 shows that something has changed: now I have a fever.
+s 我 头 疼。 | 疼 | 累, 冷 | To hurt is 疼 (téng).
+s 你 必须 去 看 医生。 | 必须 | 可以, 喜欢 | Must is 必须.
+s 他 必须 躺 在 床 上。 | 躺 | 站, 走 | To lie is 躺 (tǎng).
+s 我 可以 坐 这里 吗？ | 可以 | 必须, 会 | May I is 我可以 ... 吗.
+s 我 需要 预约。 | 需要 | 喜欢, 可以 | To need is 需要.
+r 韦伯女士，早上好！我生病了。我发烧，头也疼。上午十一点我约了医生。今天我不能上班。阿里
+h 您怎么了？我胳膊疼。从什么时候开始的？三天了。发烧吗？不发烧。好，这个药每天吃两次。
+o 你好！您哪儿不舒服？
+
+u work | 因为 and 所以 | Because is 因为, so is 所以, and Chinese often uses both: 因为我想在这里工作，所以我在学习. The place comes before the verb: 在办公室工作.
+w 工作; 办公室; 老师; 大学; 学生; 电脑; 同事; 钱; 考试; 学习; 打电话; 休息时间
+s 我 在 学习， 因为 我 想 在 这里 工作。 | 因为 | 所以, 但是 | Because is 因为.
+s 她 在 办公室 工作。 | 在 | 去, 是 | The place of an action takes 在.
+s 你 做 什么 工作？ | 什么 | 谁, 几 | What is 什么.
+s 他 是 老师。 | 是 | 很, 有 | Before a noun, use 是.
+s 我 明天 给 你 打 电话。 | 给 | 在, 从 | To call someone is 给 ... 打电话.
+s 我 的 电脑 坏 了。 | 坏 | 好, 累 | Broken is 坏 (huài).
+r 萨米拉是学生。因为她需要钱，所以周末在咖啡馆工作。工作不无聊，因为同事们很好。星期四她有考试。
+h 早上好，我是新来的同事。欢迎！这是您的办公室，这是您的电脑。几点休息？十二点。
+o 你好！你是新来的吧？
+
+u past | 了 for what is done | 了 after the verb says that something is done: 我吃了比萨. For did not, use 没 and no 了: 我没工作.
+w 昨天; 上个星期; 礼物; 比萨; 雪; 照片; 买; 看见; 去; 见面; 博物馆; 夜里
+s 昨天 我 吃 了 比萨。 | 了 | 吗, 的 | Something done takes 了.
+s 我们 回 家 了。 | 回 | 来, 在 | To go home is 回家.
+s 你 看 了 那 部 电影 吗？ | 看 | 听, 吃 | To see a film is 看电影.
+s 她 买 了 一 个 礼物。 | 买 | 卖, 看 | To buy is 买 (mǎi); 卖 (mài) is to sell.
+s 周末 你 做 了 什么？ | 做 | 说, 坐 | To do is 做.
+s 上个星期 我 没 工作。 | 没 | 不, 很 | Did not is 没.
+r 昨天奥斯卡十点起床。他吃了面包，喝了咖啡。然后他进城买了一个礼物。晚上他跟朋友们看了一部电影。
+h 你星期六做什么了？我去罗马了。太好了！你在那儿做什么了？我参观了博物馆，拍了很多照片。
+o 你周末做什么了？
+
+u compare | 比 | Than is 比, and it comes before what you compare with: 火车比公共汽车快. Do not add 很. As heavy as is 跟 ... 一样重. The best is 最好.
+w 便宜; 重; 轻; 安静; 吵; 舒服; 价格; 尺寸; 质量; 选择
+s 这 套 公寓 比 以前 那 套 便宜。 | 比 | 跟, 最 | Than is 比.
+s 火车 比 公共汽车 快。 | 快 | 很快, 慢 | After 比, no 很.
+s 这 是 城里 最 好 的 餐厅。 | 最 | 更, 很 | The best is 最好.
+s 红色 的 包 跟 蓝色 的 一样 重。 | 一样 | 一起, 一点 | As heavy as is 跟 ... 一样重.
+s 你 更 喜欢 哪 个？ | 哪 | 那, 什么 | Which is 哪 (nǎ); 那 (nà) is that.
+s 新 办公室 更 安静， 但是 更 小。 | 更 | 最, 比 | More, without than, is 更.
+r 今天我们看了两套公寓。第一套便宜一些，离车站也近，但是街上很吵。第二套更大、更安静，不过贵一百欧元。我妻子更喜欢第二套。我觉得安静比钱重要，所以我们要第二套。
+h 这件大衣有大一点儿的吗？有，但是只有黑色的。它跟红色的那件一样暖和吗？更暖和，而且今天便宜一些。那我就买这件。
+
+u childhood | How it was: 的时候 | When is 的时候, at the end of its part: 我小的时候. For how things were, Chinese adds a time word such as 以前, 总是 or 常常, not a special verb.
+w 童年; 村子; 邻居; 玩具; 假期; 回忆; 记得; 总是; 经常; 从来不
+s 我 小 的 时候 住 在 村子 里。 | 时候 | 时间, 小时 | When is 的时候.
+s 我们 经常 在 花园 里 玩。 | 经常 | 从来, 刚才 | Often is 经常.
+s 我 奶奶 总是 给 我们 讲 故事。 | 讲 | 看, 做 | To tell a story is 讲故事.
+s 我 从来 不 想 睡觉。 | 从来 | 总是, 已经 | Never is 从来不.
+s 有 一 天 我们 的 狗 丢 了。 | 丢 | 来, 买 | To get lost is 丢了.
+s 你 还 记得 我们 以前 的 邻居 吗？ | 记得 | 觉得, 忘了 | To remember is 记得.
+r 我八岁的时候，每个假期都住在爷爷奶奶家，在一个小村子里。我们在河里游泳，在外面玩到天黑。有一天，我们的狗跑了。我们找了一整夜。早上它坐在门口，肚子很饿。
+h 照片上的人是谁？是我五岁的时候。那时候我们有一座大房子。这个男人是谁？是我们的邻居，他总是给我们苹果。
+
+u plans | 要, 会, 打算 | A plan takes 要 or 打算: 我打算学开车. What you expect takes 会: 明天会下雨. Not yet is 还没. When, for the future, is 的时候 or 有时间就.
+w 计划; 主意; 聚会; 邀请函; 邀请; 带来; 忘记; 也许; 很快; 明年
+s 明年 我 要 学 开车。 | 要 | 了, 在 | A plan takes 要.
+s 我 觉得 明天 会 下雨。 | 会 | 了, 过 | What you expect takes 会.
+s 我 还 没 决定。 | 还 | 已经, 就 | Not yet is 还没.
+s 我 会 带 一些 喝 的。 | 带 | 喝, 忘 | To bring is 带 (dài).
+s 我 有 时间 就 去 看 你。 | 就 | 还, 都 | 就 links the two: when I have time, then.
+s 你 想 来 参加 我 的 聚会 吗？ | 参加 | 开始, 决定 | To take part is 参加.
+r 玛丽亚：你好！星期六我过生日，想邀请你来。我们七点在我家开始。莱奥做饭，尼娜带音乐来。你不用带礼物，不过也许可以做一个沙拉？天气好的话，我们就在花园里吃。请在星期四以前回复我。扬
+h 喂，我是扬。你星期六来吗？我很想来，但是我得工作到八点。没关系，你晚点儿来吧。我可以带我妹妹来吗？当然可以！
+o 你好！你看起来很高兴。你有什么打算？
+
+u advice | 应该, 不能, 不用 | You should is 应该, must not is 不能 or 不要, do not have to is 不用. Try is 试试. If is 如果 ... 就.
+w 规定; 问题; 建议; 健康; 压力; 运动; 蔬菜; 抽烟; 试试; 危险
+s 你 应该 多 喝 水。 | 应该 | 不用, 已经 | Should is 应该.
+s 这里 不能 抽烟。 | 不能 | 不用, 不会 | Must not is 不能.
+s 你 不用 等。 | 不用 | 不能, 不是 | Do not have to is 不用.
+s 试试 睡 八 个 小时。 | 小时 | 时候, 点 | Hours of time are 小时.
+s 如果 你 累 了， 就 休息 一下。 | 如果 | 因为, 但是 | If is 如果.
+s 吃 蔬菜 很 重要。 | 重要 | 危险, 需要 | Important is 重要.
+r 我刚换了工作，总是很累。晚上我看好几个小时手机，然后就睡不着。我该怎么办？林特医生回答：睡觉前一小时，你应该把手机放到别的房间。试试每天在同一时间起床。白天去散散步：阳光和运动比咖啡更有用。
+h 对不起，这里不能吃东西。哦，对不起。哪里可以吃？门口旁边有一家咖啡馆。我必须戴帽子吗？不用，但是您得先洗澡。
+o 我太累了，又没睡好。我该怎么办？
+
+u complaint | 把, 了三天了 | For three days, still going on, takes 了 twice: 坏了三天了. 把 moves the thing before the verb: 我把收据弄丢了. A polite request is 能不能 or 麻烦您.
+w 错误; 订单; 延误; 收据; 顾客; 修理; 换; 投诉; 坏了; 错的
+s 暖气 坏 了 三 天 了。 | 天 | 点, 次 | For three days is 三天.
+s 我 点 的 是 汤， 不 是 沙拉。 | 点 | 吃, 做 | To order food is 点.
+s 您 今天 能 修 一下 吗？ | 能 | 要, 会了 | Could you is 能 ... 吗.
+s 我 想 换 这 件 衬衫。 | 件 | 条, 只 | Shirts are counted with 件.
+s 很 遗憾， 我 把 收据 弄丢 了。 | 把 | 被, 给 | 把 moves the thing before the verb.
+s 火车 晚点 了 两 个 小时。 | 晚点 | 早点, 准时 | To be late, for a train, is 晚点.
+r 尊敬的先生、女士：上周末我住在贵酒店。很遗憾，我并不满意。淋浴坏了，没有热水。我跟前台说了两次，但是没有人来。早饭很好，员工也很友好。不过，我还是希望退回一部分钱。此致，埃娃·诺瓦克
+h 不好意思，这不是我点的。哦，您点的是什么？鱼和米饭。非常抱歉，我马上给您拿来。饮料当然免费。
+o 您好，有什么可以帮您？
+
+u people | Describing before the noun | Everything that describes goes before the noun with 的: 帮助过我的人, the person who helped me. To look like is 长得像.
+w 性格; 头发; 眼镜; 友好; 害羞; 有趣; 诚实; 有耐心; 笑; 认识
+s 我 最 好 的 朋友 是 那 个 戴 眼镜 的 女人。 | 戴 | 穿, 带 | To wear glasses is 戴; clothes take 穿.
+s 他 长 得 像 他 爸爸。 | 像 | 是, 比 | To look like is 像.
+s 她 是 帮助 过 我 的 人。 | 过 | 着, 吗 | An experience takes 过.
+s 我 认识 他 十 年 了。 | 认识 | 知道, 记得 | To know a person is 认识.
+s 我们 是 在 大学 认识 的。 | 的 | 了, 吗 | 是 ... 的 tells where something past happened.
+s 他 很 害羞， 但是 非常 有趣。 | 但是 | 因为, 所以 | But is 但是.
+r 我认识露西亚十年了。我们是在大学认识的，在一门我们俩都觉得很糟糕的课上。她有一头黑色的短发，笑起来声音很大。她很诚实：我做错了，她就会告诉我。她不太有耐心，而且总是迟到。但是去年我生病的时候，每天都来看我的人就是她。
+h 我怎么认出你哥哥？他很高，有胡子，总是戴着一顶绿帽子。他人怎么样？有点儿害羞，但是非常友好。你跟他聊足球，他能说好几个小时。
+o 明天我去接你的朋友。我怎么认出他？
+
+u experience | 过 and 着 | 过 says you have had the experience: 你在国外住过吗? Never is 从来没 ... 过. 已经 is already. While is 的时候, after is 以后.
+w 经验; 冒险; 国外; 决定; 害怕; 勇气; 旅行; 错过; 放弃; 突然
+s 你 在 国外 住 过 吗？ | 过 | 了, 着 | Have you ever takes 过.
+s 你 打 电话 的 时候， 我 已经 走 了。 | 已经 | 还没, 刚要 | Already is 已经.
+s 我 学 了 两 年 了。 | 两 | 二, 几点 | Two years is 两年.
+s 我 从来 没 吃 过 这么 好吃 的 东西。 | 没 | 不, 很 | Never have is 从来没 ... 过.
+s 我 正 等 着 的 时候， 开始 下雨 了。 | 着 | 过, 了 | Something going on takes 着.
+s 中学 毕业 以后， 我 旅行 了 一 年。 | 以后 | 以前, 时候 | After is 以后.
+r 中学毕业以后，我不知道自己想做什么。父母希望我上大学，可我去了葡萄牙，在一个农场工作。第一个月很难：我谁的话都听不懂，非常想念朋友。但是我没有放弃。几个月以后，我开始用葡萄牙语做梦。我本来只打算待半年，最后却待了两年。
+h 你有没有真正害怕过？有，一次在山里。我们迷路了，天也快黑了。你们怎么办？我们待在原地，等到早上。那是个正确的决定。
+o 你有没有真正害怕过？
+
+u opinion | 虽然 … 但是 | Although is 虽然, and the other half starts with 但是. Therefore is 因此 or 所以. In my opinion is 在我看来. I do not think is 我不认为.
+w 观点; 理由; 优点; 缺点; 社会; 同意; 说服; 虽然; 因此; 另一方面
+s 在 我 看来， 这 座 城市 太 贵 了。 | 看来 | 听说, 起来 | In my opinion is 在我看来.
+s 虽然 下雨， 我们 还是 去 散步 了。 | 虽然 | 因为, 如果 | Although is 虽然.
+s 我 同意 你 的 看法， 但是 还 有 别 的 理由。 | 同意 | 反对, 说服 | To agree is 同意.
+s 我 不 认为 这 是 真 的。 | 认为 | 认识, 以后 | To think, as an opinion, is 认为.
+s 很 多 人 在 家 工作， 因此 街上 人 更 少 了。 | 因此 | 虽然, 如果 | Therefore is 因此.
+s 一方面 很 方便， 另一方面 很 贵。 | 另一方面 | 一方面, 因此 | On the other hand is 另一方面.
+r 市政府想让市中心不通汽车。我认为这是对的。空气会更好，孩子们可以在外面玩。当然也有缺点：走不了远路的老人需要别的办法，有些商店担心失去顾客。不过，在别的城市，汽车消失以后，商店赚的反而更多。因此我们应该先试一年，然后再决定。
+h 我喜欢在家工作，因为每天能省两个小时。真的吗？我会想念同事，虽然有些人很吵。没错，跟人说话少了。对我来说，每周在家两天最合适。
+o 他们想让市中心不通汽车。你怎么看？
+
+u conditions | 如果 … 就, 要是 | If is 如果 or 要是, and 就 opens the second half. Real and unreal look the same: 如果我有时间，我就学画画. Otherwise is 否则.
+w 条件; 机会; 可能性; 风险; 保险; 运气; 取决于; 发生; 否则; 很可能
+s 如果 我 有 更 多 时间， 我 就 学 画画。 | 就 | 还, 都 | After 如果, the second half takes 就.
+s 如果 你 是 我， 你 会 怎么 做？ | 怎么 | 什么, 为什么 | How would you act is 怎么做.
+s 要是 下雨， 我们 就 待 在 家 里。 | 要是 | 虽然, 因为 | If is also 要是.
+s 你 最好 快 点儿， 否则 会 错过 火车。 | 否则 | 因此, 而且 | Otherwise is 否则.
+s 这 取决于 要 多少 钱。 | 取决于 | 来自, 属于 | To depend on is 取决于.
+s 要是 你 来， 我 会 很 高兴。 | 会 | 了, 过 | Would, for something imagined, is 会.
+r 我们在街上问了几个人。特雷莎，四十五岁，会马上辞职，在海边买一座小房子。阿米尔，二十三岁，会把一半给父母，因为没有他们，他根本上不了大学。只有霍尔姆先生不为所动。他说：“我要是有一百万，大概会睡不好觉。我有花园、狗和好邻居。要那么多钱干什么？”
+h 我要是你，就把车卖了。可是如果我上班需要呢？那就坐火车。要是火车不来呢？那你一年迟到一次。这比保险便宜。
+o 想象一下，你中了一百万。你会先做什么？
+
+u media | 说, 是否, 被 | What someone said follows 说 directly, with no word for that. Whether is 是不是 or 是否. 被 makes the passive: 报告被发表了. It is said is 据说.
+w 新闻; 文章; 来源; 标题; 广告; 谣言; 发表; 声称; 核实; 可靠
+s 他 说 他 没 时间。 | 说 | 问, 听 | To say is 说.
+s 她 问 我 是否 看 过 那 篇 文章。 | 是否 | 因为, 虽然 | Whether is 是否.
+s 报告 昨天 发表 了。 | 发表 | 发生, 发现 | To publish is 发表.
+s 有 人 告诉 我 那 家 商店 要 关门 了。 | 告诉 | 说, 问 | To tell someone is 告诉.
+s 我 不 知道 这 是 谁 写 的。 | 谁 | 什么, 哪儿 | Who is 谁.
+s 你 发给 我 的 照片 是 旧 的。 | 发给 | 发现, 收到 | To send to is 发给.
+r 星期一，有人在网上写道，我们城里唯一的电影院要关门了。到星期二，已经有三百人转发，一家报纸也登了。没有一个人问过电影院的老板。记者终于给她打电话的时候，她笑了。她说她只是在修屋顶，两个星期以后就重新开门。那条消息现在还在网上。更正只被转发了十一次。
+h 你听说了吗？据说博物馆从五月起免费。谁说的？一个同事告诉我的。我看到的是只有星期天免费。在哪儿看到的？在博物馆自己的网站上。
+o 你看起来很吃惊。你听说什么了？
+
+u career | Verbs and their partners | To apply for a job is 申请 or 应聘. To be responsible for is 负责. To be used to is 习惯: 我习惯在团队里工作. You, in formal talk, is 您.
+w 求职申请; 面试; 工资; 培训; 技能; 责任; 团队; 应聘; 挣钱; 成功的
+s 我 想 应聘 你们 广告 上 的 职位。 | 应聘 | 应该, 答应 | To apply for a job is 应聘.
+s 我 想 做 跟 孩子 有关 的 工作。 | 跟 | 从, 被 | To do with is 跟 ... 有关.
+s 她 负责 管理 五 名 员工。 | 负责 | 负担, 责怪 | To be responsible is 负责.
+s 我 想 知道 工资 是 多少。 | 多少 | 几点, 怎么 | How much is 多少.
+s 我 习惯 在 团队 里 工作。 | 习惯 | 学习, 经验 | To be used to is 习惯.
+s 我 辞掉 了 上 一 份 工作， 因为 想 多 学 一点儿。 | 因为 | 所以, 但是 | Because is 因为.
+r 尊敬的贝格女士：我看到了您的广告，想应聘书店的职位。过去三年我在图书馆工作，负责儿童图书。我习惯跟人打交道，会说三种语言。因为图书馆要关闭，我正在找新的工作。我很乐意在面试中向您介绍更多情况。此致，米兰·霍拉克
+h 您为什么想来我们公司工作？因为我想承担更多责任。您不太擅长什么？有时候我很难说“不”。很诚实。您什么时候可以开始？三月的第一个星期。
+o 您好！请先简单介绍一下您自己。
+
+u nature | 越 … 越, 为了, 而不是 | The more, the more is 越 ... 越. In order to is 为了, at the beginning. Instead of is 不 ... 而. Must be protected is 必须得到保护.
+w 环境; 气候; 森林; 垃圾; 能源; 保护; 浪费; 减少; 有害的; 可持续的
+s 我们 买 得 越 多， 扔 得 越 多。 | 越 | 更, 最 | The pair is 越 ... 越.
+s 森林 必须 得到 保护。 | 保护 | 浪费, 减少 | To protect is 保护.
+s 我 不 开 车， 而 骑 自行车。 | 而 | 也, 都 | Instead is 不 ... 而.
+s 为了 省 钱， 我们 少 用 水。 | 为了 | 因为, 除了 | In order to is 为了.
+s 这 条 河 比 以前 干净。 | 比 | 跟, 更 | Than is 比.
+s 没有 树， 城市 会 更 热。 | 会 | 了, 过 | Would is 会.
+r 每个月的第一个星期六，十名志愿者在旧学校见面。别人会扔掉的东西，他们修理：灯、烤面包机、裤子。不用付钱，但是必须留下来帮忙。“这样大家就能学会怎么修。”开这家咖啡馆的奥尔加说。去年一共修好了四百件东西。最难的是一只从一九六二年起就不走的钟。现在它只慢五分钟。
+h 我们的水费是去年的两倍。你们找到原因了吗？找到了，马桶坏了好几个月。那就不是花园的问题？不是。我们自己修好了，现在用水少了三分之一。
+o 我们这栋楼扔的东西太多了。你有什么主意吗？
+
+u process | 被, 由, 正在 | The passive uses 被, but Chinese often leaves it out: 桥正在重建. Made by hand is 手工制作. It is assumed is 人们认为. First, then, finally: 先, 然后, 最后.
+w 过程; 步骤; 研究; 发展; 结果; 影响; 生产; 检验; 改进; 一步一步地
+s 这 座 桥 正在 重建。 | 正在 | 已经, 刚才 | Going on right now is 正在.
+s 结果 还 没 公布。 | 还 | 都, 就 | Not yet is 还没.
+s 这 种 药 必须 先 经过 检验。 | 先 | 后, 再 | First is 先.
+s 人们 认为 价格 会 上涨。 | 上涨 | 下降, 改进 | To rise is 上涨.
+s 这 种 酒 是 手工 制作 的。 | 手工 | 机器, 手机 | By hand is 手工.
+s 对 此 什么 也 做 不 了。 | 也 | 就, 还 | Nothing at all is 什么也 ... 不.
+r 咖啡在被喝掉之前，走过了很长的路。果实要用手采摘，因为它们不会同时成熟。然后，咖啡豆要清洗，在阳光下晒最多两个星期，再进行挑选。运输以后才烘焙，因为烘焙过的咖啡几个星期就会失去香味。据估计，一杯咖啡就需要一百多粒豆子。种咖啡的农民只能得到其中很小的一部分钱。
+h 剧院已经关了一年了。我听说要拆掉。不，正在翻修。本来春天就该完工，但是在墙里发现了石棉。所以在清除以前什么也做不了？
+o 请向大家说明一下您的流程是怎么进行的。
+
+u regret | 要是 … 就好了 | If only is 要是 ... 就好了. I should have is 我本来应该. If I had known is 要是我早知道, with 早. As if is 好像 ... 似的.
+w 后悔; 后果; 机遇; 过错; 有罪的; 避免; 意识到; 道歉; 原谅; 事后看来
+s 要是 我 早 知道， 就 早 点儿 来 了。 | 早 | 晚, 刚 | If I had known is 要是我早知道.
+s 我 本来 应该 先 问 你。 | 本来 | 后来, 将来 | Should have is 本来应该.
+s 你 本来 可以 告诉 我 的。 | 可以 | 必须, 不用 | Could have is 本来可以.
+s 他 表现 得 好像 什么 都 没 发生 过。 | 好像 | 可是, 因为 | As if is 好像.
+s 要是 我 更 有 耐心 就 好 了。 | 好 | 对, 行 | If only is 要是 ... 就好了.
+s 没有 你 的 帮助， 我 不 可能 做到。 | 做到 | 看到, 想到 | To manage is 做到.
+r 二十年来，亨里克一直带着一封从未寄出的信。在信里，他向哥哥道歉。他常常想，要是他们没有为父亲的房子吵架，就能一起看着孩子们长大。他终于按响门铃的时候，一个年轻女人开了门。她看着他，好像一直在等他。“您一定是我叔叔，”她说，“他总说您会来的。”
+h 我们现在本来可以在海边的。我知道，我应该定两个闹钟。这不全是你的错，我也可以看一下票的。不过，要是赶上了那班飞机，我们就不会认识那两个音乐家了。
+o 有没有哪个决定，换成今天你会做得不一样？
+
+u argue | 即使, 不但 … 而且, 只要 | Even if is 即使 ... 也. Not only ... but also is 不但 ... 而且. Provided that is 只要 ... 就. Nevertheless is 尽管如此.
+w 论点; 主张; 证据; 反对意见; 矛盾; 妥协; 强调; 怀疑; 尽管如此; 只要
+s 即使 那 是 真 的， 也 改变 不 了 什么。 | 即使 | 因为, 只要 | Even if is 即使.
+s 我 怀疑 这 能不能 解决 问题。 | 怀疑 | 相信, 强调 | To doubt is 怀疑.
+s 它 不但 更 便宜， 而且 更 安全。 | 而且 | 但是, 所以 | The pair is 不但 ... 而且.
+s 没有 证据 表明 这 有 效。 | 证据 | 妥协, 矛盾 | Proof is 证据.
+s 只要 大家 付 得 一样 多， 我们 就 能 达成 一致。 | 只要 | 虽然, 即使 | Provided that is 只要.
+s 这 项 研究 很 新， 尽管如此， 已经 有 人 批评 它 了。 | 尽管如此 | 因此, 只要 | Nevertheless is 尽管如此.
+r 四天工作制的支持者认为，休息好的人工作得更好，几项试验似乎证明了这一点：生产率没有变化，病假减少了三分之一。批评者反驳说，这些试验大多是在办公室里做的。护士不会因为星期五放假，就能更快地照顾病人。这没错，但这是多招护士的理由，而不是反对缩短工作周的理由。不过，谁要是保证这种改变不花一分钱，谁就没有说出全部真相。
+h 你说旅游业在毁掉老城。我说的是没有管理的旅游业在毁掉它。可是没有游客，一半的餐馆都要关门。我不否认。我怀疑的是，我们是不是每天需要一万人。那你有什么建议？设一个上限，只要先问过居民。
+o 我认为住在农村比住在城市好。你反对吗？
+
+u negotiate | Formal proposals | 我建议 opens a suggestion. As soon as is 一 ... 就. Given is 鉴于. Refusals are soft: 这个有点儿困难, this is a little difficult, often means no.
+w 会议; 提议; 截止日期; 合同; 预算; 协议; 谈判; 推迟; 建议; 一……就
+s 我 建议 推迟 会议。 | 推迟 | 提前, 参加 | To postpone is 推迟.
+s 合同 一 签， 我们 就 可以 开始。 | 就 | 才, 还 | As soon as is 一 ... 就.
+s 在 这些 条件 下， 我们 无法 接受 这个 价格。 | 下 | 上, 里 | Under conditions is 在 ... 下.
+s 我们 可以 回 到 第一 点 吗？ | 第一 | 一个, 一点 | The first is 第一.
+s 如果 您 能 把 数据 发给 我们， 会 很 有 帮助。 | 把 | 被, 让 | 把 moves the thing before the verb.
+s 鉴于 时间 很 短， 我们 需要 更 多 人手。 | 鉴于 | 关于, 至于 | Given is 鉴于.
+r 出席者：奥卡福女士、林德先生、佐藤女士。林德先生报告说，供应商无法按约定日期交货，要求延长四周。佐藤女士指出，那样客户就有权要求退款。会议同意由奥卡福女士在十日前就分批交货进行谈判。如果供应商拒绝，将联系另一家公司。预算问题推迟到下次会议讨论。
+h 你们的报价很有吸引力，但是超出了我们的预算。你们能出多少？少百分之十。如果你们订两年而不是一年，也许可以。我得跟上司商量一下。星期五以前给您答复。
+o 您看过我们的报价了吗？
+
+u society | 不是 … 而是, 无论 | Not this but that is 不是 ... 而是. Whoever is 谁 ... 谁 or 无论谁. More and more is 越来越. Regardless of is 无论 ... 都.
+w 一代人; 传统; 偏见; 平等; 志愿者; 少数群体; 属于; 融入; 尊重; 越来越
+s 越来越 多 的 人 独自 生活。 | 越来越 | 越快, 更加是 | More and more is 越来越.
+s 父母 移民 过 的 人 往往 会 说 两 种 语言。 | 往往 | 从来, 刚刚 | Often, as a tendency, is 往往.
+s 缺少 的 不是 钱， 而是 时间。 | 而是 | 还是, 可是 | The pair is 不是 ... 而是.
+s 无论 谁 搬 到 这里， 都 应该 学 语言。 | 都 | 才, 就 | After 无论 comes 都.
+s 我 年纪 越 大， 就 越 不 在乎。 | 越 | 更, 最 | The pair is 越 ... 越.
+s 不管 多 大 年纪， 人人 都 可以 参加。 | 不管 | 虽然, 因为 | Regardless of is 不管.
+r 在街尾的那栋楼里，十二位退休老人和三十名学生住在一起。房租很低，但有一个条件：每个学生每月要陪老人三十个小时。有人做饭，有人教他们用手机，有一个只是下棋。原本是为了解决住房紧张，后来却变成了另外一回事。“我以为是我在帮他们，”尤素福说，他的祖父母住在四千公里以外，“我用了一年才发现，其实正好相反。”
+h 在家里我们说两种语言，先想到哪种就说哪种。孩子不会弄混吗？以前人们这么认为，但是研究证明正好相反。我父母不再跟我说他们的语言，因为老师建议他们这样做。真可惜。是啊，现在我在夜校学。
+o 有时候我觉得年轻人和老人活在两个世界里。你不这么觉得吗？
+
+u technology | 不知不觉, 刚 … 就 | Without anyone noticing is 在没人察觉的情况下. Hardly ... when is 刚 ... 就. Worth doing is 值得. To rely on is 依赖.
+w 设备; 数据; 隐私; 人工智能; 发明; 进步; 取代; 依赖; 储存; 所谓的
+s 到 2050 年， 大部分 汽车 将 被 取代。 | 被 | 把, 给 | 被 makes the passive.
+s 数据 在 没 人 察觉 的 情况 下 被 储存。 | 情况 | 时候, 条件是 | Under circumstances is 在 ... 情况下.
+s 小 字 部分 值得 一 读。 | 值得 | 觉得, 记得 | Worth doing is 值得.
+s 我 刚 买 了 手机， 新款 就 出来 了。 | 刚 | 才能, 还 | Only just is 刚.
+s 我们 依赖 自己 并 不 了解 的 机器。 | 依赖 | 取代, 储存 | To rely on is 依赖.
+s 问题 不是 会不会 发生， 而是 什么 时候 发生。 | 而是 | 还是, 就是 | The pair is 不是 ... 而是.
+r 这个程序看过两百万张X光片，比任何医生一辈子看的都多。在测试中，它发现的肿瘤比专家还多。但是医院决定只把它当作第二意见。原因是一个尴尬的发现：在一些病例中，程序认出的根本不是疾病，而是X光机的型号，而那种机器恰好用于重病患者。它是对的，理由却是错的。你可以问医生为什么。机器却回答不了。
+h 我的冰箱刚才告诉我，我牛奶喝得太多了。你开玩笑吧。没有，它把我买的东西都存下来，发给厂家。你同意了吗？看来是的，在条款的第四十一页。要是我，就把插头拔了。那牛奶就坏了。
+o 我认为应该让出错更少的机器来决定。你反对吗？
+
+u nuance | 据说, 恐怕, 未必 | 据说 passes on what you cannot vouch for. 也许 and 恐怕 soften a claim. 未必 is not necessarily. 可以说 lets you speak without promising.
+w 概念; 趋势; 大约; 据称; 暗示; 提出; 相当大的; 含糊的; 在某种程度上; 据我所知
+s 据说 她 已经 离开 了 这个 国家。 | 据说 | 说服, 小说 | It is said is 据说.
+s 也许 是 这样， 但 这 证明 不 了 什么。 | 也许 | 必须, 根本 | Perhaps is 也许.
+s 人们 可能 会 有 一 种 印象： 谁 也 没 被 问 过。 | 印象 | 影响, 现象 | Impression is 印象.
+s 这些 数字 应 谨慎 对待。 | 谨慎 | 随便, 热情 | With caution is 谨慎.
+s 她 似乎 忽略 了 什么。 | 似乎 | 一定, 必须 | It seems is 似乎.
+s 他 未必 会 同意。 | 未必 | 一定, 已经 | Not necessarily is 未必.
+r 部长宣布，目前尚未作出任何决定。熟悉部里语言的人都竖起了耳朵。尚未作出决定，并不意味着没有计划，而是意味着现在还不能谈论这个计划。据说，反对党几个星期前就拿到了草案。发言人拒绝评论，而众所周知，这本身也是一种评论。
+h 这么说，项目失败了？我不会这么说。那您会怎么说？可以说，它没有完全达到预期。差多少？差得相当多。所以还是失败了。咱们私下说，是的。
+o 听说你的项目失败了。是真的吗？
+
+u academic | Formal written style | Papers use short written words: 本文 this paper, 即 that is, 与 with, 并 and. It cannot be concluded is 不能得出结论. With regard to is 关于. Neither ... nor is 既未 ... 也未.
+w 假设; 论文; 方法; 样本; 相关性; 原因; 调查; 反驳; 显著的; 考虑到
+s 本 研究 探讨 睡眠 如何 影响 记忆。 | 如何 | 是否, 为何 | How, in writing, is 如何.
+s 由此 不 能 得出 一 个 导致 另 一 个 的 结论。 | 结论 | 样本, 假设 | Conclusion is 结论.
+s 关于 方法， 有 两 点 异议。 | 关于 | 由于, 对于是 | With regard to is 关于.
+s 该 假设 既 未 得到 证实， 也 未 被 推翻。 | 也 | 就, 却 | Neither ... nor is 既未 ... 也未.
+s 如 前 所 述， 样本 较 小。 | 述 | 说, 看 | As mentioned is 如前所述.
+s 结果 与 早期 的 发现 一致。 | 与 | 比, 对 | With, in writing, is 与.
+r 鹳多的地区，出生的孩子也多。正如一篇常被引用的论文半开玩笑地指出的那样，这种相关性在统计上是显著的。当然，鹳并不会送来婴儿。面积大的农村地区两样都多：鸟巢多，人也多。这个例子之所以有用，是因为它的错误一目了然。一旦话题变成饮食、教育或屏幕，同样的错误就很容易被忽略，尤其是当结果证实了我们本来就相信的事情时。
+h 您的样本是二十四名学生。这不是太少了吗？是少，我在讨论部分也这么写了。那标题为什么说得那么笼统？标题是期刊的主意。我的标题后面有个问号。
+o 您的样本比较小。您怎么为您的结论辩护？
+
+u politics | 被指责, 要求, 无论怎么 | Is accused of is 被指责. To demand that is 要求. However you look at it is 无论怎么看. If it had been passed is 假如 ... 通过了.
+w 选举; 政府; 法律; 税; 多数; 反对派; 投票; 废除; 要求; 为了……的利益
+s 假如 这 项 法律 通过 了， 成千上万 的 人 就 会 失去 家园。 | 假如 | 虽然, 因为 | If, in writing, is 假如.
+s 政府 被 指责 忽视 了 警告。 | 被 | 把, 让我 | 被 makes the passive: is accused.
+s 无论 怎么 看， 总 得 有 人 付钱。 | 怎么 | 什么, 哪儿 | However you look at it is 无论怎么看.
+s 他们 要求 废除 这 项 税。 | 废除 | 增加, 通过 | To abolish is 废除.
+s 该 党 之所以 获胜， 主要 是 因为 年轻 选民。 | 因为 | 所以, 但是 | The pair is 之所以 ... 是因为.
+s 承诺 能否 兑现， 还 有待 观察。 | 能否 | 只能, 不能 | Whether it can be is 能否.
+r 市议会每星期二下午三点开会，而那时候大多数受其决定影响的人都在上班。多年来，会议厅里一直放着一把空椅子，那是前任市长开的一个玩笑：这是市民的位子。去年，一位面包师坐了上去，要求发言。由于没有规定禁止这样做，他得到了允许。从那以后，那把椅子每个星期二都有人坐，会议长了一个小时，有两项决定被撤销。搬走椅子的动议以一票之差被否决。
+h 投票率是三十年来最低的。今晚无论谁赢，都只是由四分之一的公民选出来的。这不是怀疑结果的理由。结果我不怀疑。热情，我怀疑。
+o 要是让每个人都发言，我们永远也开不完会。说服我吧。
+
+u idioms | Fixed expressions | Many idioms have four characters and are learned whole. 拐弯抹角 is to beat about the bush, 说曹操，曹操到 is speak of the devil, 小题大做 is to make a fuss about nothing.
+w 惯用语; 俚语; 笑话; 误会; 字面上; 比喻地; 逗; 夸张; 打破沉默; 由你决定
+s 这 事 迟早 会 让 人 知道。 | 迟早 | 早上, 迟到 | Sooner or later is 迟早.
+s 我 等 得 不耐烦 了。 | 不耐烦 | 不客气, 不得了 | To be fed up is 不耐烦.
+s 别 拐弯抹角， 告诉 我 真相。 | 拐弯抹角 | 小题大做, 一言为定 | To beat about the bush is 拐弯抹角.
+s 他 又 侥幸 逃脱 了。 | 侥幸 | 不幸, 辛苦 | By sheer luck is 侥幸.
+s 这 事 不 值得 小题大做。 | 小题大做 | 拐弯抹角, 半途而废 | To make a fuss about nothing is 小题大做.
+s 说 曹操， 曹操 就 到！ | 曹操 | 魔鬼, 老虎 | Chinese speaks of Cao Cao, a famous general.
+r 我刚搬来的时候，已经通过了所有能考的考试。第一个星期，同事说我“吃醋”了，我还低头看了看盘子。课本教的是人们写的语言。没有人告诉你，“吃了吗”不是在问吃饭，而“有意思”也可能是“糟透了”的意思。我列了一张单子，记下那些话里有话的句子。一年以后有三百句。两年以后，我已经注意不到它们了。我想，那才是真正的考试。
+h 聚会怎么样？这么说吧，沉默很快就打破了：马雷克把蛋糕弄掉了。不会吧！掉在谁身上？老板身上。然后呢？他笑得眼泪都出来了。然后从地上捡了最大的一块。
+o 你认识这儿的人吗？还是你也躲在吃的旁边？
+
+u formal | Official letters | Letters open with 尊敬的 and close with 此致敬礼. Fixed forms are 特此, 谨, 敬请. Your company is 贵公司. Should you have questions is 如有疑问.
+w 申请; 投诉信; 附件; 义务; 条例; 申请人; 通知; 确认收到; 驳回; 根据
+s 特此 确认 已 收到 您 的 来信。 | 特此 | 特别, 因此 | Hereby is 特此.
+s 我们 遗憾 地 通知 您， 您 的 申请 未 获 批准。 | 遗憾 | 高兴, 荣幸 | With regret is 遗憾地.
+s 如 有 需要， 请 随时 与 我 联系。 | 随时 | 及时, 同时 | At any time is 随时.
+s 如 能 尽快 答复， 我 将 不胜 感激。 | 感激 | 感动, 抱歉 | Grateful is 感激.
+s 文件 须 在 三月 一日 前 提交。 | 前 | 后, 里 | Before is 前, after the date.
+s 如 有 疑问， 请 致电 我们。 | 疑问 | 回答, 问好 | A question or doubt is 疑问.
+r 尊敬的先生、女士：贵局于五月四日作出决定，驳回了我的停车许可申请。本人特此提出异议。贵局给出的理由是我的住址不在该区域内。然而，根据贵局网站上的地图，一号至三十号均在区域之内，而我住在二十八号。随信附上地图和租房合同的复印件。敬请重新审查该决定，并书面确认收到此信。此致敬礼！克拉拉·莫罗
+h 您的申请不完整。缺什么？表格十二B。没有人跟我说过这张表格。三号的信里写了。我没有收到那封信。所以我们又给您寄了一封。什么时候？后天。
+o 您的申请被驳回了。是关于什么的？
+
+u arts | Judging a work | What is remarkable is 令人印象深刻的是. Far from is 远非. To succeed in is 成功地. Hardly any other is 很少有 ... 这样.
+w 展览; 小说; 情节; 作者; 观众; 舞台; 诠释; 感人的; 独创的; 肤浅的
+s 很 少 有 小说 这样 打动 我。 | 打动 | 打扰, 打开 | To move someone is 打动.
+s 这 部 电影 令人 印象 深刻 的 是 它 的 安静。 | 令人 | 别人, 让步 | It makes one is 令人.
+s 这 部 戏 的 故事 发生 在 战争 时期 的 一 家 酒店 里。 | 发生 | 发现, 发表 | To take place is 发生.
+s 后半部分 远非 无聊， 而是 十分 精彩。 | 远非 | 除非, 并且 | Far from is 远非.
+s 作者 成功 地 让 我们 嘲笑 自己。 | 地 | 的, 得 | How something is done takes 地.
+s 谁 有 错， 由 观众 来 决定。 | 由 | 被, 把 | Who gets to decide takes 由.
+r 在这部电影里，九十分钟几乎什么都没有发生：一对老夫妇在清空一座房子。他们拿起的每一件东西都得到几秒钟的时间，一个杯子，一张成绩单，一把再也打不开任何锁的钥匙。导演相信我们能从两个人没有说出口的话里，拼出一个失踪孩子的故事。有些人会觉得无聊。愿意看下去的人，会走出电影院，给一个很久没有说话的人打电话。有一个缺点不必隐瞒：音乐总在解释画面早已说过的东西。
+h 我没看懂结尾。我喜欢的就是这一点。那窗边的男人是谁？也许谁也不是，也许是正在看的我们。这太牵强了。那为什么就在那一刻，我们座位上方的灯亮了？
+o 我还说不出话来。你觉得结尾怎么样？
+
+u register | Reading between the lines | 恕我直言 announces a disagreement. 说得好听点 warns that it was worse. 倒是 often hides a but. 您真行 can be praise or the opposite: only the tone tells.
+w 反语; 讽刺; 轻描淡写; 委婉语; 言外之意; 居高临下的; 直截了当地; 影射; 含糊其辞; 半开玩笑地
+s 恕 我 直言， 这 是 胡说。 | 直言 | 发言, 留言 | To speak plainly is 直言.
+s 这 我 可 不 好 说。 | 可 | 也许, 都 | 可 adds weight: I really could not say.
+s 说 得 好听 点儿， 他 不 太 高兴。 | 好听 | 难听, 好看 | To put it mildly is 说得好听点儿.
+s 这 倒是 不错， 可 谁 来 付钱？ | 倒是 | 还是, 总是 | 倒是 admits a point before a but.
+s 这 次 您 可 真是 超水平 发挥 了。 | 真是 | 不是, 还是 | Really, here with irony, is 真是.
+s 我 不 是 要 批评， 不过 屋顶 不 见 了。 | 不过 | 所以, 因为 | But is 不过.
+r 在我们公司，从来没有人受批评。一事无成的人“一直很努力”，爱喝酒的人“因随和而受欢迎”，爱吵架的人“善于表达自己的意见”。推荐信的语言客气得成了密码，而像所有密码一样，它早就被破解了。于是，真正的表扬变得不可能。最近我写一位同事，只写了一句“她很优秀”，人事部就打电话来问，她到底做了什么。
+h 这顶帽子真有勇气。有勇气？大多数人会先问问别人。我问了。那个人就让你这样出门了？那个人是你，上个星期。那我当时一定很有礼貌。
+o 这顶帽子真有勇气。是你自己选的吗？
+
+u rhetoric | Figures that persuade | A question can make a point: 自由有什么用? Pairs carry weight: 不是因为容易，而是因为正确. Granted is 诚然 ... 但是. Four-character phrases sound weighty.
+w 修辞; 隐喻; 前提; 谬误; 可信度; 打动人心; 诉诸; 承认; 有说服力的; 可以说
+s 对 没有 饭 吃 的 人 来说， 自由 有 什么 用？ | 用 | 事, 钱 | What use is is 有什么用.
+s 不是 因为 容易， 而是 因为 正确。 | 正确 | 困难, 简单 | Right is 正确.
+s 诚然， 计划 有 缺点， 但 什么 都 不 做 的 缺点 更 多。 | 诚然 | 忽然, 当然不 | Granted is 诚然.
+s 论证 的 成败 取决于 它 的 前提。 | 前提 | 隐喻, 谬误 | Premise is 前提.
+s 谁 说 了 这 句 话， 谁 就 得 说 出 下文。 | 就 | 才, 还 | Whoever ... must is 谁 ... 谁就得.
+s 从来 没有 这么 少 的 人 拥有 过 这么 多。 | 拥有 | 失去, 具体 | To own is 拥有.
+r 没有什么比例子更能说服人，也没有什么比例子更能骗人。谁想证明抽烟无害，只需要介绍一下自己的爷爷：九十四岁，每天两包。爷爷是真的，他的咳嗽也很可爱，而站在对面的只有统计数字，从来没有人给统计数字让过座。好的演讲者知道这一点，于是给统计数字一张脸。诚实的演讲者还会补充，对面有多少张脸。遗憾的是，后一种人受到的邀请要少得多。
+h 你用“感谢各位光临”开头。大家都这样。正因为这样。用一句他们明天还应该记得的话开头。那感谢呢？放在最后，等他们高兴你讲完了的时候。要是我忘词了呢？停顿一下。观众会以为那是深刻。
+o 开始吧。你有三十秒来说服我。
+
+u law | The language of law | Legal Chinese is short and fixed: 不知法不免责, 未经证明 ... 不得. Unless is 除非. Is presumed is 推定. Lawful is 合法, just is 公正.
+w 正义; 判决; 证词; 良心; 两难; 先例; 起诉; 辩解; 对……负责; 不顾
+s 不 懂 法 不 能 成为 借口。 | 借口 | 证词, 判决 | Excuse is 借口.
+s 被告 在 被 证明 有罪 之前 应 视为 无罪。 | 之前 | 之后, 之中 | Before is 之前.
+s 假如 他 当时 保持 沉默， 他 就 会 被 判 无罪。 | 沉默 | 冷静, 微笑 | Silence is 沉默.
+s 目的 不 能 证明 手段 正当。 | 手段 | 目标, 判决 | The means is 手段.
+s 除非 房东 能 证明 相反 情况， 否则 须 承担 损失。 | 除非 | 只要, 因为 | Unless is 除非.
+s 合法 的 不 一定 是 公正 的。 | 一定 | 应该, 可以 | Not necessarily is 不一定.
+r 一个摆渡人拒绝送一名乘客过河，因为他认出了那个人：多年前，此人出卖了他的父亲。最近的桥离这里有两个小时的路，而在对岸，乘客的妻子正在生孩子。法律规定，摆渡人必须载送任何付钱的人。在考试中，几乎所有学生都判乘客有理，这没有错。然后教授问第二个问题：如果当时坐在船里的是你，你会怎么做？他说，三十年来，从来没有人能很快回答。
+h 您说您清楚地看见了被告。是的。在夜里，隔着四十米？那儿有路灯。那盏路灯从八月起就坏了。那就是有月亮。根据日历，那天是新月。那我的记性一定特别好。
+o 为了帮助别人，可以违反法律吗？
+
+u literature | Literary Chinese | Stories leave out what the reader can guess and use 着, 仿佛 and 似的 for pictures. No sooner ... than is 刚一 ... 便. Nothing but is 只有. 便 is the literary 就.
+w 叙述者; 诗节; 韵律; 典故; 忧伤; 黄昏; 唤起; 褪色; 转瞬即逝的; 仿佛
+s 房子 在 等待， 至少 她 这样 觉得。 | 至少 | 至于, 最多 | At least is 至少.
+s 雪 刚 落下， 便 化 了。 | 便 | 才, 却 | The literary 就 is 便.
+s 他 谈起 战争， 就 像 别人 谈起 天气。 | 像 | 比, 当 | Like is 像.
+s 剩下 的 只有 雨 的 气味。 | 只有 | 还有, 没有 | Nothing but is 只有.
+s 她 知道 一切 都 结束 了， 却 说 不 出 为什么。 | 却 | 就, 才 | Yet is 却, after the subject.
+s 逝去 的 不是 时间， 而是 我们。 | 而是 | 还是, 只是 | The pair is 不是 ... 而是.
+r 傍晚，街上空无一人的时候，钟表匠给他的钟上弦，一共四十一只，没有两只时间一样。顾客们以为他马虎。其实，每只钟都是某个没有回来取的人留下的，他按照记忆中那个人的样子，让钟停下，走慢，或者往前跑：急性子的寡妇，总是迟到的男孩。只有一只钟是准的。它面朝墙挂着，有人问起，他就说，那是一位还没有来的顾客的。
+h 第一句话您写了多久？四年。整本书呢？三个月。第一句话有什么问题？没有问题。只是它后面还没有书。
+o 你读了我的故事。那只面朝墙的钟是谁的？
+
+u science | Precision and doubt | It turned out is 事实证明 or 结果. The more is 越 ... 越. Were it otherwise is 否则. It is precisely is 正是. Not ... until is 直到 ... 才.
+w 不确定性; 现象; 理论; 实验; 误差范围; 共识; 证实; 相矛盾; 违反直觉的; 就……而言
+s 没有 证据 并 不 等于 证明 没有。 | 等于 | 关于, 属于 | To equal is 等于.
+s 这个 理论 很 优美， 但 同样 难以 检验。 | 难以 | 可以, 所以 | Hard to is 难以.
+s 若 非 如此， 行星 就 不 会 留 在 轨道 上。 | 若 | 虽, 因 | If, in writing, is 若.
+s 测量 得 越 精确， 就 越 不 确定。 | 越 | 更, 很 | The pair is 越 ... 越.
+s 长期 以来 被 认为 确定 的 事， 结果 是 错 的。 | 结果 | 如果, 因果 | It turned out is 结果.
+s 让 我们 感兴趣 的 正是 例外。 | 正是 | 还是, 不是 | It is precisely is 正是.
+r 失败实验博物馆恐怕得是世界上最大的建筑。门口会挂着一句话：这里没有一件东西是白费的。因为只发表成功的人，等于罚我们其他人把每次失败都重来一遍。然而事情正是如此，因为几乎没有期刊愿意刊登这样的结果：没有成功。于是，同一条死胡同被十个实验室同时走进去，每一个都以为只有自己。在科学中，怀疑的名声很好。它缺的是一个地址。
+h 您什么时候知道自己是对的？现在还不知道。可是您得了奖。那个奖是给问题的。要是明天有人推翻了您呢？那我希望他们请我去参加庆祝会。
+o 我听过很多理论。您的好在哪里？
+
+u wisdom | Say it like a proverb | Proverbs are short and balanced: 入乡随俗, enter the village and follow its customs. Strange as it may sound is 说来奇怪. One small character more or less changes the rhythm.
+w 谚语; 智慧; 习俗; 遗产; 身份认同; 故乡; 传给后代; 保存; 扎根; 自古以来
+s 每 种 语言 看 世界 的 方式 都 有 一点 不同。 | 方式 | 方向, 地方 | Way is 方式.
+s 说来 奇怪， 我 用 两 种 语言 做梦。 | 用 | 在, 从 | With, for a tool, is 用.
+s 人 可以 离开 村子， 村子 却 不 会 离开 人。 | 却 | 才, 就 | Yet is 却, after the subject.
+s 没有 写 下来 的， 很 容易 丢失。 | 容易 | 难, 可能 | Easily is 容易.
+s 能 跟 大家 一起 笑 的 人， 不 是 外人。 | 外人 | 家人, 朋友 | Outsider is 外人.
+s 旅程 并 没有 在 这里 结束， 只是 变 得 更 安静 了。 | 结束 | 开始, 继续 | To end is 结束.
+r 有些词不善于旅行。有一个词说的是从树叶间洒下来的光，另一个词说的是对从未去过的地方的思念。收集者喜欢把它们列出来，证明每个民族的感受都不一样。我相信正好相反。听到解释的人都会点头：那种感觉他早就熟悉，只是一直缺一个把手来抓住它。所以，学一门语言并不是搬到另一个世界，而是在自己的家里找到一个房间，它的门你一直以为是墙。
+h 我奶奶是山谷里最后一个说那种语言的人。你给她录音了吗？录了三年。她说了些什么？多半是菜谱，还有骂人的话。你学到了什么？人只有用自己小时候说的语言，才能骂得痛快。
+o 你的语言里有没有一个词，是你在别的语言里都找不到的？
+
+m desk | 早上好！请问您叫什么名字？
+m clothes | 您好！您想买什么？
+m hotel | 晚上好！您预订了吗？
+m emergency | 急救中心，发生了什么事？
+m office | 早上好！您预约了吗？
+m class | 欢迎来上课！你学什么？
+m story | 现在是夜里。你一个人在城里，看见一扇开着的门。你怎么办？
+m free | 你好！今天过得怎么样？
+m phone | 客服中心，早上好。请问有什么可以帮您？
+m meeting | 大家都到了。您先开始吗？

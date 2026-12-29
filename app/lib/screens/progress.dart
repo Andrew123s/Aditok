@@ -82,7 +82,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
             const SubHeading('Still loose'),
             for (final name in data.weak) Text(name, style: text.titleMedium),
           ],
-          const SubHeading('Your road to A1'),
+          SubHeading('Your road through ${data.level}'),
           ProgressLine(
             done: data.lessonsDone,
             total: data.lessonsTotal,

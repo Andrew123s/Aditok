@@ -1,11 +1,14 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../engine/packs.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'nav.dart';
 import 'placement.dart';
+import 'voice.dart';
 
 String greeting(DateTime now) => switch (now.hour) {
   >= 4 && < 12 => 'Good morning',
@@ -33,6 +36,7 @@ class _HomeScreenState extends State<HomeScreen> {
       final p = Palette.of(context);
       final nav = Nav.of(context), wide = nav.wide;
       final prefs = widget.session.preferences, today = data.today;
+      final study = Speaking.of(context);
       return AreaPage(
         headline: (size) => Headline(
           '${greeting(DateTime.now())}, ${widget.session.name}. Ready to ',
@@ -89,19 +93,28 @@ class _HomeScreenState extends State<HomeScreen> {
             IconRow(
               tile: IconTile(Icons.mic_none_rounded, color: p.rose),
               title: 'Talk to Mara',
-              detail: 'Choose a scene and speak German',
+              detail: 'Choose a scene and speak ${study.name}',
               onTap: () => nav.open(Area.speak),
             ),
+            if (widget.session.voiceMissing)
+              IconRow(
+                tile: IconTile(Icons.record_voice_over_outlined, color: p.lilac),
+                title: "Get Mara's voice",
+                detail:
+                    '${megabytes(voicePackOf(study.code).bytes)}, once. '
+                    '${widget.session.can.speaks ? 'Until then your phone reads aloud' : 'Until then the lessons are silent'}',
+                onTap: () => nav.show(VoiceScreen(session: widget.session)),
+              ),
             if (data.lessonsDone == 0)
               IconRow(
                 tile: IconTile(Icons.signpost_outlined, color: p.lilac),
-                title: 'Know some German already?',
+                title: 'Know some ${study.name} already?',
                 detail: 'Find the unit to start with',
                 onTap: () => nav.show(PlacementScreen(session: widget.session)),
               ),
           ]),
           const SizedBox(height: 26),
-          Text('Your German so far', style: display(22, color: p.ink)),
+          Text('Your ${study.name} ${data.level} so far', style: display(22, color: p.ink)),
           const SizedBox(height: 12),
           ProgressLine(
             done: data.lessonsDone,
@@ -176,7 +189,9 @@ class _HomeScreenState extends State<HomeScreen> {
       lines = [
         Text('Every lesson finished', style: display(wide ? 52 : 36, color: Palette.cream)),
         const SizedBox(height: 10),
-        const Text('More lessons are being written. You can repeat any of these.'),
+        const Text(
+          'That is the whole course. You can repeat any lesson, or learn another language.',
+        ),
         const SizedBox(height: 16),
         button('Choose a lesson', () => nav.open(Area.learn)),
       ];

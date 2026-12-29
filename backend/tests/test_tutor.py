@@ -41,7 +41,7 @@ class Models:
             return httpx.Response(429, headers={"retry-after": "600"})
         text = str(body["messages"][-1]["content"])
         reply = {
-            "talk": {"german": "Schön! Wie heißt er?", "english": "Nice! What is his name?"}
+            "talk": {"target": "Schön! Wie heißt er?", "meaning": "Nice! What is his name?"}
             | {"goal_reached": "Tom" in text},
             "correct": {
                 "sentences": [
@@ -57,20 +57,20 @@ class Models:
                     }
                 ]
             },
-            "help": {"german": "Mein Bruder …", "english": "My brother …"},
+            "help": {"target": "Mein Bruder …", "meaning": "My brother …"},
             "report": {
                 "went_well": "You named your brother.",
                 "next_step": "Practise einen.",
                 "goal_reached": True,
-                "words": [{"german": "die Schwester", "english": "sister"}],
+                "words": [{"target": "die Schwester", "meaning": "sister"}],
                 "facts": ["Has a brother called Tom"],
             },
             "writing": dict.fromkeys(COMMENTS, "Fine."),
             "review": dict.fromkeys(COMMENTS, True) | {"tone": False},
             "photo": {
-                "words": [{"german": "der Hund", "english": "dog"}],
+                "words": [{"target": "der Hund", "meaning": "dog"}],
                 "sentence": "Der Hund ist groß.",
-                "sentence_english": "The dog is big.",
+                "sentence_meaning": "The dog is big.",
             },
         }[task]
         message = {"choices": [{"message": {"content": json.dumps(reply)}}]}
@@ -114,9 +114,10 @@ def weak(learner):
 
 def test_a_spoken_mistake_is_corrected_and_reaches_the_learning_record(learner, talk):
     turn = talk().json()
-    assert (turn["heard"], turn["german"]) == ("Ich habe ein Bruder.", "Schön! Wie heißt er?")
+    assert (turn["heard"], turn["target"]) == ("Ich habe ein Bruder.", "Schön! Wie heißt er?")
     found = check(learner, turn)["corrections"]
     assert "".join(p["text"] for p in found[0]["parts"]) == "Ich habe einen Bruder."
+    assert not found[0]["doubt"]
     assert [p for p in found[0]["parts"] if "was" in p] == [{"text": "einen", "was": "ein"}]
     assert weak(learner) == ["Einen, eine or ein after haben"]
     # The next conversation is told about it.
@@ -146,9 +147,23 @@ def test_corrections_are_written_with_sharp_s(learner, talk, models):
     assert found["parts"][1] == {"text": "heißt", "was": "heiße"}
 
 
-def test_a_change_only_two_models_make_is_not_shown(learner, talk, models):
-    models.fixes["openai/gpt-oss-120b"] = lambda s: s
+@pytest.mark.parametrize("model", ["gpt-oss-120b", "gpt-oss-20b"])
+def test_a_change_only_two_models_make_is_shown_as_a_question(learner, talk, models, model):
+    models.fixes[f"openai/{model}"] = lambda s: s
+    (found,) = check(learner, talk().json())["corrections"]
+    assert found["doubt"]
+
+
+def test_a_change_only_one_model_makes_is_not_shown(learner, talk, models):
+    for model in ("openai/gpt-oss-120b", "qwen/qwen3.8-27b"):
+        models.fixes[model] = lambda s: s
     assert check(learner, talk().json()) == {"known": True, "corrections": []}
+
+
+def test_a_third_model_is_not_asked_about_a_sentence_two_left_alone(learner, talk, models):
+    models.fixes = dict.fromkeys(models.fixes, lambda s: s)
+    check(learner, talk().json())
+    assert len([task for task, _, _ in models.asked if task == "correct"]) == 2
 
 
 def test_too_few_models_means_not_known(learner, talk, models):
@@ -214,7 +229,7 @@ def test_history_can_be_switched_off(database, learner, talk):
 
 def test_help_and_other_learners(learner, talk, new_learner):
     path = f"/conversations/{learner.talk}"
-    assert learner.call("POST", f"{path}/help", json={"kind": "starter"}).json()["german"]
+    assert learner.call("POST", f"{path}/help", json={"kind": "starter"}).json()["target"]
     other = new_learner().join()
     assert other.call("POST", f"{path}/help", json={"kind": "starter"}).status_code == 404
     assert other.call("POST", f"{path}/turns", data={"text": "Hallo"}).status_code == 404
@@ -228,7 +243,7 @@ def test_writing_and_photos(learner):
     assert feedback["comments"]["good"] == "Fine."
     assert feedback["comments"]["tone"] == ""  # a second model disagreed
     picture = {"data": {"course_id": learner.course}, "files": {"picture": b"\xff\xd8\xff000"}}
-    assert learner.call("POST", "/photos", **picture).json()["words"][0]["german"] == "der Hund"
+    assert learner.call("POST", "/photos", **picture).json()["words"][0]["target"] == "der Hund"
     picture["files"] = {"picture": b"not a picture"}
     assert learner.call("POST", "/photos", **picture).json()["code"] == "bad_picture"
 

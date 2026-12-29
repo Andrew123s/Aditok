@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../language.dart';
 import '../parts.dart';
 import '../session.dart';
 import '../sound.dart';
@@ -12,6 +13,7 @@ import '../theme.dart';
 import 'corrections.dart';
 import 'nav.dart';
 import 'report.dart';
+import 'words.dart';
 
 enum _Now { starting, mara, ready, listening, thinking, ending }
 
@@ -38,7 +40,10 @@ class _TalkScreenState extends State<TalkScreen> {
   String? _problem, _note;
   Line? _help;
   bool _helped = false, _showTyping = false, _goalReached = false, _ended = false;
-  late bool _english = !_session.preferences.immersion;
+  late bool _meant = !_session.preferences.immersion;
+
+  /// Watches for the end of what the learner says while the hands are free.
+  StreamSubscription<double>? _ear;
 
   // The correction on screen, the turn it belongs to, and whether the next recording repeats it.
   ({Correction correction, String turn, int number})? _fix;
@@ -55,6 +60,7 @@ class _TalkScreenState extends State<TalkScreen> {
 
   @override
   void dispose() {
+    unawaited(_ear?.cancel());
     unawaited(_session.sounds.stop());
     unawaited(_session.sounds.finish());
     // Leaving with the back button also ends the conversation, so it appears in the history.
@@ -94,7 +100,7 @@ class _TalkScreenState extends State<TalkScreen> {
 
   Future<void> _speak(Line line) async {
     _show(() {
-      _before = _mara?.german ?? '';
+      _before = _mara?.target ?? '';
       _mara = line;
       _now = _Now.mara;
     });
@@ -106,12 +112,14 @@ class _TalkScreenState extends State<TalkScreen> {
     if (line == null) return;
     _show(() => _now = _Now.mara);
     try {
-      await _session.say(line.german, slow: slow);
+      await _session.say(line.target, slow: slow);
     } on ApiException catch (error) {
       _show(() => _note = error.message);
     }
     // Something else may have started while she was speaking.
-    if (_now == _Now.mara && identical(line, _mara)) _show(() => _now = _Now.ready);
+    if (_now != _Now.mara || !identical(line, _mara)) return;
+    _show(() => _now = _Now.ready);
+    if (mounted && _session.handsFree && _session.can.hears && !_showTyping) await _mic();
   }
 
   Future<void> _mic() async {
@@ -122,7 +130,8 @@ class _TalkScreenState extends State<TalkScreen> {
       _note = _problem = null;
       _you = '';
       _showTyping = false;
-      if (!_repeating) _fix = null;
+      // Without hands nobody could have closed it yet, so it stays to be read.
+      if (!_repeating && !_session.handsFree) _fix = null;
     });
     bool started;
     try {
@@ -137,10 +146,42 @@ class _TalkScreenState extends State<TalkScreen> {
         _note =
             'Aditok cannot use the microphone. Allow it in the settings of this device, or type.';
       });
+    } else if (_session.handsFree) {
+      _waitForSilence();
     }
   }
 
+  /// Ends the recording when the learner has spoken and then been quiet for a while.
+  void _waitForSilence() {
+    const pause = Duration(milliseconds: 1800), patience = Duration(seconds: 15);
+    final sinceStart = Stopwatch()..start(), sinceVoice = Stopwatch();
+    var quietest = 0.0, voiced = 0;
+    unawaited(_ear?.cancel());
+    _ear = _session.sounds.loudness.listen((level) {
+      if (_now != _Now.listening) return;
+      quietest = math.min(quietest, math.max(level, -60));
+      if (level > quietest + 12) {
+        voiced++;
+        sinceVoice
+          ..reset()
+          ..start();
+      } else if (voiced >= 2 && sinceVoice.elapsed > pause) {
+        unawaited(_ear?.cancel());
+        unawaited(_done());
+      } else if (voiced < 2 && sinceStart.elapsed > patience) {
+        unawaited(_ear?.cancel());
+        unawaited(_session.sounds.finish());
+        _show(() {
+          _now = _Now.ready;
+          _repeating = false;
+          _note = 'I stopped listening. Tap when you want to go on.';
+        });
+      }
+    });
+  }
+
   Future<void> _done() async {
+    unawaited(_ear?.cancel());
     setState(() => _now = _Now.thinking);
     final spoken = await _session.sounds.finish();
     if (spoken == null || spoken.length < const Duration(milliseconds: 400)) {
@@ -216,7 +257,7 @@ class _TalkScreenState extends State<TalkScreen> {
       return;
     }
     if (found == null || when == Corrections.end) return;
-    final shown = found.indexWhere((c) => when == Corrections.immediate || !c.maybe);
+    final shown = found.indexWhere((c) => when == Corrections.immediate || !(c.maybe || c.doubt));
     // A late correction must not cover the next answer.
     if (shown < 0 || _now == _Now.listening || _now == _Now.thinking) return;
     final correction = found[shown];
@@ -359,14 +400,14 @@ class _TalkScreenState extends State<TalkScreen> {
                         if (_before.isNotEmpty && (wide || speaking))
                           Padding(
                             padding: const EdgeInsets.only(bottom: 14, top: 12),
-                            child: Text(_before, locale: german),
+                            child: Spoken(_before),
                           ),
                         Semantics(
                           liveRegion: true,
                           child: DisplayScale(
-                            child: Text(
-                              _mara?.german ?? '…',
-                              locale: german,
+                            child: Readable(
+                              _mara?.target ?? '…',
+                              session: _session,
                               style: display(
                                 wide
                                     ? 40
@@ -378,10 +419,10 @@ class _TalkScreenState extends State<TalkScreen> {
                             ),
                           ),
                         ),
-                        if (_mara != null && _english)
+                        if (_mara != null && _meant)
                           Padding(
                             padding: const EdgeInsets.only(top: 8),
-                            child: Text(_mara!.english, style: const TextStyle(fontSize: 17)),
+                            child: Text(_mara!.meaning, style: const TextStyle(fontSize: 17)),
                           ),
                       ],
                     ),
@@ -398,10 +439,19 @@ class _TalkScreenState extends State<TalkScreen> {
                     Icons.slow_motion_video_rounded,
                     _canRecord ? () => _hear(slow: true) : null,
                   ),
+                  if (_session.can.hears)
+                    _link(
+                      _session.handsFree ? 'Hands free: on' : 'Hands free: off',
+                      Icons.front_hand_outlined,
+                      () async {
+                        await _session.setHandsFree(!_session.handsFree);
+                        _show(() {});
+                      },
+                    ),
                   _link(
-                    _english ? 'Hide English' : 'Show English',
+                    _meant ? 'Hide the meaning' : 'Show the meaning',
                     Icons.translate_rounded,
-                    () => setState(() => _english = !_english),
+                    () => setState(() => _meant = !_meant),
                   ),
                 ],
               ),
@@ -489,7 +539,11 @@ class _TalkScreenState extends State<TalkScreen> {
     _Now.starting => _problem == null ? 'Mara is getting ready' : '',
     _Now.mara => _session.can.speaks ? 'Mara is speaking' : '',
     _Now.listening =>
-      _repeating ? 'Say the sentence again' : 'Listening. Pause as long as you like.',
+      _repeating
+          ? 'Say the sentence again'
+          : _session.handsFree
+          ? 'Listening. I answer when you stop.'
+          : 'Listening. Pause as long as you like.',
     _Now.thinking => 'One moment',
     _Now.ending => 'Writing your report',
     _Now.ready => '',
@@ -517,7 +571,9 @@ class _TalkScreenState extends State<TalkScreen> {
           if (fix != null) ...[
             const SizedBox(height: 4),
             Text(
-              fix.correction.maybe ? 'Did you say this right?' : 'One small thing',
+              fix.correction.maybe || fix.correction.doubt
+                  ? 'Did you say this right?'
+                  : 'One small thing',
               style: strong,
             ),
             const SizedBox(height: 8),
@@ -526,23 +582,15 @@ class _TalkScreenState extends State<TalkScreen> {
             const Text('Start like this, then finish it yourself', style: strong),
             const SizedBox(height: 6),
             DisplayScale(
-              child: Text(
-                help.german,
-                locale: german,
-                style: display(wide ? 40 : 30, color: Palette.onOchre),
-              ),
+              child: Spoken(help.target, style: display(wide ? 40 : 30, color: Palette.onOchre)),
             ),
-            if (_english) ...[const SizedBox(height: 6), Text(help.english)],
+            if (_meant) ...[const SizedBox(height: 6), Text(help.meaning)],
             const SizedBox(height: 6),
             const Text('Need more? Tap Hint again.'),
           ] else if (_you.isNotEmpty) ...[
             const SizedBox(height: 6),
             DisplayScale(
-              child: Text(
-                _you,
-                locale: german,
-                style: display(wide ? 40 : 26, color: Palette.onOchre),
-              ),
+              child: Spoken(_you, style: display(wide ? 40 : 26, color: Palette.onOchre)),
             ),
           ],
         ],
@@ -689,7 +737,11 @@ class _TalkScreenState extends State<TalkScreen> {
           maxLength: 300,
           textInputAction: TextInputAction.send,
           style: TextStyle(color: p.ink),
-          decoration: field(p, 'Write in German').copyWith(filled: true, fillColor: p.card),
+          textDirection: Speaking.of(context).direction,
+          decoration: field(
+            p,
+            'Write in ${Speaking.of(context).name}',
+          ).copyWith(filled: true, fillColor: p.card),
           onSubmitted: (_) => send(),
         ),
         const SizedBox(height: 10),

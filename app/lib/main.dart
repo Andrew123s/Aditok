@@ -1,10 +1,11 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'api.dart';
+import 'check.dart';
+import 'language.dart';
 import 'parts.dart';
 import 'screens/shell.dart';
 import 'screens/start.dart';
@@ -13,25 +14,16 @@ import 'session.dart';
 import 'sound.dart';
 import 'theme.dart';
 
-/// Set with --dart-define=ADITOK_API=https://... to use a server. Without it a phone app holds
-/// everything itself, a packaged desktop app starts its own backend, and development on a computer
-/// uses the backend that runs there.
+/// Set with --dart-define=ADITOK_API=https://... to use a server. Without it the app holds
+/// everything itself, on phones and on computers.
 const _configured = String.fromEnvironment('ADITOK_API');
 
 Session _session() {
   final internet = http.Client();
-  final phone = switch (defaultTargetPlatform) {
-    TargetPlatform.android || TargetPlatform.iOS => true,
-    _ => false,
-  };
-  final here = phone && _configured.isEmpty ? OnDevice(internet) : null;
+  final here = _configured.isEmpty ? OnDevice(internet) : null;
   return Session(
     api: Api(here ?? internet),
-    server:
-        here ??
-        (_configured.isEmpty && BundledServer.exists
-            ? BundledServer(internet)
-            : FixedServer(Uri.parse(_configured.isEmpty ? 'http://localhost:8000' : _configured))),
+    server: here ?? FixedServer(Uri.parse(_configured)),
     tokens: here ?? SecureTokenStore(),
     settings: SharedPreferencesAsync(),
     sounds: DeviceSounds(),
@@ -47,8 +39,12 @@ Future<String?> _zone() async {
   }
 }
 
-void main() {
+void main(List<String> arguments) {
   WidgetsFlutterBinding.ensureInitialized();
+  if (arguments case ['--check', final folder]) {
+    check(folder);
+    return;
+  }
   final session = _session();
   runApp(AditokApp(session: session));
   session.start();
@@ -91,8 +87,11 @@ class AditokApp extends StatelessWidget {
           body: Problem(message: session.problem, retry: session.start),
         ),
         Stage.signedOut => Welcome(session: session),
-        Stage.ready => Shell(session: session),
+        // Another language is a fresh start for every screen.
+        Stage.ready => Shell(key: ValueKey(session.courseId), session: session),
       },
+      builder: (context, child) =>
+          session.stage == Stage.ready ? Speaking(study: session.study, child: child!) : child!,
     ),
   );
 }

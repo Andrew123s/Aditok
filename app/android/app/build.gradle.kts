@@ -9,12 +9,15 @@ plugins {
 
 android {
     namespace = "app.aditok.aditok"
-    compileSdk = flutter.compileSdkVersion
+    // The reminder library asks for this version.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        // The daily reminder counts time with newer Java than old phones have.
+        isCoreLibraryDesugaringEnabled = true
     }
 
     defaultConfig {
@@ -45,11 +48,6 @@ android {
         }
     }
 
-    // Speech models are stored as they are, so their size is known and copying them is quick.
-    androidResources {
-        noCompress += listOf("onnx", "bin", "json", "txt")
-    }
-
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName(if (signing != null) "release" else "debug")
@@ -61,6 +59,10 @@ kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
 
 flutter {
