@@ -1829,3 +1829,107 @@ s Temizlik yapmaktansa yemek yaparım. | yapmaktansa | yapmaktan, yapmak | Rathe
 r Annem bir haftalığına hastaneye gitmek zorunda kalınca bir liste yazdı: pazartesi çamaşır, salı alışveriş, çarşamba banyo ve devamı. Onu buzdolabına yapıştırdı. Bunu başarırız, dedi babam. Pazartesi her şeyi birlikte yıkadı ve o günden beri hepimizin pembe gömlekleri var. Salı günü ablam ucuz diye sekiz kilo patates aldı. Çarşamba günü ben banyoyu tabak beziyle temizledim. Perşembe günü listeye kimse bakmadı. Cuma günü temiz fincan kalmamıştı, kahveyi kâselerden içtik. Cumartesi günü konuştuk. Sonra sabahtan akşama kadar çalıştık ve sonunda her yer toplanmıştı. Pazar günü annem eve geldi. Etrafına baktı ve dedi ki: Güzel olmuş. Sonra koridordaki büyük dolabı açtı. Ona bunu yapmamasını söylemeyi unutmuştuk. Gelecek yıl iki haftalığına hastaneye gitmek istiyormuş. O zaman doğru dürüst öğreniriz.
 r Herkese merhaba! Burada dört kişi yaşıyoruz ve son haftalarda mutfak yüzünden sorunlar oldu. Bu yüzden bir plan yaptım. Lütfen cumadan önce okuyun. Kim pazartesi ve perşembe yemek yapıyor, çünkü bunu en iyi o yapıyor. Yemek yapmayan bulaşığı yıkıyor. Pavel çöpü her akşam çıkarıyor, ayda bir değil. Ben banyoyu temizliyorum, ama ancak kimse duşta saç bırakmazsa. Ada çiçekleri suluyor. Ada, ikisi öldü bile, lütfen benimle konuş! Koridoru cumartesi günleri on birde hep birlikte temizliyoruz. Müzikle yalnızca yarım saat sürüyor. Bir şeyi unutan, diğerlerine dondurma alıyor. Planı beğenmiyorsanız daha iyisini yapın. Leo. Not: Yoğurdumu kim yedi? Üstünde adım yazıyordu. Kırmızı harflerle!
 h On dakika sonra geliyorlar! Kim? Annemle babam! Bugün mü? Sana salı günü söyledim. Ah. Elektrikli süpürge nerede? Bırak, buna zaman yok. Sen mutfağı al, ben salonu. Kirli tabakları nereye koyayım? Fırına. Fırına mı? Fırına kimse bakmaz. Ya çamaşırlar? Koltuğun arkasına. Koltuğun arkasında zaten bir şey var. Ne? Geçen haftanın çamaşırları. O zaman onları küvete koy ve perdeyi kapat. Bitti! Burası çok güzel görünüyor. İyi bir takımız. Kapı çalıyor. Merhaba anne! Merhaba baba! Buyurun! Ne kadar düzenli bir ev! Teşekkürler. Size bir kek getirdim ama hâlâ soğuk. Onu on dakika fırına koyuvereyim.
+
+u cooking
+w bıçak/bıçaklar; çatal/çatallar; kaşık/kaşıklar; ekmek kızartma makinesi/ekmek kızartma makineleri; kapak/kapaklar; derin kâse/derin kâseler; kesme tahtası/kesme tahtaları; tirbuşon/tirbuşonlar; önlük/önlükler; su ısıtıcısı/su ısıtıcıları; ocak/ocaklar; derin dondurucu/derin dondurucular
+w un; tereyağı; soğan/soğanlar; sarımsak; karabiber; yemeklik yağ; pirinç; erişte; krema; bal; mutfak otu/mutfak otları; yoğurt/yoğurtlar
+w suda kaynatmak; közlemek; soymak; meyve sıkmak; ince ince doğramak; rendelemek; katmak; tartmak; buzunu çözmek; bardağa dökmek; çiğ; olgun
+g First, then, at the end | Önce, sonra, ardından, en sonunda put the steps in order. Telling a friend takes the bare verb: soy, kes, ekle. After a number or kaç there is no plural: kaç yumurta.
+s Önce patatesleri soy. | Önce | Sonra, Şimdi | The first step: önce.
+s Sonra soğanları küçük parçalara kes. | parçalara | parçalar, parçalarda | Into pieces: parçalara.
+s Biraz tuz ekle. | Biraz | Kaç, Az | A little: biraz.
+s Su kaynıyor. | kaynıyor | kaynamak, kaynadı | Just now: kaynıyor.
+s Kaç yumurta lazım? | yumurta | yumurtalar, yumurtayı | After kaç, no plural: yumurta.
+s Çorba yirmi dakika pişmeli. | pişmeli | pişti, pişmek | It must: meli at the end.
+s Fırını kapatmayı unutma. | unutma | unutmak, unutmaz | Telling a friend not to: unutma.
+s Sarımsakla daha lezzetli oluyor. | daha | en, çok | More than without: daha.
+g Enough, until, if | Yeterince is enough, kadar with ene or ana is until. If is se or sa: istersen. Kim asks which person.
+s Yeterince tereyağı yok. | Yeterince | Fazla, Hiç | As much as you need: yeterince.
+s Şeker kaybolana kadar karıştır. | kadar | sonra, önce | Until: ana kadar.
+s Bunu büyükannemden öğrendim. | büyükannemden | büyükannem, büyükanneme | From a person: den at the end.
+s Son dilim pastayı kim yedi? | kim | ne, nerede | Which person: kim.
+s Bıçak yeterince keskin değil. | değil | yok, hayır | Is not: değil.
+s Kek yüz seksen derecede pişer. | derecede | derece, dereceye | At a temperature: derecede.
+s İstersen biraz krema ekleyebilirsin. | İstersen | İster, İstemek | If you like: istersen.
+s Tadına bakmak ister misin? | ister | istemek, istedi | A polite offer: ister misin.
+r Büyükannem dünyanın en güzel çorbasını yapardı. Evden ayrıldığımda ondan tarifini istedim. Bir kâğıt aldı ve şunu yazdı: soğan, havuç, patates, biraz et, tuz ve sabır. Kaç soğan? diye sordum. Yeterince, dedi. Peki ne kadar pişmeli? Olana kadar. Evde denedim. İlk çorba çok tuzluydu, ikincisinin tadı yoktu, üçüncüsü de telefonda konuştuğum için yandı. Onu aradım. Neyi yanlış yapıyorum? Güldü ve kendi kaşığıyla trene binip iki saat yol geldi. Mutfağımda oturdu ve hiçbir şey yapmadı. Bana yalnızca hikâyeler anlattı, savaşı, büyükbabamı, bir keçiyi. Ben karıştırıp dinledim. Sonra tadına baktı. Gördün mü, dedi, şimdi oldu. Yalnızca yeterince uzun dinlemen gerekiyor.
+r Size iki yüz elli gram un, yarım litre süt, üç yumurta, bir tutam tuz ve biraz tereyağı lazım. Önce unu büyük bir kâseye koyun. Sonra sütü yavaş yavaş ekleyin ve iyice karıştırın ki topak olmasın. Şimdi yumurtaları ve tuzu ekleyin. Hamuru yirmi dakika dinlendirin. Bu arada sofrayı kurabilir ya da elmaları soyabilirsiniz. Sonra bir tavada biraz tereyağı ısıtın. İçine küçük bir kaşık hamur koyun ve kabarcıklar çıkana kadar bekleyin. Şimdi krepi çevirin. Cesursanız onu havaya atın! İlki hiçbir zaman iyi olmaz, onun için onu aşçıya verin. Diğerlerini şeker, bal ya da elmayla hemen yiyin. Kalanların tadı ertesi gün soğukken de güzeldir, ama bizim evde böyle bir şey hiç olmadı.
+h Burası güzel kokuyor. Ne yapıyorsun? Domates sosu. Yardım edebilir miyim? Evet, otları doğrayabilirsin. Bıçak nerede? Soldaki çekmecede. Bitti. Şimdi ne yapayım? Sosun tadına bak lütfen. Hım. Nasıl? İçine tuz koydun mu? Evet, tabii. Ben de. Ne zaman? Sen balkondayken. Olamaz. Ne kadar? Bir kaşık. Küçük mü? Büyük. Sonra da dedem geldi. Sakın söyleme. Bir şey eksik dedi. Şimdi ne yapacağız? Daha çok domates ekleyebiliriz. Hiç kalmadı. Ya da bir patates, o işe yarar. Gerçekten mi? Teyzem öyle diyor. Ya yaramazsa? O zaman pizza ısmarlarız. Telefonu getireyim. Dur, daha değil! Çok geç, dedem ısmarladı bile.
+
+u fitness
+w boyun/boyunlar; omuz/omuzlar; dirsek/dirsekler; diz/dizler; ayak bileği/ayak bilekleri; boğaz/boğazlar; göğüs/göğüsler; kemik/kemikler; kulak/kulaklar; parmak/parmaklar; ayak parmağı/ayak parmakları; el bileği/el bilekleri
+w futbol maçı/futbol maçları; tenis; top/toplar; bisiklet sporu; yüzme havuzu/yüzme havuzları; koşu yarışı/koşu yarışları; raket/raketler; buz pateni/buz patenleri; oyuncu/oyuncular; kupa/kupalar; taraftar/taraftarlar; spor salonu/spor salonları
+w zıplamak; fırlatmak; koşmak; esneme yapmak; suya dalmak; takımı alkışlamak; yuvarlanmak; bir yerini incitmek; kürek çekmek; hızlı; yavaş; formda
+g How often, how well | Haftada iki kez says how often: da on the week, kez after the number. What hurts is ağrıyor: dizim ağrıyor. I like more is daha çok seviyorum.
+s Dizim ağrıyor. | Dizim | Diz, Dizin | My knee: dizim.
+s Ne kadar sık yüzmeye gidiyorsun? | sık | uzun, erken | How often: ne kadar sık.
+s Haftada iki kez koşuya çıkıyorum. | Haftada | Hafta, Haftaya | Per week: haftada.
+s O çok iyi tenis oynuyor. | iyi | iyilik, güzellik | How she plays: iyi.
+s Üçe bir kaybettik. | kaybettik | kaybetti, kaybetmek | We, over and done: kaybettik.
+s Diğerlerinin hepsinden daha yükseğe zıpladı. | hepsinden | hepsi, hepsine | More than all: hepsinden.
+s Futbolu mu, basketbolu mu daha çok seviyorsun? | daha | en, çok | One of two: daha çok.
+s Omzumu incittim. | Omzumu | Omuz, Omzum | My shoulder as the object: omzumu.
+g Before, since, so that | Önce after den or dan is before. Dan or den beri is since. Eskiden says how it used to be. Mayacak kadar is too much to do it.
+s Yarıştan önce esneme yapmalısın. | önce | sonra, beri | Earlier than: yarıştan önce.
+s Eskiden her gün oynardım. | oynardım | oynarım, oynamak | How it used to be: oynardım.
+s Koşamayacak kadar yorgun. | kadar | gibi, için | Too tired to: koşamayacak kadar.
+s İlk golü atan topu kazanır. | atan | attı, atmak | The one who scores: atan.
+s Maç yağmur yüzünden iptal edildi. | edildi | etti, etmek | It was done to the match: edildi.
+s Haydi, yapabilirsin! | yapabilirsin | yapabilir, yapabilmek | You, a friend: sin at the end.
+s Spor yaptığımdan beri daha iyi uyuyorum. | beri | önce, kadar | From then until now: beri.
+s Bütün okulun en hızlısıydı. | en | daha, çok | More than all: en.
+r Geçen yıl hayatımda ilk kez bir yarışa katıldım, on kilometre. Üç ay çalışmıştım ama başlangıçta herkes beni geçti, muz kılığındaki bir adam bile. Beş kilometreden sonra dizim ağrıdı, yediden sonra bırakmak istedim. Arkamda yalnızca tabelaları toplayan küçük bir araba vardı. Şoför camı açtı ve dedi ki: Acele etmeyin, ben saat başına para alıyorum. Gülmek zorunda kaldım ve gülmek bana iyi geldi. Vardığımda müzik susmuştu ve insanların çoğu evine gitmişti. Ama bitiş çizgisinde kızım elinde bir kâğıtla duruyordu. Üstüne şunu yazmıştı: Birinci! Bu doğru değil, dedim nefes nefese. Doğru, dedi. Sen ailemizdeki birincisin.
+r Bütün gün oturuyor musunuz? Sırtınız ağrıyor mu? O zaman bize gelin! Her salı ve perşembe akşam altıda parktaki büyük ağacın yanında buluşuyoruz. Yavaş koşuyor, zıplıyor, esneme yapıyor ve çok gülüyoruz. Formda olmanız gerekmez, bizimle forma gireceksiniz. En yaşlı üyemiz yetmiş sekiz yaşında ve antrenörden daha hızlı. Rahat ayakkabılar, bir havlu ve içecek bir şey getirin. İlk sefer ücretsiz, sonra üç avro. Yağmurda da çalışıyoruz ama fırtınada değil. Çocuklar da gelebilir, yanımızda oynayabilirler. Lütfen iki saat öncesinden çok yemek yemeyin. Emin değil misiniz? Gelin, yalnızca seyredin. Yalnızca seyretmek isteyenlerin çoğu şimdi bizimle koşuyor. Sizi bekliyoruz! Samira ve Tom
+h Merhaba baba! Maç nasıldı? Kaybettik. Ah. Kaç gol? On bir. On bire kaç? On bire bir. Ama bir gol de bir şeydir! Kim attı? Ben. Aferin! Harika! Baba. Efendim? Yanlış kaleydi. Nasıl yani? Topu bizim kaleye attım. Ah. Ötekiler de bana çok iyi davrandılar. Hangi ötekiler? Öteki takım. Bana dondurma ısmarladılar. Çok nazikler. Gelecek cumartesi de oynamamı istiyorlar. Onlar için mi? Hayır, bizim için. Anlıyorum. Baba, sana bir şey sorabilir miyim? Tabii. Oynamaya devam etmek zorunda mıyım? Ne yapmak istersin? Yüzmek. Neden yüzmek? Orada kale yok.
+
+u jobs
+w fırıncı/fırıncılar; kasap/kasaplar; kuaför/kuaförler; tamirci/tamirciler; elektrikçi/elektrikçiler; aşçı/aşçılar; sekreter/sekreterler; polis/polisler; itfaiyeci/itfaiyeciler; postacı/postacılar; temizlikçi/temizlikçiler; şoför/şoförler
+w ofis/ofisler; çalışma masası/çalışma masaları; zımba/zımbalar; üniforma/üniformalar; alet/aletler; öğle arası/öğle araları; gece vardiyası/gece vardiyaları; haftalık/haftalıklar; izin günü/izin günleri; patron/patronlar; bloknot/bloknotlar; sabah vardiyası/sabah vardiyaları
+w klavyede yazmak; telefona bakmak; satmak; kutu taşımak; geri getirmek; işe başlamak; işten çıkmak; acelesi olmak; tam gün; yarım gün; işsiz; dakik
+g Since, for, at | Yıldır says for how many years until now: on yıldır. What your job is takes no small word: hemşire. To become is olmak.
+s Ne iş yapıyorsunuz? | yapıyorsunuz | yapıyor, yapmak | Polite, to one person: sunuz.
+s Büyük bir fabrikada çalışıyorum. | fabrikada | fabrika, fabrikaya | Where: da at the end.
+s On yıldır hemşirelik yapıyor. | yıldır | yıl, yılda | For ten years until now: yıldır.
+s Pilot olmak istiyor. | olmak | oluyor, oldu | To become, before istiyor: olmak.
+s İşten saat kaçta çıkıyorsun? | kaçta | kaç, kaça | At what time: kaçta.
+s Kız kardeşim benden çok kazanıyor. | benden | ben, bana | More than me: benden.
+s Yeni bir iş arıyor. | arıyor | aramak, aradı | Just now: arıyor.
+s Yarın erken kalkmam lazım. | kalkmam | kalkmak, kalkarım | I have to get up: kalkmam lazım.
+g Must, may, want | Yasak and izin yok say what is not allowed. My boss wants me to come is gelmemi istiyor. Halde with dığı is although.
+s Öğlen mola veririz. | veririz | verir, vermek | Every day, and we: veririz.
+s Tamirci arabayı bir saatte tamir etti. | saatte | saat, saate | How long it took: bir saatte.
+s İşteyken telefon etmem yasak. | yasak | lazım, serbest | Not allowed: yasak.
+s Haftada iki gün evden çalışıyor. | evden | eve, evi | From home: evden.
+s Patronum cumartesi gelmemi istiyor. | gelmemi | gelmek, gelirim | He wants me to come: gelmemi.
+s Çocukken ne olmak istiyordun? | Çocukken | Çocuk, Çocukça | When you were a child: çocukken.
+s Mektupları bisikletle dağıtıyor. | bisikletle | bisiklet, bisiklette | By bicycle: le at the end.
+s Zor olduğu halde işimi seviyorum. | halde | için, kadar | Although: olduğu halde.
+r Başkaları yatmaya giderken Ivan kalkar. O bir fırıncı ve işi gece saat birde başlar. Başlangıçta bundan nefret ediyordu. Arkadaşları partilere gidiyordu, o fırına. Sonra gecenin kendi insanları olduğunu fark etti. Saat ikide taksi şoförü ilk sıcak ekmek için gelir. Üçte hastaneden hemşire gelir, her zaman iki dilim kek alır, biri kendisi için, biri uyuyamayan bir hasta için. Dörtte bir polis beş dakika un çuvallarının üstüne oturur ve hiçbir şey söylemez. Altıda gündüz insanları gelir. Aceleleri vardır, telefonlarına bakarlar ve hiçbir zaman bir cümleden fazla konuşmazlar. Ivan'ın bir karısı ve iki çocuğu var, ama hiç yeterince uykusu yok. Yine de insanlar ona geceleri yalnız olup olmadığını sorunca güler. Yalnız olan, der, sabah sekizdeki bir dükkândır.
+r Nehir kenarındaki küçük restoranımız hafta sonları için bir aşçı arıyor. Cuma, cumartesi ve pazar günleri öğleden sonra dörtten akşam on bire kadar çalışırsınız. Otuz kişi aynı anda açken bile hızlı, temiz ve güler yüzlü olmalısınız. Diplomaya ihtiyacınız yok ama yemek yapmayı bilmelisiniz. Bu yüzden bizde iş görüşmesi yok: gelin ve bize bir omlet yapın. Sonunda bütün tabaklar boşsa iş sizindir. Saatte on dört avro ödüyoruz ve her gün sıcak bir yemek var. Kışın üç hafta tatiliniz var, çünkü o zaman nehir donar ve kimse gelmez. Son aşçımız burada on dokuz yıl çalıştı. Evlendiği için bizden ayrılıyor, hem de bir müşterimizle. Lütfen bizi akşam değil, sabah arayın. Akşam hepimiz mutfaktayız. Mavi Balık Restoranı
+h Günaydın! Oturun lütfen. Teşekkürler. Nasıl istersiniz? Yalnızca biraz daha kısa, lütfen. Biraz ne kadar? Bu kadar. Tamam. Uzun zamandır mı kuaförsünüz? Hayır. Ne zamandan beri? Saat dokuzdan beri. Bu sabah mı? Siz ikinci müşterimsiniz. Ya ilki? O hâlâ şurada ağlıyor. Ne? Şakaydı! Ah. Çok komik. Siz ne iş yapıyorsunuz? Diş hekimiyim. Ah. Bir sorun mu var? Hayır, hayır. Neden kesmeyi bıraktınız? Elim titriyor. Diş hekimlerinden korkar mısınız? Hem de çok. O zaman anlaşalım. Nasıl? Siz yavaş kesin, ben de dişlerden söz etmeyeyim. Anlaştık. Unutmayın: bir gün siz benim koltuğumda oturacaksınız.
+
+u school
+w matematik; tarih dersi; biyoloji; coğrafya; kimya; fizik; resim dersi/resim dersleri; müzik dersi/müzik dersleri; beden eğitimi dersi/beden eğitimi dersleri; yabancı dil/yabancı diller; ders programı/ders programları; ev ödevi/ev ödevleri
+w yazı tahtası/yazı tahtaları; cetvel/cetveller; silgi/silgiler; kurşun kalem/kurşun kalemler; kalem kutusu/kalem kutuları; okul çantası/okul çantaları; defter/defterler; makas/makaslar; boya kalemi/boya kalemleri; hesap makinesi/hesap makineleri; sözlük/sözlükler; sınıf sınavı/sınıf sınavları
+w açıklamak; bir yere yazmak; yüksek sesle okumak; alıştırma yapmak; problemi çözmek; saymak; boyamak; düzeltmek; silgiyle silmek; soru sormak; sert huylu; derste yok
+g In class | To explain something to somebody: the person takes a or e, bana. Ebilir misiniz asks politely. Not in the past is medim or madım.
+s Bunu bana bir kez daha açıklayabilir misiniz? | bana | beni, ben | Explained to me: bana.
+s Soruyu anlamadım. | anlamadım | anladım, anlamak | I did not: madım.
+s Adın nasıl yazılıyor? | yazılıyor | yazıyor, yazmak | How is it written: yazılıyor.
+s En sevdiğim ders biyoloji. | sevdiğim | sevdim, sevmek | The one I like: sevdiğim.
+s On kelimeyi ezberlememiz gerekiyor. | kelimeyi | kelimeler, kelimede | Ten certain words, no plural: kelimeyi.
+s Bu soruya kim cevap verebilir? | soruya | soru, soruyu | To answer something: soruya cevap vermek.
+s Ödevini yine unutmuş. | yine | hâlâ, hep | Again: yine.
+s Matematikte hiç iyi olmadım. | hiç | hep, bazen | At no time: hiç, and the verb says no too.
+g So that, the more, nobody | İçin after mek or mak says the aim. Ne kadar çok … o kadar is the more … the more. Kimse is nobody and takes a verb that says no.
+s Öğretmenimiz sert ama adil. | ama | çünkü, ya | The other side of it: ama.
+s Lütfen kitaplarınızın on ikinci sayfasını açın. | açın | aç, açmak | Telling several children: açın.
+s İki yıldır İspanyolca öğreniyor. | yıldır | yıl, yılda | For two years until now: yıldır.
+s Ne kadar çok çalışırsan o kadar kolaylaşır. | kadar | gibi, için | Ne kadar … o kadar.
+s Kalemini ödünç alabilir miyim? | alabilir | almak, alır | May I: alabilir miyim.
+s Komşularımla konuşabilmek için öğreniyorum. | için | gibi, kadar | The aim: için.
+s Bu kelime ne demek? | demek | der, dedi | What does it mean: ne demek.
+s Biri hata yapınca kimse gülmez. | gülmez | güler, gülmek | Kimse takes a verb that says no: gülmez.
+r Yeni okuldaki ilk yılımda dili kötü konuşuyordum, onun için hiçbir şey söylemiyordum. Öğretmenim Okoro Hanım bunu fark etti. Bir pazartesi tahtaya bir kelime yazdı ve kelime yanlıştı. Herkes gördü ama kimse bir şey demedi. Salı günü iki yanlış kelime vardı. Çarşamba günü üç. Perşembe günü artık dayanamadım. Elimi kaldırdım ve çok alçak sesle dedim ki: Orada bir E eksik. Teşekkür ederim, dedi ve E harfini yazdı. Cuma günü dört hata buldum ve ondan önceki bütün aydan daha çok konuştum. Yıl sonunda yanına gittim ve dedim ki: Bir öğretmene göre çok hata yapıyorsunuz. Gülümsedi ve masaya bir kitap koydu. Üstünde onun adı vardı. Bu bir sözlüktü. Onu o yazmıştı.
+r Sevgili anne babalar, on iki mayıs cuma günü 4b sınıfı ormana gidiyor. Saat sekizde okulun önünde buluşuyoruz ve üç civarında döneceğiz. Çocuklara iyi ayakkabı, yağmurluk, yiyecek bir şey ve yeterince içecek lazım. Lütfen karıncalar yüzünden onlara şeker vermeyin. Telefonlar evde kalıyor. Çocuğunuz kaybolursa onu buluruz; bir telefon kaybolursa bulamayız. Gezi altı avro. Bu sizin için sorunsa lütfen benimle konuşun, bir yolunu buluruz. Bizimle gelmek isteyen iki veli daha arıyoruz. Örümceklerden korkmamalı ve en az bir şarkı bilmeliler. Geçen yıl Lindner Bey geldi. Kayboldu ve çocuklar onu bir saat sonra buldu. Selamlar, Eva Brandt
+h Ödevini yaptın mı? Neredeyse. Neredeyse ne demek? Tarihi yazdım. Bu çok değil. Zor bir tarih. Göster bakayım. Konu ne? Matematik. Bir tren saat sekizde kalkıyor ve saatte doksan kilometre gidiyor. Ee? Ne zaman varıyor? Ne kadar uzak? Yüz seksen kilometre. Peki sen ne düşünüyorsun? Zamanında varmaz. Neden? Sen hiç trene bindin mi anne? Onların istediği cevap bu değil. Ama doğru. Saat on yaz. Yalnızca saat on mu? Evet. Gecikme olmadan mı? Gecikme olmadan. Peki. Ama öğretmen sorarsa bunu sen söyledin. Tamam. Anne? Efendim? Sen işini yaptın mı? Neredeyse. Neredeyse ne demek?

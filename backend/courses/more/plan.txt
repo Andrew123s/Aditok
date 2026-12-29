@@ -2779,3 +2779,151 @@ q Where are the dirty plates? | In the oven | In the bath, Behind the sofa
 q What will happen next? | The mother will find the plates | The father will clean the flat, The visitors will go home
 t You live with two other people. Write a message about the housework: say what is not going well, make a plan for the week and ask what the others think. Five or six sentences.
 x flat
+
+unit cooking | In the kitchen
+w Kitchen things | knife; fork; spoon; toaster; lid; bowl; chopping board; corkscrew; apron; kettle; cooker; freezer
+w What goes in | flour; butter; onion; garlic; pepper; cooking oil; rice; noodles; cream; honey; herb; yoghurt
+w What you do | to boil; to roast; to peel; to squeeze; to chop; to grate; to add; to weigh; to defrost; to pour; raw; ripe
+s First, peel the potatoes.
+s Then cut the onions into small pieces.
+s Add a little salt.
+s The water is boiling.
+s How many eggs do we need?
+s The soup must cook for twenty minutes.
+s Do not forget to turn off the oven.
+s It tastes better with garlic.
+s There is not enough butter.
+s Stir until the sugar has disappeared.
+s I learned this from my grandmother.
+s Who has eaten the last piece of cake?
+s The knife is not sharp enough.
+s The cake is baked at a hundred and eighty degrees.
+s If you like, you can add some cream.
+s Would you like to taste it?
+r Grandmother's soup | My grandmother made the best soup in the world. When I moved out, I asked her for the recipe. She took a piece of paper and wrote: onions, carrots, potatoes, a little meat, salt and patience. How many onions? I asked. Enough, she said. And how long does it have to cook? Until it is ready. At home I tried it. The first soup was too salty, the second had no taste, and the third burnt because I was on the phone. I called her. What am I doing wrong? She laughed and came by train, two hours, with her own spoon. She sat down in my kitchen and did nothing. She only told me stories, about the war, about my grandfather, about a goat. I stirred and listened. Then she tasted it. You see, she said, now it is right. You just have to listen for long enough.
+q What was the problem with the recipe? | It was not exact | It was very long, It was in another language
+q Why did the third soup burn? | She was talking on the phone | The oven was too hot, She had fallen asleep
+q What did the grandmother do in the kitchen? | She told stories | She cooked the soup, She washed the dishes
+q What was missing in the first soups? | Time and patience | Meat and salt, A bigger spoon
+r Pancakes for four people | You need two hundred and fifty grams of flour, half a litre of milk, three eggs, a pinch of salt and some butter. First put the flour into a big bowl. Then add the milk slowly and stir well, so that there are no lumps. Now add the eggs and the salt. Let the dough rest for twenty minutes. In that time you can set the table or peel the apples. Then heat a little butter in a pan. Put a small spoonful of dough into it and wait until there are bubbles. Now turn the pancake over. If you are brave, throw it into the air! The first one is never good, so give it to the cook. Eat the others straight away with sugar, honey or apples. Any that are left over taste good cold the next day, but in our house that has never happened.
+q What do you do after the eggs and the salt? | You wait a little | You heat the milk, You eat the apples
+q When do you turn the pancake over? | When you see bubbles | When it is black, After twenty minutes
+q Who gets the first pancake? | The person who cooks | The youngest child, The guest
+q What do we learn at the end? | They always eat everything | They do not like cold food, They often have too many
+h Too much salt | It smells good here. What are you making? Tomato sauce. Can I help? Yes, you could chop the herbs. Where is the knife? In the drawer on the left. Done. What now? Taste the sauce, please. Hm. And? Did you put salt in it? Yes, of course. I did too. When? When you were on the balcony. Oh no. How much? One spoonful. A small one? A big one. And then Grandpa was here. Do not say it. He said that something was missing. What do we do now? We could add more tomatoes. We have no more. Or a potato, that helps. Really? My aunt says so. And if it does not help? Then we will order a pizza. I will get the phone. Not yet! Too late, Grandpa has already ordered.
+q What is wrong with the sauce? | It is too salty | It is burnt, It is too cold
+q How many people put salt in it? | Three | One, Two
+q What will they eat in the end? | Pizza | Potatoes, Tomato soup
+t Write down for a friend how to make a simple dish that you like. Say what you need, what you do first, then and at the end. Five or six sentences.
+x invite
+
+unit fitness | Body and sport
+w The body | neck; shoulder; elbow; knee; ankle; throat; chest; bone; ear; finger; toe; wrist
+w Sport | football match; tennis; ball; cycling; swimming pool; race; racket; ice skate; player; trophy; fan; gym
+w Moving | to jump; to throw; to run; to stretch; to dive; to cheer; to roll; to hurt oneself; to row; fast; slow; fit
+s My knee hurts.
+s How often do you go swimming?
+s I go running twice a week.
+s She plays tennis very well.
+s We lost three to one.
+s He jumped higher than all the others.
+s Do you prefer football or basketball?
+s I have hurt my shoulder.
+s Before the race you should stretch.
+s I used to play every day.
+s He is too tired to run.
+s Whoever scores the first goal wins the ball.
+s The match was cancelled because of the rain.
+s Come on, you can do it!
+s Since I have been doing sport, I sleep better.
+s She was the fastest in the whole school.
+r The last runner | Last year I ran a race for the first time in my life, ten kilometres. I had practised for three months, but at the start everybody ran past me, even a man in a banana costume. After five kilometres my knee hurt, and after seven I wanted to stop. Behind me there was only a small car that collected the signs. The driver opened the window and said: Take your time, I am paid by the hour. I had to laugh, and laughing helped. When I arrived, the music was already off and most people had gone home. But at the finish stood my daughter with a piece of paper. She had written on it: First place! That is not true, I said, out of breath. Yes, it is, she said. You are the first in our family.
+q What happened at the start? | All the others were faster | He fell down, It began to rain
+q Who was driving behind him? | Somebody who was collecting signs | A doctor, His daughter
+q What helped him to go on? | He had to laugh | He drank some water, He heard music
+q Why did he get first place from his daughter? | Nobody in the family had done it before | The others were slower, It was his birthday
+r Get fit in the park! | Do you sit all day? Does your back hurt? Then come to us! Every Tuesday and Thursday at six in the evening we meet at the big tree in the city park. We run slowly, we jump, we stretch, and we laugh a lot. You do not have to be fit; you will become fit with us. Our oldest member is seventy-eight, and she is faster than the coach. Bring comfortable shoes, a towel and something to drink. The first time is free, after that it costs three euros. We also train when it rains, but not in a storm. Children may come along; they can play next to us. Please do not eat much in the two hours before. Are you unsure? Come and just watch. Most people who only wanted to watch are now running with us. We look forward to seeing you! Samira and Tom
+q Who is the group for? | For everybody | Only for older people, Only for good runners
+q What do we learn about the oldest member? | She runs faster than the coach | She only watches, She is the coach
+q When do they not train? | In a storm | In the rain, In the evening
+q What often happens to people who only watch? | They join in later | They go home soon, They have to pay more
+h The football match | Hello, Dad! How was the match? We lost. Oh. How many goals? Eleven. Eleven to what? Eleven to one. But one goal, that is something! Who scored it? I did. Bravo! That is great! Dad. Yes? It was the wrong goal. How do you mean? I shot at our goal. Oh. And the others were very friendly to me. Which others? The other team. They invited me to have an ice cream. That is nice of them. They want me to play next Saturday too. For them? No, for us. I see. Dad, may I ask you something? Of course. Do I have to go on playing? What would you like to do? Swimming. Why swimming? There is no goal there.
+q How did the match end? | Eleven to one | One to nothing, Ten to two
+q Why was the other team friendly? | The child helped them by mistake | They were old friends, They felt cold
+q Why does the child want to swim? | There you cannot shoot at the wrong goal | The water is warm, All the friends swim
+t Write to a sports club. Say who you are, which sport you would like to do, how often you have time, and ask two questions. Five or six sentences.
+x hobbies
+
+unit jobs | Jobs and working days
+w People at work | baker; butcher; hairdresser; mechanic; electrician; cook; secretary; police officer; firefighter; postman; cleaner; driver
+w Where and when | office; desk; stapler; uniform; tool; lunch break; night shift; wage; day off; boss; notepad; early shift
+w What they do | to type; to answer the phone; to sell; to carry; to bring back; to start work; to finish work; to be in a hurry; full-time; part-time; unemployed; punctual
+s What do you do for a living?
+s I work in a big factory.
+s She has been a nurse for ten years.
+s He would like to become a pilot.
+s When do you finish work?
+s My sister earns more than I do.
+s He is looking for a new job.
+s I have to get up early tomorrow.
+s We take a break at noon.
+s The mechanic repaired the car in one hour.
+s I am not allowed to make phone calls at work.
+s She works from home two days a week.
+s My boss wants me to come on Saturday.
+s What did you want to be when you were a child?
+s He delivers letters by bicycle.
+s I like my job, although it is hard.
+r The baker's night | When other people go to bed, Ivan gets up. He is a baker, and his work begins at one o'clock at night. At first he hated it. His friends went to parties, and he went to the oven. Then he noticed that the night has its own people. At two the taxi driver comes for the first warm roll. At three it is the nurse from the hospital, who always buys two pieces of cake, one for her and one for a patient who cannot sleep. At four a police officer sits down on the flour sacks for five minutes and says nothing. At six the day people come. They are in a hurry, look at their phones and never say more than one sentence. Ivan has a wife, two children and never enough sleep. But when people ask him whether he is lonely at night, he laughs. Lonely, he says, is a shop at eight in the morning.
+q Why did Ivan hate his job at first? | He worked while his friends had fun | He earned too little, He did not like bread
+q Who is the second piece of cake for? | For somebody in hospital | For the nurse's child, For the taxi driver
+q How are the customers at six? | They have little time | They are very friendly, They want to talk
+q What does Ivan think about the night? | He is not alone then | He is always afraid, He sleeps best then
+r We are looking for you! | Our small restaurant by the river is looking for a cook for weekends. You work on Fridays, Saturdays and Sundays from four in the afternoon until eleven in the evening. You should be quick, clean and friendly, even when thirty people are hungry at the same time. You do not need a certificate, but you should be able to cook. For that reason there is no interview with us: come and make us an omelette. If all the plates are empty afterwards, you have got the job. We pay fourteen euros an hour, and there is a warm meal every day. You have three weeks off in winter, because then the river is frozen and nobody comes. Our last cook was here for nineteen years. He is leaving us because he is getting married, to a guest. Call us in the morning, please, not in the evening. Then we are all in the kitchen. The Blue Fish restaurant
+q When does the cook have to work? | At the weekend | Every morning, Only in winter
+q How do they choose the new cook? | By trying the food | By reading certificates, By asking questions
+q Why do they have a holiday in winter? | There are no guests | The kitchen is too cold, The boss is ill
+q Why should you not call in the evening? | They are busy cooking | They are asleep, The phone is off
+h The first haircut | Good morning! Please sit down. Thank you. How would you like it? Only a little shorter, please. How much is a little? Like this. All right. Have you been a hairdresser for long? No. How long? Since nine o'clock. This morning? You are my second customer. And the first? He is still crying over there. What? That was a joke! Oh. Very funny. What do you do for a living? I am a dentist. Oh. Is something wrong? No, no. Why have you stopped cutting? My hand is shaking. Are you afraid of dentists? Very much. Then let us make a deal. What kind of deal? You cut slowly, and I will not talk about teeth. Agreed. And do not forget: one day you will be sitting in my chair.
+q How long has the hairdresser been working there? | Since this morning | For nine years, Since last week
+q Why does the hairdresser's hand shake? | Because of the customer's job | Because of the cold, Because of the scissors
+q What do they agree on? | Slow cutting and no talk about teeth | A lower price, A new appointment
+t Write about your job or the job that you would like to have. Say what you do all day, when you start and finish, and what you like and do not like. Five or six sentences.
+x firstday
+
+unit school | At school
+w Subjects | maths; history; biology; geography; chemistry; physics; art lesson; music lesson; sports lesson; foreign language; timetable; homework
+w In the classroom | blackboard; ruler; rubber; pencil; pencil case; school bag; exercise book; scissors; coloured pencil; calculator; dictionary; class test
+w Learning | to explain; to write down; to read aloud; to practise; to solve; to count; to paint; to correct; to rub out; to ask a question; strict; absent
+s Can you explain that to me again?
+s I did not understand the question.
+s How do you spell your name?
+s My favourite subject is biology.
+s We have to learn ten words by heart.
+s Who can answer this question?
+s He has forgotten his homework again.
+s I was never good at maths.
+s Our teacher is strict but fair.
+s Please open your books at page twelve.
+s She has been learning Spanish for two years.
+s The more you practise, the easier it gets.
+s May I borrow your pencil?
+s I am learning so that I can talk to my neighbours.
+s What does this word mean?
+s Nobody laughs when somebody makes a mistake.
+r The mistake | In my first year at the new school I spoke the language badly, so I said nothing. The teacher, Mrs Okoro, noticed it. One Monday she wrote a word on the blackboard, and it was wrong. Everybody saw it, but nobody said anything. On Tuesday there were two wrong words. On Wednesday three. On Thursday I could not stand it any longer. I put up my hand and said, very quietly: There is an E missing. Thank you, she said, and wrote the E. On Friday I found four mistakes and talked more than in the whole month before. At the end of the year I went to her and said: You make a lot of mistakes for a teacher. She smiled and put a book on the table. On it was her name. It was a dictionary. She had written it.
+q Why did the child say nothing at first? | It did not speak the language well | It was ill, It did not like the teacher
+q What happened from Monday to Wednesday? | There were more and more mistakes | The lessons got shorter, More children came
+q What did the child do on Thursday? | It said that a letter was missing | It wrote a book, It went home
+q Why were there mistakes on the blackboard? | The teacher wanted the child to speak | The teacher was tired, The teacher could not spell
+r A letter from the school | Dear parents, on Friday the twelfth of May class 4b is going to the forest. We meet at eight o'clock in front of the school and will be back at about three. The children need good shoes, a rain jacket, something to eat and enough to drink. Please do not give them any sweets, because of the ants. Telephones stay at home. If your child is lost, we will find it; if a telephone is lost, we will not. The trip costs six euros. If that is a problem for you, please talk to me, and we will find a way. We are still looking for two parents who would like to come with us. You should not be afraid of spiders and should know at least one song. Last year Mr Lindner came along. He got lost, and the children found him after an hour. Many greetings, Eva Brandt
+q When does the trip end? | In the afternoon | At noon, In the evening
+q Why should the children have no sweets? | Because of the insects | Because of their teeth, Because of the money
+q Who is Mrs Brandt looking for? | Two adults who will come along | Two children who can sing, Somebody who drives
+q What happened to Mr Lindner? | He did not find the way | He lost his phone, He was afraid of spiders
+h Homework | Have you done your homework? Almost. What does almost mean? I have written down the date. That is not much. It is a difficult date. Show me. What is it about? Maths. A train leaves at eight o'clock and travels ninety kilometres an hour. And? When does it arrive? How far is it? A hundred and eighty kilometres. And what do you think? It will not arrive on time. Why not? Have you ever travelled by train, Mum? That is not the answer they want. But it is true. Write down ten o'clock. Only ten o'clock? Yes. Without a delay? Without a delay. All right. But if the teacher asks, it is from you. Fine. Mum? Yes? Have you done your work? Almost. What does almost mean?
+q What has the child written so far? | Only the date | The whole task, One sentence
+q Why does the child think the train will be late? | Trains often are | The way is too long, It leaves too late
+q What is funny about the end? | The mother has not finished her work either | The mother cannot do maths, The train has arrived
+t Write to a friend about a school or a course that you go to or went to. Say which subjects you like, what your teacher is like, and what is difficult for you. Five or six sentences.
+x smalltalk

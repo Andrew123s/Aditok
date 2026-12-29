@@ -1584,3 +1584,95 @@ s sooner | soon, soonest | Before we would alone: sooner.
 s terrible | terribly, terror | It describes the noise: terrible.
 s lets | let, letting | He lets them.
 s rather | better, more | A stronger wish: would rather.
+
+u cooking
+w knife/knives; fork/forks; spoon/spoons; toaster/toasters; lid/lids; bowl/bowls; chopping board/chopping boards; corkscrew/corkscrews; apron/aprons; kettle/kettles; cooker/cookers; freezer/freezers
+w flour; butter; onion/onions; garlic; pepper; cooking oil; rice; noodles; cream; honey; herb/herbs; yoghurt/yoghurts
+w to boil; to roast; to peel; to squeeze; to chop; to grate; to add; to weigh; to defrost; to pour; raw; ripe
+g First, then, at the end | First, then, after that and finally put the steps in order. A recipe uses the plain verb: cut, add, stir. Must takes the plain verb too.
+s First | One, Once | The first step: first.
+s small | smaller, smallness | It describes the pieces: small.
+s little | few, small | Salt cannot be counted: a little.
+s boiling | boil, boils | Just now: is boiling.
+s many | much, more | Eggs can be counted: how many.
+s for | since, in | How long: for twenty minutes.
+s off | out, down | The opposite of on: turn off.
+s better | good, best | More than without: better.
+g Enough, until, if | Enough stands before a noun but after an adjective: enough butter, sharp enough. Until says up to when. Is baked says what is done to the cake.
+s enough | many, too | As much as you need: enough.
+s until | since, by | Up to the moment when: until.
+s from | of, by | A person gave it to you: from.
+s eaten | ate, eat | After has: eaten.
+s enough | very, too | After the adjective: sharp enough.
+s baked | bakes, baking | It is done to the cake: is baked.
+s some | any, much | An offer: some cream.
+s Would | Do, Are | A polite offer: would you like.
+
+u fitness
+w neck/necks; shoulder/shoulders; elbow/elbows; knee/knees; ankle/ankles; throat/throats; chest/chests; bone/bones; ear/ears; finger/fingers; toe/toes; wrist/wrists
+w football match/football matches; tennis; ball/balls; cycling; swimming pool/swimming pools; race/races; racket/rackets; ice skate/ice skates; player/players; trophy/trophies; fan/fans; gym/gyms
+w to jump; to throw; to run; to stretch; to dive; to cheer; to roll; to hurt oneself; to row; fast; slow; fit
+g How often, how well | Once, twice, three times a week say how often. Go takes …ing: go swimming, go running. Good describes a thing, well how you do it.
+s hurts | hurt, hurting | One knee: it hurts.
+s often | long, much | How many times: how often.
+s twice | two, second | Two times: twice.
+s well | good, better | How she plays: well.
+s lost | lose, loss | Over and done: lost.
+s higher | high, highest | With than: higher.
+s prefer | rather, preferring | To like more: prefer.
+s hurt | hurted, hurting | After have: hurt, it never changes.
+g Before, since, used to | Used to says how it was and is no more. Too … to is more than you can do. Since says from then until now.
+s Before | Ago, Until | Earlier than the race: before.
+s used | use, using | In the past, but not now: used to.
+s too | very, enough | So tired that he cannot: too tired to.
+s Whoever | Whose, Whom | Any person who: whoever.
+s cancelled | cancel, cancelling | It was done to the match: was cancelled.
+s can | must, are | You are able to: you can do it.
+s Since | For, Until | From then until now: since.
+s fastest | faster, fast | More than all the others: the fastest.
+
+u jobs
+w baker/bakers; butcher/butchers; hairdresser/hairdressers; mechanic/mechanics; electrician/electricians; cook/cooks; secretary/secretaries; police officer/police officers; firefighter/firefighters; postman/postmen; cleaner/cleaners; driver/drivers
+w office/offices; desk/desks; stapler/staplers; uniform/uniforms; tool/tools; lunch break/lunch breaks; night shift/night shifts; wage/wages; day off/days off; boss/bosses; notepad/notepads; early shift/early shifts
+w to type; to answer the phone; to sell; to carry; to bring back; to start work; to finish work; to be in a hurry; full-time; part-time; unemployed; punctual
+g Since, for, at | Has been … for says how long until now. Jobs take a or an: she is a nurse. Do is in the question: what do you do?
+s living | live, life | What is your job: for a living.
+s in | on, at | Inside a big place: in a factory.
+s for | since, from | How long until now: for ten years.
+s become | becoming, became | After would like to, the plain verb.
+s finish | finishes, finished | After do you, the plain verb.
+s more | much, most | With than: more.
+s looking | look, looks | Just now: is looking for.
+s have | has, must | I have to.
+g Must, may, want | Am allowed to is permission, have to is duty. My boss wants me to: the person stands before to. Did takes the plain verb.
+s at | on, in | With the time: at noon.
+s repaired | repair, repairing | Over and done: repaired.
+s allowed | allow, allowing | To have permission: be allowed to.
+s from | of, by | From home.
+s me | I, my | He wants somebody to do it: me.
+s when | if, than | At that time: when.
+s by | with, on | How it gets there: by bicycle.
+s although | because, so | Hard, but still: although.
+
+u school
+w maths; history; biology; geography; chemistry; physics; art lesson/art lessons; music lesson/music lessons; sports lesson/sports lessons; foreign language/foreign languages; timetable/timetables; homework
+w blackboard/blackboards; ruler/rulers; rubber/rubbers; pencil/pencils; pencil case/pencil cases; school bag/school bags; exercise book/exercise books; scissors; coloured pencil/coloured pencils; calculator/calculators; dictionary/dictionaries; class test/class tests
+w to explain; to write down; to read aloud; to practise; to solve; to count; to paint; to correct; to rub out; to ask a question; strict; absent
+g In class | You explain something to somebody. Did not takes the plain verb: I did not understand. Have to is a duty. Has forgotten matters now.
+s to | for, at | Explain something to somebody.
+s understand | understood, understands | After did not, the plain verb.
+s spell | spells, spelling | After do you, the plain verb.
+s is | are, be | One subject: is.
+s by | with, from | Without looking: by heart.
+s answer | reply, answers | You answer a question, with no to.
+s forgotten | forgot, forget | After has: forgotten.
+s never | ever, no | At no time: never.
+g So that, the more, nobody | So that says the aim. The more … the easier goes with two comparing forms. Nobody takes a verb that does not say no.
+s but | because, or | The other side of it: but.
+s at | in, on | Open a book at a page.
+s learning | learned, learns | From then until now: has been learning.
+s easier | easy, easiest | The more … the easier.
+s borrow | lend, borrowing | I take it for a short time: borrow.
+s so | because, for | The aim: so that.
+s mean | means, meaning | After does, the plain verb.
+s makes | make, making | Somebody is one: makes.

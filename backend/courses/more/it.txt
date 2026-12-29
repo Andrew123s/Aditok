@@ -1829,3 +1829,107 @@ s Preferisco cucinare piuttosto che pulire. | piuttosto | meglio, tanto | Rather
 r Quando mia madre è dovuta andare in ospedale per una settimana, ha scritto una lista: lunedì il bucato, martedì la spesa, mercoledì il bagno e così via. L'ha attaccata al frigorifero. Ce la facciamo, ha detto mio padre. Lunedì ha lavato tutto insieme, e da allora abbiamo tutti le camicie rosa. Martedì mia sorella ha comprato otto chili di patate, perché costavano poco. Mercoledì io ho pulito il bagno con lo straccio per i piatti. Giovedì nessuno ha guardato la lista. Venerdì non c'erano più tazze pulite, e abbiamo bevuto il caffè nelle ciotole. Sabato abbiamo parlato. Poi abbiamo lavorato dalla mattina alla sera, e finalmente era tutto in ordine. Domenica è tornata la mamma. Si è guardata intorno e ha detto: È proprio bello. Poi ha aperto il grande armadio nel corridoio. Avevamo dimenticato di dirle di non farlo. L'anno prossimo vuole andare in ospedale per due settimane, dice. Così impariamo davvero.
 r Ciao a tutti! Qui viviamo in quattro, e nelle ultime settimane ci sono stati problemi per la cucina. Per questo ho fatto un piano. Leggetelo prima di venerdì, per favore. Kim cucina il lunedì e il giovedì, perché è la più brava. Chi non ha cucinato lava i piatti. Pavel porta fuori la spazzatura ogni sera, non una volta al mese. Io pulisco il bagno, ma solo se nessuno lascia capelli nella doccia. Ada annaffia le piante. Ada, due sono già morte, ti prego, parla con me! Il corridoio lo puliamo tutti insieme il sabato alle undici. Con la musica ci vuole solo mezz'ora. Chi dimentica qualcosa compra il gelato per gli altri. Se il piano non vi piace, fatene uno migliore. Leo. PS: Chi ha mangiato il mio yogurt? C'era sopra il mio nome. In lettere rosse!
 h Arrivano fra dieci minuti! Chi? I miei genitori! Oggi? Te l'ho detto martedì. Oh. Dov'è l'aspirapolvere? Lascia stare, non c'è tempo. Tu prendi la cucina e io il soggiorno. Dove metto i piatti sporchi? Nel forno. Nel forno? Nessuno guarda nel forno. E il bucato? Dietro il divano. Dietro il divano c'è già qualcosa. Che cosa? Il bucato della settimana scorsa. Allora mettilo nella vasca e chiudi la tenda. Fatto! Qui è molto bello. Siamo una bella squadra. Suonano. Ciao, mamma! Ciao, papà! Entrate! Che appartamento ordinato! Grazie. Vi ho portato una torta, ma è ancora fredda. La metto solo dieci minuti nel forno.
+
+u cooking
+w il coltello/i coltelli; la forchetta/le forchette; il cucchiaio/i cucchiai; il tostapane/i tostapane; il coperchio/i coperchi; la ciotola/le ciotole; il tagliere/i taglieri; il cavatappi/i cavatappi; il grembiule/i grembiuli; il bollitore/i bollitori; il fornello/i fornelli; il congelatore/i congelatori
+w la farina; il burro; la cipolla/le cipolle; l'aglio; il pepe; l'olio da cucina; il riso; gli spaghettini; la panna; il miele; l'erba aromatica/le erbe aromatiche; lo yogurt/gli yogurt
+w far bollire; arrostire; sbucciare; spremere; tritare; grattugiare; aggiungere; pesare; scongelare; versare nel bicchiere; crudo; maturo
+g First, then, at the end | Prima, poi, dopo, alla fine put the steps in order. Telling a friend: sbuccia, taglia, aggiungi. A little of something is un po' di.
+s Prima sbuccia le patate. | sbuccia | sbucci, sbucciare | Telling a friend: sbuccia.
+s Poi taglia le cipolle a pezzetti piccoli. | piccoli | piccole, piccolo | I pezzetti: piccoli.
+s Aggiungi un po' di sale. | di | del, con | A little of something: un po' di.
+s L'acqua bolle. | bolle | bollono, bollire | The water is one: bolle.
+s Quante uova ci servono? | Quante | Quanti, Quanto | Uova is feminine: quante.
+s La zuppa deve cuocere per venti minuti. | deve | devo, devono | The soup is one: deve.
+s Non dimenticare di spegnere il forno. | dimenticare | dimentichi, dimentica | Telling a friend not to: non and the plain verb.
+s Con l'aglio è più buono. | più | molto, tanto | More than without: più buono.
+g Enough, until, if | Finché is until, abbastanza enough. Chi asks which person. Va cotto says how it has to be done.
+s Non c'è abbastanza burro. | abbastanza | troppo, molto | As much as you need: abbastanza.
+s Mescola finché lo zucchero non è sparito. | finché | mentre, quando | Until: finché.
+s L'ho imparato da mia nonna. | da | di, per | From a person: da.
+s Chi ha mangiato l'ultima fetta di torta? | Chi | Che, Cosa | Which person: chi.
+s Il coltello non taglia abbastanza bene. | taglia | tagliano, tagliare | One knife: taglia.
+s La torta va cotta a centottanta gradi. | cotta | cuocere, cotto | La torta: cotta.
+s Se vuoi, puoi aggiungere un po' di panna. | vuoi | vuole, volere | You, a friend: vuoi.
+s Vuoi assaggiare? | assaggiare | assaggi, assaggiato | After vuoi, the plain verb.
+r Mia nonna faceva la zuppa più buona del mondo. Quando sono andato via di casa, le ho chiesto la ricetta. Ha preso un foglio e ha scritto: cipolle, carote, patate, un po' di carne, sale e pazienza. Quante cipolle?, ho chiesto. Abbastanza, ha detto. E quanto deve cuocere? Finché è pronta. A casa ci ho provato. La prima zuppa era troppo salata, la seconda non sapeva di niente e la terza si è bruciata perché ero al telefono. L'ho chiamata. Che cosa sbaglio? Ha riso ed è venuta in treno, due ore, con il suo cucchiaio. Si è seduta nella mia cucina e non ha fatto niente. Mi ha solo raccontato storie, sulla guerra, su mio nonno, su una capra. Io mescolavo e ascoltavo. Poi l'ha assaggiata. Vedi, ha detto, adesso è giusta. Bisogna solo ascoltare abbastanza a lungo.
+r Servono duecentocinquanta grammi di farina, mezzo litro di latte, tre uova, un pizzico di sale e un po' di burro. Prima mettete la farina in una ciotola grande. Poi versate piano il latte e mescolate bene, così non ci sono grumi. Adesso aggiungete le uova e il sale. Lasciate riposare la pastella per venti minuti. Intanto potete apparecchiare la tavola o sbucciare le mele. Poi scaldate un po' di burro in una padella. Metteteci un cucchiaio piccolo di pastella e aspettate finché si vedono le bolle. Adesso girate la frittella. Se siete coraggiosi, lanciatela in aria! La prima non viene mai bene, quindi datela al cuoco. Mangiate le altre subito, con lo zucchero, il miele o le mele. Quelle che avanzano sono buone anche fredde il giorno dopo, ma a casa nostra non è mai successo.
+h C'è un buon profumo qui. Che cosa prepari? Il sugo di pomodoro. Posso aiutare? Sì, potresti tritare le erbe. Dov'è il coltello? Nel cassetto a sinistra. Fatto. E adesso? Assaggia il sugo, per favore. Hm. Allora? Hai messo il sale? Sì, certo. Anch'io. Quando? Quando eri sul balcone. Oh no. Quanto? Un cucchiaio. Piccolo? Grande. E poi è passato il nonno. Non dirlo. Ha detto che mancava qualcosa. Che cosa facciamo adesso? Potremmo aggiungere altri pomodori. Non ne abbiamo più. O una patata, quella aiuta. Davvero? Lo dice mia zia. E se non aiuta? Allora ordiniamo una pizza. Prendo il telefono. Non ancora! Troppo tardi, il nonno ha già ordinato.
+
+u fitness
+w il collo/i colli; la spalla/le spalle; il gomito/i gomiti; il ginocchio/le ginocchia; la caviglia/le caviglie; l'interno della gola; il petto/i petti; l'osso/le ossa; l'orecchio/le orecchie; il dito/le dita; il dito del piede/le dita del piede; il polso/i polsi
+w la partita di calcio/le partite di calcio; il tennis; la palla/le palle; il ciclismo; la piscina/le piscine; la gara di corsa/le gare di corsa; la racchetta/le racchette; il pattino da ghiaccio/i pattini da ghiaccio; il giocatore/i giocatori; la coppa/le coppe; il tifoso/i tifosi; la palestra/le palestre
+w saltare; lanciare; correre; allungare i muscoli; tuffarsi; fare il tifo; rotolare; farsi male; remare; veloce; lento; in forma
+g How often, how well | Una volta, due volte alla settimana say how often. Mi fa male il ginocchio is what hurts. Giocare takes a: giocare a tennis.
+s Mi fa male il ginocchio. | fa | fanno, faccio | One knee hurts: fa male.
+s Quante volte alla settimana vai a nuotare? | volte | volta, tempi | Times, more than one: volte.
+s Vado a correre due volte alla settimana. | alla | nella, della | Per week: alla settimana.
+s Gioca molto bene a tennis. | bene | buono, buona | How she plays: bene.
+s Abbiamo perso tre a uno. | perso | perdere, perdiamo | From perdere: perso.
+s Ha saltato più in alto di tutti gli altri. | di | che, come | More than, before tutti: di.
+s Preferisci il calcio o la pallacanestro? | Preferisci | Preferisce, Preferire | You, a friend: preferisci.
+s Mi sono fatto male alla spalla. | sono | ho, è | With mi: mi sono fatto male.
+g Before, since, so that | Prima di stands before a noun, da quando before a sentence. The form in avo says how it used to be. Troppo … per is too much to do it.
+s Prima della gara bisogna allungare i muscoli. | Prima | Davanti, Dopo | Earlier than: prima di.
+s Una volta giocavo tutti i giorni. | giocavo | gioco, giocare | How it used to be: giocavo.
+s È troppo stanco per correre. | per | di, da | Too … to: troppo … per.
+s Chi segna il primo gol vince la palla. | Chi | Che, Quale | Whoever: chi.
+s La partita è stata annullata per la pioggia. | stata | stato, essere | La partita: è stata annullata.
+s Dai, ce la fai! | fai | fa, fare | You can do it: ce la fai.
+s Da quando faccio sport, dormo meglio. | meglio | migliore, bene | How I sleep, more than before: meglio.
+s Era la più veloce di tutta la scuola. | più | molto, tanto | More than all: la più veloce.
+r L'anno scorso ho partecipato a una gara per la prima volta in vita mia, dieci chilometri. Mi ero allenato per tre mesi, ma alla partenza mi hanno superato tutti, perfino un uomo vestito da banana. Dopo cinque chilometri mi faceva male il ginocchio, e dopo sette volevo smettere. Dietro di me c'era solo una piccola macchina che raccoglieva i cartelli. L'autista ha aperto il finestrino e ha detto: Faccia con calma, mi pagano a ore. Ho dovuto ridere, e ridere mi ha aiutato. Quando sono arrivato, la musica era già spenta e quasi tutti erano andati a casa. Ma al traguardo c'era mia figlia con un foglio di carta. Ci aveva scritto: Primo posto! Non è vero, ho detto senza fiato. Sì che è vero, ha detto lei. Sei il primo della nostra famiglia.
+r State seduti tutto il giorno? Vi fa male la schiena? Allora venite da noi! Ogni martedì e giovedì, alle sei di sera, ci troviamo vicino al grande albero nel parco. Corriamo piano, saltiamo, facciamo allungamenti e ridiamo molto. Non dovete essere in forma: lo diventerete con noi. La nostra partecipante più anziana ha settantotto anni, ed è più veloce dell'allenatore. Portate scarpe comode, un asciugamano e qualcosa da bere. La prima volta è gratis, poi costa tre euro. Ci alleniamo anche quando piove, ma non con il temporale. I bambini possono venire, possono giocare accanto a noi. Per favore, non mangiate molto nelle due ore prima. Non siete sicuri? Venite e guardate. Quasi tutti quelli che volevano solo guardare adesso corrono con noi. Vi aspettiamo! Samira e Tom
+h Ciao, papà! Com'è andata la partita? Abbiamo perso. Oh. Quanti gol? Undici. Undici a quanto? Undici a uno. Ma un gol è già qualcosa! Chi l'ha segnato? Io. Bravo! Che bello! Papà. Sì? Era la porta sbagliata. In che senso? Ho tirato nella nostra porta. Oh. E gli altri sono stati molto gentili con me. Quali altri? L'altra squadra. Mi hanno offerto un gelato. Che gentili. Vogliono che giochi anche sabato prossimo. Per loro? No, per noi. Capisco. Papà, posso chiederti una cosa? Certo. Devo continuare a giocare? Che cosa ti piacerebbe fare? Nuoto. Perché nuoto? Lì non ci sono porte.
+
+u jobs
+w il panettiere/i panettieri; il macellaio/i macellai; il parrucchiere/i parrucchieri; il meccanico/i meccanici; l'elettricista/gli elettricisti; il cuoco/i cuochi; il segretario/i segretari; il poliziotto/i poliziotti; il vigile del fuoco/i vigili del fuoco; il postino/i postini; l'addetto alle pulizie/gli addetti alle pulizie; l'autista/gli autisti
+w l'ufficio/gli uffici; la scrivania/le scrivanie; la cucitrice/le cucitrici; la divisa/le divise; l'attrezzo/gli attrezzi; la pausa pranzo/le pause pranzo; il turno di notte/i turni di notte; la paga/le paghe; il giorno libero/i giorni liberi; il capo/i capi; il blocco per appunti/i blocchi per appunti; il turno di mattina/i turni di mattina
+w scrivere al computer; rispondere al telefono; vendere; portare pesi; riportare; iniziare a lavorare; finire di lavorare; avere fretta; a tempo pieno; a tempo parziale; disoccupato; puntuale
+g Since, for, at | Da with the present says for how long until now: da dieci anni. The usual question about a job is che lavoro fa. Fare l'infermiera is to be a nurse.
+s Che lavoro fa? | fa | è, ha | What is your job: che lavoro fa.
+s Lavoro in una grande fabbrica. | una | un, uno | La fabbrica: una.
+s Fa l'infermiera da dieci anni. | da | per, di | For ten years until now: da.
+s Vorrebbe diventare pilota. | diventare | diventa, essere | To become: diventare.
+s A che ora finisci di lavorare? | finisci | finisce, finire | You, a friend: finisci.
+s Mia sorella guadagna più di me. | me | io, mi | After di: me.
+s Sta cercando un nuovo lavoro. | cercando | cercare, cerca | Just now: sta cercando.
+s Domani devo alzarmi presto. | alzarmi | alzarsi, alzo | I get myself up: alzarmi.
+g Must, may, want | Potere is to be allowed or able, dovere to have to. Volere che takes a special form: che io venga. Da bambino is when you were a child.
+s A mezzogiorno facciamo una pausa. | A | In, Da | With the time: a mezzogiorno.
+s Il meccanico ha riparato la macchina in un'ora. | in | per, da | How long it took: in un'ora.
+s Al lavoro non posso telefonare. | posso | può, potere | I am not allowed: non posso.
+s Lavora da casa due giorni alla settimana. | da | di, in | From home: da casa.
+s Il mio capo vuole che venga sabato. | venga | vengo, venire | After vuole che: venga.
+s Che cosa volevi fare da bambino? | da | di, per | As a child: da bambino.
+s Porta le lettere in bicicletta. | in | con, a | How he goes: in bicicletta.
+s Il mio lavoro mi piace, anche se è duro. | se | che, quando | Although: anche se.
+r Quando gli altri vanno a letto, Ivan si alza. Fa il panettiere, e il suo lavoro comincia all'una di notte. All'inizio lo odiava. I suoi amici andavano alle feste, e lui andava al forno. Poi si è accorto che la notte ha la sua gente. Alle due viene il tassista a prendere il primo panino caldo. Alle tre c'è l'infermiera dell'ospedale, che compra sempre due fette di torta, una per sé e una per un paziente che non riesce a dormire. Alle quattro un poliziotto si siede cinque minuti sui sacchi di farina e non dice niente. Alle sei arriva la gente del giorno. Hanno fretta, guardano il telefono e non dicono mai più di una frase. Ivan ha una moglie, due figli e dorme sempre troppo poco. Ma quando gli chiedono se di notte si sente solo, ride. Solo, dice, è un negozio alle otto di mattina.
+r Il nostro piccolo ristorante sul fiume cerca un cuoco o una cuoca per il fine settimana. Si lavora il venerdì, il sabato e la domenica, dalle quattro del pomeriggio alle undici di sera. Dovete essere veloci, puliti e gentili, anche quando trenta persone hanno fame nello stesso momento. Non serve un diploma, ma dovete saper cucinare. Per questo da noi non c'è un colloquio: venite e fateci una frittata. Se poi tutti i piatti sono vuoti, il posto è vostro. Paghiamo quattordici euro all'ora, e ogni giorno c'è un pasto caldo. In inverno ci sono tre settimane libere, perché il fiume è gelato e non viene nessuno. Il nostro ultimo cuoco è stato qui diciannove anni. Ci lascia perché si sposa, con una cliente. Chiamateci la mattina, per favore, non la sera. La sera siamo tutti in cucina. Ristorante Il Pesce Blu
+h Buongiorno! Si sieda, prego. Grazie. Come li vuole? Solo un po' più corti, per favore. Quant'è un po'? Così. Va bene. Fa il parrucchiere da molto? No. Da quanto? Dalle nove. Di stamattina? Lei è il mio secondo cliente. E il primo? Sta ancora piangendo laggiù. Che cosa? Era uno scherzo! Ah. Molto divertente. E lei che lavoro fa? Sono dentista. Oh. Qualcosa non va? No, no. Perché ha smesso di tagliare? Mi trema la mano. Ha paura dei dentisti? Molta. Allora facciamo un patto. Che patto? Lei taglia piano, e io non parlo di denti. D'accordo. E non dimentichi: un giorno sarà lei a sedersi sulla mia sedia.
+
+u school
+w la matematica; la storia; la biologia; la geografia; la chimica; la fisica; la lezione di arte/le lezioni di arte; la lezione di musica/le lezioni di musica; la lezione di ginnastica/le lezioni di ginnastica; la lingua straniera/le lingue straniere; l'orario delle lezioni/gli orari delle lezioni; i compiti
+w la lavagna/le lavagne; il righello/i righelli; la gomma da cancellare/le gomme da cancellare; la matita/le matite; l'astuccio/gli astucci; lo zaino di scuola/gli zaini di scuola; il quaderno/i quaderni; le forbici; la matita colorata/le matite colorate; la calcolatrice/le calcolatrici; il dizionario/i dizionari; la verifica in classe/le verifiche in classe
+w spiegare; annotare; leggere ad alta voce; esercitarsi; risolvere un esercizio; contare; colorare; correggere; cancellare con la gomma; fare una domanda; severo; assente
+g In class | Spiegare qualcosa a qualcuno: mi becomes me before lo. Sapere is to know how to, potere to be able to.
+s Me lo può spiegare ancora una volta? | Me | Mi, Io | To me, before lo: me lo.
+s Non ho capito la domanda. | capito | capire, capisco | After ho: capito.
+s Come si scrive il tuo nome? | si | ti, lo | How is it written: si scrive.
+s La mia materia preferita è biologia. | preferita | preferito, preferite | La materia: preferita.
+s Dobbiamo imparare dieci parole a memoria. | a | per, con | By heart: a memoria.
+s Chi sa rispondere a questa domanda? | a | di, per | To answer something: rispondere a.
+s Ha dimenticato di nuovo i compiti. | nuovo | ancora, sempre | Again: di nuovo.
+s Non sono mai stato bravo in matematica. | mai | niente, nessuno | At no time: non … mai.
+g So that, the more, nobody | Per with a verb says the aim. Più … più is the more … the more. Nessuno is nobody. Da goes with the present.
+s Il nostro insegnante è severo ma giusto. | ma | perché, o | The other side of it: ma.
+s Aprite i libri a pagina dodici, per favore. | Aprite | Aprire, Aprono | Telling several children: aprite.
+s Studia lo spagnolo da due anni. | da | per, fa | For two years until now: da.
+s Più ti eserciti, più diventa facile. | più | molto, tanto | Più … più.
+s Mi presti la matita? | presti | presta, prestare | You lend it to me: mi presti.
+s Studio per poter parlare con i miei vicini. | per | da, perché | The aim: per.
+s Che cosa significa questa parola? | significa | significano, significare | One word: significa.
+s Nessuno ride quando qualcuno fa un errore. | qualcuno | qualcosa, nessuna | Some person: qualcuno.
+r Nel mio primo anno nella nuova scuola parlavo male la lingua, quindi non dicevo niente. L'insegnante, la signora Okoro, se n'è accorta. Un lunedì ha scritto una parola alla lavagna, ed era sbagliata. Tutti l'hanno visto, ma nessuno ha detto niente. Martedì le parole sbagliate erano due. Mercoledì tre. Giovedì non ce l'ho fatta più. Ho alzato la mano e ho detto pianissimo: Manca una E. Grazie, ha detto lei, e ha scritto la E. Venerdì ho trovato quattro errori e ho parlato più che in tutto il mese prima. Alla fine dell'anno sono andato da lei e le ho detto: Lei fa molti errori per essere un'insegnante. Ha sorriso e ha messo un libro sul tavolo. Sopra c'era il suo nome. Era un dizionario. L'aveva scritto lei.
+r Cari genitori, venerdì dodici maggio la classe 4b va nel bosco. Ci troviamo alle otto davanti alla scuola e torniamo verso le tre. I bambini hanno bisogno di scarpe buone, una giacca per la pioggia, qualcosa da mangiare e abbastanza da bere. Per favore non date loro dolci, per via delle formiche. I telefoni restano a casa. Se vostro figlio si perde, lo troviamo; se si perde un telefono, no. La gita costa sei euro. Se per voi è un problema, parlate con me e troveremo una soluzione. Cerchiamo ancora due genitori che vogliano venire con noi. Non devono avere paura dei ragni e devono conoscere almeno una canzone. L'anno scorso è venuto il signor Lindner. Si è perso, e i bambini l'hanno trovato dopo un'ora. Cari saluti, Eva Brandt
+h Hai fatto i compiti? Quasi. Che cosa vuol dire quasi? Ho scritto la data. Non è molto. È una data difficile. Fammi vedere. Di che cosa si tratta? Matematica. Un treno parte alle otto e va a novanta chilometri all'ora. E allora? Quando arriva? Quanto è lontano? Centottanta chilometri. E tu che cosa ne pensi? Non arriva puntuale. Perché no? Hai mai preso il treno, mamma? Non è la risposta che vogliono. Ma è vera. Scrivi le dieci. Le dieci e basta? Sì. Senza ritardo? Senza ritardo. Va bene. Ma se il maestro chiede, è tua. D'accordo. Mamma? Sì? Hai fatto il tuo lavoro? Quasi. Che cosa vuol dire quasi?

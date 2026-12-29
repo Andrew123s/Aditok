@@ -1829,3 +1829,107 @@ s Prefiero cocinar a limpiar. | Prefiero | Prefiere, Preferir | I would rather: 
 r Cuando mi madre tuvo que ir una semana al hospital, escribió una lista: lunes la ropa, martes la compra, miércoles el baño, etcétera. La pegó en la nevera. Lo conseguiremos, dijo mi padre. El lunes lo lavó todo junto, y desde entonces todos tenemos camisas de color rosa. El martes mi hermana compró ocho kilos de patatas, porque estaban baratas. El miércoles yo limpié el baño con el trapo de los platos. El jueves nadie miró la lista. El viernes ya no había tazas limpias y tomamos el café en cuencos. El sábado hablamos. Luego trabajamos de la mañana a la noche, y por fin todo estaba ordenado. El domingo volvió mamá. Miró a su alrededor y dijo: Qué bonito está. Después abrió el armario grande del pasillo. Se nos había olvidado decirle que no lo hiciera. El año que viene quiere ir dos semanas al hospital, dice. Así lo aprenderemos bien.
 r ¡Hola a todos! Aquí vivimos cuatro, y en las últimas semanas ha habido problemas por la cocina. Por eso he hecho un plan. Leedlo antes del viernes, por favor. Kim cocina los lunes y los jueves, porque es quien mejor lo hace. Quien no ha cocinado friega los platos. Pavel saca la basura todas las noches, no una vez al mes. Yo limpio el baño, pero solo si nadie deja pelos en la ducha. Ada riega las plantas. Ada, dos ya están muertas, ¡habla conmigo, por favor! El pasillo lo limpiamos todos juntos los sábados a las once. Con música solo se tarda media hora. Quien olvide algo compra helados para los demás. Si no os gusta el plan, haced uno mejor. Leo. PD: ¿Quién se ha comido mi yogur? Llevaba mi nombre. ¡En letras rojas!
 h ¡Llegan en diez minutos! ¿Quiénes? ¡Mis padres! ¿Hoy? Te lo dije el martes. Oh. ¿Dónde está la aspiradora? Déjala, no hay tiempo. Tú te encargas de la cocina y yo del salón. ¿Dónde pongo los platos sucios? En el horno. ¿En el horno? Nadie mira en el horno. ¿Y la ropa? Detrás del sofá. Detrás del sofá ya hay algo. ¿Qué? La ropa de la semana pasada. Pues métela en la bañera y cierra la cortina. ¡Listo! Aquí está todo muy bonito. Somos un buen equipo. Llaman a la puerta. ¡Hola, mamá! ¡Hola, papá! ¡Pasad! ¡Qué piso tan ordenado! Gracias. Os he traído un pastel, pero todavía está frío. Lo meto solo diez minutos en el horno.
+
+u cooking
+w el cuchillo/los cuchillos; el tenedor/los tenedores; la cuchara/las cucharas; la tostadora/las tostadoras; la tapa/las tapas; el cuenco/los cuencos; la tabla de cortar/las tablas de cortar; el sacacorchos/los sacacorchos; el delantal/los delantales; el hervidor/los hervidores; la cocina de gas/las cocinas de gas; el congelador/los congeladores
+w la harina; la mantequilla; la cebolla/las cebollas; el ajo; la pimienta; el aceite de cocina; el arroz; los fideos; la nata; la miel; la hierba de cocina/las hierbas de cocina; el yogur/los yogures
+w hervir; asar; pelar; exprimir; picar; rallar; añadir; pesar; descongelar; echar en un vaso; crudo; maduro
+g First, then, at the end | Primero, luego, después, al final put the steps in order. Telling a friend: pela, corta, añade. Hay que is it has to be done.
+s Primero, pela las patatas. | pela | pelas, pelar | Telling a friend: pela.
+s Luego corta las cebollas en trozos pequeños. | pequeños | pequeñas, pequeño | Los trozos: pequeños.
+s Añade un poco de sal. | de | del, con | A little of something: un poco de.
+s El agua está hirviendo. | hirviendo | hervir, hierve | Just now: está hirviendo.
+s ¿Cuántos huevos necesitamos? | Cuántos | Cuánto, Cuántas | Los huevos: cuántos.
+s La sopa tiene que cocer veinte minutos. | tiene | tengo, tienen | The soup is one: tiene que.
+s No olvides apagar el horno. | olvides | olvidas, olvidar | Telling a friend not to: no olvides.
+s Con ajo sabe mejor. | mejor | bueno, bien | More than good: mejor.
+g Enough, until, if | Hasta que takes a special form for what is still to come. Suficiente is enough. Quién asks which person.
+s No hay suficiente mantequilla. | suficiente | suficientes, demasiada | As much as you need: suficiente.
+s Remueve hasta que desaparezca el azúcar. | desaparezca | desaparece, desaparecer | After hasta que, still to come: desaparezca.
+s Esto lo aprendí de mi abuela. | aprendí | aprende, aprender | Over and done, and I: aprendí.
+s ¿Quién se ha comido el último trozo de pastel? | Quién | Qué, Cuál | Which person: quién.
+s El cuchillo no corta lo suficiente. | corta | cortan, cortar | One knife: corta.
+s El pastel se hornea a ciento ochenta grados. | se | lo, le | It is done, and nobody says by whom: se hornea.
+s Si quieres, puedes añadir un poco de nata. | quieres | quiere, querer | You, a friend: quieres.
+s ¿Quieres probarla? | probarla | probar, pruebas | To taste it, the soup: probarla.
+r Mi abuela hacía la mejor sopa del mundo. Cuando me fui de casa, le pedí la receta. Cogió un papel y escribió: cebollas, zanahorias, patatas, un poco de carne, sal y paciencia. ¿Cuántas cebollas?, pregunté. Suficientes, dijo. ¿Y cuánto tiempo tiene que cocer? Hasta que esté lista. En casa lo intenté. La primera sopa estaba demasiado salada, la segunda no sabía a nada y la tercera se quemó porque yo estaba hablando por teléfono. La llamé. ¿Qué hago mal? Se rio y vino en tren, dos horas, con su propia cuchara. Se sentó en mi cocina y no hizo nada. Solo me contó historias, de la guerra, de mi abuelo, de una cabra. Yo removía y escuchaba. Luego la probó. ¿Ves?, dijo, ahora está bien. Solo hay que escuchar el tiempo suficiente.
+r Necesita doscientos cincuenta gramos de harina, medio litro de leche, tres huevos, una pizca de sal y un poco de mantequilla. Primero ponga la harina en un cuenco grande. Después añada la leche despacio y remueva bien para que no haya grumos. Ahora añada los huevos y la sal. Deje reposar la masa veinte minutos. Mientras tanto puede poner la mesa o pelar las manzanas. Luego caliente un poco de mantequilla en una sartén. Eche una cucharada pequeña de masa y espere hasta que salgan burbujas. Ahora dé la vuelta a la tortita. Si es valiente, ¡láncela al aire! La primera nunca sale bien, así que désela al cocinero. Cómase las demás enseguida, con azúcar, miel o manzanas. Las que sobren están buenas frías al día siguiente, pero en nuestra casa eso no ha pasado nunca.
+h Aquí huele bien. ¿Qué estás haciendo? Salsa de tomate. ¿Puedo ayudar? Sí, podrías picar las hierbas. ¿Dónde está el cuchillo? En el cajón de la izquierda. Ya está. ¿Y ahora qué? Prueba la salsa, por favor. Hum. ¿Y? ¿Le has echado sal? Sí, claro. Yo también. ¿Cuándo? Cuando estabas en el balcón. Oh, no. ¿Cuánta? Una cucharada. ¿Pequeña? Grande. Y luego pasó por aquí el abuelo. No lo digas. Dijo que faltaba algo. ¿Qué hacemos ahora? Podríamos añadir más tomates. Ya no nos quedan. O una patata, eso ayuda. ¿De verdad? Lo dice mi tía. ¿Y si no ayuda? Entonces pedimos una pizza. Voy a por el teléfono. ¡Todavía no! Demasiado tarde, el abuelo ya la ha pedido.
+
+u fitness
+w el cuello/los cuellos; el hombro/los hombros; el codo/los codos; la rodilla/las rodillas; el tobillo/los tobillos; la garganta/las gargantas; el pecho/los pechos; el hueso/los huesos; la oreja/las orejas; el dedo/los dedos; el dedo del pie/los dedos del pie; la muñeca del brazo/las muñecas del brazo
+w el partido de fútbol/los partidos de fútbol; el tenis; el balón/los balones; el ciclismo; la piscina/las piscinas; la carrera popular/las carreras populares; la raqueta/las raquetas; el patín de hielo/los patines de hielo; el jugador/los jugadores; el trofeo/los trofeos; el aficionado/los aficionados; el gimnasio/los gimnasios
+w saltar; lanzar; correr; estirarse; bucear; animar al equipo; rodar; hacerse daño; remar; rápido; lento; en forma
+g How often, how well | Una vez, dos veces por semana say how often. Doler works like gustar: me duele la rodilla. Jugar takes a: jugar al tenis.
+s Me duele la rodilla. | duele | duelo, duelen | One knee hurts me: duele.
+s ¿Con qué frecuencia vas a nadar? | frecuencia | tiempo, vez | How often: con qué frecuencia.
+s Salgo a correr dos veces por semana. | veces | vez, tiempos | Times, more than one: veces.
+s Juega muy bien al tenis. | bien | bueno, buena | How she plays: bien.
+s Perdimos por tres a uno. | Perdimos | Perdemos, Perder | Over and done, and we: perdimos.
+s Saltó más alto que todos los demás. | que | de, como | More than: más … que.
+s ¿Prefieres el fútbol o el baloncesto? | Prefieres | Prefiere, Preferir | You, a friend: prefieres.
+s Me he hecho daño en el hombro. | hecho | hacido, hacer | From hacer: hecho.
+g Before, since, so that | Antes de stands before a noun, desde que before a sentence. The form in aba or ía says how it used to be. Demasiado … para is too much to do it.
+s Antes de la carrera hay que estirarse. | Antes | Delante, Hasta | Earlier than: antes de.
+s Antes jugaba todos los días. | jugaba | juego, jugar | How it used to be: jugaba.
+s Está demasiado cansado para correr. | demasiado | bastante, tan | Too tired: demasiado.
+s Quien marque el primer gol se queda con el balón. | Quien | Que, Cual | Whoever: quien.
+s El partido se canceló por la lluvia. | canceló | cancela, cancelar | Over and done: se canceló.
+s ¡Vamos, tú puedes! | puedes | puede, poder | You, a friend: tú puedes.
+s Desde que hago deporte, duermo mejor. | Desde | Hasta, Cuando | From then until now: desde que.
+s Era la más rápida de todo el colegio. | más | muy, tan | More than all: la más rápida.
+r El año pasado participé en una carrera por primera vez en mi vida, diez kilómetros. Había entrenado tres meses, pero en la salida todos me adelantaron, incluso un hombre disfrazado de plátano. A los cinco kilómetros me dolía la rodilla, y a los siete quería parar. Detrás de mí solo iba un coche pequeño que recogía las señales. El conductor abrió la ventanilla y dijo: Tómese su tiempo, me pagan por horas. Tuve que reírme, y reír me ayudó. Cuando llegué, ya no había música y la mayoría de la gente se había ido a casa. Pero en la meta estaba mi hija con una hoja de papel. Había escrito: ¡Primer puesto! Eso no es verdad, dije sin aliento. Sí que lo es, dijo ella. Eres el primero de nuestra familia.
+r ¿Está todo el día sentado? ¿Le duele la espalda? ¡Entonces venga con nosotros! Todos los martes y jueves a las seis de la tarde quedamos junto al árbol grande del parque. Corremos despacio, saltamos, nos estiramos y nos reímos mucho. No hace falta estar en forma: con nosotros lo estará. Nuestra participante mayor tiene setenta y ocho años y es más rápida que el entrenador. Traiga zapatos cómodos, una toalla y algo para beber. La primera vez es gratis, después cuesta tres euros. También entrenamos cuando llueve, pero no con tormenta. Los niños pueden venir, pueden jugar a nuestro lado. Por favor, no coma mucho en las dos horas anteriores. ¿No está seguro? Venga y mire. La mayoría de los que solo querían mirar corren ahora con nosotros. ¡Le esperamos! Samira y Tom
+h ¡Hola, papá! ¿Qué tal el partido? Hemos perdido. Oh. ¿Cuántos goles? Once. ¿Once a cuánto? Once a uno. Pero un gol, ¡ya es algo! ¿Quién lo ha marcado? Yo. ¡Bravo! ¡Qué bien! Papá. ¿Sí? Era la portería equivocada. ¿Cómo que equivocada? He tirado a nuestra portería. Oh. Y los otros han sido muy amables conmigo. ¿Qué otros? El otro equipo. Me han invitado a un helado. Qué amables. Quieren que juegue también el sábado que viene. ¿Con ellos? No, con nosotros. Ya veo. Papá, ¿puedo preguntarte algo? Claro. ¿Tengo que seguir jugando? ¿Qué te gustaría hacer? Natación. ¿Por qué natación? Allí no hay porterías.
+
+u jobs
+w el panadero/los panaderos; el carnicero/los carniceros; el peluquero/los peluqueros; el mecánico/los mecánicos; el electricista/los electricistas; el cocinero/los cocineros; el secretario/los secretarios; el policía/los policías; el bombero/los bomberos; el cartero/los carteros; el limpiador/los limpiadores; el conductor/los conductores
+w la oficina/las oficinas; el escritorio/los escritorios; la grapadora/las grapadoras; el uniforme/los uniformes; la herramienta/las herramientas; la pausa para comer/las pausas para comer; el turno de noche/los turnos de noche; el sueldo semanal/los sueldos semanales; el día libre/los días libres; el jefe/los jefes; el bloc de notas/los blocs de notas; el turno de mañana/los turnos de mañana
+w escribir a máquina; coger el teléfono; vender; llevar cajas; devolver a su sitio; empezar a trabajar; terminar de trabajar; tener prisa; a tiempo completo; a tiempo parcial; en paro; puntual
+g Since, for, at | Desde hace with the present says for how long until now. Jobs take no article: es enfermera. Dedicarse a asks and says what your job is.
+s ¿A qué se dedica usted? | se | te, le | Usted takes se: se dedica.
+s Trabajo en una fábrica grande. | en | a, de | Inside a place: en.
+s Es enfermera desde hace diez años. | hace | hacen, son | For ten years until now: desde hace.
+s Le gustaría ser piloto. | ser | es, estar | After gustaría, the plain verb: ser.
+s ¿A qué hora sales del trabajo? | sales | sale, salir | You, a friend: sales.
+s Mi hermana gana más que yo. | yo | mí, me | After que: yo.
+s Está buscando otro trabajo. | buscando | buscar, busca | Just now: está buscando.
+s Mañana tengo que madrugar. | que | de, a | I have to: tengo que.
+g Must, may, want | Poder is to be allowed or able, tener que to have to. Querer que takes a special form: que vaya. Cuando with eras says how it was then.
+s Hacemos una pausa a mediodía. | Hacemos | Hacen, Hago | We: hacemos.
+s El mecánico arregló el coche en una hora. | en | por, desde | How long it took: en una hora.
+s No puedo llamar por teléfono en el trabajo. | puedo | puede, poder | I am not allowed: no puedo.
+s Trabaja desde casa dos días a la semana. | a | en, por | Per week: a la semana.
+s Mi jefe quiere que vaya el sábado. | vaya | voy, ir | After quiere que: vaya.
+s ¿Qué querías ser cuando eras niño? | eras | eres, fuiste | How it was then: eras.
+s Reparte las cartas en bicicleta. | en | con, por | How he goes: en bicicleta.
+s Me gusta mi trabajo, aunque es duro. | aunque | porque, sino | Although: aunque.
+r Cuando los demás se van a la cama, Ivan se levanta. Es panadero, y su trabajo empieza a la una de la madrugada. Al principio lo odiaba. Sus amigos iban a fiestas, y él iba al horno. Luego se dio cuenta de que la noche tiene su propia gente. A las dos viene el taxista a por el primer panecillo caliente. A las tres es la enfermera del hospital, que siempre compra dos trozos de pastel, uno para ella y otro para un paciente que no puede dormir. A las cuatro un policía se sienta cinco minutos en los sacos de harina y no dice nada. A las seis llega la gente del día. Tienen prisa, miran el móvil y nunca dicen más de una frase. Ivan tiene mujer, dos hijos y nunca duerme bastante. Pero cuando le preguntan si de noche se siente solo, se ríe. Sola, dice, está una tienda a las ocho de la mañana.
+r Nuestro pequeño restaurante junto al río busca cocinero o cocinera para los fines de semana. Se trabaja los viernes, sábados y domingos, de cuatro de la tarde a once de la noche. Tiene que ser rápido, limpio y amable, también cuando treinta personas tienen hambre a la vez. No necesita ningún título, pero debe saber cocinar. Por eso con nosotros no hay entrevista: venga y háganos una tortilla. Si después todos los platos están vacíos, el puesto es suyo. Pagamos catorce euros por hora, y cada día hay una comida caliente. En invierno tiene tres semanas libres, porque el río está helado y no viene nadie. Nuestro último cocinero estuvo aquí diecinueve años. Nos deja porque se casa, con una clienta. Llámenos por la mañana, por favor, no por la noche. A esa hora estamos todos en la cocina. Restaurante El Pez Azul
+h ¡Buenos días! Siéntese, por favor. Gracias. ¿Cómo lo quiere? Solo un poco más corto, por favor. ¿Cuánto es un poco? Así. De acuerdo. ¿Lleva mucho tiempo de peluquero? No. ¿Cuánto? Desde las nueve. ¿De esta mañana? Usted es mi segundo cliente. ¿Y el primero? Todavía está llorando allí. ¿Qué? ¡Era una broma! Ah. Muy gracioso. Y usted, ¿a qué se dedica? Soy dentista. Oh. ¿Pasa algo? No, no. ¿Por qué ha dejado de cortar? Me tiembla la mano. ¿Le dan miedo los dentistas? Mucho. Pues hagamos un trato. ¿Qué trato? Usted corta despacio y yo no hablo de dientes. De acuerdo. Y no lo olvide: un día usted se sentará en mi silla.
+
+u school
+w las matemáticas; la historia; la biología; la geografía; la química; la física; la clase de arte/las clases de arte; la clase de música/las clases de música; la clase de deporte/las clases de deporte; el idioma extranjero/los idiomas extranjeros; el horario de clases/los horarios de clases; los deberes
+w la pizarra/las pizarras; la regla de medir/las reglas de medir; la goma/las gomas; el lápiz/los lápices; el estuche/los estuches; la mochila del colegio/las mochilas del colegio; el cuaderno/los cuadernos; las tijeras; el lápiz de color/los lápices de color; la calculadora/las calculadoras; el diccionario/los diccionarios; el control de clase/los controles de clase
+w explicar; anotar; leer en voz alta; practicar; resolver un ejercicio; contar números; pintar; corregir; borrar con la goma; hacer una pregunta; estricto; ausente
+g In class | Explicar algo a alguien: me, te, le stand before the verb or at its end. Saber is to know how to, poder to be able to.
+s ¿Me lo puede explicar otra vez? | Me | Mí, Yo | To me, before the verb: me lo.
+s No he entendido la pregunta. | entendido | entender, entiendo | After he: entendido.
+s ¿Cómo se escribe tu nombre? | se | te, lo | How is it written: se escribe.
+s Mi asignatura favorita es la biología. | favorita | favorito, favoritas | La asignatura: favorita.
+s Tenemos que aprender diez palabras de memoria. | de | por, con | By heart: de memoria.
+s ¿Quién sabe responder a esta pregunta? | sabe | sabes, conoce | To know the answer: sabe.
+s Se le han vuelto a olvidar los deberes. | vuelto | volver, volvido | Again: volver a, and after han: vuelto.
+s Nunca se me dieron bien las matemáticas. | Nunca | Nadie, Nada | At no time: nunca.
+g So that, the more, nobody | Para with a verb says the aim. Cuanto más … más is the more … the more. Nadie is nobody. Llevar with a time says for how long.
+s Nuestro profesor es estricto pero justo. | pero | porque, sino | The other side of it: pero.
+s Abrid el libro por la página doce, por favor. | Abrid | Abrir, Abren | Telling several children: abrid.
+s Lleva dos años aprendiendo español. | aprendiendo | aprender, aprendido | For two years until now: lleva aprendiendo.
+s Cuanto más practicas, más fácil es. | más | muy, tan | Cuanto más … más.
+s ¿Me prestas el lápiz? | prestas | presta, prestar | You lend it to me: me prestas.
+s Aprendo para poder hablar con mis vecinos. | para | por, porque | The aim: para.
+s ¿Qué significa esta palabra? | significa | significan, significar | One word: significa.
+s Nadie se ríe cuando alguien se equivoca. | alguien | algo, ninguno | Some person: alguien.
+r En mi primer año en el colegio nuevo hablaba mal el idioma, así que no decía nada. La profesora, la señora Okoro, se dio cuenta. Un lunes escribió una palabra en la pizarra, y estaba mal. Todos lo vieron, pero nadie dijo nada. El martes había dos palabras mal. El miércoles, tres. El jueves no aguanté más. Levanté la mano y dije muy bajito: Falta una E. Gracias, dijo, y escribió la E. El viernes encontré cuatro faltas y hablé más que en todo el mes anterior. Al final del curso fui a verla y le dije: Comete usted muchas faltas para ser profesora. Sonrió y puso un libro en la mesa. En él estaba su nombre. Era un diccionario. Lo había escrito ella.
+r Queridos padres: el viernes doce de mayo la clase 4b va al bosque. Quedamos a las ocho delante del colegio y volveremos sobre las tres. Los niños necesitan buenos zapatos, una chaqueta para la lluvia, algo de comer y bastante agua. No les den dulces, por favor, por las hormigas. Los teléfonos se quedan en casa. Si su hijo se pierde, lo encontraremos; si se pierde un teléfono, no. La excursión cuesta seis euros. Si eso es un problema para ustedes, hablen conmigo y buscaremos una solución. Todavía buscamos a dos padres que quieran acompañarnos. No deben tener miedo a las arañas y deben saber al menos una canción. El año pasado vino el señor Lindner. Se perdió, y los niños lo encontraron una hora después. Un saludo, Eva Brandt
+h ¿Has hecho los deberes? Casi. ¿Qué quiere decir casi? He escrito la fecha. Eso no es mucho. Es una fecha difícil. Enséñamelo. ¿De qué va? De matemáticas. Un tren sale a las ocho y va a noventa kilómetros por hora. ¿Y? ¿Cuándo llega? ¿Está muy lejos? A ciento ochenta kilómetros. ¿Y tú qué crees? Que no llega puntual. ¿Por qué no? ¿Has ido alguna vez en tren, mamá? Esa no es la respuesta que quieren. Pero es verdad. Escribe las diez. ¿Las diez y ya está? Sí. ¿Sin retraso? Sin retraso. Vale. Pero si el profesor pregunta, la respuesta es tuya. Bien. ¿Mamá? ¿Sí? ¿Has hecho tu trabajo? Casi. ¿Qué quiere decir casi?

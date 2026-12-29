@@ -1829,3 +1829,107 @@ s Prefiro cozinhar a limpar. | Prefiro | Prefere, Preferir | I would rather: pre
 r Quando minha mãe teve que ir para o hospital por uma semana, ela escreveu uma lista: segunda roupa, terça compras, quarta banheiro, e assim por diante. Colou a lista na geladeira. Nós conseguimos, disse meu pai. Na segunda ele lavou tudo junto, e desde então todos temos camisas cor-de-rosa. Na terça minha irmã comprou oito quilos de batata, porque estava barata. Na quarta eu limpei o banheiro com o pano dos pratos. Na quinta ninguém olhou para a lista. Na sexta não havia mais xícaras limpas, e tomamos café em tigelas. No sábado conversamos. Depois trabalhamos da manhã até a noite, e finalmente estava tudo arrumado. No domingo a mãe voltou para casa. Ela olhou em volta e disse: Está bonito. Depois abriu o armário grande do corredor. Tínhamos esquecido de dizer a ela para não fazer isso. No ano que vem ela quer ir para o hospital por duas semanas, diz ela. Aí vamos aprender direito.
 r Oi, pessoal! Moramos aqui em quatro, e nas últimas semanas houve problemas por causa da cozinha. Por isso fiz um plano. Leiam antes de sexta-feira, por favor. A Kim cozinha às segundas e quintas, porque é quem faz isso melhor. Quem não cozinhou lava a louça. O Pavel leva o lixo para fora todas as noites, não uma vez por mês. Eu limpo o banheiro, mas só se ninguém deixar cabelo no chuveiro. A Ada rega as plantas. Ada, duas já morreram, por favor, fale comigo! O corredor nós limpamos todos juntos aos sábados, às onze. Com música só demora meia hora. Quem esquecer alguma coisa compra sorvete para os outros. Se vocês não gostarem do plano, façam um melhor. Leo. PS: Quem comeu meu iogurte? Tinha meu nome nele. Em letras vermelhas!
 h Eles chegam em dez minutos! Quem? Meus pais! Hoje? Eu disse a você na terça. Oh. Onde está o aspirador? Deixe, não dá tempo. Você fica com a cozinha e eu com a sala. Onde coloco os pratos sujos? No forno. No forno? Ninguém olha no forno. E a roupa? Atrás do sofá. Já tem alguma coisa atrás do sofá. O quê? A roupa da semana passada. Então coloque na banheira e feche a cortina. Pronto! Aqui está muito bonito. Somos um bom time. A campainha está tocando. Oi, mãe! Oi, pai! Entrem! Que apartamento arrumado! Obrigado. Eu trouxe um bolo para vocês, mas ainda está frio. Vou só colocar dez minutos no forno.
+
+u cooking
+w a faca/as facas; o garfo/os garfos; a colher/as colheres; a torradeira/as torradeiras; a tampa/as tampas; a tigela/as tigelas; a tábua de cortar/as tábuas de cortar; o saca-rolhas/os saca-rolhas; o avental/os aventais; a chaleira/as chaleiras; o fogão/os fogões; o congelador/os congeladores
+w a farinha; a manteiga; a cebola/as cebolas; o alho; a pimenta; o óleo de cozinha; o arroz; o macarrão; o creme de leite; o mel; a erva de cozinha/as ervas de cozinha; o iogurte/os iogurtes
+w ferver; assar na brasa; descascar; espremer; picar; ralar; acrescentar; pesar; descongelar; servir no copo; cru; maduro
+g First, then, at the end | Primeiro, depois, em seguida, no fim put the steps in order. A polite request ends in e or a: descasque, corte, acrescente.
+s Primeiro, descasque as batatas. | descasque | descasca, descascar | A polite request: descasque.
+s Depois corte as cebolas em pedaços pequenos. | pequenos | pequenas, pequeno | Os pedaços: pequenos.
+s Acrescente um pouco de sal. | de | do, com | A little of something: um pouco de.
+s A água está fervendo. | fervendo | ferver, ferve | Just now: está fervendo.
+s De quantos ovos precisamos? | quantos | quanto, quantas | Os ovos: quantos.
+s A sopa tem que cozinhar por vinte minutos. | tem | tenho, têm | The soup is one: tem que.
+s Não se esqueça de desligar o forno. | esqueça | esquece, esquecer | Telling somebody not to: não se esqueça.
+s Fica melhor com alho. | melhor | bom, bem | More than good: melhor.
+g Enough, until, if | Até is until and takes a special form for what is still to come. Suficiente is enough. Quem asks which person.
+s Não tem manteiga suficiente. | suficiente | suficientes, demais | As much as you need: suficiente.
+s Mexa até o açúcar desaparecer. | até | desde, quando | Until: até.
+s Aprendi isso com minha avó. | com | por, em | From a person, in Brazil: aprender com.
+s Quem comeu o último pedaço de bolo? | Quem | Que, Qual | Which person: quem.
+s A faca não está afiada o suficiente. | afiada | afiado, afiar | A faca: afiada.
+s O bolo assa a cento e oitenta graus. | assa | assam, assar | One cake: assa.
+s Se quiser, você pode acrescentar um pouco de creme. | quiser | quer, querer | After se, for later: quiser.
+s Você quer provar? | provar | prova, provado | After quer, the plain verb.
+r Minha avó fazia a melhor sopa do mundo. Quando saí de casa, pedi a receita. Ela pegou um papel e escreveu: cebolas, cenouras, batatas, um pouco de carne, sal e paciência. Quantas cebolas?, perguntei. O suficiente, disse ela. E quanto tempo tem que cozinhar? Até ficar pronta. Em casa eu tentei. A primeira sopa ficou salgada demais, a segunda não tinha gosto de nada, e a terceira queimou porque eu estava no telefone. Liguei para ela. O que estou fazendo de errado? Ela riu e veio de trem, duas horas, com a própria colher. Sentou na minha cozinha e não fez nada. Só me contou histórias, da guerra, do meu avô, de uma cabra. Eu mexia e escutava. Depois ela provou. Está vendo, disse ela, agora está certa. É só escutar por tempo suficiente.
+r Você precisa de duzentos e cinquenta gramas de farinha, meio litro de leite, três ovos, uma pitada de sal e um pouco de manteiga. Primeiro coloque a farinha numa tigela grande. Depois acrescente o leite devagar e mexa bem, para não ficar com bolinhas. Agora acrescente os ovos e o sal. Deixe a massa descansar vinte minutos. Nesse tempo você pode pôr a mesa ou descascar as maçãs. Depois aqueça um pouco de manteiga numa frigideira. Coloque uma colher pequena de massa e espere até aparecerem bolhas. Agora vire a panqueca. Se você for corajoso, jogue a panqueca para o alto! A primeira nunca fica boa, por isso dê ao cozinheiro. Coma as outras logo, com açúcar, mel ou maçãs. As que sobram ficam boas frias no dia seguinte, mas na nossa casa isso nunca aconteceu.
+h Que cheiro bom! O que você está fazendo? Molho de tomate. Posso ajudar? Pode, você podia picar as ervas. Onde está a faca? Na gaveta da esquerda. Pronto. E agora? Prove o molho, por favor. Hum. E aí? Você colocou sal? Coloquei, claro. Eu também. Quando? Quando você estava na varanda. Ah, não. Quanto? Uma colher. Pequena? Grande. E depois o vovô passou por aqui. Não diga. Ele disse que estava faltando alguma coisa. E agora, o que vamos fazer? Podíamos colocar mais tomate. Não temos mais. Ou uma batata, isso ajuda. É mesmo? Minha tia diz que sim. E se não ajudar? Então pedimos uma pizza. Vou pegar o telefone. Ainda não! Tarde demais, o vovô já pediu.
+
+u fitness
+w o pescoço/os pescoços; o ombro/os ombros; o cotovelo/os cotovelos; o joelho/os joelhos; o tornozelo/os tornozelos; a garganta/as gargantas; o peito/os peitos; o osso/os ossos; a orelha/as orelhas; o dedo da mão/os dedos da mão; o dedo do pé/os dedos do pé; o pulso/os pulsos
+w a partida de futebol/as partidas de futebol; o tênis; a bola/as bolas; o ciclismo; a piscina/as piscinas; a corrida de rua/as corridas de rua; a raquete/as raquetes; o patim de gelo/os patins de gelo; o jogador/os jogadores; o troféu/os troféus; o torcedor/os torcedores; a academia/as academias
+w pular; lançar; correr; alongar-se; mergulhar; torcer pelo time; rolar; machucar-se; remar; rápido; lento; em forma
+g How often, how well | Uma vez, duas vezes por semana say how often. What hurts comes first: meu joelho está doendo. Jogar needs no small word: jogar tênis.
+s Meu joelho está doendo. | doendo | doer, dói | Just now: está doendo.
+s Com que frequência você vai nadar? | frequência | tempo, vez | How often: com que frequência.
+s Vou correr duas vezes por semana. | vezes | vez, tempos | Times, more than one: vezes.
+s Ela joga tênis muito bem. | bem | bom, boa | How she plays: bem.
+s Perdemos de três a um. | Perdemos | Perder, Perdeu | We: perdemos.
+s Ele pulou mais alto do que todos os outros. | do | de, o | More than: mais … do que.
+s Você prefere futebol ou basquete? | prefere | prefiro, preferir | With você: prefere.
+s Machuquei o ombro. | Machuquei | Machucou, Machucar | Over and done, and I: machuquei.
+g Before, since, so that | Antes de stands before a noun, desde que before a sentence. The form in ava says how it used to be. Demais para is too much to do it.
+s Antes da corrida é bom se alongar. | Antes | Diante, Até | Earlier than: antes de.
+s Antigamente eu jogava todos os dias. | jogava | jogo, jogar | How it used to be: jogava.
+s Ele está cansado demais para correr. | demais | muito, bastante | Too tired: cansado demais.
+s Quem marcar o primeiro gol ganha a bola. | Quem | Que, Qual | Whoever: quem.
+s A partida foi cancelada por causa da chuva. | cancelada | cancelado, cancelar | A partida: foi cancelada.
+s Vamos, você consegue! | consegue | consigo, conseguir | With você: consegue.
+s Desde que faço esporte, durmo melhor. | Desde | Até, Quando | From then until now: desde que.
+s Ela era a mais rápida de toda a escola. | mais | muito, tão | More than all: a mais rápida.
+r No ano passado participei de uma corrida pela primeira vez na vida, dez quilômetros. Eu tinha treinado três meses, mas na largada todos passaram por mim, até um homem vestido de banana. Depois de cinco quilômetros meu joelho doía, e depois de sete eu queria parar. Atrás de mim só havia um carro pequeno que recolhia as placas. O motorista abriu a janela e disse: Vá com calma, eu ganho por hora. Tive que rir, e rir me ajudou. Quando cheguei, a música já tinha parado e a maioria das pessoas tinha ido para casa. Mas na chegada estava minha filha com uma folha de papel. Ela tinha escrito: Primeiro lugar! Não é verdade, disse eu sem fôlego. É, sim, disse ela. Você é o primeiro da nossa família.
+r Você fica sentado o dia todo? Suas costas doem? Então venha para o nosso grupo! Todas as terças e quintas, às seis da tarde, nos encontramos perto da árvore grande do parque. Corremos devagar, pulamos, nos alongamos e rimos muito. Você não precisa estar em forma: vai ficar em forma com a gente. Nossa participante mais velha tem setenta e oito anos e é mais rápida do que o treinador. Traga sapatos confortáveis, uma toalha e algo para beber. A primeira vez é grátis, depois custa três euros. Treinamos também quando chove, mas não com tempestade. As crianças podem vir, podem brincar ao nosso lado. Por favor, não coma muito nas duas horas antes. Está em dúvida? Venha só olhar. A maioria das pessoas que só queriam olhar agora corre com a gente. Esperamos você! Samira e Tom
+h Oi, pai! Como foi o jogo? Perdemos. Oh. Quantos gols? Onze. Onze a quanto? Onze a um. Mas um gol já é alguma coisa! Quem marcou? Eu. Bravo! Que legal! Pai. Sim? Foi no gol errado. Como assim? Chutei no nosso gol. Oh. E os outros foram muito simpáticos comigo. Que outros? O outro time. Eles me convidaram para tomar um sorvete. Que simpáticos. Eles querem que eu jogue também no sábado que vem. Para eles? Não, para nós. Entendi. Pai, posso perguntar uma coisa? Claro. Eu tenho que continuar jogando? O que você gostaria de fazer? Natação. Por que natação? Lá não tem gol.
+
+u jobs
+w o padeiro/os padeiros; o açougueiro/os açougueiros; o cabeleireiro/os cabeleireiros; o mecânico/os mecânicos; o eletricista/os eletricistas; o cozinheiro/os cozinheiros; o secretário/os secretários; o policial/os policiais; o bombeiro/os bombeiros; o carteiro/os carteiros; o faxineiro/os faxineiros; o motorista/os motoristas
+w o escritório/os escritórios; a escrivaninha/as escrivaninhas; o grampeador/os grampeadores; o uniforme/os uniformes; a ferramenta/as ferramentas; a pausa para o almoço/as pausas para o almoço; o turno da noite/os turnos da noite; o pagamento semanal/os pagamentos semanais; o dia de folga/os dias de folga; o chefe/os chefes; o bloco de notas/os blocos de notas; o turno da manhã/os turnos da manhã
+w digitar; atender o telefone; vender; carregar caixas; trazer de volta; começar a trabalhar; terminar o trabalho; estar com pressa; em tempo integral; em meio período; desempregado; pontual
+g Since, for, at | Há with the present says for how long until now: há dez anos. Jobs take no article: ela é enfermeira. The usual question is com o que você trabalha.
+s Com o que você trabalha? | trabalha | trabalho, trabalhar | With você: trabalha.
+s Trabalho numa fábrica grande. | numa | num, uma | Em with uma makes numa.
+s Ela é enfermeira há dez anos. | há | por, em | For ten years until now: há.
+s Ele gostaria de ser piloto. | ser | é, estar | After gostaria de, the plain verb: ser.
+s A que horas você sai do trabalho? | sai | saio, sair | With você: sai.
+s Minha irmã ganha mais do que eu. | eu | mim, me | After do que: eu.
+s Ele está procurando um novo emprego. | procurando | procurar, procura | Just now: está procurando.
+s Amanhã tenho que acordar cedo. | que | de, a | I have to: tenho que.
+g Must, may, want | Poder is to be allowed or able, ter que to have to. Querer que takes a special form: que eu venha. Quando era says how it was then.
+s Fazemos uma pausa ao meio-dia. | ao | no, a | With the time: ao meio-dia.
+s O mecânico consertou o carro em uma hora. | em | por, desde | How long it took: em uma hora.
+s Não posso telefonar no trabalho. | posso | pode, poder | I am not allowed: não posso.
+s Ela trabalha de casa dois dias por semana. | por | em, para | Per week: por semana.
+s Meu chefe quer que eu venha no sábado. | venha | venho, vir | After quer que: venha.
+s O que você queria ser quando era criança? | era | é, foi | How it was then: era.
+s Ele entrega as cartas de bicicleta. | de | com, por | How he goes: de bicicleta.
+s Gosto do meu trabalho, embora seja difícil. | embora | porque, se | Although: embora.
+r Quando as outras pessoas vão para a cama, Ivan se levanta. Ele é padeiro, e seu trabalho começa à uma da madrugada. No começo ele detestava isso. Os amigos iam a festas, e ele ia para o forno. Depois percebeu que a noite tem sua própria gente. Às duas vem o taxista buscar o primeiro pãozinho quente. Às três é a enfermeira do hospital, que sempre compra dois pedaços de bolo, um para ela e um para um paciente que não consegue dormir. Às quatro um policial se senta cinco minutos nos sacos de farinha e não diz nada. Às seis chegam as pessoas do dia. Elas têm pressa, olham o celular e nunca dizem mais de uma frase. Ivan tem mulher, dois filhos e nunca dorme o suficiente. Mas quando perguntam se ele se sente sozinho à noite, ele ri. Sozinha, diz ele, é uma loja às oito da manhã.
+r Nosso pequeno restaurante à beira do rio procura um cozinheiro ou uma cozinheira para os fins de semana. O trabalho é às sextas, sábados e domingos, das quatro da tarde às onze da noite. Você deve ser rápido, limpo e simpático, mesmo quando trinta pessoas estão com fome ao mesmo tempo. Não precisa de diploma, mas deve saber cozinhar. Por isso aqui não tem entrevista: venha e faça uma omelete para nós. Se depois todos os pratos estiverem vazios, a vaga é sua. Pagamos catorze euros por hora, e todo dia tem uma refeição quente. No inverno você tem três semanas de folga, porque o rio congela e ninguém vem. Nosso último cozinheiro ficou aqui dezenove anos. Ele vai embora porque vai se casar, com uma cliente. Ligue de manhã, por favor, não à noite. À noite estamos todos na cozinha. Restaurante Peixe Azul
+h Bom dia! Sente-se, por favor. Obrigado. Como você quer? Só um pouco mais curto, por favor. Quanto é um pouco? Assim. Está bem. Você é cabeleireiro há muito tempo? Não. Há quanto tempo? Desde as nove. De hoje? Você é meu segundo cliente. E o primeiro? Ainda está chorando ali. O quê? Foi uma piada! Ah. Muito engraçado. E você, com o que trabalha? Sou dentista. Oh. Algum problema? Não, não. Por que parou de cortar? Minha mão está tremendo. Você tem medo de dentista? Muito. Então vamos fazer um acordo. Que acordo? Você corta devagar, e eu não falo de dentes. Combinado. E não se esqueça: um dia é você quem vai sentar na minha cadeira.
+
+u school
+w a matemática; a história; a biologia; a geografia; a química; a física; a aula de arte/as aulas de arte; a aula de música/as aulas de música; a aula de educação física/as aulas de educação física; a língua estrangeira/as línguas estrangeiras; o horário das aulas/os horários das aulas; a lição de casa/as lições de casa
+w a lousa/as lousas; a régua/as réguas; a borracha/as borrachas; o lápis/os lápis; o estojo/os estojos; a mochila da escola/as mochilas da escola; o caderno/os cadernos; a tesoura/as tesouras; o lápis de cor/os lápis de cor; a calculadora/as calculadoras; o dicionário/os dicionários; a prova da turma/as provas da turma
+w explicar; anotar; ler em voz alta; praticar; resolver um exercício; contar números; pintar; corrigir; apagar com a borracha; fazer uma pergunta; rigoroso; ausente
+g In class | Explicar algo para alguém: me stands before the verb in Brazil. Saber is to know how to, poder to be able to.
+s Você pode me explicar isso de novo? | me | mim, eu | To me, before the verb: me.
+s Não entendi a pergunta. | entendi | entender, entendeu | Over and done, and I: entendi.
+s Como se escreve seu nome? | se | te, o | How is it written: se escreve.
+s Minha matéria preferida é biologia. | preferida | preferido, preferidas | A matéria: preferida.
+s Temos que aprender dez palavras de cor. | de | por, com | By heart: de cor.
+s Quem sabe responder a esta pergunta? | sabe | sei, conhece | To know the answer: sabe.
+s Ele esqueceu a lição de casa outra vez. | outra | outro, mais | Again: outra vez.
+s Nunca fui bom em matemática. | Nunca | Ninguém, Nada | At no time: nunca.
+g So that, the more, nobody | Para with a verb says the aim. Quanto mais … mais is the more … the more. Ninguém is nobody. Há says for how long.
+s Nosso professor é rigoroso, mas justo. | mas | porque, ou | The other side of it: mas.
+s Abram os livros na página doze, por favor. | Abram | Abre, Abrir | Telling several children: abram.
+s Ela estuda espanhol há dois anos. | há | por, faz | For two years until now: há.
+s Quanto mais você pratica, mais fácil fica. | Quanto | Quando, Como | Quanto mais … mais.
+s Você me empresta o lápis? | empresta | empresto, emprestar | With você: empresta.
+s Estudo para poder falar com meus vizinhos. | para | por, porque | The aim: para.
+s O que significa esta palavra? | significa | significam, significar | One word: significa.
+s Ninguém ri quando alguém comete um erro. | alguém | algo, nenhum | Some person: alguém.
+r No meu primeiro ano na escola nova, eu falava mal a língua, então não dizia nada. A professora, dona Okoro, percebeu. Numa segunda-feira ela escreveu uma palavra na lousa, e estava errada. Todos viram, mas ninguém disse nada. Na terça eram duas palavras erradas. Na quarta, três. Na quinta não aguentei mais. Levantei a mão e disse bem baixinho: Está faltando um E. Obrigada, disse ela, e escreveu o E. Na sexta achei quatro erros e falei mais do que em todo o mês anterior. No fim do ano fui até ela e disse: A senhora comete muitos erros para uma professora. Ela sorriu e colocou um livro na mesa. Nele estava o nome dela. Era um dicionário. Ela o tinha escrito.
+r Queridos pais, na sexta-feira, doze de maio, a turma 4b vai à floresta. Nós nos encontramos às oito horas na frente da escola e voltamos por volta das três. As crianças precisam de bons sapatos, uma capa de chuva, algo para comer e bastante água. Por favor, não mandem doces, por causa das formigas. Os telefones ficam em casa. Se seu filho se perder, nós o encontramos; se um telefone se perder, não. O passeio custa seis euros. Se isso for um problema para vocês, falem comigo, e acharemos um jeito. Ainda procuramos dois pais que queiram ir conosco. Eles não devem ter medo de aranha e devem saber pelo menos uma música. No ano passado foi o senhor Lindner. Ele se perdeu, e as crianças o acharam depois de uma hora. Um abraço, Eva Brandt
+h Você fez a lição de casa? Quase. O que quer dizer quase? Escrevi a data. Isso não é muito. É uma data difícil. Mostre aqui. É sobre o quê? Matemática. Um trem sai às oito horas e anda noventa quilômetros por hora. E daí? Quando ele chega? É longe? Cento e oitenta quilômetros. E o que você acha? Que ele não chega na hora. Por que não? Você já andou de trem, mãe? Não é essa a resposta que eles querem. Mas é verdade. Escreva dez horas. Só dez horas? Só. Sem atraso? Sem atraso. Está bem. Mas se o professor perguntar, a resposta é sua. Tudo bem. Mãe? Sim? Você fez o seu trabalho? Quase. O que quer dizer quase?

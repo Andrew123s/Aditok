@@ -1829,3 +1829,107 @@ s Radši vařím, než uklízím. | Radši | Rád, Nejradši | I would rather: r
 r Když musela maminka na týden do nemocnice, napsala seznam: v pondělí prádlo, v úterý nákup, ve středu koupelna a tak dále. Nalepila ho na ledničku. To zvládneme, řekl tatínek. V pondělí vypral všechno dohromady a od té doby máme všichni růžové košile. V úterý koupila sestra osm kilo brambor, protože byly levné. Ve středu jsem umyl koupelnu hadrem na talíře. Ve čtvrtek se na seznam nikdo nepodíval. V pátek už nebyly žádné čisté hrnky a kávu jsme pili z misek. V sobotu jsme si promluvili. Pak jsme pracovali od rána do večera a konečně bylo všude uklizeno. V neděli přišla maminka domů. Rozhlédla se a řekla: Je to tu hezké. Pak otevřela velkou skříň na chodbě. Zapomněli jsme jí říct, aby to nedělala. Příští rok chce do nemocnice na dva týdny, říká. Pak se to naučíme pořádně.
 r Ahoj všichni! Bydlíme tu čtyři a poslední týdny byly problémy kvůli kuchyni. Proto jsem udělal plán. Přečtěte si ho prosím do pátku. Kim vaří v pondělí a ve čtvrtek, protože to umí nejlíp. Kdo nevařil, umyje nádobí. Pavel vynáší odpadky každý večer, ne jednou za měsíc. Já umyju koupelnu, ale jenom když nikdo nenechá vlasy ve sprše. Ada zalévá květiny. Ado, dvě už jsou mrtvé, prosím, mluv se mnou! Chodbu uklízíme všichni společně v sobotu v jedenáct. S hudbou to trvá jenom půl hodiny. Kdo na něco zapomene, koupí ostatním zmrzlinu. Jestli se vám plán nelíbí, udělejte lepší. Leo. PS: Kdo snědl můj jogurt? Bylo na něm moje jméno. Červenými písmeny!
 h Přijdou za deset minut! Kdo? Moji rodiče! Dneska? Říkala jsem ti to v úterý. Ach. Kde je vysavač? Nech ho, na to není čas. Ty si vezmi kuchyň a já obývák. Kam mám dát špinavé talíře? Do trouby. Do trouby? Do trouby se nikdo nepodívá. A prádlo? Za gauč. Za gaučem už něco je. Co? Prádlo z minulého týdne. Tak ho dej do vany a zatáhni závěs. Hotovo! Vypadá to tu moc hezky. Jsme dobrý tým. Někdo zvoní. Ahoj, mami! Ahoj, tati! Pojďte dál! To je ale uklizený byt! Díky. Přivezla jsem vám koláč, ale je ještě studený. Dám ho jenom na deset minut do trouby.
+
+u cooking
+w nůž/nože; vidlička/vidličky; lžíce/lžíce; toustovač/toustovače; poklička/pokličky; mísa/mísy; prkénko/prkénka; vývrtka/vývrtky; zástěra/zástěry; rychlovarná konvice/rychlovarné konvice; sporák/sporáky; mrazák/mrazáky
+w mouka; máslo; cibule/cibule; česnek; pepř; kuchyňský olej; rýže; nudle; smetana; med; kuchyňská bylinka/kuchyňské bylinky; jogurt/jogurty
+w vařit ve vodě; opékat; loupat; vymačkat; nasekat; strouhat; přidat; vážit; rozmrazit; nalít; syrový; zralý
+g First, then, at the end | Nejdřív, pak, potom, nakonec put the steps in order. Telling a friend: oloupej, nakrájej, přidej. After trochu comes the second case: trochu soli.
+s Nejdřív oloupej brambory. | oloupej | oloupat, oloupeš | Telling a friend: oloupej.
+s Pak nakrájej cibuli na malé kousky. | cibuli | cibule, cibulí | The thing you cut, fourth case: cibuli.
+s Přidej trochu soli. | soli | sůl, solí | After trochu, the second case: soli.
+s Voda se vaří. | se | si, je | It boils by itself: vaří se.
+s Kolik vajec potřebujeme? | vajec | vejce, vajíčko | After kolik, the second case: vajec.
+s Polévka se musí vařit dvacet minut. | minut | minuty, minuta | After five and more: minut.
+s Nezapomeň vypnout troubu. | vypnout | vypni, vypnul | After zapomenout, the plain verb.
+s S česnekem je to lepší. | lepší | dobré, nejlepší | More than without: lepší.
+g Enough, until, if | Dokud ne is until. Dost takes the second case: dost másla. Kdo asks which person, jestli means if.
+s Není tu dost másla. | másla | máslo, máslu | After dost, the second case: másla.
+s Míchej, dokud cukr nezmizí. | dokud | protože, když | Until: dokud, and the verb says no.
+s Tohle jsem se naučila od babičky. | od | z, u | From a person: od.
+s Kdo snědl poslední kousek dortu? | Kdo | Co, Kde | Which person: kdo.
+s Nůž není dost ostrý. | dost | moc, málo | As much as you need: dost.
+s Koláč se peče na sto osmdesát stupňů. | na | v, při | At a temperature: na.
+s Jestli chceš, můžeš přidat trochu smetany. | chceš | chce, chtít | You, a friend: chceš.
+s Chceš ochutnat? | ochutnat | ochutnáš, ochutnal | After chceš, the plain verb.
+r Moje babička vařila nejlepší polévku na světě. Když jsem se odstěhoval, poprosil jsem ji o recept. Vzala papírek a napsala: cibule, mrkev, brambory, trochu masa, sůl a trpělivost. Kolik cibulí? zeptal jsem se. Dost, řekla. A jak dlouho se musí vařit? Dokud není hotová. Doma jsem to zkusil. První polévka byla moc slaná, druhá neměla žádnou chuť a třetí se připálila, protože jsem telefonoval. Zavolal jsem jí. Co dělám špatně? Zasmála se a přijela vlakem, dvě hodiny, s vlastní lžící. Sedla si v mé kuchyni a nedělala nic. Jenom mi vyprávěla příběhy, o válce, o dědečkovi, o jedné koze. Míchal jsem a poslouchal. Pak ochutnala. Vidíš, řekla, teď je správná. Musíš jen poslouchat dost dlouho.
+r Potřebujete dvě stě padesát gramů mouky, půl litru mléka, tři vejce, špetku soli a trochu másla. Nejdřív dejte mouku do velké mísy. Potom pomalu přidejte mléko a dobře míchejte, aby se neudělaly hrudky. Teď přidejte vejce a sůl. Nechte těsto dvacet minut odpočinout. Mezitím můžete prostřít stůl nebo oloupat jablka. Potom rozehřejte na pánvi trochu másla. Dejte na ni malou lžíci těsta a počkejte, až se udělají bublinky. Teď lívanec obraťte. Jestli máte odvahu, vyhoďte ho do vzduchu! První se nikdy nepovede, takže ho dostane kuchař. Ostatní snězte hned, s cukrem, medem nebo jablky. Co zbude, je dobré i studené druhý den, ale u nás se to ještě nikdy nestalo.
+h Tady to hezky voní. Co děláš? Rajčatovou omáčku. Můžu ti pomoct? Ano, mohl bys nakrájet bylinky. Kde je nůž? V zásuvce vlevo. Hotovo. A co teď? Ochutnej prosím omáčku. Hm. No a? Dal jsi do ní sůl? Ano, jistě. Já taky. Kdy? Když jsi byl na balkoně. Ach ne. Kolik? Jednu lžíci. Malou? Velkou. A pak tu byl děda. Neříkej to. Řekl, že něco chybí. Co teď uděláme? Mohli bychom přidat víc rajčat. Už žádná nemáme. Nebo bramboru, to pomáhá. Opravdu? Říká to moje teta. A když to nepomůže? Tak si objednáme pizzu. Dojdu pro telefon. Ještě ne! Pozdě, děda už objednal.
+
+u fitness
+w krk/krky; rameno/ramena; loket/lokty; koleno/kolena; kotník/kotníky; hrdlo/hrdla; hrudník/hrudníky; kost/kosti; ucho/uši; prst na ruce/prsty na ruce; prst na noze/prsty na noze; zápěstí/zápěstí
+w fotbalový zápas/fotbalové zápasy; tenis; míč/míče; cyklistika; bazén/bazény; běžecký závod/běžecké závody; tenisová raketa/tenisové rakety; brusle/brusle; hráč/hráči; pohár pro vítěze/poháry pro vítěze; fanoušek/fanoušci; posilovna/posilovny
+w skákat; házet; běhat; protahovat se; potápět se; fandit; kutálet se; zranit se; veslovat; rychlý; pomalý; v kondici
+g How often, how well | Jednou, dvakrát, třikrát týdně say how often. What hurts comes with mě: bolí mě koleno. Hrát takes a small word and the fourth case for games.
+s Bolí mě koleno. | mě | mi, já | It hurts me, fourth case: mě.
+s Jak často chodíš plavat? | často | dlouho, brzy | How many times: jak často.
+s Chodím běhat dvakrát týdně. | dvakrát | dva, druhý | Two times: dvakrát.
+s Hraje moc dobře tenis. | dobře | dobrý, dobré | How she plays: dobře.
+s Prohráli jsme jedna tři. | jsme | jste, jsou | We: prohráli jsme.
+s Skočil výš než všichni ostatní. | výš | vysoko, nejvýš | With než: výš.
+s Máš radši fotbal, nebo basketbal? | radši | rád, nejradši | One of two: radši.
+s Zranila jsem si rameno. | si | se, mi | Her own shoulder: zranila si.
+g Before, since, so that | Před takes the fifth case, od té doby, co is since. Dřív says how it used to be. Na to, aby follows moc, too much.
+s Před závodem by ses měl protáhnout. | závodem | závod, závodu | After před, the fifth case: závodem.
+s Dřív jsem hrál každý den. | Dřív | Brzy, Později | In the past: dřív.
+s Je moc unavený na to, aby běžel. | aby | že, když | Too tired to: na to, aby.
+s Kdo dá první gól, vyhraje míč. | Kdo | Co, Který | Whoever: kdo.
+s Zápas byl kvůli dešti zrušen. | dešti | déšť, deště | After kvůli, the third case: dešti.
+s No tak, to zvládneš! | zvládneš | zvládne, zvládnout | You, a friend: zvládneš.
+s Od té doby, co sportuji, líp spím. | líp | dobře, lepší | How I sleep, more than before: líp.
+s Byla nejrychlejší z celé školy. | nejrychlejší | rychlejší, rychlá | More than all: nej at the start.
+r Loni jsem poprvé v životě běžel závod, deset kilometrů. Tři měsíce jsem trénoval, ale na startu mě všichni předběhli, dokonce i muž v kostýmu banánu. Po pěti kilometrech mě bolelo koleno a po sedmi jsem chtěl skončit. Za mnou jelo už jenom malé auto, které sbíralo cedule. Řidič otevřel okno a řekl: Nespěchejte, mě platí od hodiny. Musel jsem se smát a ten smích mi pomohl. Když jsem doběhl, hudba už nehrála a většina lidí odešla domů. Ale v cíli stála moje dcera s kouskem papíru. Napsala na něj: První místo! To není pravda, řekl jsem bez dechu. Ale je, řekla. Jsi první v naší rodině.
+r Sedíte celý den? Bolí vás záda? Tak přijďte k nám! Každé úterý a čtvrtek v šest večer se scházíme u velkého stromu v městském parku. Běháme pomalu, skáčeme, protahujeme se a hodně se smějeme. Nemusíte být v kondici, u nás se do ní dostanete. Naší nejstarší člence je sedmdesát osm a je rychlejší než trenér. Vezměte si pohodlné boty, ručník a něco k pití. Poprvé je to zadarmo, potom to stojí tři eura. Cvičíme, i když prší, ale ne za bouřky. Děti můžou jít s vámi, můžou si hrát vedle nás. Dvě hodiny předtím prosím moc nejezte. Nejste si jistí? Přijďte se jenom podívat. Většina lidí, kteří se chtěli jen dívat, teď běhá s námi. Těšíme se na vás! Samira a Tom
+h Ahoj, tati! Jaký byl zápas? Prohráli jsme. Ach. Kolik bylo gólů? Jedenáct. Jedenáct ku kolika? Jedenáct ku jedné. Ale jeden gól, to už je něco! Kdo ho dal? Já. Bravo! To je skvělé! Tati. Ano? Byla to špatná branka. Jak to myslíš? Vystřelil jsem na naši branku. Ach. A ti druzí na mě byli moc milí. Jací druzí? Ten druhý tým. Pozvali mě na zmrzlinu. To je od nich milé. Chtějí, abych hrál i příští sobotu. Za ně? Ne, za nás. Rozumím. Tati, můžu se tě na něco zeptat? Jistě. Musím hrát dál? A co bys chtěl dělat? Plavat. Proč plavat? Tam není žádná branka.
+
+u jobs
+w pekař/pekaři; řezník/řezníci; kadeřník/kadeřníci; mechanik/mechanici; elektrikář/elektrikáři; kuchař/kuchaři; sekretářka/sekretářky; policista/policisté; hasič/hasiči; pošťák/pošťáci; uklízečka/uklízečky; řidič/řidiči
+w kancelář/kanceláře; psací stůl/psací stoly; sešívačka/sešívačky; uniforma/uniformy; nářadí; polední přestávka/polední přestávky; noční směna/noční směny; mzda/mzdy; den volna/dny volna; šéf/šéfové; poznámkový blok/poznámkové bloky; ranní směna/ranní směny
+w psát na počítači; zvednout telefon; prodávat; nosit krabice; přinést zpátky; začínat v práci; končit v práci; mít naspěch; na plný úvazek; na částečný úvazek; nezaměstnaný; dochvilný
+g Since, for, at | Už with the present says for how long until now: už deset let. After být and stát se, a job can take the fifth case: stát se pilotem.
+s Co děláte? | děláte | dělá, dělat | Polite, to somebody you do not know: děláte.
+s Pracuji ve velké továrně. | továrně | továrna, továrnu | Where, after ve: továrně.
+s Už deset let je zdravotní sestrou. | let | roky, rok | After five and more: let.
+s Chtěl by se stát pilotem. | pilotem | pilot, pilota | To become takes the fifth case: pilotem.
+s Kdy končíš v práci? | Kdy | Kde, Kam | At what time: kdy.
+s Moje sestra vydělává víc než já. | já | mě, mně | After než, compared with moje sestra: já.
+s Hledá novou práci. | novou | nová, nové | What he looks for, fourth case: novou.
+s Zítra musím brzy vstávat. | vstávat | vstávám, vstal | After musím, the plain verb.
+g Must, may, want | Smět is to be allowed, muset to have to. Chtít, aby takes the form in l: chce, abych přišel. I když is although.
+s V poledne si děláme přestávku. | si | se, nás | We take it for ourselves: děláme si.
+s Mechanik opravil auto za hodinu. | za | na, od | How long it took: za hodinu.
+s V práci nesmím telefonovat. | nesmím | nemusím, nesmí | I am not allowed: nesmím.
+s Dva dny v týdnu pracuje z domova. | z | od, do | From home: z domova.
+s Můj šéf chce, abych přišel v sobotu. | abych | aby, že | After chce, for me: abych.
+s Čím jsi chtěl být, když jsi byl malý? | Čím | Co, Kým | A job after být, fifth case: čím.
+s Rozváží dopisy na kole. | na | v, s | By bicycle: na kole.
+s Mám svou práci rád, i když je těžká. | když | že, proto | Although: i když.
+r Když jdou ostatní spát, Ivan vstává. Je pekař a jeho práce začíná v jednu v noci. Ze začátku to nesnášel. Jeho kamarádi chodili na večírky a on chodil k peci. Pak si všiml, že noc má svoje vlastní lidi. Ve dvě přijde taxikář pro první teplý rohlík. Ve tři je to zdravotní sestra z nemocnice, která vždycky kupuje dva kousky koláče, jeden pro sebe a jeden pro pacienta, který nemůže spát. Ve čtyři si policista na pět minut sedne na pytle s moukou a nic neříká. V šest přijdou denní lidé. Mají naspěch, dívají se do telefonu a nikdy neřeknou víc než jednu větu. Ivan má ženu, dvě děti a nikdy dost spánku. Ale když se ho lidé ptají, jestli je v noci osamělý, směje se. Osamělý, říká, je obchod v osm ráno.
+r Naše malá restaurace u řeky hledá kuchaře nebo kuchařku na víkendy. Pracujete v pátek, v sobotu a v neděli od čtyř odpoledne do jedenácti večer. Měli byste být rychlí, čistí a milí, i když má třicet lidí hlad ve stejnou chvíli. Nepotřebujete vysvědčení, ale měli byste umět vařit. Proto u nás není žádný pohovor: přijďte a udělejte nám omeletu. Když budou potom všechny talíře prázdné, máte to místo. Platíme čtrnáct eur za hodinu a každý den je teplé jídlo. V zimě máte tři týdny volno, protože řeka zamrzne a nikdo nechodí. Náš poslední kuchař tu byl devatenáct let. Odchází, protože se žení, s jednou zákaznicí. Volejte nám prosím ráno, ne večer. To jsme všichni v kuchyni. Restaurace Modrá ryba
+h Dobré ráno! Posaďte se, prosím. Děkuji. Jak to chcete? Jenom trochu kratší, prosím. Kolik je trochu? Takhle. Dobře. Jste kadeřník už dlouho? Ne. Jak dlouho? Od devíti hodin. Dneska ráno? Jste můj druhý zákazník. A ten první? Ten tam ještě pláče. Cože? To byl vtip! Aha. Moc legrační. A co děláte vy? Jsem zubař. Ach. Děje se něco? Ne, ne. Proč už nestříháte? Třese se mi ruka. Bojíte se zubařů? Hrozně. Tak se domluvme. Na čem? Vy budete stříhat pomalu a já nebudu mluvit o zubech. Platí. A nezapomeňte: jednoho dne budete sedět v mém křesle vy.
+
+u school
+w matematika; dějepis; biologie; zeměpis; chemie; fyzika; výtvarná výchova; hudební výchova; tělesná výchova; cizí jazyk/cizí jazyky; rozvrh hodin/rozvrhy hodin; domácí úkol/domácí úkoly
+w školní tabule/školní tabule; pravítko/pravítka; guma na gumování/gumy na gumování; tužka/tužky; penál/penály; školní taška/školní tašky; sešit/sešity; nůžky; pastelka/pastelky; kalkulačka/kalkulačky; slovník/slovníky; písemka/písemky
+w vysvětlit; zapsat si; číst nahlas; procvičovat; vyřešit příklad; počítat; malovat; opravovat chyby; vygumovat; položit otázku; přísný; nepřítomný
+g In class | Vysvětlit něco někomu: the person takes the third case, mi. Umět is to know how to, moct to be able to.
+s Můžete mi to vysvětlit ještě jednou? | mi | mě, já | Explained to me, third case: mi.
+s Nerozuměla jsem té otázce. | otázce | otázka, otázku | Rozumět takes the third case: otázce.
+s Jak se píše tvoje jméno? | se | si, je | How is it written: píše se.
+s Můj nejoblíbenější předmět je biologie. | Můj | Moje, Mého | Ten předmět: můj.
+s Musíme se naučit deset slov nazpaměť. | slov | slova, slovo | After five and more: slov.
+s Kdo umí odpovědět na tuhle otázku? | na | k, o | To answer something: odpovědět na.
+s Zase zapomněl domácí úkol. | Zase | Ještě, Vždy | Again: zase.
+s Nikdy jsem nebyl dobrý v matematice. | Nikdy | Nikdo, Nic | At no time: nikdy.
+g So that, the more, nobody | Aby is so that and changes with the person: abych, abys. Čím víc … tím is the more … the more. Nikdo is nobody, and the verb says no too.
+s Náš učitel je přísný, ale spravedlivý. | ale | protože, nebo | The other side of it: ale.
+s Otevřete si prosím knihy na straně dvanáct. | si | se, vám | Each his own book: otevřete si.
+s Už dva roky se učí španělsky. | roky | let, roků | After two, three, four: roky.
+s Čím víc cvičíš, tím je to lehčí. | tím | pak, než | Čím … tím.
+s Můžu si půjčit tvoji tužku? | půjčit | půjčím, půjčil | After můžu, the plain verb.
+s Učím se, abych mohl mluvit se sousedy. | abych | že, protože | The aim, and I: abych.
+s Co znamená tohle slovo? | tohle | tahle, tenhle | To slovo: tohle.
+s Nikdo se nesměje, když někdo udělá chybu. | někdo | nikdo, něco | Some person: někdo.
+r V prvním roce na nové škole jsem mluvil špatně, a tak jsem nic neříkal. Učitelka, paní Okoro, si toho všimla. Jednou v pondělí napsala na tabuli slovo a bylo špatně. Všichni to viděli, ale nikdo nic neřekl. V úterý byla špatně dvě slova. Ve středu tři. Ve čtvrtek jsem to už nevydržel. Zvedl jsem ruku a úplně potichu jsem řekl: Chybí tam E. Děkuji, řekla a to E dopsala. V pátek jsem našel čtyři chyby a mluvil jsem víc než za celý měsíc předtím. Na konci roku jsem za ní šel a řekl: Na učitelku děláte hodně chyb. Usmála se a položila na stůl knihu. Bylo na ní její jméno. Byl to slovník. Napsala ho ona.
+r Milí rodiče, v pátek dvanáctého května jde třída 4b do lesa. Sejdeme se v osm hodin před školou a vrátíme se asi ve tři. Děti potřebují dobré boty, bundu do deště, něco k jídlu a dost pití. Nedávejte jim prosím žádné sladkosti, kvůli mravencům. Telefony zůstanou doma. Když se ztratí vaše dítě, najdeme ho; když se ztratí telefon, ne. Výlet stojí šest eur. Jestli je to pro vás problém, řekněte mi to, najdeme nějakou cestu. Hledáme ještě dva rodiče, kteří by šli rádi s námi. Neměli by se bát pavouků a měli by znát aspoň jednu písničku. Loni s námi šel pan Lindner. Zabloudil a děti ho našly po hodině. Srdečně zdraví Eva Brandtová
+h Udělal sis úkol? Skoro. Co znamená skoro? Napsal jsem datum. To není moc. Je to těžké datum. Ukaž. O čem to je? Matematika. Vlak odjíždí v osm hodin a jede devadesát kilometrů za hodinu. A? Kdy přijede? Jak je to daleko? Sto osmdesát kilometrů. A co myslíš ty? Nepřijede včas. Proč ne? Jela jsi někdy vlakem, mami? To není odpověď, kterou chtějí. Ale je to pravda. Napiš deset hodin. Jenom deset hodin? Ano. Bez zpoždění? Bez zpoždění. Tak jo. Ale když se učitel zeptá, je to od tebe. Dobře. Mami? Ano? Udělala sis svoji práci? Skoro. Co znamená skoro?

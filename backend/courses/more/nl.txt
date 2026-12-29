@@ -1829,3 +1829,107 @@ s Ik kook liever dan dat ik schoonmaak. | liever | graag, beter | I would rather
 r Toen mijn moeder een week naar het ziekenhuis moest, schreef ze een lijst: maandag de was, dinsdag boodschappen, woensdag de badkamer, enzovoort. Ze plakte hem op de koelkast. Dat lukt ons wel, zei mijn vader. Maandag waste hij alles bij elkaar, en sindsdien hebben we allemaal roze overhemden. Dinsdag kocht mijn zus acht kilo aardappelen, omdat ze goedkoop waren. Woensdag maakte ik de badkamer schoon met het doekje voor de borden. Donderdag keek niemand op de lijst. Vrijdag waren er geen schone kopjes meer, en dronken we koffie uit kommen. Zaterdag hebben we gepraat. Daarna werkten we van 's ochtends tot 's avonds, en eindelijk was alles netjes. Zondag kwam mama thuis. Ze keek rond en zei: Het ziet er mooi uit. Toen deed ze de grote kast in de gang open. We waren vergeten te zeggen dat ze dat niet moest doen. Volgend jaar wil ze twee weken naar het ziekenhuis, zegt ze. Dan leren we het echt.
 r Hallo allemaal! We wonen hier met zijn vieren, en de laatste weken waren er problemen door de keuken. Daarom heb ik een plan gemaakt. Lees het alsjeblieft voor vrijdag. Kim kookt op maandag en donderdag, omdat zij het het best kan. Wie niet heeft gekookt, wast af. Pavel zet elke avond het vuilnis buiten, niet één keer per maand. Ik maak de badkamer schoon, maar alleen als niemand haren in de douche laat liggen. Ada geeft de planten water. Ada, er zijn er al twee dood, praat alsjeblieft met me! De gang maken we zaterdags om elf uur met zijn allen schoon. Met muziek duurt het maar een halfuur. Wie iets vergeet, koopt ijs voor de anderen. Als jullie het plan niet goed vinden, maak dan een beter. Leo. PS: Wie heeft mijn yoghurt opgegeten? Mijn naam stond erop. In rode letters!
 h Ze komen over tien minuten! Wie? Mijn ouders! Vandaag? Dat heb ik je dinsdag gezegd. O. Waar is de stofzuiger? Laat maar, daar is geen tijd voor. Jij neemt de keuken en ik de woonkamer. Waar moet ik de vieze borden zetten? In de oven. In de oven? Niemand kijkt in de oven. En de was? Achter de bank. Er ligt al iets achter de bank. Wat dan? De was van vorige week. Leg die dan in het bad en doe het gordijn dicht. Klaar! Het ziet er hier heel mooi uit. We zijn een goed team. De bel gaat. Dag mama! Dag papa! Kom binnen! Wat een netjes appartement! Dank je. Ik heb een taart voor jullie meegebracht, maar hij is nog koud. Ik zet hem even tien minuten in de oven.
+
+u cooking
+w het mes/de messen; de vork/de vorken; de lepel/de lepels; de broodrooster/de broodroosters; het deksel/de deksels; de kom/de kommen; de snijplank/de snijplanken; de kurkentrekker/de kurkentrekkers; het schort/de schorten; de waterkoker/de waterkokers; het fornuis/de fornuizen; de vriezer/de vriezers
+w de bloem om te bakken; de boter; de ui/de uien; de knoflook; de peper; de bakolie; de rijst; de noedels; de slagroom; de honing; het keukenkruid/de keukenkruiden; de yoghurt
+w aan de kook brengen; roosteren; schillen; uitpersen; fijnsnijden; raspen; toevoegen; wegen; laten ontdooien; inschenken; rauw; rijp
+g First, then, at the end | Eerst, dan, daarna, tot slot put the steps in order. Telling a friend takes the short verb: schil, snijd, doe. Een beetje needs no small word after it.
+s Schil eerst de aardappelen. | eerst | eerste, eens | The first step: eerst.
+s Snijd dan de uien in kleine stukjes. | kleine | klein, kleiner | Several pieces: kleine.
+s Doe er een beetje zout bij. | bij | mee, op | To add: erbij doen, it splits.
+s Het water kookt. | kookt | koken, gekookt | The water is one: het kookt.
+s Hoeveel eieren hebben we nodig? | nodig | moeten, nood | To need: nodig hebben.
+s De soep moet twintig minuten koken. | moet | moeten, moest | The soup is one: ze moet.
+s Vergeet niet de oven uit te zetten. | te | om, van | A splitting verb takes te in the middle: uit te zetten.
+s Met knoflook smaakt het beter. | beter | goed, best | More than without: beter.
+g Enough, until, if | Tot is until, wie is who or whoever. Genoeg stands before a noun but after an adjective: genoeg boter, scherp genoeg.
+s Er is niet genoeg boter. | genoeg | veel, te | As much as you need: genoeg.
+s Roer tot de suiker verdwenen is. | tot | sinds, toen | Until: tot.
+s Dit heb ik van mijn oma geleerd. | van | uit, bij | From a person: van.
+s Wie heeft het laatste stuk taart opgegeten? | laatste | laatst, late | Het stuk: het laatste.
+s Het mes is niet scherp genoeg. | genoeg | zeer, te | After the adjective: scherp genoeg.
+s De taart wordt op honderdtachtig graden gebakken. | wordt | is, heeft | It is done to the cake: wordt gebakken.
+s Als je wilt, kun je er wat slagroom bij doen. | wilt | willen, wou | You, a friend: je wilt.
+s Wil je even proeven? | proeven | proeft, geproefd | After wil, the plain verb.
+r Mijn oma maakte de lekkerste soep van de wereld. Toen ik uit huis ging, vroeg ik haar om het recept. Ze pakte een papiertje en schreef: uien, wortels, aardappelen, een beetje vlees, zout en geduld. Hoeveel uien?, vroeg ik. Genoeg, zei ze. En hoelang moet ze koken? Tot ze klaar is. Thuis heb ik het geprobeerd. De eerste soep was te zout, de tweede smaakte naar niets, en de derde brandde aan omdat ik aan het bellen was. Ik belde haar op. Wat doe ik verkeerd? Ze lachte en kwam met de trein, twee uur, met haar eigen lepel. Ze ging in mijn keuken zitten en deed niets. Ze vertelde me alleen verhalen, over de oorlog, over mijn opa, over een geit. Ik roerde en luisterde. Toen proefde ze. Zie je, zei ze, nu is ze goed. Je moet alleen lang genoeg luisteren.
+r U heeft tweehonderdvijftig gram bloem nodig, een halve liter melk, drie eieren, een snufje zout en wat boter. Doe eerst de bloem in een grote kom. Doe er dan langzaam de melk bij en roer goed, zodat er geen klontjes komen. Nu komen de eieren en het zout erbij. Laat het beslag twintig minuten rusten. In die tijd kunt u de tafel dekken of de appels schillen. Maak daarna wat boter heet in een pan. Doe er een kleine lepel beslag in en wacht tot u belletjes ziet. Draai de pannenkoek nu om. Als u durft, gooi hem dan in de lucht! De eerste wordt nooit goed, dus die is voor de kok. Eet de andere meteen op, met suiker, honing of appels. Wat overblijft, smaakt de volgende dag koud ook goed, maar bij ons is dat nog nooit gebeurd.
+h Het ruikt hier lekker. Wat maak je? Tomatensaus. Kan ik helpen? Ja, je kunt de kruiden snijden. Waar is het mes? In de la links. Klaar. En nu? Proef de saus eens, alsjeblieft. Hm. En? Heb je er zout in gedaan? Ja, natuurlijk. Ik ook. Wanneer? Toen je op het balkon was. O nee. Hoeveel? Een lepel. Een kleine? Een grote. En toen kwam opa langs. Zeg het niet. Hij zei dat er iets ontbrak. Wat doen we nu? We kunnen er meer tomaten bij doen. Die hebben we niet meer. Of een aardappel, dat helpt. Echt? Dat zegt mijn tante. En als het niet helpt? Dan bestellen we een pizza. Ik pak de telefoon. Nog niet! Te laat, opa heeft al besteld.
+
+u fitness
+w de nek/de nekken; de schouder/de schouders; de elleboog/de ellebogen; de knie/de knieën; de enkel/de enkels; de keel/de kelen; de borst/de borsten; het bot/de botten; het oor/de oren; de vinger/de vingers; de teen/de tenen; de pols/de polsen
+w de voetbalwedstrijd/de voetbalwedstrijden; het tennis; de bal/de ballen; het wielrennen; het zwembad/de zwembaden; de hardloopwedstrijd/de hardloopwedstrijden; het racket/de rackets; de schaats/de schaatsen; de speler/de spelers; de beker van de winnaar/de bekers van de winnaar; de supporter/de supporters; de sportschool/de sportscholen
+w springen; gooien; rennen; rekken en strekken; duiken; juichen; rollen; zich pijn doen; roeien; vlug; langzaam; fit
+g How often, how well | Eén keer, twee keer per week say how often. Pijn doen is to hurt: mijn knie doet pijn. Liever is to prefer.
+s Mijn knie doet pijn. | doet | doen, doe | One knee: hij doet pijn.
+s Hoe vaak ga je zwemmen? | vaak | lang, veel | How many times: hoe vaak.
+s Ik ga twee keer per week hardlopen. | keer | tijd, uur | Times: twee keer.
+s Ze tennist heel goed. | goed | goede, beter | How she plays: goed, no ending.
+s We hebben met drie tegen één verloren. | verloren | verliezen, verliest | After hebben: verloren.
+s Hij sprong hoger dan alle anderen. | hoger | hoog, hoogst | With dan: hoger.
+s Speel je liever voetbal of basketbal? | liever | graag, liefst | One of two: liever.
+s Ik heb mijn schouder bezeerd. | bezeerd | bezeren, bezeer | After heb: bezeerd.
+g Before, since, so that | Voor stands before a noun, sinds before a sentence too. Vroeger says how it used to be. Te … om te is too much to do it.
+s Voor de wedstrijd moet je rekken en strekken. | Voor | Vooraan, Na | Earlier than: voor.
+s Vroeger speelde ik elke dag. | Vroeger | Later, Straks | In the past: vroeger.
+s Hij is te moe om te rennen. | om | voor, dan | Too … to: te … om te.
+s Wie het eerste doelpunt maakt, wint de bal. | Wie | Wat, Die | Whoever: wie.
+s De wedstrijd is afgelast door de regen. | door | van, voor | Because of: door.
+s Kom op, je kunt het! | kunt | kunnen, kon | You, a friend: je kunt.
+s Sinds ik sport, slaap ik beter. | Sinds | Tot, Als | From then until now: sinds.
+s Ze was de snelste van de hele school. | snelste | snelle, sneller | More than all: de snelste.
+r Vorig jaar deed ik voor het eerst in mijn leven mee aan een wedstrijd, tien kilometer. Ik had drie maanden geoefend, maar bij de start liep iedereen me voorbij, zelfs een man in een bananenpak. Na vijf kilometer deed mijn knie pijn, en na zeven wilde ik stoppen. Achter me reed alleen nog een autootje dat de borden ophaalde. De chauffeur deed het raam open en zei: Doe maar rustig, ik word per uur betaald. Ik moest lachen, en dat lachen hielp. Toen ik aankwam, was de muziek al uit en waren de meeste mensen naar huis gegaan. Maar bij de finish stond mijn dochter met een blaadje papier. Daar had ze op geschreven: Eerste plaats! Dat klopt niet, zei ik buiten adem. Jawel, zei ze. Je bent de eerste in onze familie.
+r Zit u de hele dag? Heeft u pijn in uw rug? Kom dan naar ons! Elke dinsdag en donderdag om zes uur 's avonds komen we bij elkaar bij de grote boom in het stadspark. We rennen langzaam, we springen, we rekken en strekken, en we lachen veel. U hoeft niet fit te zijn, bij ons wordt u fit. Onze oudste deelneemster is achtenzeventig, en ze is sneller dan de trainer. Neem makkelijke schoenen, een handdoek en iets te drinken mee. De eerste keer is gratis, daarna kost het drie euro. We trainen ook als het regent, maar niet bij storm. Kinderen mogen meekomen, ze kunnen naast ons spelen. Eet alstublieft niet veel in de twee uur ervoor. Twijfelt u? Kom gewoon kijken. De meeste mensen die alleen wilden kijken, rennen nu mee. Tot ziens! Samira en Tom
+h Hoi pap! Hoe was de wedstrijd? We hebben verloren. O. Hoeveel doelpunten? Elf. Elf tegen hoeveel? Elf tegen één. Maar één doelpunt, dat is toch iets! Wie heeft het gemaakt? Ik. Bravo! Wat goed! Pap. Ja? Het was het verkeerde doel. Hoe bedoel je? Ik heb op ons doel geschoten. O. En de anderen waren heel aardig tegen me. Welke anderen? Het andere team. Ze hebben me op een ijsje getrakteerd. Dat is aardig van ze. Ze willen dat ik volgende zaterdag weer speel. Voor hen? Nee, voor ons. Ik begrijp het. Pap, mag ik je iets vragen? Natuurlijk. Moet ik blijven voetballen? Wat zou je dan willen doen? Zwemmen. Waarom zwemmen? Daar is geen doel.
+
+u jobs
+w de bakker/de bakkers; de slager/de slagers; de kapper/de kappers; de monteur/de monteurs; de elektricien/de elektriciens; de kok/de koks; de secretaresse/de secretaresses; de politieagent/de politieagenten; de brandweerman/de brandweerlieden; de postbode/de postbodes; de schoonmaker/de schoonmakers; de chauffeur/de chauffeurs
+w het kantoor/de kantoren; het bureau/de bureaus; de nietmachine/de nietmachines; het uniform/de uniformen; het gereedschap; de lunchpauze/de lunchpauzes; de nachtdienst/de nachtdiensten; het loon/de lonen; de vrije dag/de vrije dagen; de baas/de bazen; het schrijfblok/de schrijfblokken; de vroege dienst/de vroege diensten
+w typen; de telefoon opnemen; verkopen; dragen; terugbrengen; beginnen met werken; stoppen met werken; haast hebben; voltijds; in deeltijd; werkloos; op tijd aanwezig
+g Since, for, at | Al with the present says for how long until now: al tien jaar. Jobs take no article: ze is verpleegster. Bij is for people, in for places.
+s Wat doet u voor werk? | doet | doen, doe | With u: doet.
+s Ik werk in een grote fabriek. | grote | groot, groter | De fabriek: een grote.
+s Ze is al tien jaar verpleegster. | al | pas, voor | For ten years until now: al.
+s Hij zou graag piloot worden. | worden | wordt, zijn | To become: worden.
+s Hoe laat ben je klaar met je werk? | laat | lang, vaak | At what time: hoe laat.
+s Mijn zus verdient meer dan ik. | dan | als, dat | More than: meer dan.
+s Hij zoekt een nieuwe baan. | nieuwe | nieuw, nieuwer | De baan: een nieuwe.
+s Morgen moet ik vroeg opstaan. | opstaan | opgestaan, staat | After moet, the plain verb at the end.
+g Must, may, want | Mogen is to be allowed, moeten to have to. After dat, omdat and hoewel the verb goes to the end.
+s Om twaalf uur nemen we pauze. | Om | Aan, In | With the time: om.
+s De monteur repareerde de auto in één uur. | repareerde | repareren, gerepareerd | Over and done, and one: repareerde.
+s Op het werk mag ik niet bellen. | mag | mogen, moog | I am allowed: ik mag.
+s Ze werkt twee dagen per week thuis. | per | in, voor | Each week: per week.
+s Mijn baas wil dat ik zaterdag kom. | kom | komt, komen | After dat, the verb at the end: ik kom.
+s Wat wilde je als kind worden? | als | dan, toen | When you were a child: als kind.
+s Hij bezorgt de brieven op de fiets. | op | met, aan | By bicycle: op de fiets.
+s Ik vind mijn werk leuk, hoewel het zwaar is. | hoewel | omdat, dat | Although: hoewel.
+r Als andere mensen naar bed gaan, staat Ivan op. Hij is bakker, en zijn werk begint om één uur 's nachts. In het begin vond hij het vreselijk. Zijn vrienden gingen naar feestjes, en hij ging naar de oven. Toen merkte hij dat de nacht haar eigen mensen heeft. Om twee uur komt de taxichauffeur voor het eerste warme broodje. Om drie uur is het de verpleegster uit het ziekenhuis, die altijd twee stukken taart koopt, een voor zichzelf en een voor een patiënt die niet kan slapen. Om vier uur gaat een politieagent vijf minuten op de meelzakken zitten en zegt niets. Om zes uur komen de dagmensen. Ze hebben haast, kijken op hun telefoon en zeggen nooit meer dan één zin. Ivan heeft een vrouw, twee kinderen en nooit genoeg slaap. Maar als mensen hem vragen of hij 's nachts eenzaam is, lacht hij. Eenzaam, zegt hij, dat is een winkel om acht uur 's ochtends.
+r Ons kleine restaurant aan de rivier zoekt een kok voor het weekend. U werkt op vrijdag, zaterdag en zondag van vier uur 's middags tot elf uur 's avonds. U moet snel, schoon en vriendelijk zijn, ook als dertig mensen tegelijk honger hebben. U heeft geen diploma nodig, maar u moet kunnen koken. Daarom is er bij ons geen sollicitatiegesprek: kom langs en maak een omelet voor ons. Als daarna alle borden leeg zijn, heeft u de baan. We betalen veertien euro per uur, en elke dag is er een warme maaltijd. In de winter heeft u drie weken vrij, want dan is de rivier bevroren en komt er niemand. Onze laatste kok is hier negentien jaar geweest. Hij gaat weg omdat hij gaat trouwen, met een gast. Bel ons alstublieft 's ochtends, niet 's avonds. Dan staan we allemaal in de keuken. Restaurant De Blauwe Vis
+h Goedemorgen! Gaat u zitten. Dank u. Hoe wilt u het hebben? Alleen een beetje korter, alstublieft. Hoeveel is een beetje? Zo veel. Goed. Bent u al lang kapper? Nee. Hoelang dan? Sinds negen uur. Vanochtend? U bent mijn tweede klant. En de eerste? Die zit daar nog te huilen. Wat? Dat was een grapje! O. Heel grappig. En wat doet u voor werk? Ik ben tandarts. O. Is er iets? Nee, nee. Waarom knipt u niet verder? Mijn hand trilt. Bent u bang voor tandartsen? Heel bang. Laten we dan iets afspreken. Wat dan? U knipt langzaam, en ik praat niet over tanden. Afgesproken. En vergeet niet: op een dag zit u in mijn stoel.
+
+u school
+w wiskunde; geschiedenis; biologie; aardrijkskunde; scheikunde; natuurkunde; de tekenles/de tekenlessen; de muziekles/de muzieklessen; de gymles/de gymlessen; de vreemde taal/de vreemde talen; het lesrooster/de lesroosters; het huiswerk
+w het schoolbord/de schoolborden; de liniaal/de linialen; de gum/de gummen; het potlood/de potloden; het etui/de etuis; de schooltas/de schooltassen; het schrift/de schriften; de schaar/de scharen; het kleurpotlood/de kleurpotloden; de rekenmachine/de rekenmachines; het woordenboek/de woordenboeken; het proefwerk/de proefwerken
+w uitleggen; opschrijven; voorlezen; oefenen; een som oplossen; tellen; schilderen; verbeteren met rood; uitgummen; een vraag stellen; streng; afwezig
+g In class | Iemand iets uitleggen: the person comes first. Kunnen, moeten and mogen send the second verb to the end.
+s Kunt u me dat nog een keer uitleggen? | uitleggen | uitlegt, uitgelegd | After kunt, the plain verb at the end.
+s Ik heb de vraag niet begrepen. | begrepen | begrijpen, begreep | After heb: begrepen.
+s Hoe schrijf je jouw naam? | schrijf | schrijft, schrijven | Je after the verb takes the t away: schrijf je.
+s Mijn lievelingsvak is biologie. | Mijn | Mij, Me | My own: mijn.
+s We moeten tien woorden uit het hoofd leren. | hoofd | hart, oog | By heart: uit het hoofd.
+s Wie kan deze vraag beantwoorden? | beantwoorden | antwoorden, beantwoord | To answer a question: beantwoorden.
+s Hij is zijn huiswerk weer vergeten. | weer | nog, altijd | Again: weer.
+s Ik ben nooit goed geweest in wiskunde. | geweest | zijn, was | After ben: geweest.
+g So that, the more, nobody | Zodat is so that, hoe … hoe the more … the more. Niemand is nobody, and no second no follows.
+s Onze leraar is streng maar eerlijk. | maar | want, of | The other side of it: maar.
+s Doe jullie boek open op bladzijde twaalf. | jullie | jouw, hun | To several children: jullie boek.
+s Ze leert al twee jaar Spaans. | al | pas, sinds | For two years until now: al.
+s Hoe meer je oefent, hoe makkelijker het wordt. | makkelijker | makkelijk, makkelijkst | Hoe with the comparing form.
+s Mag ik je potlood lenen? | lenen | leent, geleend | After mag, the plain verb.
+s Ik leer de taal zodat ik met mijn buren kan praten. | zodat | omdat, dat | The aim: zodat.
+s Wat betekent dit woord? | dit | deze, die | Het woord: dit.
+s Niemand lacht als iemand een fout maakt. | iemand | iets, niets | Some person: iemand.
+r In mijn eerste jaar op de nieuwe school sprak ik de taal slecht, dus ik zei niets. De juf, mevrouw Okoro, merkte het. Op een maandag schreef ze een woord op het bord, en het was fout. Iedereen zag het, maar niemand zei iets. Op dinsdag waren er twee foute woorden. Op woensdag drie. Op donderdag hield ik het niet meer uit. Ik stak mijn hand op en zei heel zacht: Er ontbreekt een E. Dank je, zei ze, en ze schreef de E erbij. Op vrijdag vond ik vier fouten en praatte ik meer dan in de hele maand daarvoor. Aan het eind van het jaar ging ik naar haar toe en zei: U maakt veel fouten voor een juf. Ze lachte en legde een boek op tafel. Haar naam stond erop. Het was een woordenboek. Zij had het geschreven.
+r Beste ouders, op vrijdag twaalf mei gaat klas 4b naar het bos. We komen om acht uur bij elkaar voor de school en zijn rond drie uur weer terug. De kinderen hebben goede schoenen nodig, een regenjas, iets te eten en genoeg te drinken. Geef ze alstublieft geen snoep mee, vanwege de mieren. Telefoons blijven thuis. Als uw kind kwijtraakt, vinden we het terug; als een telefoon kwijtraakt niet. Het uitje kost zes euro. Als dat voor u een probleem is, praat dan met mij, dan vinden we een oplossing. We zoeken nog twee ouders die graag mee willen. Ze mogen niet bang zijn voor spinnen en moeten minstens één liedje kennen. Vorig jaar ging meneer Lindner mee. Hij verdwaalde, en de kinderen vonden hem na een uur. Hartelijke groeten, Eva Brandt
+h Heb je je huiswerk gemaakt? Bijna. Wat betekent bijna? Ik heb de datum opgeschreven. Dat is niet veel. Het is een moeilijke datum. Laat eens zien. Waar gaat het over? Wiskunde. Een trein vertrekt om acht uur en rijdt negentig kilometer per uur. En? Wanneer komt hij aan? Hoe ver is het? Honderdtachtig kilometer. En wat denk je? Hij komt niet op tijd aan. Waarom niet? Heb je weleens met de trein gereisd, mam? Dat is niet het antwoord dat ze willen. Maar het klopt wel. Schrijf tien uur op. Gewoon tien uur? Ja. Zonder vertraging? Zonder vertraging. Goed. Maar als de meester het vraagt, komt het van jou. Prima. Mam? Ja? Heb jij je werk gedaan? Bijna. Wat betekent bijna?
