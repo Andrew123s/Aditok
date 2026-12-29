@@ -50,6 +50,7 @@ Future<String> _tryCall(String folder) async {
         'name': 'Check $n',
         'speaks': [speaks],
         'goals': {learns: 'A1'},
+        'learns': learns,
         'topics': <String>[],
         'adult': true,
       });
