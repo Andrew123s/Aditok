@@ -62,7 +62,7 @@ class _ExamScreenState extends State<ExamScreen> {
     final parts = mock.parts.where((x) => x.key != 'listening' || session.can.speaks);
     final titles = [for (final (n, x) in parts.indexed) n == 0 ? x.title : x.title.toLowerCase()];
     return [
-      const SubHeading('A whole practice exam'),
+      SubHeading('A whole exam: ${mock.name}'),
       Rows([
         IconRow(
           tile: IconTile(Icons.timer_outlined, color: p.sky),
