@@ -1138,3 +1138,95 @@ s glitters | glitter, glittering | All that takes the he form: glitters.
 s there | then, their | The pair is where … there.
 s Many | Much, Lots | Hands can be counted: many.
 s golden | gold-plated, goldenly | Like gold: golden.
+
+u thought
+w free will; consciousness; predestination; soul/souls; essence/essences; causality; thought experiment/thought experiments; intuition/intuitions; to contemplate; to presuppose; self-evident; inherent
+w virtue/virtues; vice/vices; moral duty/moral duties; the common good; relativism; scepticism; claim to truth/claims to truth; dogma/dogmas; to renounce; to strive for; absolute; futile
+w axiom/axioms; circular argument/circular arguments; contradiction in terms/contradictions in terms; distinction/distinctions; crux of the matter; thinker/thinkers; to infer; to grasp; to split hairs; to lead astray; tangible; elusive
+g What if | Were and had carry whole thought experiments. Had I been born drops the if and turns the verb round. Even if grants the strongest case, supposing opens one, and but for or without plus a noun can replace the condition.
+s were | was, being | An imagined if, about everything: were.
+s Had | Have, Would | The if is left out and the verb goes first: had I.
+s there | their, it | There exists one, in an if: there were.
+s Without | Except, Unless | If there were none: without.
+s whose | who's, which | Of the ship: whose.
+s Supposing | Suppose, Supposed | Let us say that, with that: supposing that.
+s argue | argument, arguing | To give a reason for a view: argue.
+s But | Except, Only | If it were not for: but for.
+g Drawing distinctions | By … I mean defines, is not to be confused with separates, in the strict sense limits. Less … than weighs two things. It is one thing … and another keeps apart what others mix.
+s By | With, Under | To mean something by a word: by freedom I mean.
+s with | by, for | Confuse one thing with another: with.
+s sense | meaning, sensing | In the strict sense: sense.
+s which | that, what | It refers to the whole clause before it: which.
+s than | as, then | The pair is less … than.
+s Strictly | Strict, Strongly | If one takes it exactly: strictly speaking.
+s another | other, others | The pair is one thing … another.
+s follows | follow, follower | Nothing takes the he form: follows.
+
+u embassy
+w ambassador/ambassadors; embassy/embassies; delegation/delegations; envoy/envoys; round of talks/rounds of talks; ceasefire/ceasefires; sanction/sanctions; ultimatum/ultimatums; to mediate; to ratify; to break off negotiations; bilateral
+w deadlock/deadlocks; bone of contention/bones of contention; sphere of influence/spheres of influence; loss of face; breach of trust/breaches of trust; rapprochement; easing of tension; to recall an ambassador; to condemn; to take note of; non-binding; unanimous
+w territorial claim/territorial claims; border dispute/border disputes; arms race/arms races; disarmament; ally/allies; neutrality; sovereignty; reparations; to surrender; to reconcile; hostile; lasting
+g The art of not saying no | Diplomats wrap a no in would: it would be regrettable. Take note of promises nothing, and reserve the right keeps a door open. With respect announces a no. Must not be understood as warns without a threat.
+s note | notice, notes | Diplomats take note of what they will not promise: note.
+s were | are, would | An imagined if: were to.
+s position | place, posture | To be able, in formal style: in a position to.
+s respect | regard, respects | A polite opening before a no: with respect.
+s showed | will, show | After would, the if takes the past: showed.
+s place | part, stage | To be held: take place.
+s reserve | preserve, deserve | To keep for later: reserve the right.
+s as | like, for | To understand one thing as another: as.
+g The dense style | Official English packs a clause into a noun: in view of the situation, upon signature, pending a solution, failing an agreement. Regardless of sets something aside. Are to and undertake to name a duty.
+s view | sight, look | Because of, in formal style: in view of.
+s upon | until, by | At the moment of, in formal style: upon.
+s Pending | Until, Hanging | Until there is one: pending.
+s request | question, demanding | Because they asked for it: at the request of.
+s withdrawn | withdrew, withdraw | Passive, after to be: withdrawn.
+s Regardless | Despite, Although | No matter what it is, with of: regardless.
+s undertake | overtake, undergo | To promise formally: undertake to.
+s Failing | Failed, Unless | If there is none: failing.
+
+u essay
+w paragraph/paragraphs; transition/transitions; digression/digressions; common thread/common threads; opening sentence/opening sentences; train of thought/trains of thought; key message/key messages; structure/structures; to elaborate on; to digress; concise; long-winded
+w choice of words; subordinate clause/subordinate clauses; main clause/main clauses; repetition/repetitions; dash/dashes; tone of voice; punctuation mark/punctuation marks; to polish a text; to cross out; to condense; vivid; florid
+w essayist/essayists; columnist/columnists; manuscript/manuscripts; writer's block; readership; ghostwriter/ghostwriters; blank page/blank pages; pen name/pen names; to jot down; to revise a text; to quote out of context; thought-provoking
+g Small words that steer | Let alone, not least, be that as it may and or rather steer the reader. The former and the latter pick up two nouns. Thereby sums up a sentence, and all the more adds weight.
+s alone | only, lonely | The second is even less likely: let alone.
+s least | less, last | An important reason among others: not least.
+s may | might, can | However it is: be that as it may.
+s latter | later, last | The second of two: the latter.
+s means | way, mean | Not at all: by no means.
+s thereby | therefore, whereby | In this way, by doing so: thereby.
+s rather | quite, better | It corrects what was said: or rather.
+s more | most, much | An extra reason: all the more.
+g Rhythm and emphasis | It was only when … that puts the light on one moment. What … was turns a sentence round. Rarely at the front pulls the verb forward. Balanced halves need no verb: not a word too many.
+s only | just, first | Not before that moment: it was only when.
+s few | little, less | Words can be counted: too few.
+s What | That, Which | The thing that: what.
+s between | among, middle | In the space of two: in between.
+s Rarely | Rare, Seldomly | Not often, at the front: rarely has.
+s out | off, over | To draw a line through it: cross out.
+s built | build, building | The third form after well: built.
+s keeps | holds, keep | To do what one said: keep a promise.
+
+u remembrance
+w keepsake/keepsakes; heirloom/heirlooms; photo album/photo albums; memorial plaque/memorial plaques; contemporary witness/contemporary witnesses; testimony/testimonies; diary/diaries; gravestone/gravestones; to reminisce; to bequeath; nostalgic; indelible
+w recollection/recollections; memory lapse/memory lapses; long-term memory; déjà vu; amnesia; memory aid/memory aids; fragment/fragments; to slip one's mind; to jog someone's memory; to stick in one's mind; vague; deceptive
+w guilt; atonement; perpetrator/perpetrators; persecution/persecutions; dictatorship/dictatorships; minute of silence/minutes of silence; culture of remembrance; day of mourning/days of mourning; to confront the past; to deny; to glorify; unresolved
+g Layers of the past | Had forgotten lies one layer deeper than asked. Used to and would tell of habits. Had been waiting shows how long. No sooner … than joins two moments, and would looks ahead from the past.
+s had | has, have | One layer deeper in the past: had forgotten.
+s used | use, using | A habit that is over: used to.
+s would | will, should | What he did again and again: would sit.
+s never | ever, no | At no time after that: would never.
+s been | being, be | It went on up to then: had been waiting.
+s sooner | soon, earlier | The pair is no sooner … than.
+s closer | close, closest | The pair is the older … the closer.
+s last | latest, lately | There was no other after it: the last time.
+g Between knowing and supposing | Is said to have reports without vouching for it. According to names the source. May, as far as and must have leave room for doubt. As if casts doubt on a story.
+s said | told, saying | People say it of her: is said to.
+s According | Accorded, Depending | It names the source: according to.
+s sworn | swore, swear | The third form after could have: sworn.
+s may | must, shall | Perhaps: it may be that.
+s far | long, much | With the limit of what one knows: as far as.
+s if | when, though | It was perhaps not so: as if.
+s Whether | Unless, Weather | Yes or no, at the front: whether.
+s must | should, can | A confident guess about the past: must have been.

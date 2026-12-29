@@ -2029,3 +2029,151 @@ h The interpreter | What did he say? He says he is honoured. He spoke for two mi
 q What does the interpreter leave out? | That the guest has made a blunder | That the host is angry, That the talk is over
 q What does the proverb mean here? | One does not notice one's own faults | Camels are honoured, Guests must walk
 q What does the last line suggest? | The interpreter invents politeness for both | The host is mute, The guest has spoken
+
+unit thought | The big questions
+w Mind and will | free will; consciousness; predestination; soul; essence; causality; thought experiment; intuition; to contemplate; to presuppose; self-evident; inherent
+w Good and true | virtue; vice; moral duty; the common good; relativism; scepticism; claim to truth; dogma; to renounce; to strive for; absolute; futile
+w Arguing about it | axiom; circular argument; contradiction in terms; distinction; crux of the matter; thinker; to infer; to grasp; to split hairs; to lead astray; tangible; elusive
+s If everything were decided in advance, nobody could be blamed.
+s Had I been born elsewhere, would I still be myself?
+s Even if there were a perfect answer, we would not recognise it.
+s Without doubt there would be no knowledge.
+s Let us imagine a ship whose planks are replaced one by one.
+s Supposing that a machine could suffer, what would we owe it?
+s One could argue that the question itself is wrong.
+s But for language, we could hardly think about thinking.
+s By freedom I mean more than the absence of chains.
+s Happiness is not to be confused with pleasure.
+s In the strict sense, nobody can prove that.
+s The argument is valid, which does not mean that it is true.
+s What matters is less the answer than the way to it.
+s Strictly speaking, we never step into the same river twice.
+s It is one thing to know the good and another to do it.
+s Nothing follows from this, at least not by necessity.
+r My grandfather's knife | In our kitchen drawer lies my grandfather's knife. He bought it in 1931. In the fifties my father replaced the handle, because the wood had split. Some twenty years ago I had a new blade put in. When I cut bread with it, I say, and mean it, that I am using my grandfather's knife. My daughter, who is eleven and merciless, has pointed out that my grandfather never touched a single piece of it. The Greeks had the same quarrel over a ship. Plank after plank was exchanged, and the philosophers asked when it had ceased to be the old one. Some said, with the first plank; others, never, as long as it kept sailing. I used to consider this a game for people with too much time. Then my doctor told me that most of the cells in my body are younger than my car. So what in me is it that remembers the summer of 1978? My daughter thought about it for a while and found an answer that I have not met in any book. It is grandfather's knife, she said, because you would be sad if I lost it. Perhaps things are not the same because of what they are made of. Perhaps they are the same because somebody insists on it.
+q What is the daughter's first objection? | None of the parts is original | The knife is too dangerous, The story is invented
+q Why does the narrator mention the doctor? | People also renew themselves piece by piece | The narrator had cut a finger, The narrator distrusts philosophers
+q What is the daughter's answer to the riddle? | What counts is what it means to someone | What counts is the material, What counts is the age
+q How does the narrator's view of the question change? | A game becomes a personal matter | Respect turns into boredom, The narrator loses interest in the past
+r The perfect dream | Imagine a machine to which you could be connected for the rest of your life. In it you would experience whatever you wished: friendship, success, a love that never tires. You would not know that you were lying in a tank; you would take everything for real. Would you get in? The American philosopher Robert Nozick asked this in 1974, and most people who hear the question shake their heads before they can say why. That is odd, for if happiness were all we wanted, there would be nothing to consider. Evidently we want something else as well: to do things and not merely to feel as if we were doing them, to be somebody and not only to dream it. So far the usual lesson. But some years ago the question was turned round. Suppose you learned that your present life was the dream, and you were offered the chance to wake up. In reality, you are told, everything is different. Now, too, many shake their heads. It seems, then, that it is not only truth we are attached to but also habit. That does not refute Nozick. But it makes the shaking of heads less noble. We defend reality, by all means, provided that it is the one we already know.
+q What does the first version of the question suggest? | People want more than pleasant feelings | People are afraid of machines, People do not know what happiness is
+q What is changed in the second version? | One's present life is the illusion | The machine is free of charge, One may leave the tank at weekends
+q What does the author conclude from the second version? | We also cling to what is familiar | Nozick was refuted, Nobody wants the truth
+q What is the tone of the last sentence? | Slightly mocking | Deeply desperate, Solemnly admiring
+h Before school | Why is there something? What do you mean, something? Everything. It could just as well not be there. Put your shoes on. You always say that when you do not know. I know exactly that it is ten to eight. But why is it ten to eight? Because it was nine minutes to eight before. No, it was eleven to eight. You see, I need coffee. Would there be a time if nobody looked at the clock? There would, and the bus would leave without you. How do you know that, if nobody was looking? The driver would know. So he makes the time? He makes the timetable. And who made the driver? His parents. And who made them? Listen. At the beginning there was either something or nothing. And which was it? If it had been nothing, you would not have to go to school. That is not a reason. No, but it is a pity. Left shoe. Which one is the left? That, at last, is a question I can answer.
+q How does the parent react to the big question at first? | With a practical instruction | With a long lecture, With a story about God
+q What mistake does the parent make? | A mistake with the clock time | A mistake with the bus stop, A mistake with the coffee
+q Why is the parent relieved at the end? | A question finally has a clear answer | The child has already left, The bus is late
+t A school in your town wants to replace two hours of mathematics a week with philosophy. Write an essay of about 250 words. Say what children could gain by it, take the strongest objection seriously, and come to a conclusion that is your own.
+x seminar
+
+unit embassy | Diplomacy and power
+w At the negotiating table | ambassador; embassy; delegation; envoy; round of talks; ceasefire; sanction; ultimatum; to mediate; to ratify; to break off negotiations; bilateral
+w Between yes and no | deadlock; bone of contention; sphere of influence; loss of face; breach of trust; rapprochement; easing of tension; to recall an ambassador; to condemn; to take note of; non-binding; unanimous
+w War and peace | territorial claim; border dispute; arms race; disarmament; ally; neutrality; sovereignty; reparations; to surrender; to reconcile; hostile; lasting
+s We take note of your proposal with great interest.
+s It would be regrettable if the talks were to fail.
+s My government is not in a position to comment on that.
+s With respect, we see the matter somewhat differently.
+s We would welcome it if both sides showed restraint.
+s The talks took place in an open and frank atmosphere.
+s We reserve the right to take further steps.
+s This must not be understood as a threat.
+s In view of the tense situation, the visit was postponed.
+s The agreement comes into force upon signature.
+s Pending a solution, the border remains closed.
+s At the request of both parties, the meeting was kept secret.
+s The troops are to be withdrawn by the end of the year.
+s Regardless of the outcome, the dialogue will continue.
+s The parties undertake to respect the border.
+s Failing an agreement, the old rules apply.
+r The shape of the table | At the end of 1968 delegations came to Paris to negotiate an end to the war in Vietnam, and for about ten weeks they negotiated about a table. If it had four sides, four parties sat at it, each with equal rights. If it had two, there were only two sides, and somebody was a mere appendage. North Vietnam wanted a recognition that South Vietnam refused; the Americans drew sketches; newspapers all over the world printed ovals, diamonds and half circles and made fun of them. Meanwhile people were dying every day. In January an agreement was reached: a round table without flags or name plates, and beside it, at a distance of forty-five centimetres, two small rectangular ones. Each side could now go home and explain what it had seen. It is easy to be outraged by this. And yet the diplomats had understood something that applies to many a family dinner: whoever argues about chairs is not arguing about chairs. The table was the first question on which everybody could afford to give way, or not to. The bitter part is something else. When the shape had been found, the war was by no means over. It went on for years, at a table that nobody could object to.
+q Why was the shape so important? | It said who was recognised as a party | The room was too small, The newspapers demanded it
+q What was clever about the solution? | Everyone could interpret it in their own way | It was cheaper than the others, It gave the Americans the best seat
+q What does the family dinner illustrate? | Quarrels about small things hide bigger ones | Families need round tables, Diplomats eat too much
+q What does the author call bitter? | The solution did not end the war | The sketches were lost, The delegates never met again
+r The cough | For thirty-one years I have been interpreting for people who cannot stand one another. The rule is simple: one says what was said, no more and no less. I have broken it once. It was the second day of a conference whose name I may not mention, and one minister said to the other, in his language, that his country had the memory of a goldfish and the manners of a goat. There were four seconds. One does not think in four seconds; one coughs. Then I said: the minister regrets that certain things have been forgotten, and he would wish for a different tone. The other nodded slowly. He too, he said, had often wished for that. I translated this faithfully, and the first one looked at him as if he had seen him for the first time. In the evening they signed. I should like to say that I saved the peace, but that is not certain. The second minister, I learned years later at a reception, had studied in the other's capital for five years and spoke the language better than I did. He had understood everything: the goldfish, the goat and the cough. You have a very fine cough, he told me. Look after it.
+q Which rule did the interpreter break? | To pass on exactly what was said | To remain silent about names, To arrive on time
+q Why did the interpreter cough? | To win time | To warn the guards, Because of a cold
+q What did the interpreter find out years later? | The second minister had understood the insult | The agreement had been broken, The first minister had been joking
+q What does the minister praise with the words about the cough? | The tact behind the false translation | The interpreter's good health, The interpreter's perfect grammar
+h The cat affair | Your Excellency, thank you for receiving me at such short notice. Always a pleasure. I assume it is about the fishing rights. It is about the cat. I beg your pardon? A grey cat has crossed the wall between our embassies. Repeatedly. We take note of that with concern. It has eaten the salmon that was meant for our national holiday. All of it? A delegation of salmon. I must point out that the cat is not officially known to us. It is wearing a collar in your national colours. That may be a coincidence. We would welcome a gesture. We could express our regret. Regret for what? For the disappearance of the salmon, without going into its causes. And the cat? Remains a sovereign cat. Then we reserve the right to buy a dog. That would be regrettable. A small one. How small? That will depend on the salmon. Your Excellency, may I invite you to dinner? We are having fish. I accept, without recognising any obligation.
+q What is the visit really about? | A stolen fish | The fishing rights, A broken wall
+q How does the host avoid admitting guilt? | By regretting without naming a cause | By blaming the cook, By leaving the room
+q What makes the conversation comical? | Grand diplomatic language for a trifle | Constant misunderstandings between languages, The cat takes part in it
+t Two neighbouring towns have been quarrelling for years over a bridge that both use and neither wants to pay for. You have been asked to mediate. Write a letter of about 250 words to both mayors. Describe the dispute so that neither side feels attacked, and propose a solution that lets both save face.
+x diplomacy
+
+unit essay | The art of the essay
+w How a text is built | paragraph; transition; digression; common thread; opening sentence; train of thought; key message; structure; to elaborate on; to digress; concise; long-winded
+w Style | choice of words; subordinate clause; main clause; repetition; dash; tone of voice; punctuation mark; to polish a text; to cross out; to condense; vivid; florid
+w Writers and readers | essayist; columnist; manuscript; writer's block; readership; ghostwriter; blank page; pen name; to jot down; to revise a text; to quote out of context; thought-provoking
+s He cannot write a letter, let alone an essay.
+s I trust the text, not least because it admits its doubts.
+s Be that as it may, the question remains open.
+s Of the two versions, the former is shorter and the latter is better.
+s The book is long, but by no means boring.
+s She deleted the last page and thereby saved the text.
+s It was late, or rather, it was already early.
+s All the more reason to begin today.
+s It was only when she read it aloud that she heard the mistake.
+s Not a word too many, not a word too few.
+s What she left out was more important than what she wrote.
+s The truth, as so often, lies somewhere in between.
+s Rarely has so little been said with so many words.
+s He wrote, he crossed out, he wrote again.
+s Long sentences, if they are well built, carry the reader.
+s The first sentence makes a promise, the last one keeps it.
+r An attempt | In 1571 a French nobleman had had enough of public life. Michel de Montaigne withdrew to a tower with a thousand books, had wise sayings painted on the beams, and waited for great thoughts. What came was a mind that, as he complained, bolted like a runaway horse. So he began to write down where it ran. He wrote about friendship and about cannibals, about thumbs, about the fear of death and about the question whether he was playing with his cat or his cat with him. He called these pieces attempts, in French essais, and a genre had its name. We have since forgotten what the word means. At school an essay is a parade: introduction, three arguments, conclusion, everybody in step. Whoever writes like that knows the end before beginning. With Montaigne one watches somebody thinking who does not yet know. He contradicts himself, adds something years later, and lets both stand. What do I know? was his motto, and he meant it as a question. A good essay, it seems to me, is therefore recognised not by its being right but by the fact that, somewhere in the middle, the writer is surprised. That cannot be planned. One can only go up to the tower and leave the stable door open.
+q What had Montaigne expected in the tower? | Great thoughts | Visits from friends, A quiet death
+q What does the author criticise about school essays? | The result is fixed from the start | They contain too many jokes, They are too short
+q Why does Montaigne let contradictions stand? | They show his thinking in motion | He never read his texts again, The printer forbade changes
+q What does the open stable door stand for? | Letting thoughts run freely | Forgetting to work, Inviting readers in
+r The red pencil | Mrs Lindqvist taught us to write by taking things away from us. We handed in two pages and got back one and a half; she had crossed out the rest, without a comment, in thin red lines, as one trims a hedge. First the adjectives went. Then very, actually and in a way. Then she turned to the sentences in which we explained what we had just said. In spring my essay about my brother's accident came back, and only a single sentence was left: his bicycle stood in the hall until Christmas. I was furious. I had written about the night, the hospital, my mother's hands. I went to her and asked whether all that had been wrong. No, she said. It is all in there. I am sixty now and live on writing; I have not become famous, but I have never been long-winded. When she died, her former pupils were asked to send a few words for the funeral. There were forty of us, and nobody had arranged anything. Thirty-one sent a single sentence. The priest read them out, one after another, without adding anything, and I have never heard so much silence between so few words. Mine was about a hedge. I had crossed out the rest.
+q How did Mrs Lindqvist teach? | By deleting what was unnecessary | By dictating model texts, By praising every pupil
+q Why did only the sentence about the bicycle remain? | It contained the whole grief | It was the only correct one, It was the shortest
+q What was remarkable about the messages for the funeral? | Most pupils had been equally brief | They arrived too late, They were all about bicycles
+q What does the last sentence show? | The narrator still follows the lesson | The narrator regrets the message, The narrator has given up writing
+h The column | Where is your column? As good as finished. You said that at noon. At noon it was a lie. Now it is an exaggeration. What is it about? About punctuality. You are joking. I have a wonderful opening sentence. Read it to me. Time is a thief. That is not yours. All the more reason to trust it. How many lines have you got? Including the title? Yes. Two. We go to press in forty minutes. I need sixty lines. What if I wrote about writer's block? You did that in March. And in June. How did people like it? In March they did. Then what about a column that simply leaves a white space? Sixty lines of silence, as a protest against the noise. And what would I pay you for that? The usual. Silence is harder than it looks. Thirty-eight minutes. All right. Say something, anything. My mother rang. She wants to know why you never write about ordinary people who wait for others. How long has she been waiting? Since noon. Hang up. I am writing.
+q What does the columnist admit about noon? | The claim was untrue | The text got lost, The telephone was broken
+q What is ironic about the topic? | A late text is to deal with punctuality | The editor hates the topic, The topic was forbidden
+q What finally gives the columnist an idea? | The remark about people who wait | The offer of more money, A quotation about thieves
+t Write an essay of about 250 words on the sentence: whoever has time has understood life. Begin with an observation of your own, follow one thought and one counter-thought, and do not end with a summary.
+x review
+
+unit remembrance | Memory and forgetting
+w Traces | keepsake; heirloom; photo album; memorial plaque; contemporary witness; testimony; diary; gravestone; to reminisce; to bequeath; nostalgic; indelible
+w How memory works | recollection; memory lapse; long-term memory; déjà vu; amnesia; memory aid; fragment; to slip one's mind; to jog someone's memory; to stick in one's mind; vague; deceptive
+w Facing the past | guilt; atonement; perpetrator; persecution; dictatorship; minute of silence; culture of remembrance; day of mourning; to confront the past; to deny; to glorify; unresolved
+s By the time I asked, she had long forgotten it.
+s We used to spend every summer by the lake.
+s He would sit at the window for hours without saying a word.
+s I did not know then that I would never see her again.
+s He had been waiting for that letter all his life.
+s No sooner had the war ended than the silence began.
+s The older she grew, the closer her childhood came.
+s That was the last time that all of us sat at one table.
+s She is said to have hidden the letters in the piano.
+s According to my aunt, it was snowing that day.
+s I could have sworn that the door was green.
+s It may be that I only know it from the photograph.
+s As far as I can remember, nobody cried.
+s He told it as if he had been there himself.
+s Whether it really happened like that, nobody can say today.
+s I must have been five or six at the time.
+r My own handwriting | On the morning after the space shuttle Challenger exploded in January 1986, a psychologist in Atlanta had his students write down how they had heard the news: where they had been, with whom, what they had been doing. Then he put the sheets away. Almost three years later he found some of them again and asked the same questions. They answered willingly, with details and without hesitation. Then the answers were compared with the sheets. Only a few had remembered everything correctly; about a quarter were wrong on every point. One student was sure she had heard the news in front of a television with her roommate. In fact somebody had told her during a seminar. What is really strange, however, came afterwards. The students were shown their old sheets, in their own handwriting, and one would have expected them to say: so that is how it was. Many did not. They looked at the paper as one looks at a stranger who claims to be a relative. That is my handwriting, one said, but that is not how it happened. I often think of that sentence when somebody in my family begins with the words I remember it as if it were yesterday. Yesterday, too, is already quite a long way off.
+q Why did the psychologist collect the sheets at once? | To have something for a later comparison | To give the students marks, To help them to forget
+q What went together with many false memories? | Great certainty | Obvious fear, Long hesitation
+q How did many react to their old notes? | They trusted their memory more than the paper | They apologised for the mistake, They accused the psychologist of forgery
+q What does the last sentence suggest? | Even recent memories are not reliable | The author has forgotten the study, One should not think of the past
+r A stone in the pavement | In front of our house there is a brass stone in the pavement, no larger than the palm of a hand. Ida Rosen lived here, it says, a year of birth, a date, a place. I walked over it for three years before I read it. The flat, as I found out in the archive, was ours: second floor on the left, two rooms, a kitchen, a balcony facing the yard. She was a seamstress. On the list that was made of her belongings when she was taken away stand, between two chairs and a lamp, eleven flower pots. I do not know why it was the pots. The numbers in the books are so large that one gets no hold on them, but eleven flower pots can be counted. I know where they stood; there is only one place in the flat that gets sun in the morning. Since then I have been cleaning the stone in November, with salt and vinegar, as one is told to. The boy from the first floor once asked me whether I had known the woman. No, I said. Then why do you do it? I thought about something sensible to say. She was my neighbour, I said. Just not at the same time.
+q What did the narrator find out in the archive? | They live in the same flat | They are related, The house was built later
+q Why do the flower pots matter to the narrator? | They make a single life imaginable | They are still on the balcony, They were very valuable
+q What does the place with morning sun show? | The narrator can picture her daily life | The flat is too dark, The list was wrong
+q How does the narrator explain the cleaning to the boy? | By seeing the dead woman as a neighbour | By quoting the law, By talking about large numbers
+h The photograph | Look, that is the summer at the sea. You can see me crying. That is not you, that is me. Nonsense. I had the striped swimming costume. The striped one was mine. You inherited it from me. Then I am crying in your swimming costume. Why should you be crying? Because of the ice cream. A seagull took it. That happened to me! It happened to me, I can still see the seagull. You can still see it because I told you about it. For forty years. Let us look at the back. There is something in mother's handwriting. What does it say? August, the children with ice cream. Which child? It does not say. Typical. Ring her up. Mother? Which of us was it, with the seagull? What did she say? She is laughing. And? She says it was her ice cream. Then why is the child crying? Because she had promised us half. Us? Us. So we were both right. Or neither of us. Pass me the album.
+q What are the two arguing about? | Whose memory it is | Who took the picture, Who may keep the album
+q How could one of them know the story without having lived it? | From hearing it again and again | From a newspaper, From a film
+q What does the mother's answer reveal? | Neither had remembered it properly | There was no seagull, The picture shows another family
+t In your town, a street is named after a man who did much for the poor but, as is now known, profited from slavery. Write a contribution of about 250 words for the town council. Weigh up whether the street should be renamed, treat both sides fairly, and propose how the town should deal with his memory.
+x heritage
