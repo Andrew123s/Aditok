@@ -1719,3 +1719,155 @@ q Why is loud music no problem? | She does not hear it at night | The walls are 
 q What does the end suggest? | She has already decided in his favour | He is not going to get the room, She wants to sell the flat
 t A town is planning a house in which students and elderly people live under one roof. Write a contribution to the town's website of about 200 words. Describe what both sides could gain, which conflicts you expect, and which three rules you would introduce.
 x flat
+
+unit harvest | What we live on
+w On the land | arable land; greenhouse; weed; fertiliser; irrigation; livestock; crop yield; seed; to plough; to sow; to lie fallow; fertile
+w From field to plate | slaughterhouse; food chain; factory farming; beekeeper; grain; cold storage; shelf life; food waste; to grind; to pickle; to ferment; tasteless
+w Arguing about food | monoculture; crop failure; genetic engineering; organic label; famine; animal welfare; agricultural policy; staple food; to starve; to slaughter; to do without meat; regional
+s This cow gives thirty litres of milk a day.
+s About a third of all food is never eaten.
+s The bulk of the harvest is exported.
+s There is hardly any rain here in summer.
+s A handful of companies control the seed market.
+s Up to ninety people work here at harvest time.
+s On average, an apple travels two thousand kilometres.
+s Of every euro, the farmer gets twenty cents.
+s Whereas the yield is rising, the soil is getting poorer.
+s Unlike her father, she does without pesticides.
+s On the one hand the apples are cheap, on the other hand they taste of nothing.
+s The small farms give up, while the large ones grow.
+s The potatoes are organic; the tomatoes, by contrast, come from a greenhouse.
+s Instead of wheat, he now grows lentils.
+s Some want cheap food, others want healthy animals.
+s The cheese is not better, only more expensive.
+r A bank in the ice | Halfway between Norway and the North Pole, a tunnel leads into a mountain. At its end, at minus eighteen degrees, lie more than a million bags of seeds: wheat, rice, beans, plants whose names hardly anyone knows any more. The vault on Spitsbergen was opened in 2008 as an insurance for the harvests of the world. Whoever deposits something there remains the owner, as in a bank, and nobody else may open the box. It was thought that the vault would be needed only in a distant future, after some great catastrophe. It took seven years. In 2015 researchers who had lost access to their collection near Aleppo through the war in Syria asked for their boxes back. They sowed the seeds in Lebanon and Morocco, harvested, and two years later brought fresh seeds to the ice. That is perhaps the most astonishing part of the story: this bank was paid back in full. Critics object that seeds in a freezer do not learn anything. A plant that is grown year after year adapts to drought and new diseases, one in a bag does not. Both are right. The vault keeps what was. For what is to come, somebody has to go on ploughing.
+q What happens to the ownership of the seeds? | It stays with those who deposit them | It passes to Norway, It is sold after ten years
+q Why were boxes taken out in 2015? | A war had cut researchers off from their collection | The ice was melting, A harvest had failed in Norway
+q What does the author find most astonishing? | The seeds were replaced later | The tunnel is so long, The bags are so small
+q What do critics say about stored seeds? | They do not adapt | They are too expensive, They go bad after a year
+r The stall without a seller | On the road out of our village stands a stall with potatoes, eggs and pumpkins, and next to it a tin box with a slot. Nobody sells. You take, you pay, you drive on. For years Farmer Lohmann reckoned that about one customer in ten forgot to pay, and he called that his advertising costs. Then his son came home from university and put up a camera. The first month there was more in the box than ever before. The second month there was less, and in the third the eggs were left over. People had not become more honest, they had stayed away. My neighbour, who has bought her potatoes there for twenty years and always put in fifty cents too much, said she did not like being filmed while doing something decent. In autumn Lohmann took the camera down and hung up a sign: Here somebody trusts you. Since then the takings have been right again, that is to say, almost: one in ten still forgets to pay. Recently there was a note in the box. It said: I owe you for eleven pumpkins, 2009 to 2019. There were forty euros with it. Lohmann has framed the note. The forty euros, he says, he has spent on a new camera, for the birds.
+q How did the farmer see the unpaid goods at first? | As a kind of advertising expense | As a crime for the police, As a mistake in his sums
+q What happened after the camera was put up? | In the end people bought less | Theft doubled, The son was arrested
+q Why did the neighbour stay away? | She felt distrusted | She had moved house, The potatoes had become dearer
+q What was with the note? | Money for things taken long ago | A complaint about the eggs, A photo of a pumpkin
+h The pond | Good morning, Agricultural Office. You are Mr Brandner? I am. According to our satellite picture, you have a pond on field seven. I have no pond. It is blue and about forty square metres. That is a tarpaulin. For a tarpaulin there is no category. There is hay under it. Then why does it shine? It had rained. So there was water on it. For a day. Then it was a pond for a day. Do ducks live on it? One duck sat on it. I shall enter that. Do not enter the duck! Bodies of water with animals are protected. May I take the tarpaulin off? Not before the end of the breeding season. My cows need the hay. How many cows do you have? Twenty-two. The satellite counts twenty-three. One of them is my brother-in-law. He was lying in the grass? He often does. In that case I need his ear tag number. And what do I get for the pond? Three hundred euros a year, for nature conservation. Three hundred? If the duck stays. Wait a moment. Erwin, go and get some bread!
+q What does the office think it has found? | A small body of water | A new barn, A road without permission
+q Who is the twenty-third cow? | A resting relative | A calf born last week, A mistake by the farmer's wife
+q What changes the farmer's mind? | Money for conservation | A threat of a fine, The advice of his brother-in-law
+q Why does he ask for bread? | To keep the duck | To have breakfast, To feed the cows
+t A supermarket chain wants to sell only regional fruit and vegetables from now on. Write a letter to the editor of about 200 words. Weigh the advantages against the drawbacks, deal with one objection, and say what customers themselves should change.
+x negotiate
+
+unit inquiry | Digging for the truth
+w Digging | investigative reporter; informant; secret meeting; tip-off; notebook; person in the know; trail; hidden camera; to pry; to shadow; to blow the whistle; confidential
+w Behind closed doors | cover-up; hush money; slush fund; front man; shell company; abuse of power; conspiracy; double life; to hush up; to blackmail; to shred files; corrupt
+w Publishing | press freedom; protection of sources; injunction; libel; editorial meeting; counter-statement; scoop; public interest; to bring to light; to retract; to go into hiding; well-founded
+s She not only asked questions but also checked every answer.
+s He had no evidence, let alone a witness.
+s It was not an accident but an order.
+s The minister as well as his adviser remained silent.
+s He neither confirmed nor denied the report.
+s Either the list is forged or someone is lying.
+s Apart from the editor, nobody knew the name.
+s Even the driver had been questioned.
+s The fact that he is silent says a lot.
+s Whether the photo is genuine is still unclear.
+s What the witness saw never appeared in the report.
+s Who leaked the file remains a secret.
+s It is striking that two pages are missing.
+s Nobody could explain why the money had disappeared.
+s The question is how long she can protect her source.
+s It turned out only years later that the story was true.
+r Ten days on the island | In September 1887 a young woman stood in front of a mirror in New York and practised looking mad. She was twenty-three, called herself Nellie Bly and had promised a newspaper to report from the asylum on Blackwell's Island. How she was to get in was her own affair; how she was to get out, the editor said, one would see. Getting in proved frighteningly easy. She took a room in a boarding house, refused to sleep and claimed not to know who she was. Several doctors examined her, and all of them declared her ill beyond doubt. As soon as she had arrived on the island, she behaved quite normally again. Nobody noticed. The more sensibly she spoke, the more firmly the staff believed in her illness. She saw spoilt food, ice-cold baths and women who had been locked up only because nobody understood their language. After ten days the paper had her fetched out. Her report caused an outcry, a commission travelled to the island, and the city granted considerably more money for the sick. By the way, when the commission arrived, the kitchen was spotless and many of the women she had named had disappeared. Someone had obviously been warned.
+q How did she get into the asylum? | By pretending to be ill | By working there as a nurse, By bribing a doctor
+q What was the reaction to her normal behaviour? | It was not noticed | She was released at once, The doctors apologised
+q Why were some women there? | Others could not understand their language | They had committed crimes, They had asked for help themselves
+q What suggests that the staff had been warned? | Everything had been cleaned up before the visit | The report was never printed, The island was closed
+r My father's drawer | My father was a reporter in a small town for thirty-eight years, and in all that time he brought down one mayor. It was about gravel. The mayor had sold the town gravel that belonged to the town already. The article was correct down to the last comma, and it was based on a source whom my father never named: not to the judge, not to the editor, not to my mother, who took offence at that for a year. When he fell ill, I asked him. I was forty and thought I had a right to it. He pointed at the drawer of his desk. After the funeral I opened it. There lay an envelope, and in it a sheet of paper with the sentence: You really looked. I was furious for a week. Then I had to laugh, and then I understood that he had answered me after all. A secret does not lapse because the one who kept it is dead, nor because the one who asks is his son. Last month an old woman spoke to me at the market. Your father, she said, was a man one could tell things. She was buying onions. I did not ask her anything.
+q What had the mayor done? | He had sold the town its own property | He had bribed a judge, He had closed the newspaper
+q What did the son find in the drawer? | A message teasing him | The name of the source, An unfinished article
+q What did the son finally understand? | A promise outlasts death | His father had made up the source, The mayor was innocent
+q Why does he ask the old woman nothing? | He now respects the secret | He does not recognise his father's name, He is in a hurry
+h Level three | Are you alone? This is a multi-storey car park, there are cars. Did anyone follow you? Only a lady who is looking for the ticket machine. No names. My name is on my badge. Take it off. You called me, what is it about? It is about the school canteen. I am listening. The fish fingers. What about them? They contain no fish. Do you have proof? Here is the delivery note. This is a shopping list. Wrong pocket. Here. It says forty kilos of potatoes. Exactly. For a dish called fish. How high up does this go? As far as the head cook. Can I quote you? As a well-informed circle. You are one person. As a circle close to the kitchen. You are wearing an apron. It is a disguise. It says canteen on it. That is what makes it so good. When will you print it? Once a second source confirms it. My wife. Does she work there too? She eats there. Excuse me, are you the two from the canteen? No! The potato sticks were delicious today.
+q Where do they meet? | In a car park | In a school kitchen, In the editorial office
+q What is the scandal? | A dish does not contain what its name promises | Food has been stolen, The kitchen is dirty
+q Why is the disguise a poor one? | It shows where the informant works | It is too warm, It does not fit
+q What does the lady at the end reveal? | Everybody knows them already | She is a journalist too, She has been to the police
+t A local newspaper has received internal papers from the town hall. The papers show waste of public money, but they also contain private details of employees. Write an editorial of about 200 words. Say whether the paper should print them, weigh the interests on both sides, and state under which conditions you would do so.
+x interview
+
+unit space | Beyond the earth
+w On the way | launch pad; space station; weightlessness; orbit; probe; rocket; spacesuit; countdown; to launch; to dock; to circle the earth; manned
+w Out there | galaxy; black hole; light year; solar system; meteorite; crater; gravity; solar eclipse; to explode; to glow; to expand endlessly; infinite
+w Why go at all | space tourism; space debris; alien; pioneer; spirit of discovery; telescope; colony; waste of money; to settle on a planet; to romanticise; to push back boundaries; uninhabitable
+s However far we fly, we take ourselves along.
+s Whoever looks through a telescope looks into the past.
+s Wherever the probe lands, it finds dust.
+s No matter how loudly you shout, nobody hears you in space.
+s Even if there were life there, we would hardly recognise it.
+s Whatever happens, the signal takes twenty hours.
+s However small the risk may be, somebody has to bear it.
+s Whether we like it or not, the sun will burn out one day.
+s What a view!
+s How quiet it is up here!
+s Not a single star was visible.
+s The door must on no account be opened.
+s There was nothing at all to be heard.
+s And yet they did reach the station.
+s If only my grandmother could see this!
+s Never before had anyone been so far from home.
+r A record for nobody | Since 1977 two probes have been moving away from us, and each of them carries a golden record. A small group around the astronomer Carl Sagan had less than a year to decide what humanity should tell about itself. They chose greetings in fifty-five languages, the sound of rain, a kiss, a mother's first words to her child, Bach, Chuck Berry and a song from the Peruvian Andes that a girl sings at her wedding. War, illness and poverty were left out, on purpose. One did not want to appear threatening, it was said, nor to complain to strangers. On the edge of the record someone scratched by hand: To the makers of music, all worlds, all times. The chance that anybody will ever hear it is tiny. In some forty thousand years one of the two will pass a star, at a distance of more than one light year. So for whom was it made? Perhaps one learns most about people from the letters they write without an address. When one of the probes sent only nonsense a few years ago, engineers repaired its memory from the earth. The answer took almost two days. Some of those who were waiting for it had not yet been born when it was launched.
+q What was left off the record on purpose? | The dark sides of human life | All music from Europe, The sounds of nature
+q How likely is it that the record will be heard? | Extremely unlikely | Certain within a century, Quite likely
+q What does the author see in the record? | A self-portrait of its makers | A failed experiment, A dangerous message
+q What is said about the engineers? | Some are younger than the probe | They gave up in the end, They worked on board
+r The evening the lights went out | On a Tuesday in November the power failed in our part of the city, all at once, from the river to the motorway. After ten minutes the first people came out onto the balconies. After twenty the first of them called the fire brigade. There was a strange cloud above the roofs, they reported, a pale stripe that did not move. The man on the telephone, who had grown up in the mountains, asked them to describe it. Then he said: That is the Milky Way. It is always there. I know this from him himself, he is my brother-in-law. He had eleven such calls that night. One woman wanted to know whether it was dangerous. No, he said, not for the next few billion years. We stood in the street with neighbours whose names we did not know, and somebody fetched blankets. An old man showed the children the Great Bear, although it later turned out that it was not the Great Bear. At a quarter to ten the light came back. A sigh went through the street, and I could not have said whether it was relief. Since then I have been switching off the lamp on the balcony in the evenings. My neighbour has started to do so as well.
+q Why did people call the fire brigade? | They took the Milky Way for something strange | A roof was on fire, They wanted their power back
+q Why did the man on the phone understand at once? | He knew dark skies from his childhood | He was an astronomer, He was looking out of the window
+q What about the old man's explanation? | It was wrong | It was printed in the newspaper, Nobody listened to it
+q What effect did the evening have on the author? | A small habit has changed | The author has moved to the mountains, The author is afraid of the dark
+h A call to the station | Ground control to station. Here is the station, I can hear you. Leonie, we have someone on the line for you. The minister? Your mother. Hello, darling, are you eating enough? Mum, I am four hundred kilometres above the earth. That is no answer. I am eating enough. You look puffy. That is the weightlessness. Is it cold? Inside, no. Are you wearing the thick socks? Mum, twelve countries are listening. Then say hello to them. Hello. When are you coming home? In March. Aunt Gerda turns seventy in February. I cannot simply come down for that. You could at least wave. We fly at twenty-eight thousand kilometres an hour. Then wave quickly. Ground control, how much time do we have left? Two minutes. Can she see our house, young man? In theory, madam. The light in the kitchen is on. I leave it on at night. So that you can find it. Mum. Yes? I looked for it yesterday. And? There were clouds. Tomorrow it will be clear. I have checked.
+q Who is on the line? | A worried mother | A member of the government, A radio station
+q Why does the daughter look different? | Because of the weightlessness | She has not slept, The picture is blurred
+q What does the mother suggest for the birthday? | A wave from above | A present by rocket, A song on the radio
+q Why does the light in the kitchen stay on? | As a sign for the daughter | Against burglars, The switch is broken
+t Your country is considering spending a large sum on a mission to Mars. Write a statement of about 200 words for a public debate. Take a clear position, deal with the objection that the money is needed on earth, and explain what a society gains or loses by such projects.
+x lecture
+
+unit crisis | When things get serious
+w It is getting serious | state of emergency; blackout; landslide; shelter; evacuation; aftershock; panic buying; emergency supplies; to evacuate; to collapse; to escalate; imminent
+w Helping in an emergency | crisis team; relief supplies; fire brigade; rescue dog; rescue helicopter; first aider; assembly point; missing person; to search the rubble; to coordinate; to keep a cool head; on standby
+w Afterwards | extent of the damage; reconstruction; relief fund; trauma; early warning system; weak point; resilience; prevention; to rebuild; to get back on one's feet; to take precautions; makeshift
+s We can stay, provided that the dam holds.
+s The town will be evacuated unless the wind turns.
+s Take a torch with you in case the power fails.
+s You may cross the bridge on condition that you do not stop.
+s Depending on the weather, the rescue takes hours or days.
+s As soon as the alarm sounds, everyone leaves the building.
+s Assuming that the forecast is right, we have two days.
+s Until help arrives, nobody goes back into the house.
+s You had better move the car.
+s Passengers are requested to remain calm.
+s Under no circumstances should you use the lift.
+s It is advisable to boil the water.
+s Please refrain from making private calls.
+s Nobody is to enter the area.
+s Would you be so kind as to close the window?
+s There is no need to panic.
+r The hoses that did not fit | On a Sunday morning in February 1904 a fire broke out in the centre of Baltimore, and the wind was strong. The city did the right thing and asked for help. By train came fire engines from Washington, from Philadelphia, even from New York, with experienced crews and good equipment. Then they stood at the hydrants and could do nothing. Almost every city had its own thread, and the hoses did not fit. While men tried to wrap the joints in cloth, street after street burned down. The fire raged for some thirty hours and destroyed more than fifteen hundred buildings. Afterwards a common standard was agreed, and one would like to end the story there. But a standard on paper does not turn any screw. Replacing thousands of hydrants costs money, and in quiet years nobody likes to pay for a fire that is not burning. Decades later there were still cities whose neighbours could not have helped them. Experts on disasters like to tell this story, because it contains no villain. Nobody was lazy, nobody a coward. It is just that everybody had solved the problem for himself. Whether we are prepared shows not in what we own but in whether it fits what the others have.
+q Why could the crews from other cities not help? | Their equipment did not fit | They came too late, There was no water in the city
+q What happened to the common standard? | It was put into practice only slowly | It was rejected at once, It solved the problem in a year
+q Why do experts like the story? | Nobody in it is really to blame | It has a happy ending, It shows how lazy people are
+q What does the last sentence say? | Preparation means matching with others | Owning more is always better, Everybody must rely on himself
+r My neighbour's cellar | For years we smiled at Mr Kessler. In his cellar he had eighty tins, forty candles, a radio with a crank and enough water to fill a small swimming pool. He showed it to everyone who could not think of an excuse quickly enough. Last July the stream came. In half an hour it turned from a stream into a river, and in the morning there was no power, no water and no road. The Kesslers' cellar had been the first to fill up. The tins floated in the garden, and as the labels had come off, nobody knew what was in them. We collected them in laundry baskets. For four days the whole street ate together at one long table, and at every tin people placed bets: peaches or sausages? Mr Kessler sat among us, his feet in somebody else's boots, and was happier than I had ever seen him. The candles were wet, but Mrs Yilmaz had some. The radio worked. What saved us, he said on the last evening, were not the supplies. I nodded and expected something about community. It was the tin opener, he said. Nobody else had one. That is true, by the way. Since then I have owned three.
+q What did the neighbours think of the supplies at first? | They found them slightly ridiculous | They were envious, They wanted to buy some
+q What was special about the tins after the flood? | Nobody knew their contents | They were empty, They had been stolen
+q What did the narrator expect to hear? | Praise of community | A complaint about the damage, A bill for the tins
+q What has the narrator learned? | Small practical things matter too | One should live far from streams, Neighbours cannot be trusted
+h The drill | Attention, this is a drill. Please leave the building calmly. Is that real? It said drill. That is what they would say if it were real. Get up, Bernd. I am on the telephone. Hang up. It is the head office. The building is on fire. For practice. May I finish my coffee? No. Which staircase? The left one is on fire. Who says that? The sheet of paper on the door. I shall take the lift. In a fire you never take the lift. It is not a fire, it is a drill. In a drill it is a fire. Fine. Where is the assembly point? In the car park, next to the big tree. The tree was cut down in spring. Then where the tree was. Who is counting? You are the fire warden. Me? Since January. You signed. What do I have to do? Put on the yellow waistcoat and be the last to leave. Is everybody out? Everybody except the fire warden. How long did we take? Nineteen minutes. Is that good? In nineteen minutes we would all be dead. But calmly.
+q Why does Bernd not get up at once? | He is on the phone | He is asleep, He has hurt his foot
+q What is wrong with the assembly point? | Its landmark no longer exists | It is on fire, It is too far away
+q Who turns out to be responsible? | One of the two speakers | The head office, A visitor
+q How did the drill go? | Everybody was much too slow | It broke a record, It had to be stopped
+t After a flood, your town is arguing about whether the houses by the river should be rebuilt in the same place. Write a comment of about 200 words for the local website. Describe the situation of those affected, weigh safety against home, and make a proposal that takes effect before the next flood.
+x council

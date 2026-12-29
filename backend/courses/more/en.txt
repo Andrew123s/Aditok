@@ -968,3 +968,95 @@ s sooner | soon, earlier | The second part starts with than: no sooner.
 s before | since, after | It took years first: it was years before.
 s moment | point, while | As soon as: the moment she saw it.
 s recently | recent, shortly | Up to a short time ago: until recently.
+
+u harvest
+w arable land; greenhouse/greenhouses; weed/weeds; fertiliser/fertilisers; irrigation; livestock; crop yield/crop yields; seed/seeds; to plough; to sow; to lie fallow; fertile
+w slaughterhouse/slaughterhouses; food chain/food chains; factory farming; beekeeper/beekeepers; grain; cold storage; shelf life; food waste; to grind; to pickle; to ferment; tasteless
+w monoculture/monocultures; crop failure/crop failures; genetic engineering; organic label/organic labels; famine/famines; animal welfare; agricultural policy/agricultural policies; staple food/staple foods; to starve; to slaughter; to do without meat; regional
+g Measures and shares | A day names a rate. About, up to and on average soften a number. A third, the bulk and a handful name a share. Hardly any already says no, so no second no follows.
+s day | daily, days | Per day: a day, with no preposition.
+s third | three, thirds | One part in three: a third of.
+s bulk | bunch, bulky | The larger part of: the bulk of.
+s hardly | hard, barely | Almost none: hardly any.
+s handful | hand, handy | Only a few: a handful of.
+s Up | Until, Over | Not more than: up to.
+s average | middle, usual | In the middle of all cases: on average.
+s Of | For, By | A share taken out of a whole: of every euro.
+g Set side by side | Whereas and while join two sides. Unlike and instead of stand before a noun. On the one hand goes with on the other hand. By contrast stands inside the second sentence.
+s Whereas | Whether, Wherever | It sets two facts against each other: whereas.
+s Unlike | Dislike, Unless | Different from: unlike plus a noun.
+s other | another, second | The pair is on the one hand … on the other hand.
+s while | during, until | Whereas, a little lighter: while.
+s contrast | compare, contract | It marks the second of two: by contrast.
+s Instead | Rather, Beside | In place of: instead of.
+s others | other, another | Some … others, without a noun after it.
+s only | alone, merely | Not this, simply that: only.
+
+u inquiry
+w investigative reporter/investigative reporters; informant/informants; secret meeting/secret meetings; tip-off/tip-offs; notebook/notebooks; person in the know/people in the know; trail/trails; hidden camera/hidden cameras; to pry; to shadow; to blow the whistle; confidential
+w cover-up/cover-ups; hush money; slush fund/slush funds; front man/front men; shell company/shell companies; abuse of power; conspiracy/conspiracies; double life/double lives; to hush up; to blackmail; to shred files; corrupt
+w press freedom; protection of sources; injunction/injunctions; libel; editorial meeting/editorial meetings; counter-statement/counter-statements; scoop/scoops; public interest; to bring to light; to retract; to go into hiding; well-founded
+g Joining with weight | Not only … but also adds with weight, let alone goes one step further after a no. Neither goes with nor, either with or. As well as joins a second person, apart from takes one out.
+s also | either, else | The pair is not only … but also.
+s alone | along, only | Even less so: let alone, after a no.
+s but | or, than | Not this but that: not … but.
+s well | good, much | And in the same way: as well as.
+s nor | or, and | The pair is neither … nor.
+s Either | Neither, Both | The pair is either … or.
+s Apart | Part, Beside | Except for: apart from.
+s Even | Ever, Still | It marks the surprising case: even.
+g A whole sentence as a part | The fact that, whether, what and who turn a whole sentence into the subject or object. The word order stays that of a statement: why the money had disappeared. It can stand first and point ahead.
+s fact | thing, case | It makes a noun out of a sentence: the fact that.
+s Whether | If, Weather | At the front of the sentence only whether works.
+s What | That, Which | The thing that: what.
+s Who | Which, Whom | The person who did it: who.
+s that | what, which | It points ahead to a clause with that.
+s why | because, what | The reason, inside the sentence: why.
+s can | does, do | No question order inside a sentence: how long she can.
+s later | after, late | Years afterwards: years later.
+
+u space
+w launch pad/launch pads; space station/space stations; weightlessness; orbit/orbits; probe/probes; rocket/rockets; spacesuit/spacesuits; countdown/countdowns; to launch; to dock; to circle the earth; manned
+w galaxy/galaxies; black hole/black holes; light year/light years; solar system/solar systems; meteorite/meteorites; crater/craters; gravity; solar eclipse/solar eclipses; to explode; to glow; to expand endlessly; infinite
+w space tourism; space debris; alien/aliens; pioneer/pioneers; spirit of discovery; telescope/telescopes; colony/colonies; waste of money; to settle on a planet; to romanticise; to push back boundaries; uninhabitable
+g However, whoever, wherever | The ending -ever grants every case at once: however far, whoever looks, wherever it lands, whatever happens. No matter how means the same. Even if goes one step further, whether … or not covers both.
+s However | How, Whatever | No matter how far: however far.
+s Whoever | Whichever, Whose | Any person who: whoever.
+s Wherever | Where, Whenever | In any place where: wherever.
+s matter | mind, reason | It makes no difference: no matter how.
+s if | when, whether | It goes further than if alone: even if.
+s Whatever | However, What | Anything that happens: whatever happens.
+s may | must, should | However small it may be: may grants the point.
+s Whether | If, Either | Both cases at once: whether … or not.
+g Exclaiming and stressing | What a stands before a noun, how before an adjective, and the verb comes last. On no account, never before and not a single make a no stronger. Did reach stresses that it happened.
+s What | How, Which | Before a and a noun: what a.
+s How | What, So | Before an adjective: how quiet it is.
+s single | only, alone | Not even one: not a single.
+s account | condition, count | Never, for no reason: on no account.
+s all | any, every | It strengthens nothing: nothing at all.
+s did | have, were | It stresses that something happened: did reach.
+s only | just, even | A wish that cannot come true: if only.
+s had | has, did | After never before the verb comes first: had anyone been.
+
+u crisis
+w state of emergency/states of emergency; blackout/blackouts; landslide/landslides; shelter/shelters; evacuation/evacuations; aftershock/aftershocks; panic buying; emergency supplies; to evacuate; to collapse; to escalate; imminent
+w crisis team/crisis teams; relief supplies; fire brigade/fire brigades; rescue dog/rescue dogs; rescue helicopter/rescue helicopters; first aider/first aiders; assembly point/assembly points; missing person/missing persons; to search the rubble; to coordinate; to keep a cool head; on standby
+w extent of the damage; reconstruction; relief fund/relief funds; trauma/traumas; early warning system/early warning systems; weak point/weak points; resilience; prevention; to rebuild; to get back on one's feet; to take precautions; makeshift
+g On condition | Provided that, on condition that, unless and in case set conditions of different strength. Depending on and assuming that open further cases. After all of them the present stands, never will.
+s provided | proved, supposed | Only if: provided that.
+s unless | until, except | If not: unless.
+s case | time, order | Because it might happen: in case.
+s condition | situation, reason | Only if you keep to it: on condition that.
+s Depending | Dependent, Pending | It changes with the weather: depending on.
+s soon | fast, early | At the very moment: as soon as.
+s Assuming | Assumed, Resuming | If we take it as true: assuming that.
+s Until | By, Since | Up to the moment that: until.
+g Telling people what to do | Had better gives strong advice, are requested to is official. After under no circumstances the verb comes first. Is to forbids or orders, so kind as to asks very politely.
+s better | best, rather | Strong advice: had better plus the plain verb.
+s requested | requesting, demanded | An official request, passive: are requested to.
+s should | would, could | The verb comes first after under no circumstances: should you.
+s advisable | advising, advice | It is a good idea: it is advisable to.
+s refrain | restrain, prevent | Not to do something: refrain from plus -ing.
+s enter | enters, entering | An order: is to plus the plain verb.
+s kind | kindly, nice | A very polite request: so kind as to.
+s need | must, needed | It is not necessary: there is no need to.
