@@ -43,6 +43,7 @@ class Session extends ChangeNotifier {
     required this.settings,
     required this.sounds,
     this.newLine,
+    this.shareText,
     this.zone,
   });
 
@@ -54,6 +55,9 @@ class Session extends ChangeNotifier {
 
   /// Makes the line for one call. Null where calls are not possible.
   final CallLine Function()? newLine;
+
+  /// Lets the learner send a text with another app. Null where the device has no such page.
+  final Future<void> Function(String text)? shareText;
 
   /// The time zone of this device, such as Europe/Berlin, so that a day ends when it does here.
   final Future<String?> Function()? zone;
@@ -169,32 +173,80 @@ class Session extends ChangeNotifier {
   Future<Friends> answerFriend(int id, {required bool yes}) async =>
       Friends(await api.call('POST', '/friends/$id', {'yes': yes}));
 
-  Future<Exchange> exchange() async => Exchange(await api.call('GET', '/exchange'));
+  /// Messages and invitations that the learner has not seen, as far as the app knows.
+  final waiting = ValueNotifier(0);
+
+  Exchange _exchange(Json reply) {
+    final exchange = Exchange(reply);
+    waiting.value = exchange.waiting;
+    return exchange;
+  }
+
+  Future<Exchange> exchange() async => _exchange(await api.call('GET', '/exchange'));
   Future<Exchange> joinExchange({
     required String name,
     required List<String> speaks,
+    required Map<String, String> goals,
     required List<String> topics,
     required bool adult,
-  }) async => Exchange(
+  }) async => _exchange(
     await api.call('PUT', '/exchange', {
       'name': name,
       'speaks': speaks,
+      'goals': goals,
       'learns': study.code,
-      'level': study.level,
       'topics': topics,
       'adult': adult,
     }),
   );
-  Future<Exchange> leaveExchange() async => Exchange(await api.call('DELETE', '/exchange'));
-  Future<List<Person>> findPeople() async => [
-    for (final x in (await api.call('GET', '/exchange/people'))['people']) Person(x),
+  Future<Exchange> leaveExchange() async => _exchange(await api.call('DELETE', '/exchange'));
+
+  /// People who speak a language that the learner learns: [language], or any of them.
+  Future<List<Person>> findPeople([String? language]) async => [
+    for (final x in (await api.call(
+      'GET',
+      '/exchange/people${language == null ? '' : '?language=$language'}',
+    ))['people'])
+      Person(x),
   ];
+
+  /// The learner's open codes, after making one or taking one back.
+  Future<List<Invite>> invites({bool make = false, String? cancel}) async => [
+    for (final x in (await api.call('POST', '/exchange/invites', {
+      'make': make,
+      'cancel': cancel,
+    }))['invites'])
+      Invite(x),
+  ];
+
+  /// Uses a friend's code and returns the chat that is open now.
+  Future<Chat> enterCode(String code) async {
+    final Json reply = await api.call('POST', '/exchange/enter', {'code': code});
+    friendCode = null;
+    return _exchange(reply).chats.firstWhere((c) => c.person.id == reply['met']);
+  }
+
+  /// A friend's code from a link, until it is used.
+  String? friendCode;
+
+  /// Whether the page that uses the code comes next. The screens clear it once they show it.
+  bool followLink = false;
+
+  /// Somebody opened a friend's link: aditok://friend/CODE.
+  void openLink(Uri link) {
+    final code = link.host == 'friend' ? link.pathSegments.firstOrNull : null;
+    if (code == null || !RegExp(r'^[A-Za-z0-9]{8}$').hasMatch(code)) return;
+    friendCode = code.toUpperCase();
+    followLink = true;
+    notifyListeners();
+  }
+
   Future<Exchange> askPerson(int id) async =>
-      Exchange(await api.call('POST', '/exchange/people/$id'));
+      _exchange(await api.call('POST', '/exchange/people/$id'));
 
   /// Yes to somebody who asked, or the end of a chat for good.
   Future<Exchange> answerPerson(int id, {required bool yes}) async =>
-      Exchange(await api.call('POST', '/exchange/chats/$id', {'yes': yes}));
+      _exchange(await api.call('POST', '/exchange/chats/$id', {'yes': yes}));
   Future<News> chat(int id, {required int after}) async =>
       News(await api.call('GET', '/exchange/chats/$id?after=$after'));
 

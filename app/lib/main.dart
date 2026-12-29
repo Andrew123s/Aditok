@@ -1,3 +1,8 @@
+import 'dart:async';
+import 'dart:io' show Platform;
+
+import 'package:app_links/app_links.dart';
+import 'package:flutter/services.dart' show MethodChannel;
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
@@ -29,9 +34,13 @@ Session _session() {
     settings: SharedPreferencesAsync(),
     sounds: DeviceSounds(),
     newLine: LiveKitLine.new,
+    shareText: Platform.isAndroid ? _share : null,
     zone: _zone,
   );
 }
+
+Future<void> _share(String text) =>
+    const MethodChannel('aditok/files').invokeMethod('share', {'text': text});
 
 Future<String?> _zone() async {
   try {
@@ -50,6 +59,8 @@ void main(List<String> arguments) {
   final session = _session();
   runApp(AditokApp(session: session));
   session.start();
+  // A friend's link opens the app: aditok://friend/CODE.
+  AppLinks().uriLinkStream.listen(session.openLink, onError: (_) {});
 }
 
 class AditokApp extends StatelessWidget {

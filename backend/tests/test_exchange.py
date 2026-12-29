@@ -9,6 +9,7 @@ from uuid import uuid4
 
 import psycopg
 import pytest
+from psycopg.types.json import Jsonb
 
 
 @pytest.fixture
@@ -92,6 +93,8 @@ def test_only_the_functions_are_open(db):
         "open_reports",
         "recording",
         "evidence",
+        "welcome",
+        "score",
     ):
         with pytest.raises(psycopg.errors.InsufficientPrivilege):
             db.execute(f"select * from aditok.{table}")
@@ -114,15 +117,77 @@ def test_only_adults_with_a_name_and_languages_come_in(call):
     assert on() is None
 
 
-def test_those_are_found_who_speak_each_others_language(ada, ben, person):
-    person("Cleo", ["de"], "fr")  # learns something that Ada does not speak
+def test_those_are_found_who_speak_what_one_learns(ada, ben, person):
+    person("Cleo", ["de"], "fr")  # learns something that Ada does not speak, so she comes last
     person("Dan", ["fr"], "en")  # does not speak what Ada learns
     person("Eva", ["de", "fr"], "en", ["food", "music", "call me on 12345"])
-    assert ada.find() == ["Eva", "Ben"]  # most in common first
+    assert ada.find() == ["Eva", "Ben", "Cleo"]  # most in common first
     assert ben.find() == ["Ada"]
-    shown = ada("exchange_find")["people"][0]
-    assert shown.keys() == {"id", "name", "speaks", "learns", "level", "topics"}
-    assert shown["topics"] == ["food", "music"]
+    first, *_, last = ada("exchange_find")["people"]
+    assert first.keys() == {
+        "id", "name", "speaks", "goals", "learns", "level", "topics", "mutual"
+    }  # fmt: skip
+    assert first["topics"] == ["food", "music"]
+    assert (first["mutual"], last["mutual"]) == (True, False)
+
+
+def test_a_person_learns_several_languages(ada, person):
+    def join(goals, speaks=("en",), learns="de"):
+        reply = ada("exchange_join", "Ada", list(speaks), Jsonb(goals), learns, [], True)
+        return reply.get("error") or reply["me"]
+
+    cleo, dan = person("Cleo", ["fr"], "es"), person("Dan", ["de"], "en")
+    me = join({"de": "B1", "fr": "A1"}, ["en", "fr"])
+    assert (me["goals"], me["speaks"]) == ({"de": "B1", "fr": "A1"}, ["en"])
+    assert (me["learns"], me["level"]) == ("de", "B1")  # for older apps
+    assert ada.find() == ["Dan", "Cleo"]
+    assert [p["name"] for p in ada("exchange_find", "fr")["people"]] == ["Cleo"]
+    assert ada("exchange_ask", cleo.id)["chats"][0]["state"] == "asked"
+    assert cleo("exchange_ask", dan.id)["error"] == "partner_gone"
+    assert join({"fr": "A1"})["learns"] == "fr"
+    for wrong in ({}, [], None, {"xx": "A1"}, {"de": "Z9"}, {"de": None}, {"en": "A1"}):
+        assert join(wrong) == "bad_languages"
+
+
+def test_a_code_brings_two_friends_together(ada, ben, person, boss):
+    cleo = person("Cleo", ["en"], "de")  # learns the same as Ada
+    codes = [i["code"] for i in ada("exchange_invites", True, None)["invites"]]
+    assert len(codes) == 1 and len(codes[0]) == 8
+    assert ada("exchange_enter", codes[0])["error"] == "own_code"
+    assert cleo("exchange_enter", "nonsense")["error"] == "wrong_code"
+    met = cleo("exchange_enter", f" {codes[0][:4]}-{codes[0][4:].lower()} ")
+    assert (met["met"], cleo.chats()) == (ada.id, [("Ada", "partner", 0)])
+    assert ada.send(cleo, "Hi") == {}
+    assert ada("exchange_invites", False, None)["invites"] == []
+    assert ben("exchange_enter", codes[0])["error"] == "wrong_code"  # it works once
+
+    code = ada("exchange_invites", True, None)["invites"][0]["code"]
+    assert ada("exchange_invites", False, code)["invites"] == []
+    assert ben("exchange_enter", code)["error"] == "wrong_code"
+    code = ada("exchange_invites", True, None)["invites"][0]["code"]
+    boss("update aditok.welcome set until = now() - interval '1 minute' returning 1")
+    assert ben("exchange_enter", code)["error"] == "wrong_code"
+
+    # A question that waits becomes a yes. After an end, a code does not bring anybody back.
+    ben("exchange_ask", ada.id)
+    code = ada("exchange_invites", True, None)["invites"][0]["code"]
+    assert ben("exchange_enter", code)["chats"][0]["state"] == "partner"
+    ada("exchange_answer", ben.id, False)
+    code = ada("exchange_invites", True, None)["invites"][0]["code"]
+    assert ben("exchange_enter", code)["error"] == "partner_gone"
+    for _ in range(9):
+        ada("exchange_invites", True, None)
+    assert ada("exchange_invites", True, None)["error"] == "too_many_invites"
+
+
+def test_a_code_needs_both_in_the_exchange(call, ada):
+    code = ada("exchange_invites", True, None)["invites"][0]["code"]
+    token = call("sync_start", "New")["token"]
+    assert call("exchange_enter", token, code)["error"] == "exchange_off"
+    assert call("exchange_invites", token, True, None)["error"] == "exchange_off"
+    ada("exchange_off")
+    call("exchange_on", token, "New", ["de"], "en", "A1", [], True)
+    assert call("exchange_enter", token, code)["error"] == "wrong_code"
 
 
 def test_nobody_can_write_before_a_yes(ada, ben):

@@ -29,6 +29,12 @@ Type: filesandordirs; Name: "{app}\data"
 [Files]
 Source: "{#App}\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs ignoreversion
 
+; A friend's link: aditok://friend/CODE
+[Registry]
+Root: HKCU; Subkey: "Software\Classes\aditok"; ValueType: string; ValueData: "URL:Aditok"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\aditok"; ValueType: string; ValueName: "URL Protocol"; ValueData: ""
+Root: HKCU; Subkey: "Software\Classes\aditok\shell\open\command"; ValueType: string; ValueData: """{app}\aditok.exe"" ""%1"""
+
 [Icons]
 Name: "{group}\Aditok"; Filename: "{app}\aditok.exe"
 Name: "{userdesktop}\Aditok"; Filename: "{app}\aditok.exe"; Tasks: desktopicon

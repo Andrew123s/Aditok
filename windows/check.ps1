@@ -25,4 +25,9 @@ $picture = New-Object System.Drawing.Bitmap $size.Width, $size.Height
 [System.Drawing.Graphics]::FromImage($picture).CopyFromScreen(0, 0, 0, 0, $picture.Size)
 $picture.Save("$out\screen.png")
 if ($app.HasExited) { throw 'The app closed by itself.' }
+# A friend's link goes to the window that is open, and opens no second one.
+Start-Process 'aditok://friend/ABCD2345'
+Start-Sleep 10
+$open = @(Get-Process aditok -ErrorAction SilentlyContinue)
+if ($open.Count -ne 1 -or $open[0].Id -ne $app.Id) { throw "After a link, $($open.Count) windows are open." }
 Stop-Process $app.Id

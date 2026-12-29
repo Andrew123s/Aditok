@@ -45,21 +45,19 @@ Future<String> _tryCall(String folder) async {
       final List courses = _read(await ask('GET', '/courses'));
       final course = courses.firstWhere((c) => c['language_code'] == learns);
       await ask('POST', '/enrolments', {'course_id': course['id']});
-      await ask('POST', '/sync');
       people.add(ask);
       await ask('PUT', '/exchange', {
         'name': 'Check $n',
         'speaks': [speaks],
-        'learns': learns,
-        'level': 'A1',
+        'goals': {learns: 'A1'},
         'topics': <String>[],
         'adult': true,
       });
     }
     final [one, two] = people;
     final ids = [for (final ask in people) _read(await ask('GET', '/exchange'))['me']['id']];
-    await one('POST', '/exchange/people/${ids[1]}');
-    await two('POST', '/exchange/chats/${ids[0]}', {'yes': true});
+    final made = _read(await one('POST', '/exchange/invites', {'make': true}));
+    await two('POST', '/exchange/enter', {'code': made['invites'][0]['code']});
     if (_read(await one('GET', '/exchange/chats/${ids[1]}'))['calls'] != true) return 'off';
     for (final (n, ask) in people.indexed) {
       final way = '/exchange/chats/${ids[1 - n]}/call';

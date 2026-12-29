@@ -48,6 +48,7 @@ class MeetingPlace {
   }
 
   /// Who shows themselves under which name, and who asked whom, with the answer.
+  final _scores = <int, int>{}; // of those without sync
   final _names = <int, String>{}, _asked = <(int, int), bool>{};
 
   Json _friends(String what, int me, Json body) {
@@ -65,9 +66,12 @@ class MeetingPlace {
         final other = (body['id'] as int, me);
         body['yes'] ? _asked[other] = true : _asked.remove(other);
     }
-    int week(int account) => _accounts[account].values
-        .where((e) => e['kind'] == 'log')
-        .fold(0, (sum, e) => sum + (e['data']['xp'] as int));
+    if (what == 'friends_score') _scores[me] = body['points'];
+    int week(int account) =>
+        _scores[account] ??
+        _accounts[account].values
+            .where((e) => e['kind'] == 'log')
+            .fold(0, (sum, e) => sum + (e['data']['xp'] as int));
     return {
       'name': _names[me] ?? '?',
       'code': _names.containsKey(me) ? 'FRIENDS$me' : null,
@@ -113,6 +117,11 @@ class MeetingPlace {
       case 'sync_leave':
         _devices.removeWhere((t, a) => t == body['token'] || body['everything'] && a == account);
         return {};
+    }
+    if (what == 'sync_replace') return {};
+    if (what == 'exchange' && exchange == null) {
+      final friends = _names.containsKey(account);
+      return {'stopped': false, 'friends': friends, 'me': null, 'chats': const <Object>[]};
     }
     if (what.startsWith('exchange')) return exchange!(what, account, body);
     if (what.startsWith('friend')) return _friends(what, account, body);
@@ -388,9 +397,7 @@ void main() {
       await phone.learn();
       await openApp(tester, phone.session, size: size, textScale: scale);
       await go(tester, Area.profile);
-      await press(tester, 'Friends');
-      await look(tester, 'friends-need-sync-${size.width}');
-      await press(tester, 'Turn on sync');
+      await press(tester, 'Phone and computer');
       await look(tester, 'sync-off-${size.width}');
       place.reachable = false;
       await press(tester, 'Start sync');
@@ -409,11 +416,12 @@ void main() {
       await look(tester, 'sync-on-${size.width}');
       await back(tester);
 
+      await press(tester, 'Friends');
+      await look(tester, 'friends-off-${size.width}');
       await press(tester, 'Turn on friends');
       expect(find.text('Ada (you)'), findsOneWidget);
       // Ben is another learner, who asks from his own device.
       await pc.begin('Ben');
-      await pc.session.startSync();
       await pc.session.showToFriends('Ben');
       await pc.session.addFriend('FRIENDS0');
       await back(tester);
@@ -455,6 +463,29 @@ void main() {
       await tester.pumpAndSettle();
     });
   }
+
+  test('friends see the points of somebody without sync', () async {
+    final ada = Device(place), ben = Device(place);
+    await ada.begin('Ada');
+    await ben.begin('Ben');
+    await ada.learn();
+    final code = (await ada.session.showToFriends('Ada')).code!;
+    await ben.session.showToFriends('Ben');
+    final asked = await ben.session.addFriend(code);
+    expect(asked.all.single.state, 'asked');
+    await ada.session.answerFriend((await ada.session.friends()).all.single.id, yes: true);
+    final points = (await ben.session.friends()).all.single.week!;
+    expect(points, greaterThan(0));
+    expect((await ada.session.friends()).week, points);
+    // What Ada does next reaches Ben although she does not open the page.
+    await ada.learn();
+    await ada.session.exchange();
+    expect((await ben.session.friends()).all.single.week, greaterThan(points));
+    expect((await ada.session.together())['on'], isFalse);
+    await ada.session.leaveFriends();
+    expect((await ada.session.together())['member'], isFalse);
+    expect((await ben.session.friends()).all, isEmpty);
+  });
 
   test('a backup ends sync on this device', () async {
     final (phone, pc) = await pair();

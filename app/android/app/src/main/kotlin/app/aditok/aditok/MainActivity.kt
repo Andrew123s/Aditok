@@ -1,5 +1,6 @@
 package app.aditok.aditok
 
+import android.content.Intent
 import android.os.Handler
 import android.os.Looper
 import android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
@@ -34,6 +35,13 @@ class MainActivity : FlutterActivity() {
                     "awake" -> {
                         if (call.argument<Boolean>("on") == true) window.addFlags(FLAG_KEEP_SCREEN_ON)
                         else window.clearFlags(FLAG_KEEP_SCREEN_ON)
+                        return@setMethodCallHandler result.success(null)
+                    }
+                    // The phone's own page for sending a text with another app.
+                    "share" -> {
+                        val text = Intent(Intent.ACTION_SEND).setType("text/plain")
+                            .putExtra(Intent.EXTRA_TEXT, call.argument<String>("text"))
+                        startActivity(Intent.createChooser(text, null))
                         return@setMethodCallHandler result.success(null)
                     }
                     else -> return@setMethodCallHandler result.notImplemented()

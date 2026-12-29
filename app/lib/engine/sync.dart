@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 import 'learning.dart' show rebuild;
 import 'store.dart';
 
-/// Where devices of one learner meet. The key only names the project, it opens nothing by itself.
+/// Where devices of one learner, friends and partners of the exchange meet. The key only names the project, it opens nothing by itself.
 class Meeting {
   const Meeting(this.address, this.key);
 
@@ -26,6 +26,9 @@ class Meeting {
 /// outbox what the other devices do not know yet. Answers are only ever added. Of anything that can
 /// change, such as a word's next review, the later version stays. Conversations with Mara, texts
 /// the learner wrote and the AI keys stay on the device.
+///
+/// Friends and the exchange use the same meeting place, but no sync: [enter] makes the learner a
+/// member there, and the record stays here until [start] or [join].
 class Sync extends ChangeNotifier {
   Sync(this._store, this._http, this._meeting, this._read, this._write);
 
@@ -86,17 +89,37 @@ class Sync extends ChangeNotifier {
     return answer;
   }
 
-  /// The same for what only a device that takes part may ask.
+  /// Whether the meeting place knows this device, with sync or without.
+  Future<bool> get member async => offered && await _read() != null;
+
+  /// The same for what only a member may ask.
   Future<Row> askAsMember(String what, [Row body = const {}]) async {
-    final token = on ? await _read() : null;
+    final token = await _read();
     if (token == null) throw const Refusal(409, 'sync_is_off');
     return ask(what, {'token': token, ...body});
   }
 
+  /// Makes the learner a member and copies nothing. True if they were not one before.
+  Future<bool> enter(String name) async {
+    if (await member) return false;
+    await _write((await ask('sync_start', {'name': name}))['token']);
+    return true;
+  }
+
   /// The first device. Returns the recovery code, which is shown once.
   Future<String> start(String name) async {
-    final begun = await ask('sync_start', {'name': name});
-    await _write(begun['token']);
+    Row? begun;
+    if (await member) {
+      try {
+        begun = await askAsMember('sync_recovery');
+      } on Refusal catch (refusal) {
+        if (refusal.code != 'sync_unknown') rethrow;
+      }
+    }
+    if (begun == null) {
+      begun = await ask('sync_start', {'name': name});
+      await _write(begun['token']);
+    }
     _begin(joins: false);
     // The code has to be shown even if the first meeting fails. The next one makes up for it.
     await now().catchError((_) {});
@@ -110,6 +133,7 @@ class Sync extends ChangeNotifier {
     required void Function() ready,
     required void Function() undo,
   }) async {
+    final before = await _read();
     final begun = await ask('sync_join', {'code': code});
     ready();
     await _write(begun['token']);
@@ -117,9 +141,14 @@ class Sync extends ChangeNotifier {
     try {
       await now();
     } on Refusal {
-      await leave(everything: false);
+      await _part();
+      if (before != null) await _write(before);
       undo();
       rethrow;
+    }
+    // What this device was before, such as a partner in the exchange, ends with that.
+    if (before != null) {
+      await askAsMember('sync_replace', {'old': before}).then((_) {}, onError: (_) {});
     }
   }
 
@@ -165,15 +194,29 @@ class Sync extends ChangeNotifier {
     await _write(null);
   }
 
-  /// Takes this device out, or removes everything from the meeting place.
+  /// Ends sync on this device, or removes everything from the meeting place. The last device stays
+  /// a member, or nobody could get to its friends and partners any more.
   Future<void> leave({required bool everything}) async {
-    if (!on) return;
-    try {
-      await askAsMember('sync_leave', {'everything': everything});
-    } on Refusal {
-      // A device can leave without internet. Removing everything has to reach the others' place.
-      if (everything) rethrow;
+    if (!everything) {
+      if (!on) return;
+      if (_state!['devices'] > 1) return _part();
+      _timer?.cancel();
+      _timer = null;
+      return _stop();
     }
+    if (!await member) return forget();
+    try {
+      await askAsMember('sync_leave', {'everything': true});
+    } on Refusal catch (refusal) {
+      // It has to reach the meeting place, unless nothing is there.
+      if (refusal.code != 'sync_unknown') rethrow;
+    }
+    await forget();
+  }
+
+  /// Takes only this device out. It can leave without internet.
+  Future<void> _part() async {
+    await askAsMember('sync_leave', {'everything': false}).then((_) {}, onError: (_) {});
     await forget();
   }
 
@@ -190,7 +233,10 @@ class Sync extends ChangeNotifier {
   }
 
   /// Sends and fetches everything that is new. Throws a [Refusal] when that is not possible now.
-  Future<void> now() => _running ??= _meet().whenComplete(() => _running = null);
+  Future<void> now() async {
+    if (!on) throw const Refusal(409, 'sync_is_off');
+    await (_running ??= _meet().whenComplete(() => _running = null));
+  }
 
   Future<void> _meet() async {
     var fresh = false;

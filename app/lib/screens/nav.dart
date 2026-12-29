@@ -3,12 +3,13 @@ import 'package:material_ui/material_ui.dart';
 import '../parts.dart';
 import '../theme.dart';
 
-/// Every main area. The bottom bar has room for the first five; the initial in the corner leads
-/// to the others. The sidebar shows all.
+/// Every main area. The bottom bar has room for the first five; Practice leads to the library, and
+/// the initial in the corner to the others. The sidebar shows all.
 enum Area {
   home('Home', Icons.home_outlined),
   learn('Learn', Icons.menu_book_outlined),
   speak('Speak', Icons.mic_none_rounded),
+  find('Find', null),
   practice('Practice', Icons.adjust_rounded),
   library('Library', Icons.layers_outlined),
   progress('Progress', Icons.bar_chart_rounded),
@@ -17,9 +18,61 @@ enum Area {
   const Area(this.label, this.icon);
 
   final String label;
-  final IconData icon;
 
-  static final bar = values.sublist(0, 5);
+  /// Null for the goggles, which are drawn.
+  final IconData? icon;
+}
+
+class AreaIcon extends StatelessWidget {
+  const AreaIcon(this.area, {super.key, required this.size, required this.color});
+
+  final Area area;
+  final double size;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) => area.icon == null
+      ? CustomPaint(size: Size.square(size), painter: _Goggles(color))
+      : Icon(area.icon, size: size, color: color);
+}
+
+/// Goggles with a strap, in the style of the other icons.
+class _Goggles extends CustomPainter {
+  const _Goggles(this.color);
+
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 24);
+    final line = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+    final glass = Path()
+      ..moveTo(7, 6)
+      ..lineTo(17, 6)
+      ..quadraticBezierTo(20.5, 6, 20.5, 9.5)
+      ..lineTo(20.5, 13)
+      ..quadraticBezierTo(20.5, 18, 16.5, 18)
+      ..quadraticBezierTo(14.5, 18, 13.7, 16)
+      ..quadraticBezierTo(12, 13, 10.3, 16)
+      ..quadraticBezierTo(9.5, 18, 7.5, 18)
+      ..quadraticBezierTo(3.5, 18, 3.5, 13)
+      ..lineTo(3.5, 9.5)
+      ..quadraticBezierTo(3.5, 6, 7, 6)
+      ..close();
+    canvas
+      ..drawPath(glass, line)
+      ..drawLine(const Offset(1, 9.5), const Offset(1, 13.5), line)
+      ..drawLine(const Offset(23, 9.5), const Offset(23, 13.5), line)
+      ..drawLine(const Offset(7.5, 11), const Offset(9.5, 9), line);
+  }
+
+  @override
+  bool shouldRepaint(_Goggles old) => color != old.color;
 }
 
 /// Moves between the main areas from anywhere inside them.

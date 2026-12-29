@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:typed_data';
 
+import 'package:flutter/services.dart' show Clipboard, ClipboardData;
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
@@ -13,7 +14,7 @@ import '../theme.dart';
 import 'call.dart';
 import 'corrections.dart';
 import 'nav.dart';
-import 'together.dart';
+import 'together.dart' show CodeText, EnterCode, SyncScreen, Working, inGroups;
 
 /// The database keeps the same list, so that nobody can write to strangers through it.
 const _topics = [
@@ -31,31 +32,49 @@ const _reasons = {
 
 String _capital(String word) => word[0].toUpperCase() + word.substring(1);
 
-/// `Speaks German, learns English (A2)`.
+String _languages(Iterable<String> codes, Map<String, String> names) =>
+    codes.map((c) => names[c] ?? c).join(', ');
+
+String _goals(Map<String, String> goals, Map<String, String> names) => [
+  for (final MapEntry(key: code, value: level) in goals.entries) '${names[code] ?? code} ($level)',
+].join(', ');
+
+/// `Speaks German. Learns English (A2).`
 String _about(Person person, Map<String, String> names) =>
-    'Speaks ${person.speaks.map((c) => names[c] ?? c).join(', ')}, '
-    'learns ${names[person.learns] ?? person.learns} (${person.level})'
-    '${person.topics.isEmpty ? '' : '. Likes ${person.topics.join(', ')}'}';
+    'Speaks ${_languages(person.speaks, names)}. Learns ${_goals(person.goals, names)}.'
+    '${person.topics.isEmpty ? '' : ' Likes ${person.topics.join(', ')}.'}';
 
 String _clock(Duration time) => '${time.inMinutes}:${'${time.inSeconds % 60}'.padLeft(2, '0')}';
 
 /// A voice message before it is sent. The key stays, so that trying again does not send it twice.
 typedef _Draft = ({Uint8List sound, Duration length, String key});
 
-typedef _Page = ({bool on, Exchange? exchange, List<Person> people, Map<String, String> names});
+/// What the page shows: the exchange, the people found, the names of the languages, the levels in
+/// the languages that the learner has begun, and whether the record is also on other devices.
+typedef _Page = ({
+  Exchange exchange,
+  List<Person> people,
+  Map<String, String> names,
+  Map<String, String> goals,
+  bool synced,
+});
 
-class ExchangeScreen extends StatefulWidget {
-  const ExchangeScreen({super.key, required this.session});
+/// Where learners find each other for a language exchange.
+class FindScreen extends StatefulWidget {
+  const FindScreen({super.key, required this.session});
 
   final Session session;
 
   @override
-  State<ExchangeScreen> createState() => _ExchangeScreenState();
+  State<FindScreen> createState() => _FindScreenState();
 }
 
-class _ExchangeScreenState extends State<ExchangeScreen> with Working {
+class _FindScreenState extends State<FindScreen> with Working {
   late Future<_Page> _page = _load();
   bool _changing = false, _leaving = false;
+
+  /// The language to find people for. Null means every language that the learner learns.
+  String? _language;
   late final Timer _timer;
 
   @override
@@ -77,15 +96,16 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
     if (!here() || (state != null && state != AppLifecycleState.resumed)) return;
     try {
       final before = await _page;
-      if (before.exchange?.me == null) return;
+      if (before.exchange.me == null) return;
       final exchange = await widget.session.exchange();
       if (!here()) return;
       setState(() {
         _page = Future.value((
-          on: before.on,
           exchange: exchange,
           people: before.people,
           names: before.names,
+          goals: before.goals,
+          synced: before.synced,
         ));
       });
     } on ApiException {
@@ -94,15 +114,35 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
   }
 
   Future<_Page> _load() async {
-    final session = widget.session;
-    final names = {for (final s in await session.studies()) s.code: s.name};
-    final on = (await session.together())['on'] as bool;
-    final exchange = on ? await session.exchange() : null;
-    return (on: on, exchange: exchange, people: await _people(exchange), names: names);
+    final session = widget.session, studies = await session.studies();
+    final goals = <String, String>{};
+    for (final s in studies) {
+      if (s.current || s.begun && !goals.containsKey(s.code)) goals[s.code] = s.level;
+    }
+    var exchange = await session.exchange();
+    if (exchange.me case final me? when !exchange.stopped) {
+      // Whoever reached a new level since then is shown with it.
+      final now = {for (final code in me.goals.keys) code: goals[code] ?? me.goals[code]!};
+      if (now.entries.any((e) => me.goals[e.key] != e.value)) {
+        exchange = await session.joinExchange(
+          name: me.name,
+          speaks: me.speaks,
+          goals: now,
+          topics: me.topics,
+          adult: true,
+        );
+      }
+    }
+    final me = exchange.me;
+    if (!(me?.goals.containsKey(_language) ?? false)) _language = null;
+    return (
+      exchange: exchange,
+      people: me == null || exchange.stopped ? <Person>[] : await session.findPeople(_language),
+      names: {for (final s in studies) s.code: s.name},
+      goals: goals,
+      synced: (await session.together())['on'] as bool,
+    );
   }
-
-  Future<List<Person>> _people(Exchange? exchange) async =>
-      exchange?.me == null || exchange!.stopped ? const [] : await widget.session.findPeople();
 
   void _again() => setState(() {
     _page = _load();
@@ -121,51 +161,63 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
     if (mounted) _again();
   }
 
+  /// Joins, and uses a friend's code if there is one.
+  void _join(_Shown shown, String code, Map<String, String> names) => run(() async {
+    final session = widget.session;
+    await session.joinExchange(
+      name: shown.name,
+      speaks: shown.speaks,
+      goals: shown.goals,
+      topics: shown.topics,
+      adult: shown.adult,
+    );
+    try {
+      if (code.isNotEmpty) await _meet(code, names);
+    } finally {
+      final page = await _load();
+      _changing = false;
+      _page = Future.value(page);
+    }
+    return null;
+  });
+
+  Future<void> _meet(String code, Map<String, String> names) async {
+    final chat = await widget.session.enterCode(code);
+    if (mounted) unawaited(_open(chat, names));
+  }
+
   @override
-  Widget build(BuildContext context) => TaskPage(
+  Widget build(BuildContext context) => AreaPage(
+    headline: (size) =>
+        Headline('Find a ', 'partner', '.', size: size, color: Palette.of(context).tealText),
     children: [
-      const Headline('Write with ', 'each other', '.'),
-      const SizedBox(height: 14),
       Loaded(
         future: _page,
         retry: _again,
         builder: (context, page) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: switch (page.exchange) {
-            null => [
-              NeedsSync(
-                'In the language exchange you write with somebody who speaks the language you '
-                'learn and learns the one you speak. Turn on sync first. Both are free.',
-                session: widget.session,
-                after: () => mounted ? _again() : null,
-              ),
-            ],
-            final exchange when exchange.me == null || _changing => [
-              _Introduction(
-                session: widget.session,
-                me: exchange.me,
-                names: page.names,
-                busy: busy,
-                done: ({required name, required speaks, required topics, required adult}) => _do(
-                  () => widget.session.joinExchange(
-                    name: name,
-                    speaks: speaks,
-                    topics: topics,
-                    adult: adult,
+          children: page.exchange.me == null || _changing
+              ? [
+                  _Introduction(
+                    me: page.exchange.me,
+                    name: widget.session.name,
+                    code: widget.session.friendCode ?? '',
+                    names: page.names,
+                    learning: page.goals,
+                    busy: busy,
+                    done: (shown, code) => _join(shown, code, page.names),
                   ),
-                ),
-              ),
-            ],
-            final exchange => _on(context, page, exchange),
-          },
+                  if (note != null) Note(key: noted, note!),
+                ]
+              : _on(context, page),
         ),
       ),
-      if (note != null) Note(key: noted, note!),
     ],
   );
 
-  List<Widget> _on(BuildContext context, _Page page, Exchange exchange) {
-    final p = Palette.of(context), session = widget.session, names = page.names, me = exchange.me!;
+  List<Widget> _on(BuildContext context, _Page page) {
+    final p = Palette.of(context), session = widget.session, names = page.names;
+    final exchange = page.exchange, me = exchange.me!;
     List<Chat> of(String state) => [
       for (final c in exchange.chats)
         if (c.state == state) c,
@@ -179,6 +231,34 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
             'Somebody will read the reports.',
           ),
         ),
+      if (session.friendCode case final code?) ...[
+        Panel(
+          color: p.sky,
+          raised: true,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('A friend has sent you the code ${inGroups(code, 4)}.'),
+              const SizedBox(height: 12),
+              AditokButton(
+                'Open the chat',
+                look: ButtonLook.learn,
+                busy: busy,
+                onPressed: () => run(() async {
+                  await _meet(code, names);
+                  return null;
+                }),
+              ),
+              const SizedBox(height: 10),
+              AditokButton(
+                'Not now',
+                onPressed: busy ? null : () => setState(() => session.friendCode = null),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 14),
+      ],
       for (final Chat(:person) in of('asks')) ...[
         Panel(
           color: p.sky,
@@ -186,7 +266,7 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('${person.name} would like to write with you.'),
+              Text('${person.name} invites you to a language exchange.'),
               Text(_about(person, names), style: Theme.of(context).textTheme.bodySmall),
               const SizedBox(height: 12),
               AditokButton(
@@ -232,46 +312,27 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
             IconRow(
               tile: IconTile(Icons.hourglass_empty_rounded, color: p.paper),
               title: person.name,
-              detail: 'Has not answered yet. Tap to take the question back.',
+              detail: 'Has not answered yet. Tap to take the invitation back.',
               onTap: busy
                   ? null
                   : () => _do(() => session.answerPerson(person.id, yes: false), 'Taken back.'),
             ),
         ]),
+        const DashedLine(),
       ],
-      const SubHeading('People who fit'),
-      if (page.people.isEmpty)
-        Text(
-          'Nobody new speaks ${names[me.learns]} and learns a language of yours yet. '
-          'Look again later.',
-        )
-      else
-        for (final person in page.people)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: Panel(
-              child: Column(
-                children: [
-                  IconRow(
-                    tile: IconTile(Icons.person_outline_rounded, color: p.lilac),
-                    title: person.name,
-                    detail: _about(person, names),
-                  ),
-                  const SizedBox(height: 6),
-                  AditokButton(
-                    'Ask ${person.name}',
-                    look: ButtonLook.learn,
-                    onPressed: busy
-                        ? null
-                        : () => _do(
-                            () => session.askPerson(person.id),
-                            'Asked. You can write as soon as ${person.name} says yes.',
-                          ),
-                  ),
-                ],
-              ),
-            ),
-          ),
+      if (note != null) ...[Note(key: noted, note!), const SizedBox(height: 14)],
+      if (!exchange.stopped) ...[
+        IconRow(
+          tile: IconTile(Icons.qr_code_2_rounded, color: Palette.ochre),
+          title: 'Invite a friend',
+          detail: 'With a code or a link, or use the one you got',
+          onTap: () async {
+            await Nav.of(context).show(InviteScreen(session: session, names: names));
+            if (mounted) _again();
+          },
+        ),
+        ..._people(context, page, me),
+      ],
       const SubHeading('More'),
       Rows([
         IconRow(
@@ -280,6 +341,18 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
           detail: '${me.name}. ${_about(me, names)}',
           onTap: busy || exchange.stopped ? null : () => setState(() => _changing = true),
         ),
+        if (!page.synced)
+          IconRow(
+            tile: IconTile(Icons.phonelink_lock_rounded, color: p.lilac),
+            title: 'Only on this device',
+            detail:
+                'If you lose it or remove Aditok, your partners and chats are gone. Sync keeps '
+                'them. It is free and up to you.',
+            onTap: () async {
+              await Nav.of(context).show(SyncScreen(session: session));
+              if (mounted) _again();
+            },
+          ),
         IconRow(
           tile: IconTile(Icons.logout_rounded, color: p.rose),
           title: 'Leave the exchange',
@@ -299,11 +372,239 @@ class _ExchangeScreenState extends State<ExchangeScreen> with Working {
     ];
   }
 
+  /// First those with whom both can help, then the others who speak what the learner learns.
+  List<Widget> _people(BuildContext context, _Page page, Person me) {
+    final names = page.names;
+    final wanted = _language ?? (me.goals.length == 1 ? me.goals.keys.single : null);
+    final language = names[wanted] ?? 'a language you learn';
+    void look(String? language) {
+      _language = language;
+      _again();
+    }
+
+    return [
+      if (me.goals.length > 1) ...[
+        const SubHeading('Find people who speak'),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            Choice('Any of these', chosen: _language == null, onTap: () => look(null)),
+            for (final code in me.goals.keys)
+              Choice(names[code] ?? code, chosen: _language == code, onTap: () => look(code)),
+          ],
+        ),
+      ],
+      if (page.people.isEmpty) ...[
+        const SubHeading('Nobody new yet'),
+        Text(
+          'At the moment nobody else in the exchange speaks $language. Look again later, or invite '
+          'a friend.',
+        ),
+      ],
+      for (final (title, detail, mutual) in [
+        (
+          'You can help each other',
+          'They speak $language and learn a language that you speak.',
+          true,
+        ),
+        ('They also speak $language', 'They learn other languages, but they may say yes.', false),
+      ])
+        if (page.people.where((x) => x.mutual == mutual).toList() case final people
+            when people.isNotEmpty) ...[
+          SubHeading(title),
+          Text(detail, style: Theme.of(context).textTheme.bodySmall),
+          const SizedBox(height: 10),
+          for (final person in people)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: _Card(
+                person,
+                names: names,
+                invite: busy
+                    ? null
+                    : () => _do(
+                        () => widget.session.askPerson(person.id),
+                        'Invited. The chat opens as soon as ${person.name} says yes.',
+                      ),
+              ),
+            ),
+        ],
+    ];
+  }
+
   static String _short(String text) {
     final line = text.replaceAll('\n', ' ');
     return line.characters.length > 60 ? '${line.characters.take(60)}…' : line;
   }
 }
+
+/// Somebody to invite.
+class _Card extends StatelessWidget {
+  const _Card(this.person, {required this.names, required this.invite});
+
+  final Person person;
+  final Map<String, String> names;
+  final VoidCallback? invite;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context);
+    Widget line(String what, String detail) => Padding(
+      padding: const EdgeInsets.only(top: 4),
+      child: Text.rich(
+        TextSpan(
+          children: [
+            TextSpan(
+              text: '$what  ',
+              style: const TextStyle(fontWeight: FontWeight.w800),
+            ),
+            TextSpan(text: detail),
+          ],
+        ),
+      ),
+    );
+    return Panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              IconTile(Icons.person_outline_rounded, color: p.lilac),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(person.name, style: display(20, color: p.ink)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          line('Speaks', _languages(person.speaks, names)),
+          line('Learns', _goals(person.goals, names)),
+          if (person.topics.isNotEmpty) line('Likes', person.topics.join(', ')),
+          const SizedBox(height: 12),
+          AditokButton('Invite ${person.name}', look: ButtonLook.learn, onPressed: invite),
+        ],
+      ),
+    );
+  }
+}
+
+/// Codes for friends, and the place to type in one.
+class InviteScreen extends StatefulWidget {
+  const InviteScreen({super.key, required this.session, required this.names});
+
+  final Session session;
+  final Map<String, String> names;
+
+  @override
+  State<InviteScreen> createState() => _InviteScreenState();
+}
+
+class _InviteScreenState extends State<InviteScreen> with Working {
+  late Future<List<Invite>> _invites = widget.session.invites();
+
+  void _do({bool make = false, String? cancel}) => run(() async {
+    final invites = await widget.session.invites(make: make, cancel: cancel);
+    _invites = Future.value(invites);
+    return cancel == null ? null : 'This code no longer works.';
+  });
+
+  void _enter(String code) => run(() async {
+    final nav = Nav.of(context);
+    final chat = await widget.session.enterCode(code);
+    unawaited(nav.show(ChatScreen(session: widget.session, chat: chat, names: widget.names)));
+    return 'You and ${chat.person.name} are partners now.';
+  });
+
+  static String _message(Invite invite) =>
+      'Learn languages with me in Aditok: ${invite.link}\n'
+      'The code is ${inGroups(invite.code, 4)}. You can also type it in Aditok, under Find.';
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Palette.of(context), share = widget.session.shareText;
+    return TaskPage(
+      children: [
+        const Headline('Learn with a ', 'friend', '.'),
+        const SizedBox(height: 12),
+        const Text(
+          'Give a code or its link to one friend who uses Aditok. When they use it, a chat opens '
+          'for both of you. Your languages do not have to fit. Whoever has the code can use it, so '
+          'send it only to your friend.',
+        ),
+        const SizedBox(height: 16),
+        AditokButton(
+          'Make a code',
+          look: ButtonLook.learn,
+          busy: busy,
+          onPressed: () => _do(make: true),
+        ),
+        const SizedBox(height: 14),
+        Loaded(
+          future: _invites,
+          retry: () => setState(() {
+            _invites = widget.session.invites();
+          }),
+          builder: (context, invites) => Column(
+            children: [
+              for (final invite in invites)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 14),
+                  child: Panel(
+                    color: p.sky,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        CodeText(invite.code, size: 4),
+                        const SizedBox(height: 4),
+                        Text(
+                          'For one friend, until ${longDate(invite.until)}',
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                        const SizedBox(height: 12),
+                        if (share != null) ...[
+                          AditokButton(
+                            'Send the link',
+                            look: ButtonLook.learn,
+                            onPressed: () => share(_message(invite)),
+                          ),
+                          const SizedBox(height: 10),
+                        ],
+                        AditokButton(
+                          'Copy the link',
+                          onPressed: () async {
+                            await Clipboard.setData(ClipboardData(text: _message(invite)));
+                            if (mounted) say('Copied. Paste it in a message to your friend.');
+                          },
+                        ),
+                        const SizedBox(height: 10),
+                        AditokButton(
+                          'Take the code back',
+                          onPressed: busy ? null : () => _do(cancel: invite.code),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        const SubHeading('Did a friend give you a code?'),
+        EnterCode(hint: "Your friend's code", label: 'Open the chat', busy: busy, done: _enter),
+        if (note != null) Note(key: noted, note!),
+      ],
+    );
+  }
+}
+
+/// What a learner lets others see.
+typedef _Shown = ({
+  String name,
+  List<String> speaks,
+  Map<String, String> goals,
+  List<String> topics,
+  bool adult,
+});
 
 /// Asks once more before something that cannot be undone.
 class _Sure extends StatelessWidget {
@@ -342,49 +643,48 @@ class _Sure extends StatelessWidget {
 /// What others see, and that the learner is an adult.
 class _Introduction extends StatefulWidget {
   const _Introduction({
-    required this.session,
     required this.me,
+    required this.name,
+    required this.code,
     required this.names,
+    required this.learning,
     required this.busy,
     required this.done,
   });
 
-  final Session session;
   final Person? me;
-  final Map<String, String> names;
+  final String name;
+
+  /// A friend's code from a link, or nothing.
+  final String code;
+
+  /// The names of all languages, and the levels in those that the learner has begun.
+  final Map<String, String> names, learning;
   final bool busy;
-  final void Function({
-    required String name,
-    required List<String> speaks,
-    required List<String> topics,
-    required bool adult,
-  })
-  done;
+  final void Function(_Shown shown, String code) done;
 
   @override
   State<_Introduction> createState() => _IntroductionState();
 }
 
 class _IntroductionState extends State<_Introduction> {
-  late final _name = TextEditingController(text: widget.me?.name ?? widget.session.name);
-  late final _speaks = {...?widget.me?.speaks}, _likes = {...?widget.me?.topics};
+  late final _name = TextEditingController(text: widget.me?.name ?? widget.name);
+  late final _code = TextEditingController(text: widget.code);
+  late final _learns = {...(widget.me?.goals ?? widget.learning).keys};
+  late final _speaks = {
+    ...?widget.me?.speaks,
+    if (widget.me == null && !_learns.contains('en')) 'en', // Aditok itself is in English.
+  };
+  late final _likes = {...?widget.me?.topics};
   late bool _adult = widget.me != null;
 
-  @override
-  void initState() {
-    super.initState();
-    final from = widget.session.study.taughtInName;
-    if (widget.me == null) {
-      _speaks.addAll([
-        for (final MapEntry(key: code, value: name) in widget.names.entries)
-          if (name == from) code,
-      ]);
-    }
-  }
+  /// What can be shown: the courses, and what the learner has shown so far.
+  late final _levels = {...?widget.me?.goals, ...widget.learning};
 
   @override
   void dispose() {
     _name.dispose();
+    _code.dispose();
     super.dispose();
   }
 
@@ -403,16 +703,58 @@ class _IntroductionState extends State<_Introduction> {
 
   @override
   Widget build(BuildContext context) {
-    final p = Palette.of(context), study = widget.session.study;
+    final p = Palette.of(context);
+    // Whoever comes from a friend's link sees the code first.
+    final code = [
+      SubHeading(widget.code.isEmpty ? 'Did a friend give you a code?' : "Your friend's code"),
+      TextField(
+        controller: _code,
+        autocorrect: false,
+        textCapitalization: TextCapitalization.characters,
+        decoration: field(p, 'The code, if you have one'),
+      ),
+      if (widget.code.isNotEmpty) ...[
+        const SizedBox(height: 8),
+        const Text('Your chat opens as soon as you have joined.'),
+      ],
+    ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         if (widget.me == null) ...[
           const Text(
-            'You write and send voice messages to somebody who speaks the language you learn and '
-            'learns the one you speak. Nobody can write to you before you say yes.',
+            'Write and talk with people who speak the language you learn, and help them with one '
+            'that you speak. Nobody can write to you before you say yes.',
           ),
-          const SizedBox(height: 14),
+          if (widget.code.isNotEmpty) ...code,
+        ],
+        const SubHeading('Your name here'),
+        TextField(
+          controller: _name,
+          maxLength: 40,
+          decoration: field(p, 'A first name or a nickname'),
+        ),
+        const SubHeading('You learn'),
+        _choices([
+          for (final MapEntry(key: code, value: level) in _levels.entries)
+            (code, '${widget.names[code] ?? code} ($level)'),
+        ], _learns),
+        const SizedBox(height: 8),
+        Text(
+          'From your courses. Choose those that others may see.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+        const SubHeading('You speak well'),
+        _choices([
+          for (final MapEntry(key: code, value: name) in widget.names.entries)
+            if (!_learns.contains(code)) (code, name),
+        ], _speaks),
+        const SubHeading('You like to write about'),
+        _choices([for (final t in _topics) (t, _capital(t))], _likes),
+        const SizedBox(height: 16),
+        if (widget.me == null) ...[
+          if (widget.code.isEmpty) ...code,
+          const SubHeading('Before you join'),
           Panel(
             child: Column(
               children: [
@@ -454,24 +796,7 @@ class _IntroductionState extends State<_Introduction> {
               ],
             ),
           ),
-        ],
-        const SubHeading('Your name here'),
-        TextField(
-          controller: _name,
-          maxLength: 40,
-          decoration: field(p, 'A first name or a nickname'),
-        ),
-        const SubHeading('You learn'),
-        Text('${study.name}, ${study.level}. To write in another language, open its course first.'),
-        const SubHeading('You speak well'),
-        _choices([
-          for (final MapEntry(key: code, value: name) in widget.names.entries)
-            if (code != study.code) (code, name),
-        ], _speaks),
-        const SubHeading('You like to write about'),
-        _choices([for (final t in _topics) (t, _capital(t))], _likes),
-        const SizedBox(height: 16),
-        if (widget.me == null) ...[
+          const SizedBox(height: 14),
           Toggle(
             label: 'I am 18 or older',
             on: _adult,
@@ -483,12 +808,13 @@ class _IntroductionState extends State<_Introduction> {
           widget.me == null ? 'Join the exchange' : 'Save',
           look: ButtonLook.learn,
           busy: widget.busy,
-          onPressed: () => widget.done(
+          onPressed: () => widget.done((
             name: _name.text,
-            speaks: [..._speaks],
+            speaks: [..._speaks.difference(_learns)],
+            goals: {for (final code in _learns) code: _levels[code]!},
             topics: [..._likes],
             adult: _adult,
-          ),
+          ), _code.text.trim()),
         ),
       ],
     );
@@ -843,7 +1169,7 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                             Padding(
                               padding: const EdgeInsets.only(bottom: 10),
                               child: Text(
-                                '${_about(_person, widget.names)}. Take turns: half in your '
+                                '${_about(_person, widget.names)} Take turns: half in your '
                                 'language, half in theirs. Never send money, your address or '
                                 'passwords.',
                                 style: small,
