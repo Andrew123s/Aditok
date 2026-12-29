@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:aditok/api.dart';
+import 'package:aditok/engine/course.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/packs.dart';
 import 'package:aditok/main.dart';
@@ -308,6 +309,7 @@ class PhoneServer implements Server, TokenStore {
 }
 
 Session phoneSession(Engine engine, [Packs? packs]) {
+  Course.aside = (work) async => work();
   SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
   final here = PhoneServer(engine, packs);
   return Session(

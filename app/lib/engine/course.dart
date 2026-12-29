@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:isolate';
 
 import 'package:uuid/uuid.dart';
 
@@ -42,11 +43,24 @@ class Course {
   factory Course.read(String text) => Course._(_whole(jsonDecode(text) as Row));
 
   /// Reads a course file. Some hold only what differs from another course, which is read first.
+  ///
+  /// A file has up to ten megabytes, so the work is done aside. Otherwise the screen would stand
+  /// still for as long as it takes.
   static Future<Course> open(String file, Future<String> Function(String file) read) async {
-    final j = jsonDecode(await read(file)) as Row;
-    if (j['like'] == null) return Course._(_whole(j));
-    return Course._(_whole(_changed(jsonDecode(await read(j['like'])), j['change']) as Row));
+    final text = await read(file);
+    final like = _like.firstMatch(text)?[1];
+    return _aside(text, like == null ? null : await read(like));
   }
+
+  static final _like = RegExp(r'^\s*\{\s*"like":\s*"([^"]+)"');
+
+  /// How the work is done aside. Widget tests cannot wait for that and do it at once.
+  static Future<Course> Function(Course Function() work) aside = Isolate.run;
+
+  static Future<Course> _aside(String text, String? like) => aside(() {
+    final j = jsonDecode(text) as Row;
+    return Course._(_whole(like == null ? j : _changed(jsonDecode(like), j['change']) as Row));
+  });
 
   /// A list holds a new value. A map holds what changes in some places of an object or a list.
   static Object? _changed(Object? old, Object? change) {
