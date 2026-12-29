@@ -49,6 +49,8 @@ class FixedServer implements Server {
 }
 
 class SecureKeys implements KeyRing {
+  const SecureKeys();
+
   static const _storage = FlutterSecureStorage();
 
   @override
@@ -63,7 +65,7 @@ class SecureKeys implements KeyRing {
 ///
 /// It stands where the connection to a server would be, and nobody has to sign in to it.
 class OnDevice extends http.BaseClient implements Server, TokenStore {
-  OnDevice(this._internet, {this._home});
+  OnDevice(this._internet, {this._home, this._keys = const SecureKeys()});
 
   static const _files = MethodChannel('aditok/files');
 
@@ -71,6 +73,7 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
 
   /// Where the record is kept. Null for the usual place of this device.
   final Directory? _home;
+  final KeyRing _keys;
   Engine? _engine;
 
   @override
@@ -106,7 +109,7 @@ class OnDevice extends http.BaseClient implements Server, TokenStore {
       shelf: shelf,
       read: (file) => rootBundle.loadString('assets/course/$file', cache: false),
       http: _internet,
-      keys: SecureKeys(),
+      keys: _keys,
       voice: voice,
       ears: ears,
       meeting: Meeting.built,

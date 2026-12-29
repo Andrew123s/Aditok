@@ -227,12 +227,14 @@ class RoundButton extends StatelessWidget {
     required this.label,
     required this.onTap,
     this.size = 48,
+    this.color = Palette.ochre,
   });
 
   final IconData icon;
   final String label;
   final VoidCallback? onTap;
   final double size;
+  final Color color;
 
   @override
   Widget build(BuildContext context) {
@@ -246,11 +248,15 @@ class RoundButton extends StatelessWidget {
         width: size,
         height: size,
         decoration: BoxDecoration(
-          color: Palette.ochre,
+          color: color,
           shape: BoxShape.circle,
           border: Border.all(color: p.ink, width: 2),
         ),
-        child: Icon(icon, size: size * .5, color: Palette.onOchre),
+        child: Icon(
+          icon,
+          size: size * .5,
+          color: color == Palette.ochre ? Palette.onOchre : Palette.cream,
+        ),
       ),
     );
   }

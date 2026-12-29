@@ -65,6 +65,12 @@ const _wording = {
   'partner_gone': 'This person is not here any more.',
   'too_many_asked': 'Ten people have not answered you yet. Wait for them, or take a question back.',
   'message_too_long': 'Write between 1 and 1,000 letters.',
+  'recording_too_long': 'A voice message can be up to one minute long.',
+  'bad_recording': 'This recording could not be used. Please record it again.',
+  'recording_gone': 'This recording is no longer there. Recordings are kept for 30 days at most.',
+  'calls_off': 'Calls do not work at the moment. You can still write.',
+  'call_over': 'This call is already over.',
+  'voice_full': 'There is no room for voice messages at the moment. You can still write.',
 };
 
 class Api {
@@ -806,15 +812,42 @@ class Exchange {
   final List<Chat> chats;
 }
 
+/// What is new in a chat.
+class News {
+  News(Json j)
+    : messages = [for (final x in j['messages']) Message(x)],
+      calls = j['calls'] ?? false,
+      call = j['call'] == null ? null : Ring(j['call']);
+
+  final List<Message> messages;
+
+  /// The partners can call each other.
+  final bool calls;
+  final Ring? call;
+}
+
+/// A call that rings or is going on.
+class Ring {
+  Ring(Json j) : mine = j['mine'], video = j['video'], answered = j['answered'];
+
+  /// The learner is the one who called.
+  final bool mine;
+  final bool video, answered;
+}
+
 class Message {
   Message(Json j)
     : id = j['id'],
       mine = j['mine'],
       text = j['text'],
+      spoken = j['ms'] == null ? null : Duration(milliseconds: j['ms']),
       at = DateTime.parse(j['at']).toLocal();
 
   final int id;
   final bool mine;
+
+  /// How long the recording is, if this is a voice message.
+  final Duration? spoken;
   final String text;
   final DateTime at;
 }

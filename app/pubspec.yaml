@@ -1,7 +1,7 @@
 name: aditok
 description: "Aditok, a free language-learning app."
 publish_to: 'none'
-version: 0.14.0+17
+version: 0.16.0+19
 
 environment:
   sdk: ^3.14.4
@@ -19,6 +19,7 @@ dependencies:
   flutter_timezone: ^5.1.1
   http: ^1.7.0
   image_picker: ^1.2.4
+  livekit_client: 2.13.2
   material_ui: ^1.1.0
   path_provider: ^2.1.7
   record: ^7.2.0

@@ -7,7 +7,7 @@ $tried = "$out\check"
 New-Item -ItemType Directory -Force $tried | Out-Null
 $try = Start-Process "$folder\aditok.exe" -ArgumentList '--check', $tried -PassThru
 if (-not $try.WaitForExit(240000)) { Stop-Process $try.Id; throw 'The check did not finish.' }
-Remove-Item -Recurse -Force "$tried\record" -ErrorAction SilentlyContinue
+Remove-Item -Recurse -Force "$tried\record", "$tried\caller*" -ErrorAction SilentlyContinue
 Get-Content "$tried\report.json"
 $report = Get-Content "$tried\report.json" -Raw | ConvertFrom-Json
 if ($report.error) { throw $report.error }
@@ -16,6 +16,7 @@ if (-not ($report.abilities.speaks -and $report.abilities.hears)) { throw 'The v
 foreach ($language in 'de', 'zh', 'sw') {
   if ($report.sounds.$language -lt 20000) { throw "No sound in $language." }
 }
+if ($env:ADITOK_TRY_CALL -eq '1' -and $report.call -ne 'together') { throw "The call: $($report.call)." }
 $app = Start-Process "$folder\aditok.exe" -PassThru
 Start-Sleep 20
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing

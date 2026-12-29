@@ -1,12 +1,15 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:aditok/api.dart';
+import 'package:aditok/engine/adpcm.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:aditok/main.dart';
 import 'package:aditok/screens/nav.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart' show Size, TextField;
+import 'package:material_ui/material_ui.dart' show AppLifecycleState, Size, TextField;
 
 import 'support.dart';
 import 'sync_test.dart' show Device, MeetingPlace;
@@ -19,7 +22,9 @@ class ExchangePlace {
   final people = <int, Json>{};
   final asked = <(int, int), bool>{};
   final messages = <(int, String, String)>[]; // sender, key, text
+  final sounds = <int, (int, String)>{}; // by message: milliseconds, recording
   final reports = <Json>[];
+  ({int caller, bool video, bool answered})? call;
   final _parted = <(int, int)>{};
 
   bool _together(int a, int b) => (asked[(a, b)] ?? asked[(b, a)]) ?? false;
@@ -58,12 +63,43 @@ class ExchangePlace {
       case 'exchange_read':
         if (!_together(me, other)) return {'error': 'partner_gone'};
         return {
+          'calls': true,
+          'call': call == null
+              ? null
+              : {'mine': call!.caller == me, 'video': call!.video, 'answered': call!.answered},
           'messages': [
             for (final (n, m) in messages.indexed)
               if (n + 1 > body['after'])
-                {'id': n + 1, 'mine': m.$1 == me, 'text': m.$3, 'at': '2026-12-29T18:0$n:00Z'},
+                {
+                  'id': n + 1,
+                  'mine': m.$1 == me,
+                  'text': m.$3,
+                  'at': '2026-12-29T18:0$n:00Z',
+                  'ms': sounds[n + 1]?.$1,
+                },
           ],
         };
+      case 'exchange_call':
+        if (call == null && body['answer'] == true) return {'error': 'call_over'};
+        if (call == null) messages.add((me, 'call${messages.length}', 'Video call'));
+        call = (
+          caller: call?.caller ?? me,
+          video: call?.video ?? body['video'],
+          answered: call != null && call!.caller != me,
+        );
+        return {'url': 'wss://x', 'ticket': 'for$me'};
+      case 'exchange_hang_up':
+        call = null;
+        return {};
+      case 'exchange_say':
+        if (!messages.any((m) => m.$2 == body['key'])) {
+          messages.add((me, body['key'], 'Voice message'));
+          sounds[messages.length] = (body['ms'], body['sound']);
+        }
+        return {};
+      case 'exchange_hear':
+        final sound = sounds[body['message']]?.$2;
+        return sound == null ? {'error': 'recording_gone'} : {'sound': sound};
       case 'exchange_send':
         if (!_together(me, other)) return {'error': 'partner_gone'};
         if (!messages.any((m) => m.$2 == body['key'])) {
@@ -91,6 +127,30 @@ class ExchangePlace {
       ],
     };
   }
+}
+
+/// What the microphone gives: a tone with 16 bits a sample, 16,000 samples a second.
+Uint8List tone(double seconds, {int rate = 16000}) {
+  final count = (seconds * rate).round();
+  final wav = Uint8List(44 + count * 2), file = ByteData.sublistView(wav);
+  wav
+    ..setAll(0, ascii.encode('RIFF'))
+    ..setAll(8, ascii.encode('WAVEfmt '))
+    ..setAll(36, ascii.encode('data'));
+  file
+    ..setUint32(4, wav.length - 8, Endian.little)
+    ..setUint32(16, 16, Endian.little)
+    ..setUint16(20, 1, Endian.little)
+    ..setUint16(22, 1, Endian.little)
+    ..setUint32(24, rate, Endian.little)
+    ..setUint32(28, rate * 2, Endian.little)
+    ..setUint16(32, 2, Endian.little)
+    ..setUint16(34, 16, Endian.little)
+    ..setUint32(40, count * 2, Endian.little);
+  for (var n = 0; n < count; n++) {
+    file.setInt16(44 + n * 2, (12000 * sin(2 * pi * 440 * n / rate)).round(), Endian.little);
+  }
+  return wav;
 }
 
 void main() {
@@ -133,13 +193,85 @@ void main() {
     for (var n = 0; n < 2; n++) {
       await ada.session.sendMessage(id, key: key, text: '¡Hola! 👋');
     }
-    final got = await eva.session.messages(asks.person.id, after: 0);
+    final got = (await eva.session.chat(asks.person.id, after: 0)).messages;
     expect([for (final m in got) (m.mine, m.text)], [(false, '¡Hola! 👋')]);
-    expect(await eva.session.messages(asks.person.id, after: got.last.id), isEmpty);
+    expect((await eva.session.chat(asks.person.id, after: got.last.id)).messages, isEmpty);
+    final sound = pack(tone(2))!, spoken = Store.newId();
+    for (var n = 0; n < 2; n++) {
+      await ada.session.sendRecording(
+        id,
+        key: spoken,
+        sound: sound,
+        length: const Duration(seconds: 2),
+      );
+    }
+    final said = ((await eva.session.chat(asks.person.id, after: got.last.id)).messages).single;
+    expect((said.mine, said.spoken), (false, const Duration(seconds: 2)));
+    expect(await eva.session.recording(asks.person.id, said.id), sound);
+    await expectLater(
+      eva.session.recording(asks.person.id, said.id + 1000000),
+      throwsA(isA<ApiException>().having((e) => e.code, 'code', 'recording_gone')),
+    );
+    // Calls need the key of LiveKit, which a test does not have.
+    if (_real == null) {
+      final eva1 = asks.person.id;
+      expect((await ada.session.call(id, video: true, answer: false)).url, 'wss://x');
+      final ring = (await eva.session.callWith(eva1))!;
+      expect((ring.mine, ring.video, ring.answered), (false, true, false));
+      await eva.session.call(eva1, video: false, answer: true);
+      expect((await ada.session.callWith(id))!.answered, isTrue);
+      await eva.session.hangUp(eva1);
+      expect(await ada.session.callWith(id), isNull);
+    } else {
+      expect((await ada.session.chat(id, after: 0)).calls, isFalse);
+      await expectLater(
+        ada.session.call(id, video: true, answer: false),
+        throwsA(isA<ApiException>().having((e) => e.code, 'code', 'calls_off')),
+      );
+      await ada.session.hangUp(id);
+    }
     await eva.session.reportPerson(asks.person.id, reason: 'other', note: '');
     expect((await ada.session.exchange()).chats, isEmpty);
     await ada.session.leaveExchange();
     expect((await ada.session.exchange()).me, isNull);
+  });
+
+  test('a recording gets small and sounds the same', () {
+    final wav = tone(60), small = pack(wav)!, back = unpack(small)!;
+    // The database takes up to 500,000 bytes.
+    expect(small.length, lessThan(490000));
+    final before = ByteData.sublistView(wav, 44), after = ByteData.sublistView(back, 44);
+    var signal = 0.0, noise = 0.0;
+    for (var at = 0; at < before.lengthInBytes; at += 2) {
+      final a = before.getInt16(at, Endian.little), b = after.getInt16(at, Endian.little);
+      signal += a * a;
+      noise += (a - b) * (a - b);
+    }
+    expect(10 * log(signal / noise) / ln10, greaterThan(25));
+    // Set SHOTS to a folder to let another program open it.
+    if (Platform.environment['SHOTS'] case final folder?) {
+      File('$folder/small.wav').writeAsBytesSync(small);
+      File('$folder/back.wav').writeAsBytesSync(back);
+    }
+  });
+
+  test('nothing else is taken for a recording', () {
+    final small = pack(tone(1))!;
+    for (final wrong in [Uint8List(0), Uint8List(44), Uint8List(4000), tone(1)]) {
+      expect(unpack(wrong), isNull);
+    }
+    expect(pack(small), isNull);
+    expect(pack(Uint8List(44)), isNull);
+    // Cut off or broken anywhere, it may sound wrong, but it must not stop the app.
+    final chance = Random(1);
+    for (var n = 0; n < 2000; n++) {
+      final broken = Uint8List.fromList(small.sublist(0, chance.nextInt(small.length)));
+      for (var k = 0; k < 4 && broken.isNotEmpty; k++) {
+        broken[chance.nextInt(min(broken.length, 80))] = chance.nextInt(256);
+      }
+      unpack(broken);
+      pack(broken);
+    }
   });
 
   /// Set SHOTS to a folder to look at the pages.
@@ -193,6 +325,7 @@ void main() {
       await press(tester, 'Eva');
       expect(find.text('¡Hola, Ada! ¿Qué tal?'), findsOneWidget);
       await tester.enterText(find.byType(TextField), 'Muy bien, gracias. ¿Y tú?');
+      await tester.pump();
       place.reachable = false;
       await tester.tap(find.bySemanticsLabel('Send'));
       await tester.pumpAndSettle();
@@ -209,6 +342,140 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('What do you like to cook?'), findsOneWidget);
       await look(tester, 'exchange-chat-$wide');
+
+      // A voice message: too long is stopped, a draft can be heard, thrown away or sent.
+      final sounds = phone.session.sounds as FakeSounds;
+      sounds.allowed = false;
+      await tester.tap(find.bySemanticsLabel('Record a voice message'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Allow the microphone'), findsOneWidget);
+      sounds
+        ..allowed = true
+        ..recorded = tone(3);
+      await tester.tap(find.bySemanticsLabel('Record a voice message'));
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 5));
+      expect(find.text('Recording 0:05 of 1:00'), findsOneWidget);
+      await look(tester, 'exchange-recording-$wide');
+      await tester.tap(find.bySemanticsLabel('Discard'));
+      await tester.pumpAndSettle();
+      expect((sounds.recording, exchange.sounds.length), (false, 0));
+      await tester.tap(find.bySemanticsLabel('Record a voice message'));
+      await tester.pump();
+      for (var n = 0; n < 61; n++) {
+        await tester.pump(const Duration(seconds: 1));
+      }
+      expect(sounds.recording, isFalse);
+      await tester.tap(find.bySemanticsLabel('Play, 0:03'));
+      await tester.pumpAndSettle();
+      expect(sounds.played, 1);
+      await look(tester, 'exchange-draft-$wide');
+      place.reachable = false;
+      await tester.tap(find.bySemanticsLabel('Send'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Check your internet'), findsOneWidget);
+      place.reachable = true;
+      await tester.tap(find.bySemanticsLabel('Send'));
+      await tester.pumpAndSettle();
+      expect(exchange.sounds, hasLength(1));
+      await eva.session.sendRecording(
+        0,
+        key: 'c',
+        sound: pack(tone(12))!,
+        length: const Duration(seconds: 12),
+      );
+      await tester.pump(const Duration(seconds: 21));
+      await tester.pumpAndSettle();
+      await look(tester, 'exchange-voice-$wide');
+      await tester.tap(find.bySemanticsLabel('Play, 0:12'));
+      await tester.pumpAndSettle();
+      expect(sounds.played, 2);
+      exchange.sounds.clear();
+      await tester.tap(find.bySemanticsLabel('Play, 0:03'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('no longer there'), findsOneWidget);
+
+      // The learner calls. Nobody answers, then somebody does and hangs up.
+      Future<void> tap(String label) async {
+        await tester.tap(find.bySemanticsLabel(label));
+        await tester.pumpAndSettle();
+      }
+
+      await tap('Call');
+      await look(tester, 'call-choice-$wide');
+      await press(tester, 'Voice call');
+      expect(find.text('Calling Eva'), findsOneWidget);
+      expect((FakeLine.last!.microphone, FakeLine.last!.camera), (true, false));
+      exchange.call = null; // The minute is over.
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
+      expect(find.text('Eva did not answer.'), findsOneWidget);
+      expect(FakeLine.last!.left, isTrue);
+      await press(tester, 'Back to the chat');
+      // Hung up before the call has begun: it must not ring afterwards.
+      await tap('Call');
+      await tester.tap(find.text('Voice call').last);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      await tap('Hang up');
+      expect((exchange.call, FakeLine.last!.left), (null, true));
+      await tap('Call');
+      await press(tester, 'Video call');
+      final line = FakeLine.last!;
+      expect((line.microphone, line.camera, line.ticket), (true, true, 'wss://x for0'));
+      line.change(() => line.together = true);
+      await tester.pump();
+      for (var n = 0; n < 3; n++) {
+        await tester.pump(const Duration(seconds: 1));
+      }
+      expect(find.text('0:03 of 30:00'), findsOneWidget);
+      await look(tester, 'call-video-$wide');
+      await tap('Turn the camera off');
+      expect(line.camera, isFalse);
+      FakeLine.allowed = false;
+      await tap('Turn the camera on');
+      expect(find.text('Aditok cannot use the camera.'), findsOneWidget);
+      FakeLine.allowed = true;
+      await tap('Turn the camera on');
+      // Whoever looks at something else is not seen.
+      for (final state in [AppLifecycleState.inactive, AppLifecycleState.hidden]) {
+        tester.binding.handleAppLifecycleStateChanged(state);
+      }
+      await tester.pumpAndSettle();
+      expect((line.camera, line.left), (false, false));
+      for (final state in [AppLifecycleState.inactive, AppLifecycleState.resumed]) {
+        tester.binding.handleAppLifecycleStateChanged(state);
+      }
+      line.change(() => line.searching = true);
+      await tester.pump();
+      expect(find.text('Looking for the connection'), findsOneWidget);
+      line.change(() => line.searching = false);
+      for (var n = 0; n < 1800 && !line.left; n++) {
+        await tester.pump(const Duration(seconds: 1));
+      }
+      expect(find.textContaining('30 minutes long'), findsOneWidget);
+      expect(exchange.call, isNull);
+      await press(tester, 'Back to the chat');
+
+      // Eva calls: once refused, once taken, and ended by going to the report.
+      await eva.session.call(0, video: true, answer: false);
+      await tester.pump(const Duration(seconds: 21));
+      await tester.pumpAndSettle();
+      expect(find.text('Eva is calling with video.'), findsOneWidget);
+      await look(tester, 'call-ringing-$wide');
+      await press(tester, 'Not now');
+      expect(exchange.call, isNull);
+      expect(find.textContaining('is calling'), findsNothing);
+      await eva.session.call(0, video: false, answer: false);
+      await tester.pump(const Duration(seconds: 21));
+      await tester.pumpAndSettle();
+      await press(tester, 'Answer');
+      expect(exchange.call!.answered, isTrue);
+      expect(FakeLine.last!.camera, isFalse);
+      await tap('Hang up and block or report');
+      expect((exchange.call, FakeLine.last!.left), (null, true));
+      expect(find.text('Report and block'), findsOneWidget);
+      await tap('Block or report');
 
       await tester.tap(find.bySemanticsLabel('Block or report'));
       await tester.pumpAndSettle();

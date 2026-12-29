@@ -1,5 +1,10 @@
 """The database functions for the language exchange, called as the app calls them: as `anon`."""
 
+import hashlib
+import hmac
+import json
+import time
+from base64 import b64encode, urlsafe_b64decode
 from uuid import uuid4
 
 import psycopg
@@ -39,6 +44,18 @@ class Person:
     def send(self, other, text, key=None):
         return self("exchange_send", other.id, key or uuid4(), text)
 
+    def say(self, other, sound, key=None, ms=2000):
+        return self("exchange_say", other.id, key or uuid4(), ms, b64encode(sound).decode())
+
+    def hear(self, other, message):
+        return self("exchange_hear", other.id, message)
+
+    def ring(self, other, video=False, answer=False):
+        return self("exchange_call", other.id, video, answer)
+
+    def ringing(self, other):
+        return self("exchange_read", other.id, 0)["call"]
+
     def read(self, other, after=0):
         return self("exchange_read", other.id, after).get("messages")
 
@@ -66,7 +83,16 @@ def chat(ada, ben):
 
 
 def test_only_the_functions_are_open(db):
-    for table in ("exchange", "pair", "message", "apart", "report", "open_reports"):
+    for table in (
+        "exchange",
+        "pair",
+        "message",
+        "apart",
+        "report",
+        "open_reports",
+        "recording",
+        "evidence",
+    ):
         with pytest.raises(psycopg.errors.InsufficientPrivilege):
             db.execute(f"select * from aditok.{table}")
     with pytest.raises(psycopg.errors.InsufficientPrivilege):
@@ -221,3 +247,165 @@ def test_old_messages_go(chat, boss, call):
     ada.send(ben, "New")
     assert call("awake") is True
     assert [m["text"] for m in ben.read(ada)] == ["New"]
+
+
+def wav(size=400, mark=b"\0"):
+    """As much as the database looks at: the beginning of a WAV file with four bits a sample."""
+    return (b"RIFF\0\0\0\0WAVEfmt \x14\0\0\0\x11\0" + mark * size)[:size]
+
+
+def test_partners_hear_each_other(chat, person):
+    ada, ben = chat
+    key = uuid4()
+    assert ada.say(ben, wav(), key) == ada.say(ben, wav(), key) == {}
+    [message] = ben.read(ada)
+    assert (message["text"], message["ms"], message["mine"]) == ("Voice message", 2000, False)
+    sound = b64encode(wav()).decode()
+    assert ben.hear(ada, message["id"]) == ada.hear(ben, message["id"]) == {"sound": sound}
+    ada.send(ben, "Hallo")
+    assert ben.read(ada)[1]["ms"] is None
+    # Nobody else, also not with the number of the message.
+    cem = person("Cem", ["en"], "de")
+    assert cem.hear(ada, message["id"])["error"] == "partner_gone"
+    cem("exchange_ask", ben.id)
+    assert cem.say(ben, wav())["error"] == "partner_gone"
+    ben("exchange_answer", cem.id, True)
+    assert cem.hear(ben, message["id"])["error"] == "recording_gone"
+
+
+def test_only_recordings_of_the_app_are_taken(chat):
+    ada, ben = chat
+    assert ada.say(ben, b"MZ" + bytes(400))["error"] == "bad_recording"
+    assert ada("exchange_say", ben.id, uuid4(), 2000, "?" * 400)["error"] == "bad_recording"
+    assert ada.say(ben, b"")["error"] == "recording_too_long"
+    assert ada.say(ben, wav(600_000))["error"] == "recording_too_long"
+    assert ada.say(ben, wav(), ms=70_000)["error"] == "recording_too_long"
+    assert ben.read(ada) == []
+
+
+def test_recordings_make_room(chat, boss, call):
+    ada, ben = chat
+    for _ in range(21):
+        assert ada.say(ben, wav(490_000)) == {}
+    ben.say(ada, wav())
+    first, *_, last, bens = [m["id"] for m in ben.read(ada)]
+    assert ben.hear(ada, first)["error"] == "recording_gone"
+    assert "sound" in ben.hear(ada, last)
+    boss("update aditok.recording set at = now() - interval '31 days' returning message")
+    call("awake")
+    assert ada.hear(ben, bens)["error"] == "recording_gone"
+    assert len(ben.read(ada)) == 22
+
+
+def test_a_report_keeps_what_the_reported_person_said(chat, boss):
+    ada, ben = chat
+    ada.say(ben, wav(mark=b"a"))
+    ben.say(ada, wav(mark=b"b"))
+    [_, message] = ada.read(ben)
+    ada("exchange_report", ben.id, "insults", "")
+    assert boss("select count(*) from aditok.recording") == [(0,)]
+    [(kept, sound)] = boss("select message, sound from aditok.evidence")
+    assert (kept, bytes(sound)) == (message["id"], wav(mark=b"b"))
+    [(text,)] = boss("select messages from aditok.open_reports")
+    assert text.endswith(f"reported: Voice message {kept}")
+    ben("sync_leave", True)
+    assert boss("select count(*) from aditok.evidence") == [(1,)]
+
+
+SECRET = "a-secret-that-is-not-real-0123456789-abcdef"
+
+
+@pytest.fixture
+def livekit(boss):
+    boss(
+        "insert into vault.decrypted_secrets values ('livekit_url', 'wss://x.livekit.cloud '),"
+        " ('livekit_key', 'APIkey'), ('livekit_secret', %s) returning name",
+        SECRET,
+    )
+
+
+def opened(ticket):
+    """What LiveKit reads in a ticket, if the signature is right."""
+
+    def plain(part):
+        return urlsafe_b64decode(part + "=" * (-len(part) % 4))
+
+    head, body, mark = ticket.split(".")
+    right = hmac.new(SECRET.encode(), f"{head}.{body}".encode(), hashlib.sha256).digest()
+    assert plain(mark) == right
+    assert json.loads(plain(head)) == {"alg": "HS256", "typ": "JWT"}
+    return json.loads(plain(body))
+
+
+def test_without_a_key_there_are_no_calls(chat):
+    ada, ben = chat
+    assert ada("exchange_read", ben.id, 0)["calls"] is False
+    assert ada.ring(ben)["error"] == "calls_off"
+
+
+def test_partners_meet_in_one_room(chat, livekit):
+    ada, ben = chat
+    assert ada("exchange_read", ben.id, 0)["calls"] is True
+    assert ada.ringing(ben) is None
+    ring = ada.ring(ben, video=True)
+    assert ring["url"] == "wss://x.livekit.cloud"
+    assert ada.ringing(ben) == {"mine": True, "video": True, "answered": False}
+    assert ben.ringing(ada) == {"mine": False, "video": True, "answered": False}
+    hers, his = opened(ring["ticket"]), opened(ben.ring(ada, answer=True)["ticket"])
+    assert ada.ringing(ben)["answered"] is True
+    assert hers["video"] == his["video"]
+    assert (hers["sub"], his["sub"], hers["iss"]) == (str(ada.id), str(ben.id), "APIkey")
+    assert 60 < hers["exp"] - time.time() <= 121
+    grant = hers["video"]
+    assert grant["roomJoin"] is True and grant["canPublishData"] is False
+    assert grant["canPublishSources"] == ["camera", "microphone"]
+    assert hers["roomConfig"]["maxParticipants"] == 2
+    # The partner sees it later too. The next call has another room.
+    assert [m["text"] for m in ben.read(ada)] == ["Video call"]
+    assert ben("exchange_hang_up", ada.id) == {}
+    assert ada.ringing(ben) is None
+    assert ada.ring(ben, answer=True)["error"] == "call_over"
+    assert opened(ben.ring(ada)["ticket"])["video"]["room"] != grant["room"]
+    # Calling somebody who is calling takes the call.
+    assert ada.ring(ben)["ticket"]
+    assert ada.ringing(ben) == {"mine": False, "video": False, "answered": True}
+
+
+def test_only_partners_can_call(ada, ben, person, livekit):
+    assert ada.ring(ben)["error"] == "partner_gone"
+    ada("exchange_ask", ben.id)
+    assert ada.ring(ben)["error"] == ben.ring(ada)["error"] == "partner_gone"
+    ben("exchange_answer", ada.id, True)
+    ada.ring(ben)
+    cem = person("Cem", ["en"], "de")
+    assert cem.ring(ben, answer=True)["error"] == "partner_gone"
+    cem("exchange_hang_up", ben.id)
+    assert ben.ringing(ada) is not None
+    ben("exchange_answer", ada.id, False)
+    assert ada.ring(ben)["error"] == "partner_gone"
+
+
+def test_whoever_is_stopped_cannot_call_or_be_called(chat, livekit, boss):
+    ada, ben = chat
+    boss("update aditok.account set barred = true where id = %s returning id", ben.id)
+    assert ben.ring(ada)["error"] == "exchange_stopped"
+    assert ada.ring(ben)["error"] == "partner_gone"
+
+
+def test_a_call_does_not_ring_or_last_for_ever(chat, livekit, boss, call):
+    ada, ben = chat
+    ada.ring(ben)
+    boss("update aditok.call set at = at - interval '2 minutes' returning id")
+    assert ben.ringing(ada) is None
+    assert ben.ring(ada, answer=True)["error"] == "call_over"
+    ada.ring(ben)
+    ben.ring(ada, answer=True)
+    boss(
+        "update aditok.call set at = at - interval '20 minutes' where ended_at is null returning 1"
+    )
+    assert ben.ringing(ada)["answered"] is True
+    boss("update aditok.call set answered_at = now() - interval '36 minutes' returning id")
+    assert ben.ringing(ada) is None
+    boss("update aditok.call set at = now() - interval '2 days' returning id")
+    call("awake")
+    assert boss("select count(*) from aditok.call") == [(0,)]

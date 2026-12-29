@@ -89,6 +89,12 @@ def sync_database(database):
         if not conn.execute("select 1 from pg_roles where rolname = 'anon'").fetchone():
             conn.execute("create role anon nologin")
         conn.execute("grant usage on schema public to anon")  # as on Supabase
+        # What Supabase has already: the crypto functions and the vault, here without encryption.
+        conn.execute("create schema if not exists extensions")
+        conn.execute("create extension if not exists pgcrypto with schema extensions")
+        conn.execute("create schema if not exists vault")
+        conn.execute("drop table if exists vault.decrypted_secrets")
+        conn.execute("create table vault.decrypted_secrets (name text, decrypted_secret text)")
         for script in sorted((Path(__file__).parents[1] / "sync").glob("*.sql")):
             conn.execute(script.read_text())
         yield conn
@@ -97,7 +103,9 @@ def sync_database(database):
 @pytest.fixture
 def db(sync_database):
     sync_database.execute("reset role")
-    sync_database.execute("truncate aditok.tries, aditok.report, aditok.account cascade")
+    sync_database.execute(
+        "truncate aditok.tries, aditok.report, aditok.account, vault.decrypted_secrets cascade"
+    )
     sync_database.execute("set role anon")
     return sync_database
 

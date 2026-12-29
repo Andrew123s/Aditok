@@ -12,6 +12,7 @@ import 'screens/start.dart';
 import 'server.dart';
 import 'session.dart';
 import 'sound.dart';
+import 'line.dart';
 import 'theme.dart';
 
 /// Set with --dart-define=ADITOK_API=https://... to use a server. Without it the app holds
@@ -27,6 +28,7 @@ Session _session() {
     tokens: here ?? SecureTokenStore(),
     settings: SharedPreferencesAsync(),
     sounds: DeviceSounds(),
+    newLine: LiveKitLine.new,
     zone: _zone,
   );
 }

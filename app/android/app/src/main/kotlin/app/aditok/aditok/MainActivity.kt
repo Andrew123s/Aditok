@@ -2,6 +2,7 @@ package app.aditok.aditok
 
 import android.os.Handler
 import android.os.Looper
+import android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -28,6 +29,12 @@ class MainActivity : FlutterActivity() {
                         val slow = call.argument<Boolean>("slow") == true
                         val language = call.argument<String>("language").orEmpty()
                         ({ speech.say(text, language, slow) })
+                    }
+                    // During a call. The window belongs to this thread, so it is done at once.
+                    "awake" -> {
+                        if (call.argument<Boolean>("on") == true) window.addFlags(FLAG_KEEP_SCREEN_ON)
+                        else window.clearFlags(FLAG_KEEP_SCREEN_ON)
+                        return@setMethodCallHandler result.success(null)
                     }
                     else -> return@setMethodCallHandler result.notImplemented()
                 }
