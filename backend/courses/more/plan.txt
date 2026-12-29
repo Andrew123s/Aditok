@@ -2177,3 +2177,151 @@ q How could one of them know the story without having lived it? | From hearing i
 q What does the mother's answer reveal? | Neither had remembered it properly | There was no seagull, The picture shows another family
 t In your town, a street is named after a man who did much for the poor but, as is now known, profited from slavery. Write a contribution of about 250 words for the town council. Weigh up whether the street should be renamed, treat both sides fairly, and propose how the town should deal with his memory.
 x heritage
+
+unit senses | The five senses
+w Smell and taste | scent; stench; aroma; aftertaste; palate; nostril; to sniff; to savour; musty; pungent; sweetish; mild
+w Sounds | rustling; echo; buzzing; crackling; whistling; eardrum; to prick up one's ears; to drown out; shrill; muffled; audible; deafening
+w Touch and sight | fingertip; goose bumps; skin; glimpse; silhouette; to stroke; to squint; to feel one's way; rough; smooth; dazzling; blurred
+s It smells of rain and warm stone.
+s The silence was so dense that one could almost touch it.
+s His voice sounded like gravel.
+s It tasted less of lemon than of childhood.
+s The cloth felt as rough as bark.
+s She looked as though she had just woken up.
+s There is something bitter about this scent.
+s Words fail me when I try to describe the colour.
+s I heard somebody climb the stairs.
+s He felt the ground tremble under his feet.
+s From here you can barely hear the sea.
+s The light was hardly visible any more.
+s Without noticing it, I had begun to hum.
+s It was only when the noise stopped that I noticed it.
+s The deeper one breathes, the more one smells.
+s Of all the senses, smell is the one that remembers best.
+r The smell of rain | Everyone knows it, and for a long time nobody had a word for it: the smell that rises when the first drops fall on dry ground. In 1964 two Australian researchers gave it a name, petrichor, from the Greek word for stone and the word for the liquid that flows in the veins of the gods. A great name for wet dust. Behind it are oils from plants, which gather in stone and soil during the dry weeks, and a substance that is produced by bacteria in the earth. The drops hit the ground, tiny bubbles burst, and the scent is thrown into the air. The human nose, which we like to call weak, notices this substance in almost unbelievably small amounts. Why? Nobody knows for certain. Perhaps, some say, our ancestors followed it, because where it smelled of rain there would soon be something to eat. I like the idea, but I distrust it, as I distrust all explanations that are too beautiful. What I do know is this: when it begins to rain after a hot week, the people in our street open their windows. Nobody has told them to. They stand there, say nothing and breathe in. Then somebody remembers the washing.
+q What does the author find amusing about the name? | It is very solemn for something ordinary | It is impossible to pronounce, It comes from Australia
+q How does the scent get into the air? | Little bubbles burst when drops hit the ground | Plants open their leaves at night, Bacteria rise with the wind
+q Why does the author distrust the story about the ancestors? | It is almost too neat | It was invented by the Greeks, It has been proved wrong
+q What does the end of the text show? | A shared instinct gives way to everyday life | People are afraid of storms, The neighbours do not like each other
+r Seven months without a nose | After an ordinary cold my sense of smell did not come back. One does not notice it at once. I thought the coffee was old, then I thought the cook had changed. It was only when I burnt a pan, standing right beside it, that I understood. People said: better the nose than the eyes. I said so too. But the world had moved behind glass. My flat belonged to a stranger, because it no longer smelled of anything. I ate according to memory and salt. The worst thing was something I hardly dared to tell anyone: my wife, who slept beside me, was only visible. I had not known that for twenty years a part of what I called home had come in through the nose. The doctor recommended training. Twice a day I sniffed at four little bottles, rose, lemon, clove, eucalyptus, and smelled nothing, nothing, nothing and nothing. In the seventh month I was sitting on a bus in the rain. A man got on with a wet dog. It was disgusting. It was the most beautiful thing that had ever happened to me. The man apologised for the animal, and I could not explain to him why I was crying.
+q How did the narrator realise what had happened? | Something burned without being smelled | A doctor discovered it by chance, The coffee tasted of lemon
+q What was hardest for the narrator? | The closeness to a loved person was incomplete | The food had become too salty, The training was expensive
+q What does the sentence about the glass mean? | Everything seemed distant and unreal | The narrator needed new glasses, The narrator never left the flat
+q Why does the narrator cry at the end? | From joy at an unpleasant smell | From anger at the dog's owner, From fear of the animal
+h The wine tasting | So, first we only smell. What do you notice? Wine. Take your time. Close your eyes. Red wine. Go deeper. Think of a forest after the rain. I am thinking of it. And? I am getting wet. Some people find cherry, leather and a hint of tobacco. In the wine? On the nose. I would complain about that. Now take a small sip and let it roll over your tongue. It is sour. We say lively. And it scratches in my throat. We say it has character. My uncle has character too, and nobody pays forty euros for him. What would you say if you had to describe it quite honestly? That it reminds me of something. Now we are getting there! Of what? Of the cellar at my grandmother's. The potatoes, the damp wall, and somewhere an apple that has been forgotten. That is wonderful. May I write that down? For what? For the label. And what do I get for it? A bottle. Then I also smell a bicycle.
+q What does the guest smell at first? | Nothing but the obvious | A forest and leather, A bicycle and tobacco
+q What does the expert do with the guest's criticism? | Gives it a flattering name | Pours a different wine, Asks the guest to leave
+q Why does the guest mention the bicycle at the end? | In the hope of another reward | Because the cellar was full of bicycles, Because the wine tastes of metal
+t Describe a place from your childhood in about 250 words without saying what it looked like. Use only smells, sounds, taste and touch. At the end, let the reader guess which place it is, and say in one sentence what it means to you.
+x experience
+
+unit satire | Satire and comedy
+w The art of mockery | satire; parody; caricature; cabaret; mockery; laughing stock; court jester; comedian; to ridicule; to make a fool of oneself; scathing; cheeky
+w What makes us laugh | absurdity; sense of timing; running gag; slapstick; gallows humour; schadenfreude; to burst out laughing; to keep a straight face; to fall flat; to chuckle; hilarious; grotesque
+w How far may it go? | taboo; limit of good taste; insult; blasphemy; self-irony; hypocrisy; vanity; the powerful; to hold up a mirror to; to cross the line; thin-skinned; irreverent
+s What a stroke of genius to build the bridge beside the river!
+s You could not have chosen a better moment to fall asleep.
+s As if we had nothing better to do!
+s He is not exactly famous for his modesty.
+s Far be it from me to criticise the cook, but the soup is moving.
+s Who would have thought that he could be silent?
+s Thanks to the new rules, nothing works any more.
+s It goes without saying that the minister knew nothing.
+s The speech was so long that the flowers withered.
+s He would sell his own grandmother for a good joke.
+s Not even the dog laughed.
+s The thinner the skin, the louder the outrage.
+s It is precisely because it hurts that we laugh.
+s Satire may do a great deal, but it need not do everything.
+s Nothing is as funny as somebody who wants to be taken seriously.
+s If you have to explain a joke, you had better not tell it.
+r A modest proposal | In 1729 a short text appeared in Dublin without the name of its author. Its tone was that of a sensible man who has thought long about a public problem. Ireland was full of hungry children, he wrote, and nobody knew what to do with them. He had calculated everything and offered a solution that was cheap, simple and useful to all: the poor should sell their children to the rich, as food. Then come recipes, prices and advantages for trade. Not once does the voice falter, and that is exactly what makes it unbearable. The author was Jonathan Swift, dean of a cathedral, and what he meant stood in no line. Only towards the end does he list, as if in passing, what one could do instead: tax the landlords who live abroad, buy local goods, show a little mercy. Of course, he says, nobody should speak to him of such things until there is a hope that somebody will try them. Some readers are said to have been outraged at the wrong thing. That is the risk of this form: it hides its anger so well that one can overlook it. Whoever only sees the cannibal has missed the accountant. Yet it was he who was meant.
+q What makes the text so hard to bear? | Its calm and reasonable tone | Its many insults, Its difficult vocabulary
+q Where does Swift show what he really wants? | In a list that he pretends to reject | In the title, In a letter to the government
+q What does the author mean by the accountant? | People who treat misery as a sum | Swift's business partner, The seller of the book
+q What danger of satire is mentioned? | It can be taken literally | It is quickly forgotten, It makes people hungry
+r The bench | For nine years I wrote the last page of a small newspaper, the one with the invented news. In the spring, when I could think of nothing, I reported that the town was going to charge for sitting on the benches: twenty cents a quarter of an hour, children half price, and those who sighed while sitting down had to pay a comfort supplement. I was rather pleased with the supplement. On Monday thirty-one readers called. On Tuesday somebody had stuck a sign on the bench in front of the church, please have coins ready. On Wednesday the mayor denied everything, and that was a mistake, because until then half the town had not heard of it. On Friday I wrote that it had been a joke. That was believed by nobody. One lady told me kindly that they had obviously put me under pressure. I have often told this story, and people always laugh in the same places. What I usually leave out is how it ended. In the autumn the town council discussed how to save money, and a young man from the finance department stood up. He had once read an interesting idea in the newspaper, he said. He only could not remember where.
+q What did the narrator write about? | An invented fee | A real scandal in the church, A lost purse
+q Why was the mayor's reaction a mistake? | It made the story known | It contained a spelling mistake, It cost the town a lot of money
+q How did people react to the correction? | They thought it had been forced | They were relieved, They asked for their coins back
+q What is the point of the ending? | Reality is catching up with satire | The narrator changes jobs, The young man admires the narrator
+h The legal check | So, I have read your programme for tonight. And? Did you laugh? I am the lawyer. That is not an answer. On page one you call the minister a wet sponge. He is. We could say he reminds you of a sponge. That is weaker. It is cheaper. And the wet? You would have to prove the wet. On page three you claim that he can speak for forty minutes without saying anything. That is a fact. I have the recording. Good, facts are allowed. Page five. What about page five? It says there, here comes the joke about the lawyer. Yes, I still have to write it. What will it say? That depends on how this conversation goes. Are you threatening me? I am working. May I make a suggestion? Please. A lawyer walks into a cabaret and nobody laughs. That is good! Is it? You did not even move your face. I never do. Keep it exactly like that. Can you come on stage at eight? Would I have to sign something? You would write it yourself. Then I would like to point out that the sponge is really rather funny. Off the record.
+q What is the lawyer's concern about the first page? | A comparison could lead to a lawsuit | The jokes are too old, The programme is too short
+q What may be said about the minister without risk? | Something that can be proved | Something that rhymes, Something that everybody thinks
+q What offer does the comedian make? | An appearance in the show | A free ticket, An apology in the newspaper
+t Write a satirical proposal of about 250 words in a serious tone: a solution to an everyday problem in your town that is completely absurd but calculated with great care. Do not betray yourself. Your real criticism should be clear to an attentive reader by the end.
+x irony
+
+unit worth | What things are worth
+w What it would fetch | market value; collector's item; rarity; antique; valuation; auction; bidder; sentimental value; to outbid; to estimate the value; priceless; flawless
+w Rich and poor | luxury; wealth; greed; stinginess; envy; status symbol; abundance; to squander; to show off; to live beyond one's means; filthy rich; penniless
+w What really counts | speculative bubble; hype; scarcity; supply and demand; barter; contentment; peace of mind; esteem; to cherish; to take for granted; immaterial; overrated
+s The painting is worth far more than we paid for it.
+s It was not worth the effort.
+s She would not part with the ring at any price.
+s Money is of no use to him on the island.
+s It cost him his good name.
+s He knows the price of everything and the value of nothing.
+s The clock is anything but cheap.
+s That is the least of my worries.
+s However much he earned, it was never enough.
+s No matter how rich you are, nobody will sell you an hour.
+s For all his wealth, he was a lonely man.
+s Be it gold or bread, somebody has to want it.
+s Poor as they were, they shared everything.
+s He bought it not although, but because it was expensive.
+s What costs nothing is seldom cherished.
+s All the money in the world would not have helped.
+r The flower that ruined a country | The story is too good not to be told. In Holland in the 1630s, it goes, everyone went mad about tulips. Chimney sweeps and maids sold house and tools for a single bulb, a sailor ate one by mistake because he took it for an onion, and when the prices collapsed in February 1637, the whole country lay in ruins and desperate people threw themselves into the canals. Since then the tulip has been called up whenever something is becoming too expensive too quickly. But when historians went into the archives, they found surprisingly little of this. High prices there were, and for the rarest bulbs people did promise as much as a house cost. The buyers, however, were mostly wealthy merchants who knew each other, much was never paid, and of a ruined country there is no trace. The drowned are missing too. Many of the wildest scenes come from pamphlets in which preachers made fun of greed, and from a Scottish bestseller two hundred years later. So the bubble really existed, but the biggest one was the story itself: passed on from hand to hand, more valuable with each buyer, and never checked. One could learn something from tulips after all.
+q What is said to have happened to the sailor? | He mistook a bulb for food | He bought a house with tulips, He drowned in a canal
+q What did historians find? | The damage was much smaller than the legend says | There had never been any tulips, The merchants had burnt the archives
+q Where do many dramatic scenes come from? | From writings that mocked greed | From letters by chimney sweeps, From official court files
+q What does the author call the biggest bubble? | The legend that nobody examined | The price of houses, The number of books about flowers
+r An hour is an hour | In our village there is a bank without money. Its currency is the hour. Whoever mows somebody's lawn for an hour gets an hour written down and can exchange it, for a haircut, a translation or a cake. The rule that everyone stumbles over at first is this: every hour counts the same. When the scheme was founded, the lawyer asked, quite politely, whether an hour of his was really worth as much as an hour of mowing. The retired gardener who keeps the books looked at him for a while. Does yours last longer? she asked. He stayed. I have been a member for six years, and I have noticed something strange. People do not give what they can do best. The lawyer does not advise anyone; he repairs bicycles, badly and with shining eyes. The dentist reads aloud. And nearly all of us have too many hours in our account. Giving is easy, but to ask for something one has to need it, and that costs more than one thinks. Old Mr Hansen had saved up two hundred and twelve hours when he died. In his will he left them to the village. Nobody has touched them. We say that we are keeping them for bad times. I think we simply like being rich.
+q What do newcomers find hard to accept? | All work is valued equally | One has to pay a fee, One may not choose the work
+q What does the gardener's question mean? | Nobody's time is more than time | The lawyer works too slowly, The lawyer should leave
+q What does the narrator observe about the members? | They find it hard to ask for help | They cheat with the hours, They avoid the dentist
+q Why does the narrator think the hours are left untouched? | The village enjoys having them | They have lost their value, The family has claimed them
+h The valuation | Next, please. What have you brought us? A chair. I can see that. It has been in the family since 1780. Who says so? My mother. And who told her? The man who sold it to her. Would you turn it round for me? Careful! Nobody has been allowed to sit on it for forty years. Not even at Christmas. It is a lovely piece. I knew it. The carving, the proportions, the feet. What would you say? And this little screw here is from about 1960. That is impossible. It says made in Denmark underneath. Where? Under the label with the royal arms. And the arms? Come from a brand of biscuits. So what is it worth? Honestly? As an antique, nothing. As a chair, thirty euros. My mother never sat on it. My father ate standing up at parties. I am sorry. May I? Of course, it is your chair. Oh. What is it? It is extraordinarily comfortable. Would you like me to write you a certificate? No, thank you. I am just going to sit here for a while.
+q How was the chair treated in the family? | Nobody was allowed to use it | It was lent to the neighbours, It was kept in a cellar
+q How does the expert recognise the true age? | By details of how it was made | By the smell of the wood, By a letter from the mother
+q What does the owner discover at the end? | The chair is good for sitting | The biscuits were expensive, The certificate was genuine
+t A rich friend wants to give every child in the family a large sum of money at the age of eighteen, with no conditions. You have been asked for your opinion. Write a letter of about 250 words in which you weigh up what money can and cannot do, and give clear advice.
+x debate
+
+unit craft | The master's hand
+w In the workshop | workshop; workbench; anvil; chisel; hammer; varnish; sawdust; to carve; to sand; to forge; sturdy; handmade
+w Learning a craft | apprentice; master craftsman; guild; trade secret; knack; dexterity; trial and error; to look over someone's shoulder; to perfect; to botch; clumsy; skilful
+w Made and mended | potter; clay; loom; needle; seam; crack; patina; restorer; to mend; to glue; meticulous; irreparable
+s One learns to carve by carving.
+s She had her violin repaired by an old master.
+s He let the apprentice make the mistake himself.
+s The wood must dry for ten years before it is used.
+s Instead of explaining it, he showed it.
+s The knife wants to be held like a bird.
+s Hardly had I put down the hammer when he shook his head.
+s It takes years until the hand no longer asks the head.
+s Nobody notices a good chair.
+s Measure twice, cut once.
+s The bowl is beautiful not despite the crack, but because of it.
+s He works so precisely that no glue is needed.
+s What the eye does not see, the finger feels.
+s It is not the tool that matters, but the hand that guides it.
+s The older the wood, the better the sound.
+s If a thing is worth doing, it is worth doing slowly.
+r Violins in the dark | Old Italian violins cost millions, and those who play them speak of a sound that nobody can build today. The varnish has been examined for it, the wood, the weather of the seventeenth century. In 2010 a few researchers tried something simpler. They invited twenty-one experienced violinists to a hotel room in Indianapolis, turned the light down, put dark glasses on them and handed them six instruments: three new ones, and three old ones, among them two by Stradivari. The scent of the old wood was covered with a drop of perfume. Then the musicians were allowed to play and to choose. Most of them would have liked to take a new violin home, and the least popular of all was a Stradivari. When asked which were the old ones, most could not say. The outcry was great. The room was too small, said some; one had to live with such an instrument, said others, for years. Later tests in concert halls came to similar results. Does this prove that the old masters are overrated? One could also read it the other way round. In workshops in which hardly anyone is interested, people are building violins today that can stand beside a Stradivari in the dark. They only have the bad luck of still being alive.
+q Why did the musicians wear dark glasses? | They were not to see which violin they held | The light in the hall was too bright, They wanted to remain unknown
+q What was the result of the test? | New instruments were mostly preferred | The old violins won clearly, All violins sounded the same
+q What objection was raised? | The conditions were not suitable | The musicians had been paid, The violins were forgeries
+q What does the last sentence suggest? | Fame often comes only after death | Violin makers live dangerously, New violins do not last long
+r The first year | In the first year I swept. I had expected to build clocks; that was what the contract said. Mr Aebi gave me a broom and said that I should look for what did not belong there. I found sawdust, screws, once a gold wheel no bigger than a lentil. He took it, nodded, and dropped it on the floor again when he thought I was not looking. In the second year I was allowed to file. A cube of brass, all sides equal. I filed for three weeks and showed it to him. He laid it on the glass plate, held it against the light, and gave it back without a word. I made eleven cubes. The eleventh he put in his pocket, and I thought, now it is coming. Tomorrow a new one, he said. I hated him, I should say that. I hated his slippers and the way he drank his tea. It was only years later, in my own workshop, that a customer asked me how I had found the fault so quickly. I had not looked for it. I had seen what did not belong there. When Mr Aebi died, his daughter sent me a small box. Inside it lay a cube of brass. I held it against the light. One side was crooked.
+q What was the purpose of the sweeping? | To train the eye | To save the cost of a cleaner, To punish the apprentice
+q Why did Mr Aebi drop the little wheel? | He wanted to test whether it would be found | His hands were trembling, It was worthless to him
+q How does the narrator speak about his feelings at the time? | With honest dislike | With pure admiration, With complete indifference
+q What does the discovery at the end show? | The narrator now sees more sharply than before | The daughter sent the wrong box, The master had made the cube himself
+h The table | Good morning. I need a table. Then you are in the right place. How big? For six people. And by when? By Friday. By Friday of what year? This year. This week, actually. My parents-in-law are coming. Come with me. Do you see that board there? The oak? It has been lying there since 2009. What is wrong with it? Nothing. It is not ready yet. How do you know? I ask it now and then. And what does it say? Today it said, not by Friday. The furniture shop has one for ninety-nine euros. It is a good table. You are supposed to talk me out of it! Why? It has four legs and will be there on Friday. And yours? Mine will be there when your grandchildren draw on it. I do not have any children. It is not in a hurry. What would it cost? Sit down first. What is that you have in your hand? A pencil. Show me how you write. Why? The table has to know who is leaning on it. All right. Then I will buy the other one for Friday. Very sensible. And for this one? Come back in spring, with your elbows.
+q What problem does the customer have? | The table is needed very soon | The old table is broken, The oak is too expensive
+q How does the joiner speak about the cheap table? | Surprisingly fairly | With contempt, With envy
+q What solution do they find? | A simple table now and a good one later | A table without legs, A discount for both tables
+t Describe a skill that you have learned with your hands, or that you have watched someone practise, in about 250 words. Show the mistakes, the patience and the moment when it suddenly worked. Say what machines can take over from it and what they cannot.
+x interview

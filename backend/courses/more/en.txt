@@ -1230,3 +1230,95 @@ s far | long, much | With the limit of what one knows: as far as.
 s if | when, though | It was perhaps not so: as if.
 s Whether | Unless, Weather | Yes or no, at the front: whether.
 s must | should, can | A confident guess about the past: must have been.
+
+u senses
+w scent/scents; stench; aroma/aromas; aftertaste; palate/palates; nostril/nostrils; to sniff; to savour; musty; pungent; sweetish; mild
+w rustling; echo/echoes; buzzing; crackling; whistling; eardrum/eardrums; to prick up one's ears; to drown out; shrill; muffled; audible; deafening
+w fingertip/fingertips; goose bumps; skin; glimpse/glimpses; silhouette/silhouettes; to stroke; to squint; to feel one's way; rough; smooth; dazzling; blurred
+g Comparing what has no name | Smell of, taste of, sound like and feel as … as compare what has no name. As though leaves it open, less … than weighs two impressions, and something bitter names a hint.
+s of | after, like | With what it smells of: smells of rain.
+s that | than, what | The pair is so … that.
+s like | as, alike | Before a thing: like gravel.
+s than | then, as | The pair is less … than.
+s as | like, than | The pair is as … as.
+s though | through, however | As if: as though.
+s bitter | bitterly, bitterness | What it is like, after something: something bitter.
+s fail | miss, lack | The words are not there: words fail me.
+g Perceiving | Hear somebody climb takes in the whole action. Barely and hardly mark the edge of what can be perceived. Without noticing, it was only when … that and the … the round it off.
+s climb | climbs, climbed | After hear somebody, the plain form: climb.
+s tremble | trembled, trembles | After feel something, the plain form: tremble.
+s barely | bare, badly | Only just: barely.
+s hardly | hard, harshly | Almost not: hardly.
+s noticing | notice, noticed | After without: noticing.
+s stopped | stop, stops | It was over then: stopped.
+s deeper | deep, deepest | The pair is the deeper … the more.
+s Of | From, By | Out of the whole group: of all.
+
+u satire
+w satire/satires; parody/parodies; caricature/caricatures; cabaret/cabarets; mockery; laughing stock; court jester/court jesters; comedian/comedians; to ridicule; to make a fool of oneself; scathing; cheeky
+w absurdity/absurdities; sense of timing; running gag/running gags; slapstick; gallows humour; schadenfreude; to burst out laughing; to keep a straight face; to fall flat; to chuckle; hilarious; grotesque
+w taboo/taboos; limit of good taste/limits of good taste; insult/insults; blasphemy; self-irony; hypocrisy; vanity; the powerful; to hold up a mirror to; to cross the line; thin-skinned; irreverent
+g Saying the opposite | Praise turns into blame: what a stroke of genius. As if, not exactly and far be it from me do the work, and thanks to stands before what nobody is thankful for.
+s What | How, Which | Before a and a thing: what a.
+s chosen | chose, choose | The third form after could not have: chosen.
+s if | when, though | As though: as if.
+s exactly | exact, precise | Politely, not at all: not exactly.
+s be | is, being | A fixed old wish: far be it from me.
+s thought | think, thinking | The third form after would have: thought.
+s Thanks | Thank, Grateful | Because of, said with a smile: thanks to.
+s goes | runs, comes | Nobody need say it: it goes without saying.
+g Exaggeration | So … that stretches a thing until it breaks. Not even goes one step beyond the expected. It is precisely because turns the reason round, and had better not ends in a rule.
+s so | such, very | Before a word like long: so … that.
+s own | self, owned | Nobody else's: his own.
+s even | ever, also | One step beyond the expected: not even.
+s thinner | thin, thinnest | The pair is the thinner … the louder.
+s because | despite, although | It names the reason: because.
+s need | needs, needed | Without to and without s: it need not.
+s taken | took, take | To be, and the third form: taken seriously.
+s better | rather, best | It would be wiser: you had better not.
+
+u worth
+w market value; collector's item/collector's items; rarity/rarities; antique/antiques; valuation/valuations; auction/auctions; bidder/bidders; sentimental value; to outbid; to estimate the value; priceless; flawless
+w luxury/luxuries; wealth; greed; stinginess; envy; status symbol/status symbols; abundance; to squander; to show off; to live beyond one's means; filthy rich; penniless
+w speculative bubble/speculative bubbles; hype; scarcity; supply and demand; barter; contentment; peace of mind; esteem; to cherish; to take for granted; immaterial; overrated
+g What it is worth | Worth stands before a price or an effort. Not … at any price refuses, and anything but turns a word into its opposite. Cost him names the loss.
+s worth | worthy, value | It equals that much: is worth.
+s effort | affair, effect | The work one puts in: worth the effort.
+s any | some, no | With not, none of them: not at any price.
+s use | useful, using | It does not help him: of no use.
+s cost | costs, costed | The past is the same as the plain form: cost him.
+s value | price, valuable | Not the price but what it is worth: value.
+s anything | something, nothing | Not cheap at all: anything but cheap.
+s least | less, last | The smallest of all: the least of.
+g However much | However much and no matter how give way and then hold on; so do for all his wealth and poor as they were. Be it … or leaves the choice open. Not although, but because corrects the reason.
+s However | Whatever, Although | Before much: however much.
+s matter | mind, way | It changes nothing: no matter how.
+s all | every, much | In spite of it: for all his wealth.
+s Be | Is, Being | Whether it is one or the other: be it … or.
+s as | so, than | Although they were poor: poor as they were.
+s because | despite, therefore | It names the reason: because.
+s seldom | rare, always | Not often: seldom.
+s would | will, had | Not real, in the past: would not have helped.
+
+u craft
+w workshop/workshops; workbench/workbenches; anvil/anvils; chisel/chisels; hammer/hammers; varnish/varnishes; sawdust; to carve; to sand; to forge; sturdy; handmade
+w apprentice/apprentices; master craftsman/master craftsmen; guild/guilds; trade secret/trade secrets; knack; dexterity; trial and error; to look over someone's shoulder; to perfect; to botch; clumsy; skilful
+w potter/potters; clay; loom/looms; needle/needles; seam/seams; crack/cracks; patina; restorer/restorers; to mend; to glue; meticulous; irreparable
+g Doing and having done | Had her violin repaired means that somebody else did it, let him make that nobody stopped him. By carving names the way, instead of the way not taken. Hardly had I opens a scene.
+s carving | carve, carved | After by, the way it is done: by carving.
+s repaired | repair, repairing | Somebody else did it: had it repaired.
+s make | making, made | After let somebody, the plain form: make.
+s before | ago, until | Earlier than: before it is used.
+s Instead | Despite, Rather | Not the one but the other: instead of.
+s held | hold, holding | To be, and the third form: to be held.
+s Hardly | Hard, Nearly | Turned round at the front: hardly had I.
+s until | since, by | Up to that moment: until.
+g The language of precision | A trade speaks in short rules: measure twice, cut once. Not despite … but because of corrects a reason. What the eye does not see names what is missed. The … the ties two halves.
+s notices | notice, noticing | After nobody, with s: notices.
+s Measure | Measures, Measuring | A rule, an order: measure.
+s because | instead, although | It names the reason: because of.
+s that | than, what | The pair is so … that.
+s What | That, Which | The thing which: what.
+s guides | guide, guiding | It follows hand: the hand that guides.
+s older | old, oldest | The pair is the older … the better.
+s doing | do, done | After worth: worth doing.
