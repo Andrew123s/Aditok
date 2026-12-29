@@ -25,6 +25,9 @@ jobs:
       - run: ./windows/check.ps1
         shell: pwsh
         timeout-minutes: 10
+        env:
+          # Two learners who exist for a moment call each other through the real service.
+          ADITOK_TRY_CALL: ${{ github.event_name == 'workflow_dispatch' && vars.SYNC_URL != '' && '1' || '' }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
