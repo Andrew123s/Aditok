@@ -1060,3 +1060,81 @@ s refrain | restrain, prevent | Not to do something: refrain from plus -ing.
 s enter | enters, entering | An order: is to plus the plain verb.
 s kind | kindly, nice | A very polite request: so kind as to.
 s need | must, needed | It is not necessary: there is no need to.
+
+u register
+w undertone/undertones; insinuation/insinuations; backhanded compliment/backhanded compliments; term of abuse/terms of abuse; slang expression/slang expressions; politeness formula/politeness formulas; to mock; to snub; to beat about the bush; to strike the wrong note; presumptuous; deadpan
+w manner of speaking/manners of speaking; jargon; empty phrase/empty phrases; turn of phrase/turns of phrase; lapse of taste/lapses of taste; tact; to address someone formally; to adapt one's tone; to soften; to call a spade a spade; stilted; vulgar
+g Polite, or poisonous | Would, might and was wondering make a request bow. Might have reproaches: you might have told me. As if rejects an idea. Not exactly makes an understatement, and let us just say hides more than it says.
+s Would | Will, Did | A request that bows, or bites: would it be.
+s wondering | wondered, wonder | Politer than I want to ask: I was wondering.
+s told | tell, telling | After might have, the third form: told.
+s last | least, latest | The one who would never do it: the last to.
+s exactly | exact, hardly | An understatement: not exactly.
+s say | says, saying | After let us, the plain verb: say.
+s if | though, when | It rejects the idea: as if.
+s kindly | kind, kindness | An order dressed as a wish: if you would kindly.
+
+u rhetoric
+w chain of reasoning/chains of reasoning; counterexample/counterexamples; sweeping statement/sweeping statements; rhetorical question/rhetorical questions; catchword/catchwords; closing line/closing lines; to substantiate; to back down; to win someone round; to talk past each other; conclusive; far-fetched
+w demagogue/demagogues; scapegoat/scapegoats; pretext/pretexts; red herring/red herrings; platitude/platitudes; double standard/double standards; to lay it on thick; to distort; to lull into a false sense of security; to turn the tables; polemical; disarming
+g Weight in the right place | It is not … that is … but, and what we need is, put the weight on one word. Some … I sets people against each other. Suppose opens a thought experiment. Admittedly goes with but, and let nobody warns.
+s but | and, or | Not this but that: it is not … but.
+s What | That, Which | It holds back the main word: what we need is.
+s call | say, tell | To give it a name: call it.
+s delivered | deliver, delivering | The same past form as promised: delivered.
+s Suppose | Supposed, Supporting | Let us imagine: suppose.
+s Admittedly | Admitted, Actually | It grants a point before but: admittedly.
+s twice | two, second | Two times: twice.
+s nobody | somebody, anybody | No one at all: let nobody say.
+
+u law
+w public prosecutor/public prosecutors; defence lawyer/defence lawyers; jury/juries; indictment/indictments; perjury; alibi/alibis; acquittal/acquittals; extenuating circumstances; to plead guilty; to take the oath; to appeal against a judgment; circumstantial
+w loophole/loopholes; presumption of innocence; statute of limitations/statutes of limitations; negligence; intent; civil disobedience; proportionality; moral courage; to infringe; to condone; to turn a blind eye; unlawful
+g The style of the statute | Legal English orders with shall. Any person who opens a rule, and insofar as sets a limit. Should at the front means if. Notwithstanding may follow its noun, and subject to builds a condition.
+s shall | will, should | An order in a statute: shall.
+s who | which, whom | About a person, as the subject: who.
+s insofar | inside, although | To the extent that: insofar as.
+s Should | Would, Shall | If, at the front of the sentence: should.
+s notwithstanding | nevertheless, although | In spite of, here after the noun: notwithstanding.
+s charged | accused, blamed | With with, the word is charged.
+s whoever | whomever, whatever | Any person who: whoever.
+s Subject | Object, Subjected | It depends on that: subject to.
+
+u literature
+w protagonist/protagonists; stream of consciousness; plot twist/plot twists; foreshadowing; recurring image/recurring images; symbol/symbols; verse/verses; rhyme/rhymes; to narrate; to allude to; to embellish; enigmatic
+w dusk; shimmer; murmur/murmurs; longing/longings; transience; solitude; to linger; to whisper; to wither; to haunt; desolate; tender
+g Order as music | Literary English moves never, slowly or gone to the front, and the verb may follow at once: never had the garden seemed so silent. As though paints a comparison. Unspoken thoughts stand without she wondered.
+s had | has, was | After never at the front, the verb comes first: never had.
+s though | through, thought | It paints a comparison: as though.
+s came | comes, come | If he came, only imagined: the past form.
+s Gone | Went, Going | They are over: gone were the days.
+s said | told, spoke | It had not put it into words: had not said.
+s drank | drunk, drinks | The story tense of drink: drank.
+s cut | cutted, cutting | The third form of cut does not change.
+s Whether | Weather, Either | This or that, nobody knows: whether … or.
+
+u science
+w conjecture/conjectures; paradigm/paradigms; school of thought/schools of thought; trial run/trial runs; random sample/random samples; statistical outlier/statistical outliers; cause and effect; flash of insight/flashes of insight; to disprove; to measure precisely; to put to the test; reproducible
+w gap in knowledge/gaps in knowledge; pseudoscience/pseudosciences; confirmation bias; chain of evidence/chains of evidence; paradox/paradoxes; approximation/approximations; to err; to jump to conclusions; to question; to leave open; negligible; preliminary
+g Careful conclusions | Science limits what it claims: if there is one, unless, need not. Suggest is weaker than prove. So complex is and little did they put the weight first and turn the verb round. It remains to be seen leaves the end open.
+s need | must, needs | It is not necessary that they do: need not.
+s Unless | Until, Except | If it cannot: unless.
+s if | whether, as | It may not even exist: if there is one.
+s So | Such, Too | At the front, before the adjective: so complex is.
+s Little | Few, Less | Hardly at all, at the front: little did they.
+s suggest | suggests, prove | Data stands with a plural here, and it is only a hint: suggest.
+s Contrary | Opposite, Against | It was not as assumed: contrary to.
+s seen | saw, see | Passive, after to be: seen.
+
+u wisdom
+w words of wisdom; folklore; superstition/superstitions; rite/rites; myth/myths; oral tradition/oral traditions; nursery rhyme/nursery rhymes; ancestors; to commemorate; to fall into oblivion; sacred; age-old
+w cultural heritage; sense of belonging; cliché/clichés; hospitality; melting pot/melting pots; integration; foreignness; uprooted person/uprooted people; to assimilate; to feel at home; cosmopolitan; peculiar
+g Built to be remembered | Proverbs use the plain present, true for all time, and balance two halves: speech is silver, silence is golden. Old order lives on in all that glitters is not gold. Where … there builds a pair.
+s Whoever | Whatever, Whomever | Any person who: whoever.
+s fall | fell, falls | After does not, the plain verb: fall.
+s worth | worthy, cost | It has the value of: worth.
+s so | such, too | The pair is as … so.
+s glitters | glitter, glittering | All that takes the he form: glitters.
+s there | then, their | The pair is where … there.
+s Many | Much, Lots | Hands can be counted: many.
+s golden | gold-plated, goldenly | Like gold: golden.

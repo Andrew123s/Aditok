@@ -1871,3 +1871,161 @@ q Who turns out to be responsible? | One of the two speakers | The head office, 
 q How did the drill go? | Everybody was much too slow | It broke a record, It had to be stopped
 t After a flood, your town is arguing about whether the houses by the river should be rebuilt in the same place. Write a comment of about 200 words for the local website. Describe the situation of those affected, weigh safety against home, and make a proposal that takes effect before the next flood.
 x council
+
+level C2
+
+unit register | Register and tone
+w Between the lines | undertone; insinuation; backhanded compliment; term of abuse; slang expression; politeness formula; to mock; to snub; to beat about the bush; to strike the wrong note; presumptuous; deadpan
+w Choosing the level | manner of speaking; jargon; empty phrase; turn of phrase; lapse of taste; tact; to address someone formally; to adapt one's tone; to soften; to call a spade a spade; stilted; vulgar
+s Would it be too much to ask for a clean glass?
+s I was wondering whether you might have a moment.
+s You might have told me that earlier.
+s I would be the last to complain, but it is raining in.
+s That was not exactly a masterpiece.
+s Let us just say that the evening was memorable.
+s As if I had nothing better to do!
+s If you would kindly take your feet off the table.
+r Four ways of saying no | A publisher in the old days, so the story goes, had four letters for unwanted manuscripts. The first said that the book was good, but that the times were bad. The second said that the times were good, but that the programme was full. The third praised the paper. The fourth, reserved for poets who had written more than ten times, declared that after reading this work it would be impossible ever to print anything lesser, and that one was therefore obliged, with trembling hands, to send it back. All four meant the same, and every recipient understood them; and yet hardly anyone would have preferred the bare word no. Why? A refusal hits twice: once in the matter, once in the person. Politeness cannot spare us the first blow, but it can take the force out of the second. The time that someone has spent on a detour is itself a message. It says: you were worth it to me. That is why the automatic reply hurts so much, which thanks us for our interest, wishes us every success, and has been written by nobody. It has all the words of the old letters. What it lacks is the trembling hands, even if they were invented.
+q How did the four letters differ? | In the excuse, not in the meaning | In the decision, In the language
+q What does politeness achieve, according to the text? | It protects the person, not the hope | It changes the decision, It saves time
+q Why is the detour a message? | It shows that someone took trouble | It confuses the reader, It hides a mistake
+q What does the author object to in automatic replies? | Nobody stands behind the words | They are too short, They are impolite
+r Speaking to the king | My father was a waiter in a hotel where ministers stayed, and he spoke five languages, all of them German. There was the one for guests, in which nothing was ever finished, only not available any longer. There was the one for the kitchen, which consisted of nouns and curses. With the manager he used sentences without an I. With us at home he hardly spoke at all, because, he said, his mouth had closing time. And then there was the fifth. I heard it only once. A guest, a man with a famous name, had snapped his fingers at a young waitress until she was in tears. My father went to the table, bowed a little deeper than usual, and said: May I bring the gentleman his coat? It is not cold, said the guest. No, said my father, but it is late. It was a quarter past seven. There was not one word in it for which he could have been dismissed. The man left. For years I thought that courage was loud. Today, when I am about to shout, I look for the sentence with the coat in it. I seldom find it in time.
+q What are the five languages? | Five ways of speaking for five situations | Foreign languages, Dialects of the guests
+q What did the question about the coat really mean? | You are to leave | It is getting cold, The bill is ready
+q Why could the father not be dismissed for it? | Every word was perfectly polite | Nobody had heard him, The manager agreed
+q What did the narrator learn? | Courage can be quiet | Shouting helps, Guests are always right
+h The flat upstairs | Good evening. I live below you. How nice! I have been meaning to introduce myself. That would hardly have been necessary, I have come to know you quite well. Oh? You get up at six. You have a dog, or a horse. You are learning the drums. The trumpet, too. I had assumed that was the horse. Is it too loud? I would not say loud. I would say comprehensive. You could have said something. I am saying something. I mean plainly. Very well: it is unbearable. Thank you. Now I know where I stand. You are not offended? On the contrary. The last tenant below wrote me letters for three years. In what tone? So polite that I thought he was a fan.
+q What does the neighbour mean by comprehensive? | The noise is everywhere | The music is varied, The flat is large
+q Why does she thank him? | He finally speaks plainly | He praises her playing, He will move out
+q What had gone wrong with the former tenant? | His politeness hid the complaint | He had never written, He had been rude
+
+unit rhetoric | Rhetoric and persuasion
+w Building a case | chain of reasoning; counterexample; sweeping statement; rhetorical question; catchword; closing line; to substantiate; to back down; to win someone round; to talk past each other; conclusive; far-fetched
+w Tricks and traps | demagogue; scapegoat; pretext; red herring; platitude; double standard; to lay it on thick; to distort; to lull into a false sense of security; to turn the tables; polemical; disarming
+s It is not the question that is dangerous but the answer.
+s What we need is courage, not committees.
+s Some call it caution; I call it fear.
+s They promised much, they delivered little, they regretted nothing.
+s Suppose for a moment that he is right.
+s Admittedly it is expensive, but what does it cost to do nothing?
+s You can fool the voters once, but not twice.
+s Let nobody say afterwards that we were not warned.
+r The rule of three | Why do three things sound true? Whoever lists one reason seems poor, whoever lists two seems undecided, and from four on the audience begins to count. Three, however, has a beginning, a middle and an end; it closes like a door. Advertisers know it, preachers have always known it, and children demand it of every fairy tale. Researchers in America once let volunteers read descriptions of a shampoo that praised it with one, two, three, four, five or six claims. With each claim up to the third, the impression improved. With the fourth it tipped over: now the readers noticed that someone wanted something from them. The finding holds, it should be added, only where people know that they are being persuaded. That is a comfort and a warning at once. A comfort, because we are evidently not as defenceless as we fear: the ear has an alarm that goes off at four. A warning, because everything below it passes unnoticed. The next time a sentence strikes you as beautiful, balanced and obvious, it is worth taking it apart. Perhaps all three words are true. Perhaps the third was only there for the music.
+q What happened with the fourth claim? | People became suspicious | People forgot the first, People bought more
+q When does the finding hold? | When readers know they are being persuaded | Always, Only for shampoo
+q Why is it also a warning? | Three claims do not set off the alarm | Four claims are forbidden, Beauty is false
+q What does the author do in beautiful, balanced and obvious? | Uses the very trick described | Quotes the study, Contradicts the study
+r The empty chair | In our debating club there was a rule that nobody liked: before you were allowed to answer, you had to repeat your opponent's argument until the opponent said, yes, that is what I mean. It cost time. In the first weeks we hardly got beyond the second speaker. The hall was half empty, and a member of the board suggested abolishing the rule in favour of a stopwatch. The old chairwoman said she would agree at once, provided he first repeated why she had introduced it. He tried. You want us to be polite, he said. No. You want to slow us down. No. It took him six attempts. In the end he said, slowly: you believe that we do not lose because the others are stronger, but because we fight someone who is not there. Yes, said the chairwoman, that is what I mean. The rule stayed. I have since sat in many meetings, in offices, in families, once in a parliament, and I have acquired the habit of looking for the empty chair, the one on which the opponent sits whom everyone is refuting and whom nobody has invited. It is almost always there. It is usually losing.
+q What did the rule demand? | Repeating the other side correctly | Speaking briefly, Voting on every point
+q How did the chairwoman win the argument? | She made him follow the rule | She used her power, She let the members vote
+q Who sits on the empty chair? | An opponent people have invented | A member who is ill, The chairwoman
+q Why is it usually losing? | It cannot defend itself | It has weak arguments, It speaks too softly
+h Selling an umbrella | How much is this umbrella? Before we talk about money, may I ask what you do when it rains? I get wet. And how does that feel? Wet. Exactly. This umbrella is not an umbrella. What is it? A decision. How much is the decision? Nine out of ten customers never regret it. And the tenth? Has not been found. In the rain? You are making fun of me. I only want to know the price. Let me put it differently: what is your health worth to you? More than nineteen euros. It costs twenty-nine. Then we have found the limit. For you, today only, nineteen. Why today? Because tomorrow the sun will shine. That is the first argument that has convinced me. So you will take it? No. I will wait until tomorrow.
+q What does the salesman avoid for a long time? | Naming the price | Showing the umbrella, Greeting the customer
+q Which trick is a decision an example of? | Making a thing bigger with a grand word | Giving a proof, Admitting a weakness
+q What finally convinces the customer? | The honest remark about the weather | The low price, The nine satisfied customers
+
+unit law | Law and ethics
+w In court | public prosecutor; defence lawyer; jury; indictment; perjury; alibi; acquittal; extenuating circumstances; to plead guilty; to take the oath; to appeal against a judgment; circumstantial
+w Right and wrong | loophole; presumption of innocence; statute of limitations; negligence; intent; civil disobedience; proportionality; moral courage; to infringe; to condone; to turn a blind eye; unlawful
+s The court shall decide within thirty days.
+s Any person who finds a lost item must hand it in.
+s The contract is void insofar as it violates the law.
+s Should the tenant fail to pay, the contract may be terminated.
+s The evidence notwithstanding, the jury acquitted her.
+s He was charged with theft and sentenced to community service.
+s The burden of proof lies with whoever makes the claim.
+s Subject to approval, the building may be demolished.
+r The case of the speluncean soup | Every year Professor Adler began her lecture with the same case. A cook in a mountain hut is cut off by snow with nine guests. The owner has forbidden him, in writing, to touch the reserves in the cellar. On the third day he breaks the lock and cooks soup. In spring the owner sues him for the value of the door, the potatoes and one very old bottle of wine. Is he right? The first row always answers that necessity knows no law. The second row objects that this sentence has been popular with tyrants. Then somebody asks about the wine. This was the moment the professor had been waiting for. The door, she said, is easy, and so are the potatoes; your feelings have decided those cases before you opened a book. But the wine is a real question. Did anyone need it? Was somebody freezing, or was somebody celebrating? Where exactly does the emergency end and the party begin? That line, ladies and gentlemen, is what you will be paid for. It is not found in the heart, and it is found in no statute either. It has to be drawn, by a person, with a name, who can be asked for reasons the next morning.
+q Why does the professor consider the door and potatoes easy? | Everyone already feels the answer | The owner forgave them, They were cheap
+q What objection does the second row raise? | Necessity can serve as an excuse for abuse | The cook was paid, The hut was not locked
+q Why is the wine the real question? | It is unclear whether it was needed | It was stolen by a guest, It was worth the most
+q What does the professor expect of a judge? | Drawing a line and justifying it | Following the heart, Quoting the statute
+r A signature | My grandmother worked in the registry office of a small town, in years when it was dangerous to be born to the wrong parents. On her desk lay the forms, and on the forms was a line for the grandparents. She told us about it only when she was over ninety, and she did not tell it as a heroic story. I made mistakes, she said. That was all. A digit here, a name misspelt, a file that slipped behind the cupboard. She had been known until then as the most accurate clerk in the building, and that was precisely what protected her: nobody looks for a crime in an accurate person's mistakes. How many were there, we wanted to know. She did not know. You must understand, she said, that I also filled in the others correctly. That sentence has stayed with me longer than the first. We had wanted to give her a medal; she handed us back a sum that did not come out even. The law of that time was on the side of the forms. Later laws were on her side. She herself, it seems to me, trusted neither, and counted until the end the forms on which there had been no mistake.
+q What were her mistakes in truth? | A way of saving people | A sign of old age, A lack of training
+q Why did nobody suspect her? | She was known for being exact | She was the manager, She had no access
+q Which sentence stayed with the narrator? | That she had also filled in others correctly | That she was over ninety, That she made mistakes
+q How did she see herself? | As someone who had not done enough | As a heroine, As a victim of the law
+h The parking ticket | You have parked in front of a fire hydrant. There is no hydrant here. Under your car, sir. Nobody can see it there. That is precisely the problem. Had I seen it, I would not have parked here. Ignorance is no excuse. So I am to be punished for a thing I could not know? For a thing you could have asked. Whom? The sign. The sign is behind the tree. The tree is municipal property. Then the municipality is hiding its own sign! You are free to lodge an objection. Where? At the town hall. And where do I park there? I could not say, sir. In front of the town hall there are three hydrants. How do you know? My car was towed away from there this morning.
+q What is the driver's defence? | He could not have known | It is not his car, He was only stopping briefly
+q Who has hidden the sign, according to the driver? | The town itself | A neighbour, The fire brigade
+q What is the final twist? | The officer has made the same mistake | The fine is cancelled, The hydrant is fake
+
+unit literature | Literary language
+w How a story is made | protagonist; stream of consciousness; plot twist; foreshadowing; recurring image; symbol; verse; rhyme; to narrate; to allude to; to embellish; enigmatic
+w Light and shadow | dusk; shimmer; murmur; longing; transience; solitude; to linger; to whisper; to wither; to haunt; desolate; tender
+s Never had the garden seemed so silent to her.
+s Slowly, as though it hurt, the door opened.
+s What would she say to him, if he came tomorrow?
+s Gone were the days when anyone knocked.
+s The wind told the trees what the letter had not said.
+s He laughed, he drank, he paid, he was alone.
+s It was a silence that one could have cut into slices.
+s Whether it was the light or the hour, nobody recognised him.
+r Two beginnings | Beginning one. The train arrived at 6.14. A woman got out. She was carrying a suitcase and a cage. In the cage there was no bird. She asked the stationmaster the way to the lake, and he told her. Beginning two. Long before the train had come to a halt, the stationmaster knew that somebody would get out who should not get out here; the rails had been humming differently since the bend. She came down the steps backwards, as one leaves a boat. The cage she held away from her body, carefully, as though something were still sitting in it. To the lake? he repeated, and pointed, against all reason, in the right direction. In both cases the same thing happens, and to the same people. In the first version we are given facts and left alone with them; the empty cage lies there like a stone in the road, and precisely because nobody comments on it, we trip over it. In the second we borrow a pair of eyes, and with the eyes a fear that is not ours. Students often ask which of the two is better. The better question would be what the author wants us to be: witnesses or accomplices.
+q How does the first beginning work? | It gives facts without comment | It explains the woman's past, It describes feelings
+q Whose eyes do we borrow in the second? | The stationmaster's | The woman's, The driver's
+q What does against all reason suggest? | He wishes he had not shown her the way | He does not know the lake, She did not ask politely
+q What does accomplices mean here? | Readers who share a character's view | Readers who commit crimes, Readers who write themselves
+r The library of the drowned village | When the valley was flooded for the reservoir, the inhabitants took everything with them: the bells, the dead, even the lime trees, sawn into boards. Only the library was forgotten, because each thought that another had the key. In dry summers the church tower rises out of the water, and then people come with cameras. My aunt never went. She said one could hear them reading. Whom? The ones who had borrowed something and had never brought it back. She herself had a book from there, a volume of poems, eleven years overdue when the water came. She kept it wrapped in a cloth, and every autumn she took it out, turned over the pages and counted the fine. It must have been a fortune by then. When she died, I drove to the lake. It had been a wet year, and nothing was to be seen but the sky, twice. I had meant to throw the book in. Instead I read aloud from it, badly, with cold hands, until it grew dark. I cannot swear that anything answered. But when I shut the book, it was so quiet all of a sudden that something must have stopped.
+q Why was the library left behind? | Everyone relied on somebody else | The books were worthless, The water came too fast
+q What does the sky, twice, mean? | It was reflected in the lake | It rained two times, The narrator saw badly
+q What did the aunt do every autumn? | Work out what she owed | Visit the tower, Write a poem
+q How does the last sentence create its effect? | It hints that someone had been listening | It names the ghost, It explains the noise
+h The editor | I have read your novel. And? The rain is excellent. Thank you. There is a great deal of it. It is a novel about grief. It rains on page one, on page nine, and from page forty it does not stop. The hero is suffering. The reader is drowning. What do you suggest? Let him bury his father in sunshine. That would be cruel. Precisely. And the last chapter? Is wonderful. Really? I would delete it. You said it was wonderful! It explains what the others had made me feel. So what remains? A hundred and twenty pages. There were three hundred! Yes. Now one can hear them.
+q What does the editor criticise about the rain? | It is a worn-out sign of sadness | It is described wrongly, It begins too late
+q Why should the sun shine at the burial? | The contrast hurts more | It is summer, The hero is happy
+q Why should the last chapter go? | It explains what the reader already feels | It is badly written, It contains mistakes
+
+unit science | Science and doubt
+w How knowledge grows | conjecture; paradigm; school of thought; trial run; random sample; statistical outlier; cause and effect; flash of insight; to disprove; to measure precisely; to put to the test; reproducible
+w Limits of knowing | gap in knowledge; pseudoscience; confirmation bias; chain of evidence; paradox; approximation; to err; to jump to conclusions; to question; to leave open; negligible; preliminary
+s Two things that occur together need not cause each other.
+s Unless the result can be repeated, it means little.
+s The effect, if there is one, is tiny.
+s So complex is the system that no model does it justice.
+s Little did they suspect what they had found.
+s The data suggest a link, but they do not prove it.
+s Contrary to what was assumed, the cells recover.
+s It remains to be seen whether the finding holds.
+r The horse that could count | In Berlin, shortly after 1900, there lived a horse named Hans that could do sums. If his owner asked him how much seven and four made, he tapped eleven times with his hoof. He could tell the time and name the day of the week, and a commission of experts, among them the director of a circus, found no trace of fraud. There was none. It was a young psychologist, Oskar Pfungst, who thought of a simple question: what happens if the person asking does not know the answer himself? Then Hans knew nothing either. The horse was not reading numbers but faces. As soon as the right number of taps was reached, people relaxed by a hair's breadth, their heads rose, and Hans stopped. Not even when they knew about it could they suppress the movement. The owner never accepted the explanation. It would be easy to laugh at him, but the discovery concerns us more than the horse. Ever since, those who test a medicine must not know which patients receive it, and dogs that search for drugs are best led by someone who has no suspicion. Hans could not count. What he could do was, strictly speaking, more astonishing, and for years nobody had noticed it, because everybody was looking at the hoof.
+q What question solved the riddle? | Whether Hans could answer what the asker did not know | Whether the owner was paid, Whether other horses could count
+q What did Hans react to? | Tiny movements of people | Secret signals of the owner, The sound of numbers
+q What consequence does the case have today? | Testers must not know the expected result | Animals are no longer tested, Commissions include circus directors
+q What is the irony of the last sentence? | People missed the real talent | Hans could count after all, The hoof was injured
+r A footnote | The most honest sentence I ever wrote stands in a footnote. In my thesis there was a table, and in the table there was a value that did not fit. Eleven samples behaved as my theory wished. The twelfth did as it liked. I repeated the measurement. I cleaned the instrument. I blamed the weather, the electricity and, on one bad evening, the cleaner. A colleague advised me to leave the value out; it was obviously an error. He may have been right. Obviously is a word one uses when one has stopped looking. So I wrote under the table: sample twelve deviates for reasons unknown to me. My examiners asked about it for twenty minutes, and it was the longest twenty minutes of my life. I passed, with a grade that my mother described as solid. Nine years later I received a letter from a laboratory in Osaka. A young woman I did not know had come across my footnote. She had three samples that did as they liked. We have been working on it ever since. I still cannot tell you what it is. But I know that it has a place in the world, and that for nine years its only address was mine.
+q What did the colleague advise? | Leaving out the value that did not fit | Repeating the thesis, Asking the cleaner
+q What does the author think about obviously? | It is said when one stops looking | It is a precise word, It convinces examiners
+q What did the letter from Osaka show? | The deviation was not just an error | The theory was right, The instrument was broken
+q What does its only address mean? | Only the footnote had recorded it | The author never moved, The letter was lost
+h The weather expert | Will it rain tomorrow? With a probability of thirty per cent. So it will not rain. I did not say that. So it will rain? I did not say that either. What are you saying, then? That on ten days like tomorrow, it rains on three. But there is only one tomorrow! That is the weakness of the method. My daughter is getting married in the garden. My congratulations. Should I put up the tent? What does the tent cost? Four hundred euros. And what would rain cost? My wife. Then put up the tent. So you do believe it will rain! No, I believe your wife. You could simply have said so. That would not have been a forecast. What would it have been? Experience.
+q What does thirty per cent mean here? | Rain on three of ten similar days | Rain for three hours, Light rain
+q Why does the expert advise the tent? | Being wrong would be far too costly | Rain is certain, The tent is cheap
+q What does he distinguish at the end? | Forecast and experience | Rain and storm, Fact and lie
+
+unit wisdom | Proverbs and culture
+w What is handed down | words of wisdom; folklore; superstition; rite; myth; oral tradition; nursery rhyme; ancestors; to commemorate; to fall into oblivion; sacred; age-old
+w Between cultures | cultural heritage; sense of belonging; cliché; hospitality; melting pot; integration; foreignness; uprooted person; to assimilate; to feel at home; cosmopolitan; peculiar
+s Whoever digs a pit for others will fall into it.
+s The apple does not fall far from the tree.
+s A bird in the hand is worth two in the bush.
+s As you make your bed, so you must lie on it.
+s All that glitters is not gold.
+s Where there is a will, there is a way.
+s Many hands make light work, too many cooks spoil the broth.
+s Speech is silver, silence is golden.
+r Two hands, one proverb | For every proverb there is another that says the opposite. Look before you leap; but he who hesitates is lost. Out of sight, out of mind; but absence makes the heart grow fonder. Critics conclude from this that proverbs are worthless, since a wisdom that is always right knows nothing. I think they mistake a toolbox for a law book. Nobody accuses the hammer of contradicting the pliers. Whoever quotes a proverb is not claiming that the world is so; he is saying that this moment is such a moment. The art lies not in knowing the sentence but in knowing when. A student of mine once collected how the same thought travels. Where one people warns of putting all its eggs in one basket, another advises never to test the depth of a river with both feet, and a third remarks that the clever hare has three burrows. Eggs, a river, a hare: three landscapes, one worry. She had begun by looking for what divides the peoples, and in her conclusion she wrote, a little disappointed, that wherever she had looked, people had been afraid of the same things. They had merely had different animals.
+q What do critics object to? | Proverbs contradict each other | Proverbs are too old, Proverbs are translated badly
+q What does the toolbox stand for? | Each proverb fits certain moments | Proverbs are for craftsmen, Proverbs are laws
+q What do the eggs, the river and the hare share? | They warn against risking everything at once | They come from one country, They describe hunting
+q Why was the student a little disappointed? | She found likeness instead of difference | She found too few proverbs, Nobody helped her
+r Bread and salt | When I moved into my first flat in this country, a neighbour rang the bell and handed me bread and salt. I thanked her, closed the door and worried. Did I look poor? Had she smelled my cooking and pitied it? In my family, one never lets a guest go with an empty plate, but nor does one bring food to strangers unless someone has died. I asked my mother on the telephone. She was silent for a long time. Then she wanted to know who had died. The next day I returned the plate, full, as is proper with us, with stuffed vine leaves. Now the neighbour worried. She had to give the plate back, and she could hardly give it back empty, could she, now that she knew? So it went on for eleven years. Cake, lentils, plums, soup in a jar. We never explained it to each other. When she moved to her son's last autumn, she left me the plate; it was my turn. It stands on the shelf, and visitors ask why I keep a plate with a crack. In the meantime somebody has moved in upstairs. A young man; one hears him walking up and down at night. I have bought bread. Salt I had in the house.
+q Why did the gift worry the narrator? | It meant something else in the family's custom | The bread was old, The neighbour was unfriendly
+q What kept the exchange going? | Neither wanted to return an empty plate | They had agreed on it, They were both cooks
+q What does it was my turn say about the plate? | The exchange is meant to go on | The plate was broken, The neighbour was forgetful
+q What does the end show? | The narrator is passing the custom on | The narrator is moving out, The young man is a relative
+h The interpreter | What did he say? He says he is honoured. He spoke for two minutes. He is very honoured. He pointed at my shoes. In his country one takes them off. Why did you not tell me? I was waiting for a suitable moment. And now he is laughing. He told a proverb. What does it say? It cannot be translated. Try. The camel does not see its own hump. Am I the camel? It is meant kindly. What do I answer? Something about guests and camels. I do not know anything about guests and camels. Then smile and take off your shoes. What did you tell him just now? That you are honoured. I did not say anything! Nor did he, at first.
+q What does the interpreter leave out? | That the guest has made a blunder | That the host is angry, That the talk is over
+q What does the proverb mean here? | One does not notice one's own faults | Camels are honoured, Guests must walk
+q What does the last line suggest? | The interpreter invents politeness for both | The host is mute, The guest has spoken
