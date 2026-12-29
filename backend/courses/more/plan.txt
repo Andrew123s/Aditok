@@ -1415,3 +1415,155 @@ q What does one member say about the first half? | She did not remember reading 
 q What makes the narrator interesting? | One cannot trust him | He is a child, He speaks in verse
 q Why should the ending not be revealed? | Someone has not finished reading | The author asked for it, There are two endings
 q Why does the last speaker prefer the thick book? | It can be read faster than poems | It costs less, It has pictures
+
+unit choices | Decisions and the mind
+w How we decide | gut feeling; rule of thumb; lure; willpower; second thoughts; hindsight; drawback; quandary; to weigh up; to dither; to put off until later; rash
+w How the mind works | sense impression; attention span; preconception; self-deception; unconscious mind; stimulus; short-term memory; blind spot; to distract; to overestimate; to memorise; irrational
+w Therapy and character | psychologist; therapy session; phobia; burnout; coping strategy; trait; inner voice; childhood memory; to repress; to confide in; to come to terms with; resilient
+s It was fear that made him stay silent.
+s It is precisely this question that nobody asks.
+s Only then did she realise what she had signed.
+s Never before had he felt so sure of himself.
+s What surprised me most was her calm.
+s Not until the next day did they regret it.
+s The one who hesitates is not always wrong.
+s The last thing I want is an argument.
+s The decision to leave was not easy for her.
+s Her refusal to answer said enough.
+s There is no point in postponing it any longer.
+s The attempt to please everyone failed.
+s He has a tendency to exaggerate.
+s The ability to say no can be learned.
+s With growing experience, doubts increase too.
+s After careful consideration, we declined the offer.
+r The man who could no longer choose | In the eighties the neurologist Antonio Damasio treated a patient whom he called Elliot. A tumour had been removed from behind his forehead, and at first everything seemed fine. Elliot's memory was excellent, his intelligence above average. Yet his life fell apart. He lost his job, his savings and his marriage. When asked to sort documents, he could spend an entire afternoon considering whether to arrange them by date or by size. When Damasio showed him pictures of disasters, Elliot noticed that he felt nothing, although he knew that he ought to. That was the key. The operation had cut the connection between his thinking and his feelings. He could list the advantages and drawbacks of every option, but none of them felt better than the other. When the doctor offered him two dates for his next appointment, Elliot weighed them up for almost half an hour. Then Damasio quietly suggested the second one. Fine, said Elliot. We like to believe that feelings stand in the way of clear decisions. Elliot shows that without them we do not even get as far as deciding when to come back.
+q What was wrong with Elliot after the operation? | He no longer felt anything when choosing | He had lost his memory, He could not read any more
+q Why did sorting documents take him so long? | No option seemed better to him than another | He wanted to annoy his boss, The documents were damaged
+q How did the search for an appointment end? | The doctor chose for him | Elliot left without one, They drew lots
+q Which common belief does the story contradict? | Feelings only disturb our decisions | Operations are dangerous, Intelligence can be measured
+r Fewer jams, please | In a famous experiment, researchers set up a stall with jams in a supermarket. At times they offered twenty-four sorts, at times six. The large selection attracted more people, but of those who stopped there, only three in a hundred bought a jar. At the small one it was thirty. Since then it has been said everywhere that too much choice paralyses us. Managers cut their range, authors sold books about it. Only one thing was missing: the repetition. When others carried out similar experiments, the result was sometimes the same, sometimes the opposite, and often there was no difference at all. An analysis of about fifty studies found an average effect of almost zero. Does choice not matter, then? It does, but it depends on the circumstances. Those who know what they like are glad of a large selection. Those who are in a hurry, know little about the subject and fear making a mistake suffer from it. The jam, one might say, was never the problem. It is worth asking a different question before entering a shop: do I want the best, or do I want something good enough? Those who can live with the second answer are, according to several studies, more content. They also get home earlier.
+q What did the original experiment suggest? | A smaller range leads to more purchases | Jam sells best in the morning, Customers dislike free samples
+q What did the later studies show? | The effect does not always appear | The first figures were invented, Large ranges are always better
+q Who suffers from a large selection? | People who are unsure and short of time | People who love jam, People who shop alone
+q What does the author recommend? | To be satisfied with good enough | To visit several shops, To avoid supermarkets
+h In the waiting room | Are you here because of the fear of flying too? No, because of the lifts. And you? I cannot make decisions. What, none at all? Whether that is really the problem I could not say. How did you decide to come here, then? My sister made the appointment. And do you want to stay? That is precisely the question I have been asking myself for twenty minutes. The practice is on the ninth floor. How did you get up here? On foot. Every week? It has done wonders for my heart. And for the fear? She says that I am making progress. Last week I pressed the button. And? The lift came. That was going too far for me. May I ask you something? If you had to choose between staying and leaving, what would you do? I would stay. Going down is the worse part. Good, then I am staying. You see? You have just decided something. No, you have.
+q Why does the second person come on foot? | Lifts frighten him or her | The lift is broken, It is quicker
+q What does the woman who cannot decide owe to her sister? | The appointment | Her job, The fear of flying
+q What counts as progress in the lift? | Pressing the button | Riding to the ninth floor, Repairing it
+q What is the point of the last line? | She has let someone else decide again | She has been cured, She is leaving at once
+t An online magazine asks: do we have too much choice? Write a contribution of about 200 words. Describe a decision that you found hard, explain what helped you, refer to one argument against your view and draw a conclusion.
+x advice
+
+unit tongues | How languages work
+w Languages of the world | first language; second language; official language; minority language; sign language; loanword; lingua franca; ancestor; speech community; to die out; to be fluent in; bilingual
+w Words and meanings | synonym; opposite; ambiguity; origin of a word; spelling; prefix; figure of speech; context; to spell; to coin a term; to derive a word; untranslatable
+w Translating | translator; translation error; subtitle; original text; literal translation; nuance; target audience; proofreading; to paraphrase; to convey; to misinterpret; faithful to the original
+s A language spoken by only five people is in danger.
+s The words borrowed from English are not always understood.
+s The dictionary, published last year, is already out of date.
+s The rapidly growing city attracts many languages.
+s The question to be answered is a simple one.
+s A sentence translated word for word often sounds strange.
+s The letters found in the attic were written in dialect.
+s The children growing up here speak three languages.
+s It is merely a question of habit.
+s That is at best half of the truth.
+s At least the title has been translated correctly.
+s He understands everything except the jokes.
+s This applies above all to spoken language.
+s Even experts are not in agreement about it.
+s The meaning depends solely on the context.
+s She speaks the language almost without an accent.
+r The last two speakers | On a South American river there lived two old sisters who were the last to speak a language in which there was a separate word for the silence after the rain. At least that is what the linguist Ines Corda wrote in her first report. She travelled there with recording equipment and a grant for six months. The sisters, it turned out, had not exchanged a word for eleven years, because of a boat. Corda therefore had to interview them separately and carry their answers from one house to the other. Did your sister really say that? the elder asked every time, and corrected the pronunciation. After four months the corrections had grown so long that Corda refused to pass them on. Tell her yourself, she said. The next morning the two were sitting on the same bench, arguing about a verb. The recordings of that day last seven hours and are the most valuable in the entire archive. The separate word for the silence after the rain, incidentally, did not exist. The elder sister had made it up to see whether the younger one would contradict. She had not. It was, she said, such a good word.
+q Why had the sisters stopped speaking to each other? | They had quarrelled over a boat | They spoke different languages, They lived too far apart
+q What did the linguist have to do at first? | Carry messages from one to the other | Learn to row, Pay the sisters
+q What brought the sisters together? | A disagreement about their language | The end of the rain, An official visit
+q What was the truth about the special word? | One sister had invented it | It came from another language, The linguist had misheard it
+r Do we see what we can say? | Russian has two basic words for blue, one for light and one for dark. Do Russians therefore see more? In a test they were indeed slightly faster at telling two shades of blue apart if there was a word boundary between them. We are talking about fractions of a second. The idea that language determines thought is old and tempting, and it has been exaggerated many times. In the thirties someone claimed that a people in North America had no words for time and therefore no idea of it. Decades later another researcher filled several hundred pages with examples of the opposite. Popular, too, is the tale of the countless words for snow. It says more about those who tell it than about snow. What remains? Languages do not so much forbid us to think certain things as oblige us to mention certain things. Those who must state with every verb whether they saw something themselves or only heard about it will pay attention to it. Those who need not do so are able to, but often forget it. Learning another language thus does not give us a new pair of eyes. It rather taps us on the shoulder from time to time and asks: Have you noticed this?
+q What did the test with the colours show? | A small advantage in speed | Russians have better eyes, Colours have no names
+q What does the author think of the snow story? | It is an exaggeration that people love | It has been proved, It is an insult
+q In what way do languages influence us, according to the text? | They make us mention certain things | They prevent certain thoughts, They improve our memory
+q What does the picture at the end mean? | A new language draws our attention to things | Learning is tiring, Teachers should be friendlier
+h The interpreter | How did the negotiations go? For me, excellently. I am the interpreter. And for the others? That depends on whom you ask. What happened? The first gentleman said that the proposal was an insult. And you translated that? I said that he saw room for improvement. That is not faithful to the original. It was faithful to the mood I wanted. And the other one? He replied that he would rather eat his hat. Which became what? He asked whether they might continue after lunch. Did nobody notice? One of them speaks both languages. And he said nothing? He winked at me. In the end they signed. So you saved the contract. I only translated. I would like to know what they really signed. A cooperation of five years. No, I mean what they believe they signed. We will find that out in five years. Will you be there? Certainly not. I have already recommended a colleague.
+q What did the interpreter do with the insult? | She turned it into something polite | She left it out, She repeated it louder
+q Who knew what was going on? | A participant who speaks both languages | Nobody at all, The colleague
+q What did the hat become? | A suggestion about lunch | A joke about clothes, A threat
+q What does she expect for the future? | Trouble that she prefers to avoid | A big reward, A second contract
+t Your language school is collecting texts about multilingual lives. Write about 200 words: which languages play a part in your life, what can be said better in one than in the other, and should small languages be protected with public money?
+x story
+
+unit worklife | The changing world of work
+w Forms of work | self-employment; freelancer; shift work; short-time work; job sharing; remote work; side job; trade union; to go on strike; to be laid off; to retire early; flexible hours
+w Leading and being led | hierarchy; supervisor; subordinate; appraisal interview; responsibility for staff; working atmosphere; staff turnover; favouritism; to appoint; to assign a task; to undermine; competent
+w Pressure and balance | workload; performance target; constant availability; exhaustion; sick leave; recognition; time out; work-life balance; to wind down; to cut back; to burn out; self-determined
+s Much as I like the work, I need a break.
+s Be that as it may, the deadline remains.
+s However hard he tries, nobody notices.
+s The team is small, yet highly efficient.
+s Even if the pay is good, the hours are not.
+s True, the office is bright, but it is far too loud.
+s She resigned in spite of the promised pay rise.
+s All the same, I would do it again.
+s You need not answer emails at the weekend.
+s All employees are to attend the meeting.
+s This plan is bound to fail.
+s The report has yet to be written.
+s You might at least have warned me.
+s Nobody can be forced to work overtime.
+s The manager was not able to explain the figures.
+s She is likely to be appointed head of department.
+r The company without bosses | When the software firm Norrholm abolished all its bosses, champagne was served. Titles were to disappear, decisions were to be made by whoever knew most about the matter. In the first weeks nobody knew whom to ask for a holiday, so everybody took one. Then something strange happened. In every meeting eyes turned to Birgit from accounts before anyone said a word. Nobody had elected her. She had simply been there for nineteen years and knew where the keys were. Those who wanted a new computer brought her cake. Those who fell out complained to her about each other. A management professor who was studying the firm drew a chart of who asked whom for advice. It looked like a spider's web with Birgit in the middle. When he showed it to the staff, there was a long silence. We have bosses after all, someone finally said, only this time nobody is paying them for it. The firm drew two conclusions. Hierarchies cannot be abolished, only made invisible, and invisible ones are harder to criticise. Since then there have been bosses again, elected for two years. Birgit stood as a candidate and lost. She is said to have been relieved. The cake, however, she misses.
+q What did the firm want to achieve? | Decisions by those who knew the subject | Lower salaries, Longer holidays
+q Why did Birgit become so important? | She had experience and knew everything | She had been elected, She owned the firm
+q What did the professor's chart reveal? | An unofficial hierarchy had arisen | Nobody was working, The advice was wrong
+q What did the firm learn? | Hidden power is harder to question | Bosses should bake, Elections cost too much
+r The four-day week put to the test | Work less, earn the same: for a long time that sounded like a fairy tale. In 2022 around sixty British companies put it to the test for six months. Their employees worked eighty per cent of the time for full pay and promised to achieve as much as before. Most of the firms kept the model afterwards. Sick days fell, fewer people resigned, and turnover hardly changed. Sceptics are not convinced. Those who took part had volunteered, they say, and whoever volunteers for such an experiment wants it to succeed. Moreover, a design office can shorten its meetings, whereas a nurse cannot care for her patients any faster. In hospitals and on buses, fewer hours mean more staff, and it is precisely there that staff are lacking. Supporters reply that exhausted nurses give up their profession altogether, which is the most expensive form of absence. It is worth remembering that the free Saturday, too, was once regarded as the ruin of the economy. Whether the free Friday will take the same path is likely to depend less on studies than on who is looking for whom. As long as firms have to compete for staff, much is possible that would otherwise be considered a fairy tale.
+q What did the participating firms promise their staff? | Full pay for less time | More holidays in summer, A bonus for every Friday
+q What do the sceptics criticise about the trial? | Only willing firms took part | It lasted too long, The figures were kept secret
+q Why is the model harder in hospitals? | Care cannot simply be speeded up | Nurses earn too much, Patients object to it
+q What will decide the matter, according to the author? | How badly firms need workers | New scientific studies, The opinion of the churches
+h The appraisal interview | Do sit down, Mr Albrecht. How do you see the past year yourself? Successful, all in all. I see it that way too. You have exceeded every target. Thank you. Unfortunately I cannot offer you a pay rise. Why not? Because your colleagues have not reached theirs. What has that got to do with me? Without you the average would look better. How can the average be better without the best? You make the others look bad. So I am to work less? I would never put it like that. How would you put it? You might think of your health. And if I thought of another firm? I would regret that deeply. How deeply? About four per cent. I was thinking of eight. That would be a very deep regret indeed. I have an interview on Thursday. Did I say four? I meant six, and the office with the window.
+q What is odd about the boss's reasoning? | Good work is held against the employee | He praises the wrong person, He talks only about health
+q What does Mr Albrecht use to put on pressure? | The possibility of changing firms | His poor health, His colleagues' complaints
+q What do the percentages stand for? | The size of a pay rise | The number of absences, The profit of the firm
+q What does he achieve in the end? | More money and a better room | A place in management, A shorter week
+t Your trade union is discussing a law that would forbid bosses to contact staff after six o'clock. Write a comment of about 200 words. Present the advantages, name jobs for which it would be difficult, and state your own position.
+x negotiate
+
+unit conscience | Medicine and conscience
+w At the limits of medicine | organ donation; life support; test subject; genetic test; stem cell; vaccine; dummy pill; artificial joint; to transplant; to vaccinate; to prolong life; terminally ill
+w Rights and duties | living will; medical confidentiality; malpractice; informed consent; next of kin; human dignity; ethics committee; right to refuse treatment; to violate; to be entitled to; to respect a wish; morally wrong
+w Care | nursing home; caregiver; hospice; pain relief; bedside; emergency doctor; waiting list; healing process; to alleviate; to nurse; to pass away; compassionate
+s He acts as if he were a doctor.
+s She talks as though nothing had happened.
+s It is high time that we talked about it.
+s I would rather you told me the truth.
+s Suppose there were only one bed left.
+s If only I had asked him earlier!
+s He behaved as if the rules did not apply to him.
+s It would be better if a committee decided.
+s He was too tired to understand the diagnosis.
+s The dose was so small that it had no effect.
+s She is old enough to decide for herself.
+s The question is too complex to be answered in one sentence.
+s The pain was such that he could not sleep.
+s The more certain a doctor sounds, the less we ask.
+s There was not enough time to inform the family.
+s The risk is far greater than was assumed.
+r The honest sugar pill | A placebo works because the patient believes in it, or so we thought. The doctor Ted Kaptchuk wanted to know what happens when one tells the truth. He gave people with bowel complaints a jar on which was written what it contained: pills without any active ingredient. In addition he explained that such pills had helped others through self-healing powers, and that they were to be taken twice a day whether one believed in them or not. After three weeks those with the honest sugar pills were doing noticeably better than those who had received nothing. How can that be? Perhaps the body reacts to the ritual: opening the jar, the glass of water, the feeling that somebody cares. A placebo does not shrink a tumour or lower blood sugar. It changes how strongly we perceive pain, nausea or tiredness. For doctors this is good news, for until now they had faced a dilemma: use the effect and lie, or be honest and give it up. One participant, incidentally, asked after the end of the study whether she could go on buying the pills. She was told that they contained nothing. I know, she replied, but it is the only nothing that has ever helped me.
+q What was new about this study? | The patients knew that the pills had no active ingredient | The pills were especially strong, Nobody was given anything
+q What possible explanation is mentioned? | The body responds to being cared for | The water healed them, The patients were not really ill
+q What can a placebo not do? | Make a tumour smaller | Ease pain, Change how tired one feels
+q Why is the result useful for doctors? | They need not deceive their patients | They can save water, They earn more money
+r One bed, three patients | An intensive care unit has one bed left, and three people need it. The first is eighty-one and was here first. The second is thirty-four, has two children and slightly worse chances. The third is a nurse from this very hospital. Who gets the bed? In countless seminars people have been asked such questions, and most have an answer within seconds. It becomes uncomfortable when they have to give reasons. First come, first served sounds fair, but it favours those who live nearby. Saving as many years of life as possible sounds sensible, but it makes the old worth less. Children, profession, merit: every criterion seems plausible until it is applied to oneself. Many professional associations therefore recommend judging solely by the prospects of recovery, and never having one person decide alone. A lottery is permitted only if the prospects are equal. That may appear cold. Its advantage is that nobody has to decide at three in the morning, exhausted and next to a crying family, what a human life is worth. A senior doctor who has been through it puts it this way: The rules do not take the decision from me. They only make sure that I can still look in the mirror the next day.
+q What is the problem with the rule first come, first served? | It gives an advantage to people living close by | It takes too long, It is forbidden by law
+q What do many associations recommend? | Looking only at the chances of recovery | Always choosing the youngest, Asking the family to vote
+q When may lots be drawn? | If the chances are the same | If the doctor is tired, If nobody has children
+q What do the rules do for the senior doctor? | They help her to live with the decision | They free her from every duty, They save her time
+h The living will | Have you got a minute, Dad? If it is about the garden, no. It is about a form. I hate forms. I know. This one asks what is to happen if you can no longer say it yourself. Then I would like you to say it. That is the point. I do not know what you want. I want tomato soup. Dad. I am serious. When your grandfather was dying, nobody asked him, and he got porridge for three weeks. And machines? No machines if there is no hope. Who decides whether there is hope? Two doctors. And you. Why me? Because you will ask more questions than they like. Shall I write that down? Write: My daughter is to be a nuisance. That is not legally valid. Then write it more politely. And the soup? The soup goes on page one. You are taking this well. I have been waiting for you to ask for five years. Why did you not say anything? I thought you hated forms.
+q What is the form about? | Medical wishes for a later time | The sale of the garden, A stay in hospital next week
+q Why does the father mention porridge? | His own father's wishes were ignored | He is hungry, He is allergic to soup
+q What role does he give his daughter? | To insist and to ask questions | To cook for him, To look for another doctor
+q What comes out at the end? | Both had been avoiding the conversation | The form had been signed long ago, The daughter is a doctor
+t A newspaper asks its readers whether everyone should automatically be an organ donor unless they object. Write a letter to the editor of about 200 words. Explain both positions, say what you think and suggest how people could be better informed.
+x doctor
