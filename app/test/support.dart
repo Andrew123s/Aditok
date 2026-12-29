@@ -36,6 +36,7 @@ class MemoryTokens implements TokenStore {
 class FakeSounds implements Sounds {
   bool allowed = true, recording = false;
   int played = 0;
+  Uint8List recorded = Uint8List(44);
 
   @override
   Future<void> play(List<Future<Uint8List> Function()> sounds) async {
@@ -60,7 +61,7 @@ class FakeSounds implements Sounds {
   Future<Recording?> finish() async {
     if (!recording) return null;
     recording = false;
-    return Recording(Uint8List(44), const Duration(seconds: 3));
+    return Recording(recorded, const Duration(seconds: 3));
   }
 }
 

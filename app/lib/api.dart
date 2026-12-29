@@ -65,6 +65,10 @@ const _wording = {
   'partner_gone': 'This person is not here any more.',
   'too_many_asked': 'Ten people have not answered you yet. Wait for them, or take a question back.',
   'message_too_long': 'Write between 1 and 1,000 letters.',
+  'recording_too_long': 'A voice message can be up to one minute long.',
+  'bad_recording': 'This recording could not be used. Please record it again.',
+  'recording_gone': 'This recording is no longer there. Recordings are kept for 30 days at most.',
+  'voice_full': 'There is no room for voice messages at the moment. You can still write.',
 };
 
 class Api {
@@ -811,10 +815,14 @@ class Message {
     : id = j['id'],
       mine = j['mine'],
       text = j['text'],
+      spoken = j['ms'] == null ? null : Duration(milliseconds: j['ms']),
       at = DateTime.parse(j['at']).toLocal();
 
   final int id;
   final bool mine;
+
+  /// How long the recording is, if this is a voice message.
+  final Duration? spoken;
   final String text;
   final DateTime at;
 }

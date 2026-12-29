@@ -1,5 +1,6 @@
 """The database functions for the language exchange, called as the app calls them: as `anon`."""
 
+from base64 import b64encode
 from uuid import uuid4
 
 import psycopg
@@ -39,6 +40,12 @@ class Person:
     def send(self, other, text, key=None):
         return self("exchange_send", other.id, key or uuid4(), text)
 
+    def say(self, other, sound, key=None, ms=2000):
+        return self("exchange_say", other.id, key or uuid4(), ms, b64encode(sound).decode())
+
+    def hear(self, other, message):
+        return self("exchange_hear", other.id, message)
+
     def read(self, other, after=0):
         return self("exchange_read", other.id, after).get("messages")
 
@@ -66,7 +73,16 @@ def chat(ada, ben):
 
 
 def test_only_the_functions_are_open(db):
-    for table in ("exchange", "pair", "message", "apart", "report", "open_reports"):
+    for table in (
+        "exchange",
+        "pair",
+        "message",
+        "apart",
+        "report",
+        "open_reports",
+        "recording",
+        "evidence",
+    ):
         with pytest.raises(psycopg.errors.InsufficientPrivilege):
             db.execute(f"select * from aditok.{table}")
     with pytest.raises(psycopg.errors.InsufficientPrivilege):
@@ -221,3 +237,66 @@ def test_old_messages_go(chat, boss, call):
     ada.send(ben, "New")
     assert call("awake") is True
     assert [m["text"] for m in ben.read(ada)] == ["New"]
+
+
+def wav(size=400, mark=b"\0"):
+    """As much as the database looks at: the beginning of a WAV file with four bits a sample."""
+    return (b"RIFF\0\0\0\0WAVEfmt \x14\0\0\0\x11\0" + mark * size)[:size]
+
+
+def test_partners_hear_each_other(chat, person):
+    ada, ben = chat
+    key = uuid4()
+    assert ada.say(ben, wav(), key) == ada.say(ben, wav(), key) == {}
+    [message] = ben.read(ada)
+    assert (message["text"], message["ms"], message["mine"]) == ("Voice message", 2000, False)
+    sound = b64encode(wav()).decode()
+    assert ben.hear(ada, message["id"]) == ada.hear(ben, message["id"]) == {"sound": sound}
+    ada.send(ben, "Hallo")
+    assert ben.read(ada)[1]["ms"] is None
+    # Nobody else, also not with the number of the message.
+    cem = person("Cem", ["en"], "de")
+    assert cem.hear(ada, message["id"])["error"] == "partner_gone"
+    cem("exchange_ask", ben.id)
+    assert cem.say(ben, wav())["error"] == "partner_gone"
+    ben("exchange_answer", cem.id, True)
+    assert cem.hear(ben, message["id"])["error"] == "recording_gone"
+
+
+def test_only_recordings_of_the_app_are_taken(chat):
+    ada, ben = chat
+    assert ada.say(ben, b"MZ" + bytes(400))["error"] == "bad_recording"
+    assert ada("exchange_say", ben.id, uuid4(), 2000, "?" * 400)["error"] == "bad_recording"
+    assert ada.say(ben, b"")["error"] == "recording_too_long"
+    assert ada.say(ben, wav(600_000))["error"] == "recording_too_long"
+    assert ada.say(ben, wav(), ms=70_000)["error"] == "recording_too_long"
+    assert ben.read(ada) == []
+
+
+def test_recordings_make_room(chat, boss, call):
+    ada, ben = chat
+    for _ in range(21):
+        assert ada.say(ben, wav(490_000)) == {}
+    ben.say(ada, wav())
+    first, *_, last, bens = [m["id"] for m in ben.read(ada)]
+    assert ben.hear(ada, first)["error"] == "recording_gone"
+    assert "sound" in ben.hear(ada, last)
+    boss("update aditok.recording set at = now() - interval '31 days' returning message")
+    call("awake")
+    assert ada.hear(ben, bens)["error"] == "recording_gone"
+    assert len(ben.read(ada)) == 22
+
+
+def test_a_report_keeps_what_the_reported_person_said(chat, boss):
+    ada, ben = chat
+    ada.say(ben, wav(mark=b"a"))
+    ben.say(ada, wav(mark=b"b"))
+    [_, message] = ada.read(ben)
+    ada("exchange_report", ben.id, "insults", "")
+    assert boss("select count(*) from aditok.recording") == [(0,)]
+    [(kept, sound)] = boss("select message, sound from aditok.evidence")
+    assert (kept, bytes(sound)) == (message["id"], wav(mark=b"b"))
+    [(text,)] = boss("select messages from aditok.open_reports")
+    assert text.endswith(f"reported: Voice message {kept}")
+    ben("sync_leave", True)
+    assert boss("select count(*) from aditok.evidence") == [(1,)]

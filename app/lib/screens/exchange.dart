@@ -1,8 +1,10 @@
 import 'dart:async';
+import 'dart:typed_data';
 
 import 'package:material_ui/material_ui.dart';
 
 import '../api.dart';
+import '../engine/adpcm.dart';
 import '../engine/store.dart' show Store;
 import '../language.dart';
 import '../parts.dart';
@@ -33,6 +35,11 @@ String _about(Person person, Map<String, String> names) =>
     'Speaks ${person.speaks.map((c) => names[c] ?? c).join(', ')}, '
     'learns ${names[person.learns] ?? person.learns} (${person.level})'
     '${person.topics.isEmpty ? '' : '. Likes ${person.topics.join(', ')}'}';
+
+String _clock(Duration time) => '${time.inMinutes}:${'${time.inSeconds % 60}'.padLeft(2, '0')}';
+
+/// A voice message before it is sent. The key stays, so that trying again does not send it twice.
+typedef _Draft = ({Uint8List sound, Duration length, String key});
 
 typedef _Page = ({bool on, Exchange? exchange, List<Person> people, Map<String, String> names});
 
@@ -365,8 +372,8 @@ class _IntroductionState extends State<_Introduction> {
       children: [
         if (widget.me == null) ...[
           const Text(
-            'You write with somebody who speaks the language you learn and learns the one you '
-            'speak. Nobody can write to you before you say yes.',
+            'You write and send voice messages to somebody who speaks the language you learn and '
+            'learns the one you speak. Nobody can write to you before you say yes.',
           ),
           const SizedBox(height: 14),
           Panel(
@@ -384,9 +391,11 @@ class _IntroductionState extends State<_Introduction> {
                   tile: IconTile(Icons.cloud_outlined, color: p.mint),
                   title: 'Messages are kept for 90 days',
                   detail:
-                      'In a database in Frankfurt, and up to 14 days longer in its backups. They '
-                      'are not end-to-end encrypted. If one of you reports the other, the people '
-                      'who run Aditok read the last 50 messages of that chat.',
+                      'In a database in Frankfurt, and up to 14 days longer in its backups. '
+                      'Recordings are kept for 30 days at most and are not in the backups. Nothing '
+                      'is end-to-end encrypted. If one of you reports the other, the people who '
+                      'run Aditok get the last 50 messages of that chat, with the recordings of '
+                      'the person reported.',
                 ),
                 const DashedLine(),
                 IconRow(
@@ -453,6 +462,7 @@ class ChatScreen extends StatefulWidget {
 
 class _ChatScreenState extends State<ChatScreen> with Working {
   static const _often = Duration(seconds: 5), _seldom = Duration(seconds: 20);
+  static const _longest = 60;
 
   final _text = TextEditingController(), _why = TextEditingController();
   final _messages = <Message>[];
@@ -468,18 +478,35 @@ class _ChatScreenState extends State<ChatScreen> with Working {
   TextFeedback? _checked;
   String? _reason;
 
+  /// How many seconds the recording is long by now, while there is one.
+  int? _seconds;
+  Timer? _counting;
+  _Draft? _draft;
+
+  /// What was fetched stays until the chat is closed.
+  final _sounds = <int, Uint8List>{};
+
+  /// The message that is playing now, or 0 for the draft.
+  int? _playing;
+  late final _life = AppLifecycleListener(onHide: _stopRecording);
+
   Person get _person => widget.chat.person;
   Session get _session => widget.session;
 
   @override
   void initState() {
     super.initState();
+    _life;
     unawaited(_look());
   }
 
   @override
   void dispose() {
     _timer?.cancel();
+    _counting?.cancel();
+    _life.dispose();
+    if (_seconds != null) unawaited(_session.sounds.finish());
+    if (_playing != null) unawaited(_session.sounds.stop());
     _text.dispose();
     _why.dispose();
     super.dispose();
@@ -536,6 +563,86 @@ class _ChatScreenState extends State<ChatScreen> with Working {
     );
   }
 
+  Future<void> _record() async {
+    _playing = null;
+    final started = await _session.sounds.record();
+    if (!mounted) {
+      if (started) await _session.sounds.finish();
+      return;
+    }
+    if (!started) return say('Allow the microphone in the settings of this device first.');
+    setState(() {
+      note = null;
+      _ideas = null;
+      _checked = null;
+      _seconds = 0;
+    });
+    _counting = Timer.periodic(const Duration(seconds: 1), (_) {
+      setState(() => _seconds = _seconds! + 1);
+      if (_seconds! >= _longest) unawaited(_stopRecording());
+    });
+  }
+
+  Future<void> _stopRecording({bool keep = true}) async {
+    if (_seconds == null) return;
+    _counting?.cancel();
+    setState(() => _seconds = null);
+    final spoken = await _session.sounds.finish();
+    if (!mounted || !keep) return;
+    if (spoken == null || spoken.length < const Duration(seconds: 1)) {
+      return say('That was too short. Press the microphone, speak, then press stop.');
+    }
+    final sound = pack(spoken.wav);
+    if (sound == null) return say('This recording could not be used. Please record it again.');
+    setState(() => _draft = (sound: sound, length: spoken.length, key: Store.newId()));
+  }
+
+  void _sendRecording() => run(() async {
+    final draft = _draft!;
+    if (_playing == 0) await _session.sounds.stop();
+    await _session.sendRecording(
+      _person.id,
+      key: draft.key,
+      sound: draft.sound,
+      length: draft.length,
+    );
+    _draft = null;
+    _quiet = 0;
+    await _look();
+    return null;
+  });
+
+  /// Plays a voice message, or the draft for 0. The same again stops it.
+  Future<void> _play(int id) async {
+    final sounds = _session.sounds;
+    if (_playing == id) {
+      setState(() => _playing = null);
+      return sounds.stop();
+    }
+    setState(() {
+      _playing = id;
+      note = null;
+    });
+    String? problem;
+    try {
+      final small = id == 0
+          ? _draft!.sound
+          : _sounds[id] ??= await _session.recording(_person.id, id);
+      if (!mounted || _playing != id) return;
+      final wav = unpack(small);
+      if (wav == null) {
+        problem = 'This recording cannot be played.';
+      } else {
+        await sounds.play([() async => wav]);
+      }
+    } on ApiException catch (error) {
+      problem = error.message;
+    }
+    if (!mounted || _playing != id) return;
+    setState(() => _playing = null);
+    if (problem != null) say(problem);
+  }
+
   void _suggest() => run(() async {
     _checked = null;
     _ideas = await _session.openers(_person.topics);
@@ -583,7 +690,10 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                         ),
                       ),
                       Tappable(
-                        onTap: () => setState(() => _more = !_more),
+                        onTap: () {
+                          unawaited(_stopRecording());
+                          setState(() => _more = !_more);
+                        },
                         button: true,
                         label: 'Block or report',
                         radius: 13,
@@ -608,7 +718,13 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                           children: [
                             if (!_loaded && !_over) const Center(child: Text('Loading')),
                             for (final (n, m) in _messages.indexed.toList().reversed)
-                              _Bubble(m, newDay: n == 0 || !_sameDay(_messages[n - 1].at, m.at)),
+                              _Bubble(
+                                m,
+                                newDay: n == 0 || !_sameDay(_messages[n - 1].at, m.at),
+                                playing: _playing == m.id,
+                                // The microphone would hear it too.
+                                onPlay: _seconds == null ? () => _play(m.id) : null,
+                              ),
                             Padding(
                               padding: const EdgeInsets.only(bottom: 10),
                               child: Text(
@@ -636,7 +752,12 @@ class _ChatScreenState extends State<ChatScreen> with Working {
                           child: SingleChildScrollView(child: _help(context)),
                         ),
                         const SizedBox(height: 10),
-                        _field(context),
+                        if (_seconds case final seconds?)
+                          _recorder(context, seconds)
+                        else if (_draft case final draft?)
+                          _ready(context, draft)
+                        else
+                          _field(context),
                       ],
                     ),
                   ),
@@ -650,6 +771,69 @@ class _ChatScreenState extends State<ChatScreen> with Working {
 
   static bool _sameDay(DateTime a, DateTime b) =>
       a.year == b.year && a.month == b.month && a.day == b.day;
+
+  Widget _recorder(BuildContext context, int seconds) => Panel(
+    child: Row(
+      children: [
+        Expanded(
+          child: Text(
+            'Recording ${_clock(Duration(seconds: seconds))} of ${_clock(const Duration(seconds: _longest))}',
+          ),
+        ),
+        Tappable(
+          onTap: () => _stopRecording(keep: false),
+          button: true,
+          label: 'Discard',
+          radius: 13,
+          child: IconTile(Icons.close_rounded, color: Palette.of(context).rose),
+        ),
+        const SizedBox(width: 10),
+        RoundButton(Icons.stop_rounded, label: 'Stop', size: 52, onTap: _stopRecording),
+      ],
+    ),
+  );
+
+  Widget _ready(BuildContext context, _Draft draft) => Panel(
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            _PlayButton(
+              playing: _playing == 0,
+              length: draft.length,
+              onTap: busy ? null : () => _play(0),
+            ),
+            const Spacer(),
+            Tappable(
+              onTap: busy
+                  ? null
+                  : () {
+                      if (_playing == 0) unawaited(_play(0));
+                      setState(() => _draft = null);
+                    },
+              button: true,
+              label: 'Discard',
+              radius: 13,
+              child: IconTile(Icons.close_rounded, color: Palette.of(context).rose),
+            ),
+            const SizedBox(width: 10),
+            RoundButton(
+              Icons.arrow_upward_rounded,
+              label: 'Send',
+              size: 52,
+              onTap: busy ? null : _sendRecording,
+            ),
+          ],
+        ),
+        const SizedBox(height: 6),
+        Text(
+          'Listen before you send it. It is kept for 30 days at most.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+      ],
+    ),
+  );
 
   Widget _field(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
@@ -668,11 +852,21 @@ class _ChatScreenState extends State<ChatScreen> with Working {
             ),
           ),
           const SizedBox(width: 10),
-          RoundButton(
-            Icons.arrow_upward_rounded,
-            label: 'Send',
-            size: 52,
-            onTap: busy || !_loaded ? null : _send,
+          ValueListenableBuilder(
+            valueListenable: _text,
+            builder: (context, text, _) => text.text.trim().isEmpty
+                ? RoundButton(
+                    Icons.mic_none_rounded,
+                    label: 'Record a voice message',
+                    size: 52,
+                    onTap: busy || !_loaded ? null : _record,
+                  )
+                : RoundButton(
+                    Icons.arrow_upward_rounded,
+                    label: 'Send',
+                    size: 52,
+                    onTap: busy || !_loaded ? null : _send,
+                  ),
           ),
         ],
       ),
@@ -768,8 +962,8 @@ class _ChatScreenState extends State<ChatScreen> with Working {
       ),
       const SubHeading('Report'),
       const Text(
-        'The people who run Aditok read the report and the last 50 messages, and can shut somebody '
-        'out. It also blocks. In danger, call the police: a report is not read at once.',
+        'The people who run Aditok read the report and the last 50 messages, hear what this person '
+        'said in them, and can shut somebody out. It also blocks. In danger, call the police: a report is not read at once.',
       ),
       const SizedBox(height: 12),
       Wrap(
@@ -804,8 +998,35 @@ class _ChatScreenState extends State<ChatScreen> with Working {
   );
 }
 
+/// Play or stop, with the length beside it.
+class _PlayButton extends StatelessWidget {
+  const _PlayButton({required this.playing, required this.length, required this.onTap});
+
+  final bool playing;
+  final Duration length;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      RoundButton(
+        playing ? Icons.stop_rounded : Icons.play_arrow_rounded,
+        label: playing ? 'Stop playing' : 'Play, ${_clock(length)}',
+        size: 44,
+        onTap: onTap,
+      ),
+      const SizedBox(width: 10),
+      ExcludeSemantics(child: Text(_clock(length))),
+    ],
+  );
+}
+
 class _Bubble extends StatelessWidget {
-  const _Bubble(this.message, {required this.newDay});
+  const _Bubble(this.message, {required this.newDay, required this.playing, required this.onPlay});
+
+  final bool playing;
+  final VoidCallback? onPlay;
 
   final Message message;
   final bool newDay;
@@ -845,7 +1066,13 @@ class _Bubble extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SelectableText(message.text, textDirection: directionOf(message.text)),
+                  if (message.spoken case final length?)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 4),
+                      child: _PlayButton(playing: playing, length: length, onTap: onPlay),
+                    )
+                  else
+                    SelectableText(message.text, textDirection: directionOf(message.text)),
                   Text(
                     '${message.mine ? 'You, ' : ''}${two(at.hour)}:${two(at.minute)}',
                     style: small!.copyWith(fontSize: 12),

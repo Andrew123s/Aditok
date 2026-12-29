@@ -61,6 +61,8 @@ class Sync extends ChangeNotifier {
   Future<Row> ask(String what, [Row body = const {}]) async {
     final meeting = _meeting ?? (throw const Refusal(503, 'sync_not_offered'));
     final http.Response reply;
+    // A recording may need longer over a slow connection, but the app itself waits a minute.
+    final patience = Duration(seconds: what == 'exchange_say' || what == 'exchange_hear' ? 55 : 30);
     try {
       reply = await _http
           .post(
@@ -68,7 +70,7 @@ class Sync extends ChangeNotifier {
             headers: {'apikey': meeting.key, 'Content-Type': 'application/json'},
             body: jsonEncode(body, toEncodable: _text),
           )
-          .timeout(const Duration(seconds: 30));
+          .timeout(patience);
     } on Exception {
       throw const Refusal(503, 'no_internet');
     }

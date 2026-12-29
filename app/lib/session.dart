@@ -198,6 +198,20 @@ class Session extends ChangeNotifier {
   /// The same [key] again does not write the message twice.
   Future<void> sendMessage(int id, {required String key, required String text}) =>
       api.call('POST', '/exchange/chats/$id/messages', {'key': key, 'text': text});
+
+  /// The same with something said. [sound] is what `pack` made of the recording.
+  Future<void> sendRecording(
+    int id, {
+    required String key,
+    required Uint8List sound,
+    required Duration length,
+  }) => api.call('POST', '/exchange/chats/$id/recordings', {
+    'key': key,
+    'ms': length.inMilliseconds,
+    'sound': base64Encode(sound),
+  });
+  Future<Uint8List> recording(int id, int message) async =>
+      base64Decode((await api.call('GET', '/exchange/chats/$id/recordings/$message'))['sound']);
   Future<void> reportPerson(int id, {required String reason, required String note}) =>
       api.call('POST', '/exchange/chats/$id/report', {'reason': reason, 'note': note});
   Future<List<Line>> openers(List<String> topics) async => [

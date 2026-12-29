@@ -310,6 +310,18 @@ class Engine extends http.BaseClient {
           'key': body['key'],
           'body': body['text'],
         });
+      case ['POST', _, 'chats', final id, 'recordings']:
+        return sync.askAsMember('exchange_say', {
+          'id': int.parse(id),
+          'key': body['key'],
+          'ms': body['ms'],
+          'sound': body['sound'],
+        });
+      case ['GET', _, 'chats', final id, 'recordings', final message]:
+        return sync.askAsMember('exchange_hear', {
+          'id': int.parse(id),
+          'message': int.parse(message),
+        });
       case ['POST', _, 'chats', final id, 'report']:
         return sync.askAsMember('exchange_report', {
           'id': int.parse(id),
