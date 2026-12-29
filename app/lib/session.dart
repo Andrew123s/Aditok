@@ -90,6 +90,7 @@ class Session extends ChangeNotifier {
       packs?.addListener(_packsChanged);
       server.news?.removeListener(_newsCame);
       server.news?.addListener(_newsCame);
+      offersSync = usesOwnKeys && (await together())['offered'];
       api.token = await tokens.saved();
       if (api.token == null) {
         stage = Stage.signedOut;
@@ -121,6 +122,9 @@ class Session extends ChangeNotifier {
     can = Abilities(await api.call('GET', '/abilities'));
     notifyListeners();
   }
+
+  /// Whether this app knows a place where devices and friends can meet.
+  bool offersSync = false;
 
   /// Counts what came from other devices, so that the page on the screen is read again.
   int news = 0;

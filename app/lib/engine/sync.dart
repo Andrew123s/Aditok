@@ -96,18 +96,29 @@ class Sync extends ChangeNotifier {
     final begun = await ask('sync_start', {'name': name});
     await _write(begun['token']);
     _begin(joins: false);
-    await now();
+    // The code has to be shown even if the first meeting fails. The next one makes up for it.
+    await now().catchError((_) {});
     return begun['recovery'];
   }
 
   /// One more device of a learner, with a code from another device. [ready] runs when the code was
-  /// right, before anything arrives.
-  Future<void> join(String code, void Function() ready) async {
+  /// right, before anything arrives, and [undo] if nothing did.
+  Future<void> join(
+    String code, {
+    required void Function() ready,
+    required void Function() undo,
+  }) async {
     final begun = await ask('sync_join', {'code': code});
     ready();
     await _write(begun['token']);
     _begin(joins: true);
-    await now();
+    try {
+      await now();
+    } on Refusal {
+      await leave(everything: false);
+      undo();
+      rethrow;
+    }
   }
 
   /// From now on the store notes every change. What is here already is noted once. A device that

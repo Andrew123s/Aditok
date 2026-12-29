@@ -86,10 +86,11 @@ begin
   return tried <= most;
 end $$;
 
+-- Cloudflare, in front of Supabase, sets the first one itself; a caller can write into the second.
 create function aditok.address() returns text
 language sql stable set search_path = '' as $$
-  select coalesce(split_part(
-    nullif(current_setting('request.headers', true), '')::json ->> 'x-forwarded-for', ',', 1), '') $$;
+  select coalesce(h ->> 'cf-connecting-ip', split_part(h ->> 'x-forwarded-for', ',', 1), '')
+  from (select nullif(current_setting('request.headers', true), '')::json as h) x $$;
 
 -- The free plan stops taking anything at 500 MB, so new entries stop earlier.
 create function aditok.full() returns boolean

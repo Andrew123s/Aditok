@@ -230,9 +230,16 @@ class Engine extends http.BaseClient {
   /// Brings this device to the learner's others. A new device needs no introduction: the name and
   /// everything else come from there.
   Future<Object?> _joinDevices(String code) async {
-    await sync.join(code, () {
-      if (!hasLearner) store.change(() => _join(const {'display_name': '?'}));
-    });
+    final isNew = !hasLearner;
+    await sync.join(
+      code,
+      ready: () {
+        if (isNew) store.change(() => _join(const {'display_name': '?'}));
+      },
+      undo: () {
+        if (isNew) store.run('delete from profile');
+      },
+    );
     _desks.clear();
     _current = null;
     await open();

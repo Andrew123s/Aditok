@@ -10,6 +10,7 @@ import '../theme.dart';
 import 'keys.dart';
 import 'languages.dart';
 import 'nav.dart';
+import 'together.dart';
 import 'voice.dart';
 import 'start.dart';
 
@@ -184,6 +185,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
               detail: session.can.mara ? 'Mara can talk' : 'Mara needs one to talk',
               onTap: () => nav.show(KeysScreen(session: session)),
             ),
+          if (session.offersSync) ...[
+            IconRow(
+              tile: IconTile(Icons.devices_rounded, color: p.sky),
+              title: 'Phone and computer',
+              detail: 'The same progress on all your devices',
+              onTap: () => nav.show(SyncScreen(session: session)),
+            ),
+            IconRow(
+              tile: IconTile(Icons.group_outlined, color: p.rose),
+              title: 'Friends',
+              detail: 'Compare the points of the week',
+              onTap: () => nav.show(FriendsScreen(session: session)),
+            ),
+          ],
           IconRow(
             tile: IconTile(Icons.save_alt_rounded, color: p.sky),
             title: 'Save a backup',

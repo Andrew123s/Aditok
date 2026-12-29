@@ -194,7 +194,9 @@ def test_friends_see_a_name_and_a_score(call, turn, friends):
     asked = call("friend_add", ben, ada_code)["friends"]
     assert [(f["name"], f["state"], f["week"]) for f in asked] == [("Ada", "asked", None)]
     (ask,) = call("friends", ada)["friends"]
-    assert (ask["name"], ask["state"], ask["week"]) == ("Ben", "asks", None), "no score before a yes"
+    assert (ask["name"], ask["state"], ask["week"]) == ("Ben", "asks", None), (
+        "no score before a yes"
+    )
     # Whoever asked cannot say yes.
     assert call("friend_answer", ben, asked[0]["id"], True)["friends"][0]["state"] == "asked"
 

@@ -6,12 +6,16 @@ import 'package:aditok/engine/course.dart';
 import 'package:aditok/engine/engine.dart';
 import 'package:aditok/engine/store.dart';
 import 'package:aditok/engine/sync.dart';
+import 'package:aditok/main.dart';
+import 'package:aditok/screens/nav.dart';
 import 'package:aditok/session.dart';
-import 'package:flutter_test/flutter_test.dart' hide find;
+import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart' show Size, TextField;
 
-import 'courses_test.dart' show find, shelf;
+import 'courses_test.dart' as courses show find;
+import 'courses_test.dart' show shelf;
 import 'engine_test.dart' show MemoryKeys, readCourseFile;
 import 'support.dart';
 
@@ -22,13 +26,15 @@ final _real = Platform.environment['SYNC_TEST_URL'];
 class MeetingPlace {
   final _accounts = <Map<String, Map<String, dynamic>>>[];
   final _devices = <String, int>{}, _codes = <String, int>{};
-  bool reachable = true;
+  bool reachable = true, turnsFail = false;
   int turns = 0;
 
   Future<http.Response> answer(http.Request request) async {
     if (!reachable) throw http.ClientException('offline');
     final Json body = jsonDecode(request.body);
-    final reply = _answer(request.url.pathSegments.last, body);
+    final what = request.url.pathSegments.last;
+    if (turnsFail && what == 'sync_turn') return http.Response('', 503);
+    final reply = _answer(what, body);
     return http.Response.bytes(utf8.encode(jsonEncode(reply)), 200);
   }
 
@@ -36,6 +42,51 @@ class MeetingPlace {
     final token = 'token-${_devices.length}';
     _devices[token] = account;
     return {'token': token};
+  }
+
+  /// Who shows themselves under which name, and who asked whom, with the answer.
+  final _names = <int, String>{}, _asked = <(int, int), bool>{};
+
+  Json _friends(String what, int me, Json body) {
+    switch (what) {
+      case 'friends_on':
+        _names[me] = body['name'];
+      case 'friends_off':
+        _names.remove(me);
+        _asked.removeWhere((who, _) => who.$1 == me || who.$2 == me);
+      case 'friend_add':
+        final other = int.tryParse('${body['code']}'.replaceFirst('FRIENDS', ''));
+        if (!_names.containsKey(other)) return {'error': 'wrong_code'};
+        _asked[(me, other!)] = false;
+      case 'friend_answer':
+        final other = (body['id'] as int, me);
+        body['yes'] ? _asked[other] = true : _asked.remove(other);
+    }
+    int week(int account) => _accounts[account].values
+        .where((e) => e['kind'] == 'log')
+        .fold(0, (sum, e) => sum + (e['data']['xp'] as int));
+    return {
+      'name': _names[me] ?? '?',
+      'code': _names.containsKey(me) ? 'FRIENDS$me' : null,
+      'week': week(me),
+      'friends': [
+        for (final MapEntry(key: (asker, asked), value: yes) in _asked.entries)
+          if (asker == me || asked == me)
+            () {
+              final other = asker == me ? asked : asker;
+              return {
+                'id': other,
+                'name': _names[other],
+                'state': yes
+                    ? 'friend'
+                    : asker == me
+                    ? 'asked'
+                    : 'asks',
+                'week': yes ? week(other) : null,
+              };
+            }(),
+      ],
+    };
   }
 
   Json _answer(String what, Json body) {
@@ -58,6 +109,7 @@ class MeetingPlace {
         _devices.removeWhere((t, a) => t == body['token'] || body['everything'] && a == account);
         return {};
     }
+    if (what.startsWith('friend')) return _friends(what, account, body);
     turns++;
     final entries = _accounts[account];
     int last() => entries.values.fold(0, (n, e) => e['seq'] > n ? e['seq'] as int : n);
@@ -123,7 +175,7 @@ class Device {
   Future<void> learn({bool wrong = false}) async {
     final home = await session.home();
     final lesson = await session.lesson(home.next!.id);
-    final course = await Course.open(find('es').file, readCourseFile);
+    final course = await Course.open(courses.find('es').file, readCourseFile);
     for (final x in lesson.exercises) {
       final right = (course.byVersion[x.versionId]!.body['answer'] as List).cast<String>();
       await session.submit(
@@ -163,6 +215,7 @@ class Device {
 
 void main() {
   late MeetingPlace place;
+  setUpAll(loadFonts);
   setUp(() => place = MeetingPlace());
 
   Future<(Device, Device)> pair({bool usedBefore = false}) async {
@@ -271,6 +324,22 @@ void main() {
     expect(device.engine.sync.status['on'], isFalse);
   });
 
+  test('a new device that gets nothing stays new', () async {
+    if (_real != null) return;
+    final phone = Device(place), pc = Device(place);
+    await phone.begin('Ada');
+    place.turnsFail = true;
+    // The recovery code comes although the first exchange failed.
+    expect(await phone.session.startSync(), 'RECOVERY');
+    await pc.session.start();
+    await expectLater(pc.session.joinSync('RECOVERY'), throwsA(isA<ApiException>()));
+    expect((pc.engine.hasLearner, pc.engine.sync.on), (false, false));
+    place.turnsFail = false;
+    await phone.session.syncNow();
+    await pc.session.joinSync('RECOVERY');
+    expect(pc.shared, phone.shared);
+  });
+
   test('leaving', () async {
     final (phone, pc) = await pair();
     final all = pc.shared;
@@ -293,6 +362,82 @@ void main() {
     expect((await phone.session.together())['on'], isFalse);
     expect((await phone.session.home()).next, isNotNull);
   });
+
+  /// Set SHOTS to a folder to look at the pages.
+  Future<void> look(WidgetTester tester, String name) async {
+    final folder = Platform.environment['SHOTS'];
+    if (folder == null) return;
+    await expectLater(find.byType(AditokApp), matchesGoldenFile('$folder/$name.png'));
+  }
+
+  for (final (size, scale) in [(const Size(390, 844), 1.0), (const Size(320, 640), 1.6)]) {
+    testWidgets('the pages for sync and friends, ${size.width.round()} wide', (tester) async {
+      if (_real != null) return;
+      final phone = Device(place), pc = Device(place);
+      await phone.begin('Ada');
+      await phone.learn();
+      await openApp(tester, phone.session, size: size, textScale: scale);
+      await go(tester, Area.profile);
+      await press(tester, 'Friends');
+      await look(tester, 'friends-need-sync-${size.width}');
+      await press(tester, 'Turn on sync');
+      await look(tester, 'sync-off-${size.width}');
+      await press(tester, 'Start sync');
+      expect(find.text('Write this down'), findsOneWidget);
+      await look(tester, 'recovery-${size.width}');
+      await press(tester, 'I have written it down');
+      expect(find.text('Write this down'), findsNothing);
+      await press(tester, 'Add a device');
+      expect(find.text('INVI TED'), findsOneWidget);
+      await look(tester, 'sync-on-${size.width}');
+      await back(tester);
+
+      await press(tester, 'Turn on friends');
+      expect(find.text('Ada (you)'), findsOneWidget);
+      // Ben is another learner, who asks from his own device.
+      await pc.begin('Ben');
+      await pc.session.startSync();
+      await pc.session.showToFriends('Ben');
+      await pc.session.addFriend('FRIENDS0');
+      await back(tester);
+      await press(tester, 'Friends');
+      expect(find.text('Ben wants to be your friend.'), findsOneWidget);
+      await look(tester, 'asked-${size.width}');
+      await press(tester, 'Yes');
+      expect(find.text('0 points'), findsOneWidget);
+      expect(find.text('70 points'), findsOneWidget);
+      await look(tester, 'ranking-${size.width}');
+      await tester.enterText(find.byType(TextField), 'nobody');
+      await press(tester, 'Ask');
+      expect(find.textContaining('This code does not work'), findsOneWidget);
+      await press(tester, 'Remove Ben');
+      expect(find.text('0 points'), findsNothing);
+      await press(tester, 'Turn off friends');
+      expect(find.text('Turn on friends'), findsOneWidget);
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
+    });
+
+    testWidgets('a new device joins on its first page, ${size.width.round()} wide', (tester) async {
+      if (_real != null) return;
+      final phone = Device(place), pc = Device(place);
+      await phone.begin('Ada');
+      await phone.session.startSync();
+      await openApp(tester, pc.session, size: size, textScale: scale);
+      await look(tester, 'welcome-${size.width}');
+      await press(tester, 'I already use Aditok');
+      await tester.enterText(find.byType(TextField), 'WRONG');
+      await press(tester, 'Bring my progress here');
+      expect(find.textContaining('This code does not work'), findsOneWidget);
+      await look(tester, 'join-${size.width}');
+      await tester.enterText(find.byType(TextField), 'RECOVERY');
+      await press(tester, 'Bring my progress here');
+      expect(find.byType(AreaPage), findsOneWidget);
+      expect(pc.session.name, 'Ada');
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
+    });
+  }
 
   test('a backup ends sync on this device', () async {
     final (phone, pc) = await pair();

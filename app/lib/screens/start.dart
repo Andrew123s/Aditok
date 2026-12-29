@@ -5,6 +5,7 @@ import '../parts.dart';
 import '../session.dart';
 import '../theme.dart';
 import 'languages.dart';
+import 'together.dart';
 
 /// Keeps a page readable on wide windows and scrollable on short ones.
 class NarrowPage extends StatelessWidget {
@@ -87,6 +88,15 @@ class Welcome extends StatelessWidget {
               ),
             ),
           ),
+          if (session.offersSync) ...[
+            const SizedBox(height: 10),
+            AditokButton(
+              'I already use Aditok',
+              onPressed: () =>
+                  Navigator.of(context)
+                      .push(MaterialPageRoute<void>(builder: (_) => JoinScreen(session: session))),
+            ),
+          ],
         ],
       ),
     );
