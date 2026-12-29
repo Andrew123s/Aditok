@@ -2395,3 +2395,123 @@ s Lei sta raccogliendo fiori. | sta | è, stanno | Going on now: sta.
 r Abitiamo in una grande città, al nono piano. Lo scorso fine settimana siamo stati per la prima volta in una fattoria. Mia figlia ha visto una gallina e ha chiesto: Dov'è l'uovo? Ha aspettato un'ora accanto alla gallina. Mio figlio si è seduto sul trattore e non voleva scendere. Io volevo dormire, ma alle quattro di mattina il gallo ha cominciato a gridare. Alle cinque ha risposto l'asino. Alle sei eravamo tutti in cucina, e c'erano uova fresche, pane caldo e burro. È stata la colazione più buona della mia vita. Domenica sera eravamo di nuovo a casa. C'era così tanto silenzio che nessuno poteva dormire. Solo macchine.
 r La passeggiata allo stagno è facile e dura un'ora. Comincia alla chiesa. Prenda il piccolo sentiero tra i due campi e salga sulla collina. In cima c'è un vecchio albero e una bellissima vista. Non si sieda sotto l'albero: l'asino pensa che è suo. Poi scenda nella valle e passi il piccolo ponte. Qui la sera si possono vedere i cervi. Dopo dieci minuti è allo stagno. L'acqua è fredda, ma non è profonda, e i bambini possono giocarci dentro. Può fare un picnic, ma per favore non accenda un fuoco. E chiuda il cancello! Anche al toro piace passeggiare.
 h Papà, che cos'è quello? È un asino. E che cosa sta facendo? Sta mangiando l'erba. E quello che cos'è? È un toro. Anche lui sta mangiando l'erba? No, ci sta guardando. Perché ci sta guardando? Non lo so. Viene qui! Sì. Papà, il cancello è chiuso? Credo di sì. Credi di sì? Vieni, andiamo a casa. Andiamo a piedi? No. Corriamo!
+
+u hello
+w buonasera; a presto; ecco a te; prego; scusi; va bene; benvenuti; piacere; non lo so; aiuto
+w come stai; sto bene; e tu; non capisco; lentamente; ancora una volta; la domanda/le domande; non tanto bene; tutti; molto bene
+g Small polite words | Buongiorno is for the day, buonasera from the late afternoon on. Buonanotte is only for going to bed. Come stai? asks how a friend is. Prego answers grazie.
+s Buonasera, Anna! | Buonasera | Grazie, Prego | When you arrive in the evening: buonasera.
+s Come stai? | Come | Chi, Cosa | Asking after a person: come.
+s Sto bene, grazie. | bene | sì, ciao | Fine: bene.
+s Scusi, che cos'è questo? | questo | io, tu | This thing here: questo.
+s Ecco il tuo caffè. | tuo | tu, tua | Caffè is an il word: tuo.
+s Non capisco. | Non | No, Sì | Not stands before the verb: non.
+s Ancora una volta, per favore. | volta | caffè, notte | One more time: ancora una volta.
+s A presto, Tom! | presto | notte, grazie | In a short time: presto.
+r È mattina. Anna dice: Buongiorno! È sera. Anna dice: Buonasera! È notte. Anna dice: Buonanotte! E il gatto? Il gatto non dice niente.
+h Buonasera, Paul! Buonasera, Anna! Come stai? Sto bene, grazie. E tu? Non tanto bene. Perché? Il mio caffè è freddo. Ecco un caffè caldo. Grazie! Prego.
+
+u iam
+w il ragazzo/i ragazzi; la ragazza/le ragazze; la mamma/le mamme; il papà/i papà; la gente; il re/i re; la principessa/le principesse; il cantante/i cantanti; il pagliaccio/i pagliacci; l'eroe/gli eroi
+w e; o; ma; anche; molto; adesso; di nuovo; perché
+g Lui, lei, noi | He is lui, she is lei, we is noi, they is loro. You mostly leave them out, because the verb shows it: sono, sei, è, siamo, sono. Not stands before the verb: non sono Paul.
+s Lui è un cantante. | è | sono, sei | With lui: è.
+s Lei è la mia mamma. | Lei | Lui, Io | A woman: lei.
+s Noi siamo amici. | siamo | sono, è | With noi: siamo.
+s Loro sono bambini. | sono | è, siamo | With loro: sono.
+s Io non sono Paul. | non | no, niente | Not stands before the verb: non.
+s Tu sei il mio eroe! | sei | è, sono | With tu: sei.
+s Il mio papà è molto grande. | molto | non, anche | Very: molto.
+s Sei Anna o Eva? | o | e, ma | Two choices: o.
+r Questa è una vecchia foto. La donna è la mia mamma. Si chiama Ada. L'uomo è il mio papà. Si chiama Ben. Il ragazzo è il mio amico Tom. E la bambina? La bambina sono io! Ho quattro anni e ho un grande cappello rosso.
+h Ciao! Sei Paul? No, non sono Paul. Sono Tom. Ciao, Tom! Io sono Mia. Chi è lui? È il mio amico Leo. È un cantante. Un cantante? Molto bene! Canta, per favore! No, no. Leo canta solo in bagno.
+
+u count
+w undici; dodici; tredici; quattordici; quindici; sedici; diciassette; diciotto; diciannove; venti
+w zero; trenta; quaranta; cinquanta; sessanta; settanta; ottanta; novanta; primo; ultimo
+g Dici and anta | Up to sixteen dici comes at the end, from seventeen on at the front: sedici, diciassette. The tens end in anta, only venti and trenta are different. Age takes to have: ho venti anni.
+s Ho venti anni. | venti | dodici, due | 20 is venti.
+s Qui ci sono undici persone. | undici | dodici, uno | 11 is undici.
+s La casa ha quindici porte. | quindici | cinque, cinquanta | 15 is quindici.
+s Costa trenta euro. | trenta | tredici, tre | 30 is trenta.
+s Il mio autobus è il numero quaranta. | quaranta | quattordici, quattro | 40 is quaranta.
+s Abbiamo dodici libri. | libri | libro, libra | More than one: libri.
+s Lei ha tre figli. | ha | ho, hai | With lei: ha.
+s La prima macchina è rossa. | prima | primo, uno | Macchina is a la word: prima.
+r Mi alzo alle sette. Ho due figli e un cane. La mia casa è il numero sedici. Il mio autobus è il numero quaranta. L'autobus costa tre euro. Lavoro con undici persone. La sera leggo venti pagine. Alle dieci dormo. E i miei problemi? Zero!
+h Buongiorno! Il suo nome, per favore? Anna Berg. E il suo numero di telefono? Zero, quattro, sette, uno, nove, due. Ancora una volta, per favore. Lentamente! Zero, quattro, sette. Zero, quattro, sette. Uno, nove, due. Uno, nove, tre. No, due! Grazie. Lei ha il numero ottanta. Ottanta? E adesso che numero è? Dodici.
+
+u things
+w verde; giallo; nero; bianco; marrone; grigio; rosa; viola; dorato; il colore/i colori
+w la borsa/le borse; la penna/le penne; la porta/le porte; la scatola/le scatole; l'immagine/le immagini; la giacca/le giacche; il pettine/i pettini; il fazzoletto/i fazzoletti; lungo
+g Colours | A colour stands after the thing: una casa bianca, una giacca gialla. Colours in o change to a with a la word: nero, nera. Verde is the same for both, and rosa, viola and blu never change.
+s La mia borsa è nera. | nera | nero, neri | Borsa is a la word: nera.
+s La porta è verde. | La | Il, I | Porta is a la word.
+s Questa è una casa bianca. | bianca | bianco, bianchi | Casa is a la word: bianca.
+s La penna è blu o nera? | o | e, ma | Two choices: o.
+s Ho una giacca gialla. | una | un, uno | Giacca is a la word: una.
+s Che cosa c'è nella scatola? | cosa | chi, come | Asking about a thing: che cosa.
+s Questi sono i miei libri. | miei | mio, mia | More than one, libri: miei.
+s L'immagine non è grande. | non | no, niente | Not stands before the verb: non.
+r Questa è la mia borsa. È grande e marrone. Che cosa c'è nella borsa? Un libro, due penne, un pettine e undici fazzoletti. E questo che cos'è? Un panino! È molto vecchio. Adesso è verde.
+h Scusi, questa è la sua giacca? La giacca nera? No. La mia giacca è blu. Questa giacca è blu. No, è viola. Che cosa c'è nella sua giacca? Il mio telefono. Di che colore è il telefono? È bianco. Ecco un telefono bianco. Oh! Allora è la mia giacca. Ma è viola! Sì, lo dice anche mia moglie.
+
+u lesson
+w ascoltare; scrivere; aprire; chiudere; indicare; guardare; disegnare; la pagina/le pagine; corretto; l'alfabeto/gli alfabeti
+w il libro di testo/i libri di testo; il pastello/i pastelli; il gruppo/i gruppi; il compagno/i compagni; la lista/le liste; il puzzle/i puzzle; l'adesivo/gli adesivi; copiare; colorare; la linea/le linee
+g Apri il libro! | To tell a friend what to do: verbs in are end in a, the others in i: guarda, ascolta, but apri, scrivi, chiudi. Per favore makes it friendly.
+s Apri il libro, per favore. | Apri | Apre, Aprire | Telling a friend: apri.
+s Guarda l'immagine! | Guarda | Guardi, Guardare | Telling a friend: guarda.
+s Scrivi qui il tuo nome. | Scrivi | Scrive, Scrivere | Telling a friend: scrivi.
+s Ascolta ancora una volta! | Ascolta | Ascolti, Ascoltare | Telling a friend: ascolta.
+s È corretto? | corretto | pagina, nome | Right: corretto.
+s Siamo a pagina dodici. | a | con, di | With a page: a.
+s Disegno una casa. | Disegno | Disegni, Disegnare | I draw: disegno.
+s Chiudi la porta, per favore. | Chiudi | Chiude, Chiudere | Telling a friend: chiudi.
+r Sono nuovo qui. L'insegnante dice: Apri il libro! Io apro il libro. Lei dice: Pagina dieci! Io guardo pagina dieci. Lei dice: Scrivi! Io scrivo il mio nome. Molto bene, dice. Poi dice una frase lunga. Non capisco niente, ma dico: Sì! Adesso tutti mi guardano. Qual è la domanda?
+h Buongiorno a tutti! Buongiorno! Oggi scriviamo l'alfabeto. Paul, che cosa disegni? Un cane. E dov'è l'alfabeto? L'alfabeto è nel cane. La testa è una O, la gamba è una L. Oh! Molto bene, Paul. Come si chiama il cane? Il cane si chiama come lei.
+
+u week
+w il lunedì/i lunedì; il martedì/i martedì; il mercoledì/i mercoledì; il giovedì/i giovedì; il venerdì/i venerdì; il sabato/i sabati; la domenica/le domeniche; il giorno della settimana/i giorni della settimana
+w il tempo; il vento/i venti; l'estate/le estati; bagnato; sta piovendo; sta nevicando; il pupazzo di neve/i pupazzi di neve; il bel tempo
+g Lunedì, d'estate | On Monday is just lunedì. Il lunedì means every Monday. In summer is in estate or d'estate. For the weather say piove, nevica, and fa: fa freddo, fa caldo. The days have no capital letter.
+s Oggi è lunedì. | è | sono, sei | With a day: è.
+s Oggi piove. | piove | fa, ho | Water from the sky: piove.
+s Sabato ho tempo. | ho | ha, hai | I have: ho.
+s Il vento è freddo. | freddo | fredda, freddi | Vento is an il word: freddo.
+s Domani è venerdì. | venerdì | lunedì, domenica | The day after giovedì: venerdì.
+s Domenica dormiamo a lungo. | dormiamo | dormo, dorme | You and I: dormiamo.
+s Oggi è mercoledì? | mercoledì | estate, vento | The day in the middle of the week: mercoledì.
+s In estate fa caldo. | In | Il, Con | With estate: in.
+r Lunedì piove. Bevo un tè. Martedì piove. Leggo un libro. Mercoledì arriva il vento. Dov'è il mio cappello? Giovedì fa freddo. Venerdì nevica. Sabato faccio un pupazzo di neve. E domenica? Domenica c'è il sole. Ciao, pupazzo di neve!
+h Hai tempo lunedì? No, lunedì lavoro. Martedì? Anche martedì lavoro. Mercoledì? Mercoledì studio l'italiano. E sabato? Sabato dormo. E domenica? Domenica ho tempo! Molto bene! Andiamo al parco. Ma domenica piove. Allora dormo anche domenica.
+
+u zoo
+w l'elefante/gli elefanti; la giraffa/le giraffe; il coccodrillo/i coccodrilli; il pinguino/i pinguini; il delfino/i delfini; la zebra/le zebre; la tigre/le tigri; il canguro/i canguri; il cammello/i cammelli; l'ippopotamo/gli ippopotami
+w lo squalo/gli squali; il gufo/i gufi; la balena/le balene; il polpo/i polpi; il fenicottero/i fenicotteri; il riccio/i ricci; lo scoiattolo/gli scoiattoli; il pipistrello/i pipistrelli; il leopardo/i leopardi; il gorilla/i gorilla
+g One animal, many animals | One is è, more than one sono: la tigre è qui, le tigri sono qui. For more than one, il becomes i, la becomes le, and lo and l' become gli. There is is c'è: c'è un coccodrillo.
+s L'elefante è molto grande. | molto | non, anche | Very: molto.
+s Dove sono i pinguini? | sono | è, siamo | More than one: sono.
+s La giraffa non è piccola. | piccola | piccolo, piccoli | Giraffa is a la word: piccola.
+s Vedo due tigri. | tigri | tigre, tigra | After due: tigri.
+s Il delfino è in acqua. | in | con, di | The water is around it: in.
+s Ecco un coccodrillo! | un | una, uno | Coccodrillo is an il word: un.
+s La zebra è bianca e nera. | e | o, ma | Black plus white: e.
+s Il cammello beve molta acqua. | beve | bevo, bevono | One animal: beve.
+r Oggi siamo allo zoo: la mia mamma, il mio amico Leo e io. L'elefante è grande e grigio. I fenicotteri sono rosa. La zebra è bianca e nera. Il gorilla guarda Leo. Leo guarda il gorilla. Il gorilla mangia una banana. Anche Leo mangia una banana. La mia mamma chiede: Chi è Leo?
+h Scusi, dove sono le tigri? Le tigri sono qui a sinistra. E il coccodrillo? A destra, nell'acqua. Vedo l'acqua, ma non vedo un coccodrillo. È grande e verde. No, qui non c'è niente. Un momento. La porta è aperta! Oh no! Quella è la sua borsa verde? Io non ho una borsa verde.
+
+u kiosk
+w il cioccolato; il tramezzino/i tramezzini; il gelato/i gelati; l'insalata/le insalate; la cola/le cole; la ciambella/le ciambelle; il lecca lecca/i lecca lecca; il muffin/i muffin; il cornetto/i cornetti; l'hot dog/gli hot dog
+w l'acqua minerale; il panino/i panini; il venditore/i venditori; la fila/le file; gli spiccioli; il prossimo, prego; da portare via; il sacchetto di plastica/i sacchetti di plastica; le caramelle; la cialda/le cialde
+g Asking for something | Name the thing and add per favore: un tramezzino, per favore. Vorrei is friendly for I want. Ask for the price with quanto costa. The word euro stays the same: quattro euro.
+s Un tramezzino, per favore. | Un | Una, Uno | Tramezzino is an il word: un.
+s Quanto costa il gelato? | Quanto | Come, Chi | Asking for the price: quanto.
+s Vorrei due cornetti. | cornetti | cornetto, cornetta | After due: cornetti.
+s Avete acqua minerale? | Avete | Ho, Abbiamo | Asking the people at the kiosk: avete.
+s No, abbiamo solo cola. | solo | molto, anche | Cola and nothing more: solo.
+s Sono quattro euro. | Sono | È, Sei | More than one euro: sono.
+s È da portare via? | da | con, in | To take away: da portare via.
+s Il cioccolato è molto buono. | buono | buona, bene | Cioccolato is an il word: buono.
+r Chiosco Sole. Siamo qui ogni giorno, dalle sei alle dieci. Caffè: due euro. Tè: due euro. Cornetto: un euro. Tramezzino: quattro euro. Hot dog: tre euro. Gelato: due euro. Gelato per cani: un euro. Oggi c'è una novità: due ciambelle, tre euro! Grazie e a presto!
+h Il prossimo, prego! Buongiorno! Un caffè, per favore. Grande o piccolo? Grande. E un cornetto, per favore. Oggi non abbiamo cornetti. Un muffin? Non abbiamo muffin. Che cosa avete? Abbiamo ciambelle. Bene, una ciambella, per favore. Sono cinque euro. Ecco a lei. Scusi! Questo caffè è tè. Sì. Non abbiamo caffè.

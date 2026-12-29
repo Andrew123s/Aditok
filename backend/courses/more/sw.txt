@@ -2395,3 +2395,123 @@ s Anachuma maua. | Anachuma | Alichuma, Wanachuma | She, going on now: anachuma.
 r Tunaishi katika mji mkubwa, ghorofa ya tisa. Wikendi iliyopita tulikuwa shambani kwa mara ya kwanza. Binti yangu aliona kuku na kuuliza: Yai liko wapi? Alisubiri saa moja karibu na kuku. Mwanangu alikaa kwenye trekta na hakutaka kushuka. Mimi nilitaka kulala, lakini saa kumi alfajiri jogoo alianza kuwika. Saa kumi na moja punda alimjibu. Saa kumi na mbili sote tulikuwa jikoni, na kulikuwa na mayai mapya, mkate wa moto na siagi. Kilikuwa kifungua kinywa bora zaidi maishani mwangu. Jumapili jioni tulikuwa nyumbani tena. Kulikuwa na ukimya mno hivi kwamba hakuna aliyeweza kulala. Magari tu.
 r Matembezi ya kwenda bwawani ni rahisi na yanachukua saa moja. Yanaanza kanisani. Chukua njia nyembamba kati ya mashamba mawili na upande kilima. Juu kuna mti wa zamani na mandhari nzuri. Usikae chini ya mti: punda anafikiri ni wake. Halafu shuka bondeni na uvuke daraja dogo. Jioni unaweza kuona paa hapa. Baada ya dakika kumi utafika bwawani. Maji ni baridi, lakini hayana kina, na watoto wanaweza kucheza ndani yake. Mnaweza kufanya mandari, lakini tafadhali msiwashe moto. Na mfunge geti! Fahali pia anapenda kutembea.
 h Baba, yule ni nani? Yule ni punda. Anafanya nini? Anakula nyasi. Na yule je? Yule ni fahali. Yeye pia anakula nyasi? Hapana, anatutazama. Kwa nini anatutazama? Sijui. Anakuja hapa! Ndiyo. Baba, je, geti limefungwa? Nadhani hivyo. Unadhani? Njoo, twende nyumbani. Tunatembea? Hapana. Tunakimbia!
+
+u hello
+w habari za jioni; tutaonana hivi karibuni; hii hapa; karibu; samahani; sawa; karibuni; nimefurahi kukufahamu; sijui; msaada
+w hujambo; sijambo; na wewe; sielewi; polepole; mara nyingine tena; swali/maswali; si nzuri sana; watu wote; vizuri sana
+g Small polite words | Habari asks about the news of the day: habari za asubuhi in the morning, habari za jioni in the evening. The answer is nzuri. Usiku mwema is only for going to bed. Karibu means welcome and also you are welcome.
+s Habari za jioni, Anna! | jioni | asubuhi, usiku | When you arrive in the evening: jioni.
+s Habari yako? | yako | yangu, yake | Asking after you: yako.
+s Nzuri, asante. | Nzuri | Ndiyo, Tafadhali | The answer to habari: nzuri.
+s Samahani, hii ni nini? | nini | nani, wapi | Asking about a thing: nini.
+s Hii hapa kahawa yako. | hapa | nini, nani | At this place: hapa.
+s Mimi sielewi. | sielewi | naelewa, haelewi | I do not begins with si: sielewi.
+s Mara nyingine tena, tafadhali. | tena | moja, nini | Again: tena.
+s Tutaonana hivi karibuni, Tom! | Tutaonana | Karibu, Asante | We will see each other: tutaonana.
+r Ni asubuhi. Anna anasema: Habari za asubuhi! Ni jioni. Anna anasema: Habari za jioni! Ni usiku. Anna anasema: Usiku mwema! Na paka? Paka hasemi kitu.
+h Habari za jioni, Paul! Habari za jioni, Anna! Habari yako? Nzuri, asante. Na wewe? Si nzuri sana. Kwa nini? Kahawa yangu ni baridi. Hii hapa kahawa ya moto. Asante! Karibu.
+
+u iam
+w mvulana/wavulana; msichana/wasichana; mama yangu; baba yangu; watu; mfalme/wafalme; binti mfalme/mabinti wafalme; mwimbaji/waimbaji; mchekeshaji/wachekeshaji; shujaa/mashujaa
+w na; au; lakini; pia; sana; sasa; tena; kwa sababu
+g He, she, we | Yeye is he and she. We is sisi, you is wewe, they is wao. Ni does for am, is and are: yeye ni mwimbaji, sisi ni marafiki. Not is si: mimi si Paul. Sana, very, comes after the word.
+s Yeye ni mwimbaji. | Yeye | Mimi, Sisi | He and she: yeye.
+s Yeye ni mama yangu. | yangu | yako, yake | My mum: mama yangu.
+s Sisi ni marafiki. | marafiki | rafiki, warafiki | More than one friend: marafiki.
+s Wao ni watoto. | Wao | Yeye, Mimi | More than one person: wao.
+s Mimi si Paul. | si | ni, sana | Am not: si.
+s Wewe ni shujaa wangu! | Wewe | Yeye, Sisi | The person you talk to: wewe.
+s Baba yangu ni mkubwa sana. | sana | pia, au | Very, after the word: sana.
+s Wewe ni Anna au Eva? | au | na, lakini | Two choices: au.
+r Hii ni picha ya zamani. Mwanamke ni mama yangu. Jina lake ni Ada. Mwanamume ni baba yangu. Jina lake ni Ben. Mvulana ni rafiki yangu Tom. Na msichana? Msichana ni mimi! Nina miaka minne, na nina kofia kubwa nyekundu.
+h Habari! Wewe ni Paul? Hapana, mimi si Paul. Mimi ni Tom. Habari, Tom! Mimi ni Mia. Huyu ni nani? Huyu ni rafiki yangu Leo. Yeye ni mwimbaji. Mwimbaji? Vizuri sana! Imba, tafadhali! Hapana, hapana. Leo anaimba bafuni tu.
+
+u count
+w kumi na moja; kumi na mbili; kumi na tatu; kumi na nne; kumi na tano; kumi na sita; kumi na saba; kumi na nane; kumi na tisa; ishirini
+w sifuri; thelathini; arobaini; hamsini; sitini; sabini; themanini; tisini; wa kwanza; wa mwisho
+g Ten and one | Eleven to nineteen are ten and one, ten and two: kumi na moja, kumi na mbili. The tens have their own words. The number comes after the thing: vitabu kumi na mbili. Age: nina miaka ishirini.
+s Nina miaka ishirini. | ishirini | kumi, mbili | 20 is ishirini.
+s Kuna watu kumi na mmoja hapa. | mmoja | moja, wawili | With people, one is mmoja.
+s Nyumba ina milango kumi na mitano. | mitano | tano, hamsini | Milango takes mi: mitano.
+s Bei yake ni euro thelathini. | thelathini | tatu, sitini | 30 is thelathini.
+s Basi langu ni namba arobaini. | arobaini | nne, hamsini | 40 is arobaini.
+s Tuna vitabu kumi na viwili. | vitabu | kitabu, mkitabu | More than one: vitabu.
+s Yeye ana watoto watatu. | watatu | tatu, mitatu | With people: watatu.
+s Gari la kwanza ni jekundu. | kwanza | moja, mwisho | Number one in the row: kwanza.
+r Ninaamka saa moja asubuhi. Nina watoto wawili na mbwa mmoja. Nyumba yangu ni namba kumi na sita. Basi langu ni namba arobaini. Basi ni euro tatu. Ninafanya kazi na watu kumi na mmoja. Jioni ninasoma kurasa ishirini. Ninalala saa nne usiku. Na matatizo yangu? Sifuri!
+h Habari! Jina lako, tafadhali? Anna Berg. Na namba yako ya simu? Sifuri, nne, saba, moja, tisa, mbili. Mara nyingine tena, tafadhali. Polepole! Sifuri, nne, saba. Sifuri, nne, saba. Moja, tisa, mbili. Moja, tisa, tatu. Hapana, mbili! Asante. Namba yako ni themanini. Themanini? Na sasa ni namba gani? Kumi na mbili.
+
+u things
+w kijani; njano; nyeusi; nyeupe; kahawia; kijivu; waridi; zambarau; dhahabu; rangi/rangi
+w mfuko/mifuko; kalamu/kalamu; mlango/milango; sanduku/masanduku; picha/picha; jaketi/majaketi; kitana/vitana; kitambaa cha karatasi/vitambaa vya karatasi; ndefu
+g Colours | A colour comes after its thing. Black, white and red copy the beginning of the group: mfuko mweusi, jaketi jeusi, nyumba nyeupe. Kijani, njano, bluu and kahawia never change. I have is nina.
+s Mfuko wangu ni mweusi. | mweusi | nyeusi, jeusi | Mfuko takes m: mweusi.
+s Mlango ni wa kijani. | kijani | kahawa, kitabu | The colour of grass: kijani.
+s Hii ni nyumba nyeupe. | nyeupe | mweupe, jeupe | Nyumba takes ny: nyeupe.
+s Kalamu ni ya bluu au nyeusi? | au | na, lakini | Two choices: au.
+s Nina jaketi la njano. | Nina | Una, Ana | I have: nina.
+s Kuna nini kwenye sanduku? | nini | nani, wapi | Asking about a thing: nini.
+s Hivi ni vitabu vyangu. | vyangu | yangu, wangu | Vitabu takes vy: vyangu.
+s Picha si kubwa. | si | ni, sana | Is not: si.
+r Huu ni mfuko wangu. Ni mkubwa na wa kahawia. Kuna nini kwenye mfuko? Kitabu kimoja, kalamu mbili, kitana na vitambaa vya karatasi kumi na kimoja. Na hii ni nini? Sandwichi! Ni ya zamani sana. Sasa ni ya kijani.
+h Samahani, hili ni jaketi lako? Jaketi jeusi? Hapana. Jaketi langu ni la bluu. Jaketi hili ni la bluu. Hapana, ni la zambarau. Kuna nini kwenye jaketi lako? Simu yangu. Simu ni ya rangi gani? Ni nyeupe. Hii hapa simu nyeupe. Aa! Basi hili ni jaketi langu. Lakini ni la zambarau! Ndiyo, mke wangu pia anasema hivyo.
+
+u lesson
+w kusikiliza; kuandika; kufungua; kufunga; kuonyesha kwa kidole; kutazama; kuchora; ukurasa/kurasa; sahihi; alfabeti
+w kitabu cha kiada/vitabu vya kiada; kalamu ya rangi/kalamu za rangi; kikundi/vikundi; mwenzi/wenzi; orodha/orodha; fumbo la picha/mafumbo ya picha; kibandiko/vibandiko; kunakili; kupaka rangi; mstari/mistari
+g Fungua kitabu! | To tell somebody what to do, take the verb without ku: kufungua, fungua; kuandika, andika. To several people it ends in eni: fungueni. Tafadhali makes it friendly. Ninachora is I am drawing.
+s Fungua kitabu, tafadhali. | Fungua | Kufungua, Ninafungua | Telling somebody: fungua.
+s Tazama picha! | Tazama | Kutazama, Anatazama | Telling somebody: tazama.
+s Andika jina lako hapa. | Andika | Kuandika, Ninaandika | Telling somebody: andika.
+s Sikiliza tena! | Sikiliza | Kusikiliza, Anasikiliza | Telling somebody: sikiliza.
+s Hii ni sahihi? | sahihi | ukurasa, jina | Right: sahihi.
+s Tuko ukurasa wa kumi na mbili. | Tuko | Niko, Yuko | We are at a place: tuko.
+s Ninachora nyumba. | Ninachora | Anachora, Kuchora | I am drawing: ninachora.
+s Funga mlango, tafadhali. | Funga | Kufunga, Ninafunga | Telling somebody: funga.
+r Mimi ni mgeni hapa. Mwalimu anasema: Fungua kitabu! Ninafungua kitabu. Anasema: Ukurasa wa kumi! Ninatazama ukurasa wa kumi. Anasema: Andika! Ninaandika jina langu. Vizuri sana, anasema. Halafu anasema sentensi ndefu. Sielewi kitu, lakini ninasema: Ndiyo! Sasa watu wote wananitazama. Swali ni nini?
+h Habari za asubuhi nyote! Nzuri! Leo tunaandika alfabeti. Paul, unachora nini? Mbwa. Na alfabeti iko wapi? Alfabeti iko ndani ya mbwa. Kichwa ni O, mguu ni L. Aa! Vizuri sana, Paul. Mbwa anaitwa nani? Mbwa ana jina lako, mwalimu.
+
+u week
+w Jumatatu; Jumanne; Jumatano; Alhamisi; Ijumaa; Jumamosi; Jumapili; siku ya juma/siku za juma
+w hali ya hewa; upepo/pepo; majira ya joto; yenye maji; mvua inanyesha; theluji inaanguka; sanamu ya theluji/sanamu za theluji; hali nzuri ya hewa
+g The days begin with Saturday | Jumamosi is day one, Jumapili day two, Jumatatu day three. So Jumatatu, Monday, has tatu in it, three. On Monday is just Jumatatu. It is raining is mvua inanyesha.
+s Leo ni Jumatatu. | Leo | Kesho, Jana | This day: leo.
+s Leo mvua inanyesha. | inanyesha | inasema, inaandika | Rain falls: inanyesha.
+s Jumamosi nina wakati. | nina | una, ana | I have: nina.
+s Upepo ni baridi. | Upepo | Kitabu, Jina | It moves the trees: upepo.
+s Kesho ni Ijumaa. | Ijumaa | Jumatatu, Jumapili | The day after Alhamisi: Ijumaa.
+s Jumapili tunalala sana. | tunalala | ninalala, analala | You and I: tunalala.
+s Leo ni Jumatano? | Jumatano | upepo, mvua | A day of the week: Jumatano.
+s Wakati wa majira ya joto kuna joto. | kuna | nina, ana | There is: kuna.
+r Jumatatu mvua inanyesha. Ninakunywa chai. Jumanne mvua inanyesha. Ninasoma kitabu. Jumatano upepo unakuja. Kofia yangu iko wapi? Alhamisi kuna baridi. Ijumaa theluji inaanguka. Jumamosi ninatengeneza sanamu ya theluji. Na Jumapili? Jumapili jua lipo. Kwaheri, sanamu ya theluji!
+h Una wakati Jumatatu? Hapana, Jumatatu ninafanya kazi. Jumanne? Jumanne pia ninafanya kazi. Jumatano? Jumatano ninajifunza Kiswahili. Na Jumamosi? Jumamosi ninalala. Na Jumapili? Jumapili nina wakati! Vizuri sana! Tunaenda bustanini. Lakini Jumapili mvua inanyesha. Basi Jumapili pia ninalala.
+
+u zoo
+w tembo/tembo; twiga/twiga; mamba/mamba; pengwini/pengwini; pomboo/pomboo; punda milia/punda milia; simbamarara/simbamarara; kangaruu/kangaruu; ngamia/ngamia; kiboko/viboko
+w papa/papa; bundi/bundi; nyangumi/nyangumi; pweza/pweza; flamingo/flamingo; nungunungu/nungunungu; kindi/kindi; popo/popo; chui/chui; sokwe/sokwe
+g One animal, many animals | Many animal names are the same for one and for many: twiga mmoja, twiga wawili. The other words show the number, and for all animals they are the ones for people: tembo mkubwa, tembo wakubwa; anakunywa, wanakunywa.
+s Tembo ni mkubwa sana. | mkubwa | kubwa, kikubwa | Animals go like people: mkubwa.
+s Pengwini wako wapi? | wapi | nani, nini | Asking about a place: wapi.
+s Twiga si mdogo. | si | ni, sana | Is not: si.
+s Ninaona simbamarara wawili. | wawili | mbili, viwili | Animals go like people: wawili.
+s Pomboo yuko ndani ya maji. | yuko | iko, niko | One animal is at a place: yuko.
+s Kuna mamba hapa! | hapa | nini, wapi | At this place: hapa.
+s Punda milia ni mweusi na mweupe. | na | au, lakini | Black plus white: na.
+s Ngamia anakunywa maji mengi. | anakunywa | ninakunywa, wanakunywa | One animal: anakunywa.
+r Leo tuko kwenye bustani ya wanyama: mama yangu, rafiki yangu Leo na mimi. Tembo ni mkubwa na wa kijivu. Flamingo ni wa waridi. Punda milia ni mweusi na mweupe. Sokwe anamtazama Leo. Leo anamtazama sokwe. Sokwe anakula ndizi. Leo pia anakula ndizi. Mama yangu anauliza: Leo ni nani?
+h Samahani, simbamarara wako wapi? Simbamarara wako hapa, kushoto. Na mamba? Kulia, ndani ya maji. Ninaona maji, lakini simwoni mamba. Ni mkubwa na wa kijani. Hapana, hapa hakuna kitu. Subiri kidogo. Mlango uko wazi! Lo! Ule ni mfuko wako wa kijani? Mimi sina mfuko wa kijani.
+
+u kiosk
+w chokoleti/chokoleti; sandwichi/sandwichi; aiskrimu/aiskrimu; saladi/saladi; kola/kola; donati/donati; pipi ya kijiti/pipi za kijiti; keki ndogo/keki ndogo; kruasanti/kruasanti; soseji kwenye mkate/soseji kwenye mikate
+w maji ya madini; mkate mdogo/mikate midogo; muuzaji/wauzaji; foleni/foleni; chenji; anayefuata, tafadhali; ya kuchukua; mfuko wa plastiki/mifuko ya plastiki; pipi; kaki ya mayai/kaki za mayai
+g Asking for something | Name the thing and add tafadhali: sandwichi moja, tafadhali. Ningependa is friendly for I want. Ask for the price with bei gani. Mna asks what they have, tuna is we have, hatuna we have not.
+s Sandwichi moja, tafadhali. | tafadhali | asante, ndiyo | Asking in a friendly way: tafadhali.
+s Aiskrimu ni bei gani? | gani | nani, wapi | Asking for the price: bei gani.
+s Ningependa kruasanti mbili. | Ningependa | Ungependa, Angependa | I would like: ningependa.
+s Mna maji ya madini? | Mna | Nina, Tuna | Asking the people at the kiosk: mna.
+s Hapana, tuna kola tu. | tu | sana, pia | Cola and nothing more: tu.
+s Ni euro nne. | nne | wanne, minne | Euro takes the plain number: nne.
+s Hii ni ya kuchukua? | ya | wa, cha | To take away: ya kuchukua.
+s Chokoleti ni tamu sana. | sana | si, au | Very, after the word: sana.
+r Kioski cha Jua. Tuko hapa kila siku, kuanzia saa kumi na mbili hadi saa nne. Kahawa: euro mbili. Chai: euro mbili. Kruasanti: euro moja. Sandwichi: euro nne. Soseji kwenye mkate: euro tatu. Aiskrimu: euro mbili. Aiskrimu ya mbwa: euro moja. Mpya leo: donati mbili, euro tatu! Asante na tutaonana hivi karibuni!
+h Anayefuata, tafadhali! Habari! Kahawa moja, tafadhali. Kubwa au ndogo? Kubwa. Na kruasanti moja, tafadhali. Leo hatuna kruasanti. Keki ndogo? Hatuna keki. Mna nini? Tuna donati. Sawa, donati moja, tafadhali. Ni euro tano. Hii hapa. Samahani! Kahawa hii ni chai. Ndiyo. Hatuna kahawa.

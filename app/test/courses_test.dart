@@ -286,6 +286,27 @@ void main() {
     expect(swahiliSounds("Ng'ombe 25 za njia."), 'ŋˈombe iʃirˈini na tˈano za ɲɟˈia.');
   });
 
+  test('a longer course does not move the place where a learner started', () async {
+    // Positions of the first unit of each level in version 0.11.0.
+    for (final (code, a1, a2) in [('de', 4, 16), ('sw', 4, 15)]) {
+      for (final (old, level) in [(0, 'Pre-A1'), (a1, 'A1'), (a2, 'A2'), (a2 + 36, 'B2')]) {
+        final store = Store('');
+        final learner = Learner(store: store);
+        await learner.join();
+        await learner.choose(find(code));
+        store.run('update enrolment set start = null, first_unit = ?', [old]);
+        // Asked twice, because the first time translates the position.
+        for (var i = 0; i < 2; i++) {
+          expect((await learner.ask('GET', '/home'))['level'], level, reason: '$code $old');
+        }
+        final units = (await learner.ask('GET', '/courses/${find(code).id}'))['units'] as List;
+        final before = units[units.indexWhere((u) => u['state'] == 'current') - (old == 0 ? 0 : 1)];
+        expect(before['state'], old == 0 ? 'current' : 'skipped');
+        store.close();
+      }
+    }
+  });
+
   test('the record of the German-only version is kept', () async {
     final folder = Directory.systemTemp.createTempSync();
     final path = '${folder.path}/old.db';

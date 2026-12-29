@@ -2395,3 +2395,123 @@ s Ona trhá květiny. | trhá | trhám, trhat | She is picking: trhá.
 r Bydlíme ve velkém městě v devátém patře. Minulý víkend jsme byli poprvé na statku. Moje dcera uviděla slepici a zeptala se: Kde je vajíčko? Čekala vedle slepice hodinu. Můj syn si sedl na traktor a nechtěl dolů. Já jsem chtěl spát, ale ve čtyři ráno začal křičet kohout. V pět odpověděl osel. V šest jsme byli všichni v kuchyni a byla tam čerstvá vajíčka, teplý chleba a máslo. Byla to nejlepší snídaně v mém životě. V neděli večer jsme byli zase doma. Bylo takové ticho, že nikdo nemohl spát. Jenom auta.
 r Procházka k rybníku je lehká a trvá hodinu. Začíná u kostela. Jděte malou pěšinou mezi dvěma poli a potom na kopec. Nahoře je starý strom a krásný výhled. Nesedejte si pod strom: osel si myslí, že je jeho. Potom jděte dolů do údolí a přes malý most. Večer tady můžete vidět jeleny. Po deseti minutách jste u rybníka. Voda je studená, ale není hluboká a děti si v ní můžou hrát. Můžete si udělat piknik, ale prosím, nerozdělávejte oheň. A zavřete vrata! Býk taky rád chodí na procházky.
 h Tati, co je to? To je osel. A co dělá? Jí trávu. A co je tamto? To je býk. Taky jí trávu? Ne, dívá se na nás. Proč se na nás dívá? Nevím. Jde sem! Ano. Tati, jsou ta vrata zavřená? Myslím, že ano. Myslíš? Pojď, půjdeme domů. Půjdeme pěšky? Ne. Poběžíme!
+
+u hello
+w dobrý večer; brzy na viděnou; tady máš; není zač; promiňte; dobře; vítejte; těší mě; nevím; pomoc
+w jak se máš; mám se dobře; a ty; nerozumím; pomalu; ještě jednou; otázka/otázky; nic moc; všichni; velmi dobře
+g Small polite words | Dobré ráno is for the morning, dobrý den for the day, dobrý večer for the evening. Dobrou noc is only for going to bed. Jak se máš? asks how a friend is. Není zač answers děkuji.
+s Dobrý večer, Anno! | večer | noc, ráno | When you arrive in the evening: dobrý večer.
+s Jak se máš? | Jak | Kdo, Co | Asking after a person: jak.
+s Mám se dobře, děkuji. | dobře | dobrý, ano | Fine: dobře.
+s Promiňte, co je to? | co | kdo, jak | Asking about a thing: co.
+s Tady je tvoje káva. | Tady | Co, Kdo | Here: tady.
+s Nerozumím. | Nerozumím | Děkuji, Prosím | Not joins the verb: nerozumím.
+s Ještě jednou, prosím. | jednou | jedna, dva | One more time: ještě jednou.
+s Brzy na viděnou, Tome! | Brzy | Ráno, Ne | In a short time: brzy.
+r Je ráno. Anna říká: Dobré ráno! Je večer. Anna říká: Dobrý večer! Je noc. Anna říká: Dobrou noc! A kočka? Kočka neříká nic.
+h Dobrý večer, Paule! Dobrý večer, Anno! Jak se máš? Mám se dobře, děkuji. A ty? Nic moc. Proč? Moje káva je studená. Tady je horká káva. Děkuji! Není zač.
+
+u iam
+w kluk/kluci; holka/holky; máma/mámy; táta/tátové; lidé; král/králové; princezna/princezny; zpěvák/zpěváci; klaun/klauni; hrdina/hrdinové
+w a; nebo; ale; také; velmi; teď; znovu; protože
+g He, she, we | He is on, she is ona, we is my, they is oni. To be: já jsem, ty jsi, on je, ona je, my jsme, oni jsou. Not joins the verb: nejsem, nejsi, but není for he and she.
+s On je zpěvák. | je | jsem, jsou | With on: je.
+s Ona je moje máma. | Ona | On, Ty | A woman: ona.
+s My jsme kamarádi. | jsme | jsou, je | With my: jsme.
+s Oni jsou děti. | jsou | je, jsme | With oni: jsou.
+s Já nejsem Paul. | nejsem | nejsi, není | I am not: nejsem.
+s Ty jsi můj hrdina! | jsi | je, jsem | With ty: jsi.
+s Můj táta je velmi velký. | velmi | ne, také | Very: velmi.
+s Jsi Anna nebo Eva? | nebo | a, ale | Two choices: nebo.
+r To je stará fotka. Ta žena je moje máma. Jmenuje se Ada. Ten muž je můj táta. Jmenuje se Ben. Ten kluk je můj kamarád Tom. A ta holka? Ta holka jsem já! Jsou mi čtyři roky a mám velký červený klobouk.
+h Ahoj! Ty jsi Paul? Ne, já nejsem Paul. Já jsem Tom. Ahoj, Tome! Já jsem Mia. Kdo je to? To je můj kamarád Leo. Je zpěvák. Zpěvák? Velmi dobře! Zpívej, prosím! Ne, ne. Leo zpívá jenom v koupelně.
+
+u count
+w jedenáct; dvanáct; třináct; čtrnáct; patnáct; šestnáct; sedmnáct; osmnáct; devatenáct; dvacet
+w nula; třicet; čtyřicet; padesát; šedesát; sedmdesát; osmdesát; devadesát; první; poslední
+g Náct, cet and desát | Eleven to nineteen end in náct. Twenty, thirty and forty end in cet, fifty to ninety in desát. After five and more, the thing takes a special form: patnáct dveří, třicet eur, jedenáct lidí.
+s Je mi dvacet let. | dvacet | dvanáct, dva | 20 is dvacet.
+s Je tady jedenáct lidí. | jedenáct | dvanáct, jeden | 11 is jedenáct.
+s Dům má patnáct dveří. | patnáct | padesát, pět | 15 ends in náct: patnáct.
+s Stojí to třicet eur. | třicet | třináct, tři | 30 is třicet.
+s Můj autobus má číslo čtyřicet. | čtyřicet | čtrnáct, čtyři | 40 is čtyřicet.
+s Máme dvanáct knih. | knih | kniha, knihu | After twelve: knih.
+s Ona má tři děti. | děti | dítě, dětí | After three: děti.
+s První auto je červené. | První | Jeden, Jednou | Number one in the row: první.
+r Vstávám v sedm. Mám dvě děti a psa. Můj dům má číslo šestnáct. Můj autobus má číslo čtyřicet. Autobus stojí tři eura. Pracuji s jedenácti lidmi. Večer čtu dvacet stránek. V deset spím. A moje problémy? Nula!
+h Dobrý den! Vaše jméno, prosím? Anna Bergová. A vaše telefonní číslo? Nula, čtyři, sedm, jedna, devět, dva. Ještě jednou, prosím. Pomalu! Nula, čtyři, sedm. Nula, čtyři, sedm. Jedna, devět, dva. Jedna, devět, tři. Ne, dva! Děkuji. Máte číslo osmdesát. Osmdesát? A jaké číslo je teď? Dvanáct.
+
+u things
+w zelený; žlutý; černý; bílý; hnědý; šedý; růžový; fialový; zlatý; barva/barvy
+w taška/tašky; pero/pera; dveře; krabice/krabice; obrázek/obrázky; bunda/bundy; hřeben/hřebeny; kapesník/kapesníky; dlouhý
+g Colours | A colour matches its thing: černý pes, černá taška, černé auto. For a door, which is always plural in Czech, it is zelené dveře. My is můj with masculine words, moje with the others. What I have changes: mám žlutou bundu.
+s Moje taška je černá. | černá | černý, černé | Taška is feminine: černá.
+s Dveře jsou zelené. | jsou | je, jsem | Dveře is always plural: jsou.
+s To je bílý dům. | bílý | bílá, bílé | Dům is masculine: bílý.
+s Je to pero modré nebo černé? | nebo | a, ale | Two choices: nebo.
+s Mám žlutou bundu. | bundu | bunda, bundy | What I have: bunda becomes bundu.
+s Co je v krabici? | Co | Kdo, Jak | Asking about a thing: co.
+s To jsou moje knihy. | jsou | je, jsem | More than one: jsou.
+s Obrázek není velký. | není | nejsem, ne | Is not: není.
+r To je moje taška. Je velká a hnědá. Co je v tašce? Jedna kniha, dvě pera, hřeben a jedenáct kapesníků. A co je tohle? Sendvič! Je velmi starý. Teď je zelený.
+h Promiňte, je to vaše bunda? Ta černá bunda? Ne. Moje bunda je modrá. Tahle bunda je modrá. Ne, je fialová. Co je ve vaší bundě? Můj telefon. Jakou barvu má ten telefon? Je bílý. Tady je bílý telefon. Ó! Tak to je moje bunda. Ale je fialová! Ano, moje žena to říká taky.
+
+u lesson
+w poslouchat; psát; otevřít; zavřít; ukázat na; dívat se; kreslit; stránka/stránky; správně; abeceda/abecedy
+w učebnice/učebnice; pastelka/pastelky; skupina/skupiny; partner/partneři; seznam/seznamy; puzzle; samolepka/samolepky; opsat; vybarvit; čára/čáry
+g Otevři knihu! | To tell a friend what to do, use a short form: otevři, napiš, poslouchej, podívej se. Prosím makes it friendly. What you act on changes: kniha, otevři knihu.
+s Otevři knihu, prosím. | knihu | kniha, knihy | What you open: kniha becomes knihu.
+s Podívej se na obrázek! | na | v, z | To look at: na.
+s Napiš sem své jméno. | Napiš | Napíšu, Psát | Telling a friend: napiš.
+s Poslouchej ještě jednou! | Poslouchej | Poslouchám, Poslouchat | Telling a friend: poslouchej.
+s Je to správně? | správně | stránka, jméno | Right: správně.
+s Jsme na stránce dvanáct. | na | v, z | With a page: na.
+s Kreslím dům. | Kreslím | Kreslíš, Kreslit | I draw: kreslím.
+s Zavři dveře, prosím. | Zavři | Zavřu, Zavřít | Telling a friend: zavři.
+r Jsem tady nový. Učitelka říká: Otevři knihu! Otevřu knihu. Říká: Stránka deset! Dívám se na stránku deset. Říká: Piš! Píšu své jméno. Velmi dobře, říká. Pak říká dlouhou větu. Nerozumím ničemu, ale říkám: Ano! Teď se na mě všichni dívají. Jaká je otázka?
+h Dobré ráno, všichni! Dobré ráno! Dnes píšeme abecedu. Paule, co kreslíš? Psa. A kde je abeceda? Abeceda je v tom psovi. Hlava je O, noha je L. Ó! Velmi dobře, Paule. Jak se ten pes jmenuje? Pes se jmenuje jako vy.
+
+u week
+w pondělí; úterý; středa/středy; čtvrtek/čtvrtky; pátek/pátky; sobota/soboty; neděle/neděle; den v týdnu/dny v týdnu
+w počasí; vítr/větry; léto/léta; mokrý; prší; sněží; sněhulák/sněhuláci; hezké počasí
+g V pondělí, v létě | Days take v or ve: v pondělí, ve středu, v sobotu, v neděli. In summer is v létě. The weather needs no extra word: prší, sněží, je zima. The days have no capital letter.
+s Dnes je pondělí. | je | jsem, jsou | With a day: je.
+s Dnes prší. | prší | jsem, mám | Water from the sky: prší.
+s V sobotu mám čas. | sobotu | sobota, soboty | After v, sobota becomes sobotu.
+s Vítr je studený. | studený | studená, studené | Vítr is masculine: studený.
+s Zítra je pátek. | pátek | pondělí, neděle | The day after čtvrtek: pátek.
+s V neděli spíme dlouho. | spíme | spím, spí | You and I: spíme.
+s Je dnes středa? | středa | léto, vítr | The day in the middle of the week: středa.
+s V létě je horko. | V | Na, Z | With léto: v létě.
+r V pondělí prší. Piju čaj. V úterý prší. Čtu knihu. Ve středu přichází vítr. Kde je můj klobouk? Ve čtvrtek je zima. V pátek sněží. V sobotu stavím sněhuláka. A v neděli? V neděli je tady slunce. Na shledanou, sněhuláku!
+h Máš čas v pondělí? Ne, v pondělí pracuji. V úterý? V úterý taky pracuji. Ve středu? Ve středu se učím česky. A v sobotu? V sobotu spím. A v neděli? V neděli mám čas! Velmi dobře! Jdeme do parku. Ale v neděli prší. Tak v neděli taky spím.
+
+u zoo
+w slon/sloni; žirafa/žirafy; krokodýl/krokodýli; tučňák/tučňáci; delfín/delfíni; zebra/zebry; tygr/tygři; klokan/klokani; velbloud/velbloudi; hroch/hroši
+w žralok/žraloci; sova/sovy; velryba/velryby; chobotnice/chobotnice; plameňák/plameňáci; ježek/ježci; veverka/veverky; netopýr/netopýři; leopard/leopardi; gorila/gorily
+g One animal, many animals | One is je, more than one jsou: tygr je tady, tygři jsou tady. Not is není for one: žirafa není malá. Many animal words end in i for more than one, those in a take y: sloni, žirafy.
+s Slon je velmi velký. | velký | velká, velké | Slon is masculine: velký.
+s Kde jsou tučňáci? | jsou | je, jsem | More than one: jsou.
+s Žirafa není malá. | malá | malý, malé | Žirafa is feminine: malá.
+s Vidím dva tygry. | Vidím | Vidíš, Vidí | I see: vidím.
+s Delfín je ve vodě. | vodě | voda, vodu | In the water: voda becomes vodě.
+s Tady je krokodýl! | Tady | Kde, Co | Here: tady.
+s Zebra je černá a bílá. | a | nebo, ale | Black plus white: a.
+s Velbloud pije hodně vody. | pije | piju, pijou | One animal: pije.
+r Dnes jsme v zoo: moje máma, můj kamarád Leo a já. Slon je velký a šedý. Plameňáci jsou růžoví. Zebra je černá a bílá. Gorila se dívá na Lea. Leo se dívá na gorilu. Gorila jí banán. Leo také jí banán. Moje máma se ptá: Kdo je Leo?
+h Promiňte, kde jsou tygři? Tygři jsou tady vlevo. A krokodýl? Vpravo, ve vodě. Vidím vodu, ale nevidím krokodýla. Je velký a zelený. Ne, tady nic není. Moment. Dveře jsou otevřené! Ale ne! Je to vaše zelená taška? Já nemám zelenou tašku.
+
+u kiosk
+w čokoláda/čokolády; sendvič/sendviče; zmrzlina/zmrzliny; salát/saláty; kola/koly; kobliha/koblihy; lízátko/lízátka; muffin/muffiny; croissant/croissanty; párek v rohlíku/párky v rohlíku
+w minerální voda; rohlík/rohlíky; prodavač/prodavači; fronta/fronty; drobné; další, prosím; s sebou; igelitová taška/igelitové tašky; bonbony; vafle/vafle
+g Asking for something | Name the thing and add prosím: sendvič, prosím. Chtěl bych is friendly for I want; a woman says chtěla bych. Ask for the price with kolik stojí. Máte asks what there is.
+s Sendvič, prosím. | prosím | děkuji, ano | Asking in a friendly way: prosím.
+s Kolik stojí zmrzlina? | Kolik | Kdo, Kde | Asking for the price: kolik.
+s Chtěl bych dva croissanty. | croissanty | croissant, croissantů | After dva: croissanty.
+s Máte minerální vodu? | vodu | voda, vody | What you have: voda becomes vodu.
+s Ne, máme jenom kolu. | jenom | velmi, také | Cola and nothing more: jenom.
+s Je to za čtyři eura. | eura | euro, eur | After čtyři: eura.
+s Je to s sebou? | s | v, na | To take away: s sebou.
+s Čokoláda je velmi dobrá. | dobrá | dobrý, dobře | Čokoláda is feminine: dobrá.
+r Kiosk Slunce. Jsme tady každý den od šesti do deseti. Káva: dvě eura. Čaj: dvě eura. Croissant: jedno euro. Sendvič: čtyři eura. Párek v rohlíku: tři eura. Zmrzlina: dvě eura. Zmrzlina pro psy: jedno euro. Dnes nové: dvě koblihy, tři eura! Děkujeme a brzy na viděnou!
+h Další, prosím! Dobrý den! Kávu, prosím. Velkou, nebo malou? Velkou. A croissant, prosím. Dnes nemáme croissanty. Muffin? Nemáme muffiny. Co máte? Máme koblihy. Dobře, koblihu, prosím. Je to pět eur. Tady máte. Promiňte! Tahle káva je čaj. Ano. Nemáme kávu.

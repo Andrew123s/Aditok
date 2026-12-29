@@ -39,7 +39,7 @@ create table consent (
 create table enrolment (
   id text primary key, profile_id text not null references profile on delete cascade,
   course_id text not null, goal text, daily_minutes int not null, goal_date text,
-  first_unit int not null default 0, created_at int not null, variety text,
+  first_unit int not null default 0, created_at int not null, variety text, start text,
   unique (profile_id, course_id));
 create table attempt (
   id text primary key, enrolment_id text not null references enrolment on delete cascade,
@@ -100,6 +100,10 @@ update enrolment set first_unit = first_unit + 4;
 alter table enrolment add column variety text;
 $_madeTable''';
 
+/// The starting point was a position, which moved when a course got more units. Now it is the id of
+/// a unit. `Learning.enrolment` fills it in, because only a course knows its units.
+const _startByUnit = 'alter table enrolment add column start text;';
+
 const _yesNo = {
   'streaks_on',
   'xp_on',
@@ -127,7 +131,8 @@ class Store {
     change(() {
       if (_db.userVersion == 0) _db.execute(_schema);
       if (_db.userVersion == 1) _db.execute(_manyLanguages);
-      _db.userVersion = 2;
+      if (_db.userVersion case 1 || 2) _db.execute(_startByUnit);
+      _db.userVersion = 3;
     });
   }
 

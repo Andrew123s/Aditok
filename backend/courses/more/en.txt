@@ -2072,3 +2072,107 @@ s am | is, are | I takes: am.
 s driving | drive, drives | Happening now: is driving.
 s sleeping | sleep, sleeps | Happening now: is not sleeping.
 s picking | pick, picks | Happening now: is picking.
+
+u hello
+w good evening; see you soon; here you are; you're welcome; excuse me; okay; welcome; nice to meet you; I don't know; help
+w how are you; I'm fine; and you; I don't understand; slowly; once more; question/questions; not so good; everyone; very good
+g Small polite words | Say good evening when you arrive in the evening, and good night when you go to bed. Here you are goes with a thing that you give. You're welcome answers thank you. How are you? asks about the person.
+s evening | night, day | When you arrive in the evening: good evening.
+s How | What, Who | Asking after a person: how.
+s fine | please, name | The answer to how are you: fine.
+s Excuse | Thank, Please | To speak to a stranger: excuse me.
+s Here | What, Who | Giving something: here.
+s not | no, yes | After do comes: not.
+s Once | One, Two | One time more: once more.
+s soon | night, evening | In a short time: soon.
+
+u iam
+w boy/boys; girl/girls; mum/mums; dad/dads; people; king/kings; princess/princesses; singer/singers; clown/clowns; hero/heroes
+w and; or; but; also; very; now; again; because
+g He, she, we, they | He is for a man, she for a woman. We is you and I, they is other people. To be: I am, you are, he is, she is, we are, they are. Not comes after it: I am not Paul.
+s is | are, am | With he: is.
+s She | He, They | A woman: she.
+s are | is, am | With we: are.
+s They | He, She | More than one person: they.
+s am | is, are | With I: am.
+s You | He, She | The person you talk to: you.
+s very | not, or | Big, and more than big: very.
+s or | but, also | Two choices: or.
+
+u count
+w eleven; twelve; thirteen; fourteen; fifteen; sixteen; seventeen; eighteen; nineteen; twenty
+w zero; thirty; forty; fifty; sixty; seventy; eighty; ninety; first; last
+g Teen and ty | Thirteen is 13, thirty is 30: say teen long and ty short. Most words take s for more than one: books, doors. Child is different: one child, two children. People means more than one person.
+s twenty | twelve, two | 20 is twenty.
+s eleven | twelve, seventeen | 11 is eleven.
+s fifteen | fifty, five | 15 ends in teen: fifteen.
+s thirty | thirteen, three | 30 ends in ty: thirty.
+s forty | fourteen, four | 40 is forty, without u.
+s books | book, bookes | More than one: books.
+s children | child, childs | More than one child: children.
+s first | one, once | Number one in the row: first.
+
+u things
+w green; yellow; black; white; brown; grey; pink; purple; golden; colour/colours
+w bag/bags; pen/pens; door/doors; box/boxes; picture/pictures; jacket/jackets; comb/combs; tissue/tissues; long
+g A white house, the house is white | A colour stands before the thing, or after is: a white house, the house is white. It never changes. This is for one thing here, these for more than one: this is a book, these are books.
+s black | red, white | The darkest colour: black.
+s green | blue, black | The colour of grass: green.
+s a | an, two | One house: a.
+s or | and, but | Two choices: or.
+s yellow | brown, green | The colour of a banana: yellow.
+s What | Who, How | Asking about a thing: what.
+s These | This, It | More than one here: these.
+s not | no, or | After is comes: not.
+
+u lesson
+w to listen; to write; to open; to close; to point; to look; to draw; page/pages; correct; alphabet/alphabets
+w textbook/textbooks; crayon/crayons; group/groups; partner/partners; list/lists; puzzle/puzzles; sticker/stickers; to copy; to colour; line/lines
+g Open the book! | To tell somebody what to do, use the verb alone: open, write, listen. Please makes it friendly. For what is going on right now, use am, is or are and ing: I am drawing a house.
+s Open | Opens, Opening | Telling somebody: open.
+s Look | Looks, Looking | Telling somebody: look.
+s Write | Writes, Writing | Telling somebody: write.
+s Listen | Listens, Listening | Telling somebody: listen.
+s Is | Are, Am | With this: is.
+s on | in, at | With a page: on.
+s drawing | draw, draws | Going on right now: drawing.
+s Close | Closes, Closing | Telling somebody: close.
+
+u week
+w Monday/Mondays; Tuesday/Tuesdays; Wednesday/Wednesdays; Thursday/Thursdays; Friday/Fridays; Saturday/Saturdays; Sunday/Sundays; weekday/weekdays
+w weather; wind/winds; summer/summers; wet; it's raining; it's snowing; snowman/snowmen; good weather
+g On Monday, in summer | Days take on: on Monday. Summer takes in: in summer. The names of the days have a capital letter. English puts it before the weather: it is raining, it is cold.
+s is | are, am | With today: is.
+s It | He, They | The weather needs: it.
+s on | in, at | With a day: on.
+s cold | hot, summer | Not warm: cold.
+s Friday | Monday, Sunday | The day after Thursday: Friday.
+s We | He, She | You and I: we.
+s it | he, she | Asking about the day: is it.
+s In | On, At | With summer: in.
+
+u zoo
+w elephant/elephants; giraffe/giraffes; crocodile/crocodiles; penguin/penguins; dolphin/dolphins; zebra/zebras; tiger/tigers; kangaroo/kangaroos; camel/camels; hippo/hippos
+w shark/sharks; owl/owls; whale/whales; octopus/octopuses; flamingo/flamingos; hedgehog/hedgehogs; squirrel/squirrels; bat/bats; leopard/leopards; gorilla/gorillas
+g One animal, many animals | One is, more than one are: the tiger is here, the tigers are here. With he, she, it or one animal the verb takes s: I drink, the camel drinks. Use an before a, e, i, o, u: an elephant.
+s elephant | elephants, elephant's | With is, one animal: elephant.
+s are | is, am | More than one: are.
+s is | are, am | One animal: is.
+s tigers | tiger, tigeres | After two: tigers.
+s in | on, at | The water is around it: in.
+s a | an, two | One crocodile: a.
+s and | or, but | Black plus white: and.
+s drinks | drink, drinking | One animal: drinks.
+
+u kiosk
+w chocolate/chocolates; sandwich/sandwiches; ice cream/ice creams; salad/salads; cola/colas; doughnut/doughnuts; lollipop/lollipops; muffin/muffins; croissant/croissants; hot dog/hot dogs
+w mineral water; bread roll/bread rolls; seller/sellers; queue/queues; small change; next, please; to take away; plastic bag/plastic bags; sweets; waffle/waffles
+g Asking for something | Name the thing and add please: a sandwich, please. I would like is friendly for I want. Ask for the price with how much. Do you have asks what there is. We have, but he has.
+s please | thank, yes | Asking in a friendly way: please.
+s much | many, big | For the price: how much.
+s like | likes, liked | After would: like.
+s have | has, having | With do you: have.
+s only | very, also | Cola and nothing more: only.
+s euros | euro, eurows | More than one: euros.
+s Is | Are, Am | With this: is.
+s very | not, or | More than good: very.

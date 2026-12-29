@@ -2396,3 +2396,123 @@ s 她 在 摘 花。 | 摘 | 买, 吃 | To pick flowers: 摘.
 r 我们住在大城市里，住在九楼。上个周末我们第一次去农场。我女儿看到一只母鸡，问：鸡蛋在哪儿？她在母鸡旁边等了一个小时。我儿子坐在拖拉机上，不想下来。我想睡觉，可是早上四点公鸡开始大叫。五点驴回答了。六点我们都在厨房里，有新鲜的鸡蛋、热面包和黄油。那是我这辈子最好的早饭。星期天晚上我们又回到家。太安静了，谁也睡不着。只有汽车的声音。
 r 去池塘的路很好走，要一个小时。从教堂开始。走两个农场中间的小路，上小山。山上有一棵老树，风景很美。不要坐在树下：驴觉得那棵树是它的。然后走下山谷，过一座小桥。傍晚你可以在这里看到鹿。十分钟以后你就到池塘了。水很冷，可是不深，孩子们可以在水里玩。可以野餐，可是请不要生火。请关上大门！公牛也喜欢散步。
 h 爸爸，那是什么？那是驴。它在做什么？它在吃草。那个呢？那是公牛。它也在吃草吗？没有，它在看我们。它为什么看我们？我不知道。它过来了！是啊。爸爸，大门关了吗？我想关了。你想？来，我们回家吧。我们走回去吗？不，我们跑！
+
+u hello
+w 晚上好; 回头见; 给你; 不客气; 打扰一下; 好的; 欢迎; 认识你很高兴; 我不知道; 救命
+w 你好吗; 我很好; 你呢; 我不懂; 慢慢地; 再一次; 问题; 不太好; 大家; 非常好
+g Small polite words | 早上好 is for the morning, 晚上好 for the evening. 晚安 is only for going to bed. 你好吗 asks how somebody is, and 你呢 gives the question back. 不客气 answers 谢谢.
+s 晚上 好， 安娜！ | 晚上 | 早上, 今天 | The end of the day: 晚上.
+s 你 好 吗？ | 吗 | 的, 不 | A yes or no question ends in 吗.
+s 我 很 好， 谢谢。 | 很 | 是, 不 | Before a describing word: 很.
+s 请问， 这 是 什么？ | 什么 | 谁, 哪儿 | Asking about a thing: 什么.
+s 这 是 你 的 咖啡。 | 你 | 我, 他 | The person you talk to: 你.
+s 我 不 懂。 | 不 | 很, 是 | Not: 不.
+s 请 再 说 一 次。 | 再 | 很, 不 | Once more: 再.
+s 回头 见， 汤姆！ | 见 | 好, 是 | To see each other: 见.
+r 早上，安娜说：早上好！傍晚，安娜说：晚上好！夜里，安娜说：晚安！猫呢？猫什么也不说。
+h 晚上好，保罗！晚上好，安娜！你好吗？不太好。你呢？我很好，谢谢。你怎么了？我的咖啡冷了。给你，热咖啡。谢谢！不客气。
+
+u iam
+w 男孩; 女孩; 妈妈; 爸爸; 人们; 国王; 公主; 歌手; 小丑; 英雄
+w 和; 还是; 但是; 也; 非常; 现在; 又; 因为
+g He, she, we | 他 is he, 她 is she; both sound the same, tā. Add 们 for more than one: 我们, 你们, 他们. 是 never changes. Not to be is 不是: 我不是保罗. With family 的 can be left out: 我妈妈.
+s 他 是 歌手。 | 他 | 她, 我 | A man: 他.
+s 她 是 我 妈妈。 | 她 | 他, 你 | A woman: 她.
+s 我们 是 朋友。 | 我们 | 我, 他 | More than one, with me: 我们.
+s 他们 是 孩子。 | 他们 | 他, 你 | More than one person: 他们.
+s 我 不 是 保罗。 | 不 | 没, 很 | Not, before 是: 不.
+s 你 是 我 的 英雄！ | 是 | 有, 很 | Am, are and is: 是.
+s 我 爸爸 非常 高大。 | 非常 | 也, 和 | Very: 非常.
+s 你 是 安娜 还是 伊娃？ | 还是 | 和, 也 | Two choices in a question: 还是.
+r 这是一张老照片。这个女人是我妈妈，她叫阿达。这个男人是我爸爸，他叫本。这个男孩是我的朋友汤姆。这个女孩呢？这个女孩是我！我四岁，有一顶很大的红帽子。
+h 你好！你是保罗吗？不，我不是保罗。我是汤姆。你好，汤姆！我是米娅。这是谁？这是我的朋友利奥。他是歌手。歌手？非常好！请唱一首歌！不，不。利奥只在浴室里唱歌。
+
+u count
+w 十一; 十二; 十三; 十四; 十五; 十六; 十七; 十八; 十九; 二十
+w 零; 三十; 四十; 五十; 六十; 七十; 八十; 九十; 第一; 最后
+g Building numbers | Ten and one is 十一, two tens are 二十, two tens and one 二十一. 第 makes first, second, third: 第一, 第二, 第三. Between number and thing stands a counting word: 十一个人, 十五扇门, 十二本书.
+s 我 二十 岁。 | 二十 | 十二, 二 | Two tens: 二十.
+s 这里 有 十一 个 人。 | 十一 | 一, 二十 | Ten and one: 十一.
+s 房子 有 十五 扇 门。 | 十五 | 五十, 五 | Ten and five: 十五.
+s 这个 三十 欧元。 | 三十 | 十三, 三 | Three tens: 三十.
+s 我 坐 四十 路 公共汽车。 | 四十 | 十四, 四 | Four tens: 四十.
+s 我们 有 十二 本 书。 | 本 | 个, 杯 | Books are counted with 本.
+s 她 有 三 个 孩子。 | 个 | 本, 杯 | People are counted with 个.
+s 第一 辆 车 是 红色 的。 | 第一 | 最后, 一 | Number one in the row: 第一.
+r 我七点起床。我有两个孩子和一只狗。我的房子是十六号。我坐四十路公共汽车，车票三欧元。我和十一个人一起工作。晚上我看二十页书。十点我睡觉。我的问题呢？零个！
+h 你好！请问你叫什么名字？安娜·贝格。你的电话号码呢？零、四、七、一、九、二。请再说一次。慢慢地！零、四、七。零、四、七。一、九、二。一、九、三。不，是二！谢谢。你是八十号。八十号？现在是几号？十二号。
+
+u things
+w 绿色; 黄色; 黑色; 白色; 棕色; 灰色; 粉色; 紫色; 金色; 颜色
+w 包; 钢笔; 门; 盒子; 图画; 夹克; 梳子; 纸巾; 长
+g Colours | A colour after its thing takes 是 … 的: 门是绿色的. Before a thing it takes 的: 黑色的包. In the box is 盒子里: 里 comes after the word. More than one here is 这些.
+s 我 的 包 是 黑色 的。 | 黑色 | 白色, 黄色 | The colour of the night: 黑色.
+s 门 是 绿色 的。 | 的 | 了, 吗 | A colour after 是 ends in 的.
+s 这 是 一 座 白色 的 房子。 | 白色 | 黑色, 绿色 | The colour of milk: 白色.
+s 钢笔 是 蓝色 的 还是 黑色 的？ | 还是 | 和, 也 | Two choices in a question: 还是.
+s 我 有 一 件 黄色 的 夹克。 | 件 | 本, 杯 | Clothes for the top are counted with 件.
+s 盒子 里 有 什么？ | 里 | 上, 下 | Inside it: 里.
+s 这些 是 我 的 书。 | 这些 | 这, 这里 | More than one here: 这些.
+s 图画 不 大。 | 不 | 没, 是 | Not, before a describing word: 不.
+r 这是我的包。它很大，是棕色的。包里有什么？一本书、两支钢笔、一把梳子和十一张纸巾。这是什么？一个三明治！它很旧了。现在它是绿色的。
+h 请问，这是你的夹克吗？那件黑色的？不是。我的夹克是蓝色的。这件夹克是蓝色的。不，是紫色的。你的夹克里有什么？我的手机。手机是什么颜色的？白色的。这里有一个白色的手机。啊！那这是我的夹克。可是它是紫色的！对，我妻子也这么说。
+
+u lesson
+w 听; 写; 打开; 关上; 指着; 看; 画画; 页; 对的; 字母表
+w 课本; 蜡笔; 小组; 同伴; 清单; 拼图; 贴纸; 抄写; 涂颜色; 线
+g 请打开书！ | To ask somebody to do something, put 请 first: 请打开书, 请写. The verb stays the same. A short look or listen is the verb twice: 看看, 听听. 在 before the verb says what is going on right now: 我在画房子.
+s 请 打开 书。 | 打开 | 关上, 听 | The other way round from 关上: 打开.
+s 看看 图画！ | 看看 | 听听, 写写 | With your eyes: 看看.
+s 请 在 这里 写 名字。 | 写 | 听, 看 | With a pen: 写.
+s 再 听 一 次！ | 听 | 写, 关 | With your ears: 听.
+s 这 对 吗？ | 对 | 好, 大 | Right: 对.
+s 我们 在 第 十二 页。 | 页 | 本, 个 | A side of a book: 页.
+s 我 在 画 房子。 | 画 | 听, 说 | With a crayon: 画.
+s 请 关上 门。 | 关上 | 打开, 写 | The other way round from 打开: 关上.
+r 我是新来的。老师说：打开书！我打开书。她说：第十页！我看第十页。她说：写！我写我的名字。很好，她说。然后她说了一个很长的句子。我什么也不懂，可是我说：对！现在大家都看着我。问题是什么？
+h 大家早上好！早上好！今天我们写字母表。保罗，你在画什么？一只狗。字母表在哪儿？字母表在狗里面。头是字母欧，腿是字母艾勒。啊！非常好，保罗。狗叫什么名字？老师，它的名字和你一样。
+
+u week
+w 星期一; 星期二; 星期三; 星期四; 星期五; 星期六; 星期天; 工作日
+w 天气; 风; 夏天; 湿的; 下雨了; 下雪了; 雪人; 好天气
+g The days have numbers | The days are counted: 星期一 is day one, Monday, 星期六 is day six. Only Sunday is different: 星期天. The day stands before the verb and needs no other word: 我星期六有时间. Rain and snow fall: 下雨, 下雪.
+s 今天 是 星期一。 | 今天 | 明天, 昨天 | This day: 今天.
+s 今天 下雨。 | 下雨 | 画画, 睡觉 | Water from the sky: 下雨.
+s 我 星期六 有 时间。 | 有 | 是, 在 | To have: 有.
+s 风 很 冷。 | 风 | 书, 门 | It moves the trees: 风.
+s 明天 是 星期五。 | 星期五 | 星期一, 星期天 | The day after 星期四: 星期五.
+s 星期天 我们 睡 很 久。 | 睡 | 写, 画 | To sleep: 睡.
+s 今天 是 星期三 吗？ | 星期三 | 夏天, 天气 | A day of the week: 星期三.
+s 夏天 很 热。 | 热 | 冷, 小 | Not cold: 热.
+r 星期一下雨。我喝茶。星期二下雨。我看书。星期三刮风。我的帽子在哪儿？星期四很冷。星期五下雪。星期六我堆雪人。星期天呢？星期天出太阳了。再见，雪人！
+h 你星期一有时间吗？没有，星期一我工作。星期二呢？星期二我也工作。星期三呢？星期三我学中文。星期六呢？星期六我睡觉。星期天呢？星期天我有时间！太好了！我们去公园。可是星期天下雨。那星期天我也睡觉。
+
+u zoo
+w 大象; 长颈鹿; 鳄鱼; 企鹅; 海豚; 斑马; 老虎; 袋鼠; 骆驼; 河马
+w 鲨鱼; 猫头鹰; 鲸鱼; 章鱼; 火烈鸟; 刺猬; 松鼠; 蝙蝠; 豹子; 大猩猩
+g One animal, many animals | An animal name is the same for one and for many. Most animals are counted with 只: 两只老虎, two tigers; an elephant with 头. To be somewhere is 在: 海豚在水里. There is something here: 这里有.
+s 大象 非常 大。 | 大 | 小, 冷 | Not small: 大.
+s 企鹅 在 哪儿？ | 哪儿 | 谁, 什么 | Asking about a place: 哪儿.
+s 长颈鹿 不 小。 | 不 | 没, 是 | Not, before a describing word: 不.
+s 我 看见 两 只 老虎。 | 只 | 本, 杯 | Most animals are counted with 只.
+s 海豚 在 水 里。 | 在 | 是, 有 | To be at a place: 在.
+s 这里 有 一 只 鳄鱼！ | 有 | 是, 在 | There is: 有.
+s 斑马 是 黑白 的。 | 黑白 | 绿色, 粉色 | Black and white in one word: 黑白.
+s 骆驼 喝 很 多 水。 | 喝 | 吃, 写 | With water: 喝.
+r 今天我们在动物园：我妈妈、我的朋友利奥和我。大象很大，是灰色的。火烈鸟是粉色的。斑马是黑白的。大猩猩看着利奥。利奥看着大猩猩。大猩猩吃香蕉。利奥也吃香蕉。我妈妈问：哪个是利奥？
+h 请问，老虎在哪儿？老虎在这边，左边。鳄鱼呢？在右边，在水里。我看见水，可是没看见鳄鱼。它很大，是绿色的。不，这里什么也没有。等一下。门开着！天哪！那是你的绿色的包吗？我没有绿色的包。
+
+u kiosk
+w 巧克力; 三明治; 冰淇淋; 沙拉; 可乐; 甜甜圈; 棒棒糖; 松饼; 羊角面包; 热狗
+w 矿泉水; 小面包; 卖东西的人; 队伍; 零钱; 下一位; 带走; 塑料袋; 糖果; 华夫饼
+g Asking for something | Say 请给我 or 我想要 and the thing: 请给我一个三明治. Ask for the price with 多少钱. 有 … 吗 asks what there is, 没有 says there is none. Two of something is 两个, not 二.
+s 请 给 我 一 个 三明治。 | 给 | 有, 是 | To give: 给.
+s 冰淇淋 多少 钱？ | 多少 | 什么, 哪儿 | Asking for the price: 多少钱.
+s 我 想 要 两 个 羊角面包。 | 两 | 二, 第二 | Two before a counting word: 两.
+s 你们 有 矿泉水 吗？ | 有 | 是, 在 | To have: 有.
+s 没有， 我们 只有 可乐。 | 只有 | 也有, 没有 | Cola and nothing more: 只有.
+s 一共 四 欧元。 | 四 | 第四, 十 | Four is 四.
+s 您 要 带走 吗？ | 吗 | 的, 呢 | A yes or no question ends in 吗.
+s 巧克力 非常 好吃。 | 好吃 | 好喝, 好听 | Good to eat: 好吃.
+r 太阳小卖部。我们每天都在这里，从六点到十点。咖啡：两欧元。茶：两欧元。羊角面包：一欧元。三明治：四欧元。热狗：三欧元。冰淇淋：两欧元。给狗吃的冰淇淋：一欧元。今天新品：两个甜甜圈，三欧元！谢谢，回头见！
+h 下一位！你好！请给我一杯咖啡。大的还是小的？大的。还要一个羊角面包。今天没有羊角面包。松饼呢？没有松饼。你们有什么？我们有甜甜圈。好的，请给我一个甜甜圈。五欧元。给你。打扰一下！这杯咖啡是茶。对。我们没有咖啡。

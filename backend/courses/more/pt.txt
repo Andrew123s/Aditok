@@ -2395,3 +2395,123 @@ s Ela está colhendo flores. | está | é, estão | Going on now: está.
 r Moramos em uma cidade grande, no nono andar. No fim de semana passado estivemos pela primeira vez em uma fazenda. Minha filha viu uma galinha e perguntou: Onde está o ovo? Ela esperou uma hora ao lado da galinha. Meu filho se sentou no trator e não queria descer. Eu queria dormir, mas às quatro da manhã o galo começou a gritar. Às cinco o burro respondeu. Às seis estávamos todos na cozinha, e tinha ovos frescos, pão quente e manteiga. Foi o melhor café da manhã da minha vida. No domingo à noite estávamos de novo em casa. Estava tão silencioso que ninguém conseguia dormir. Só carros.
 r O passeio até a lagoa é fácil e dura uma hora. Começa na igreja. Pegue a pequena trilha entre os dois campos e suba a colina. No topo tem uma árvore velha e uma vista linda. Não se sente embaixo da árvore: o burro acha que ela é dele. Depois desça até o vale e atravesse a pequena ponte. Aqui à noite dá para ver veados. Depois de dez minutos você está na lagoa. A água é fria, mas não é funda, e as crianças podem brincar nela. Você pode fazer um piquenique, mas por favor não faça uma fogueira. E feche o portão! O touro também gosta de passear.
 h Papai, o que é aquilo? É um burro. E o que ele está fazendo? Está comendo grama. E aquilo é o quê? É um touro. Ele também está comendo grama? Não, ele está olhando para nós. Por que ele está olhando para nós? Não sei. Ele está vindo para cá! Está. Papai, o portão está fechado? Acho que sim. Acha que sim? Venha, vamos para casa. Vamos andando? Não. Vamos correndo!
+
+u hello
+w boa tarde; até logo; aqui está; de nada; com licença; certo; bem-vindos; muito prazer; não sei; socorro
+w como vai você; estou bem; e você; não entendo; devagar; mais uma vez; a pergunta/as perguntas; não muito bem; todo mundo; muito bem
+g Small polite words | Bom dia is for the morning, boa tarde for the afternoon, boa noite from the evening on, also when you arrive. Tudo bem? asks how somebody is, and tudo bem also answers.
+s Boa noite, Anna! | Boa | Bom, Bem | Noite is an a word: boa.
+s Como vai você? | Como | Quem, Que | Asking after a person: como.
+s Estou bem, obrigado. | bem | bom, sim | Fine: bem.
+s Com licença, o que é isto? | que | quem, como | Asking about a thing: o que.
+s Aqui está o seu café. | seu | você, sua | Café is an o word: seu.
+s Não entendo. | Não | Sim, Muito | Not stands before the verb: não.
+s Mais uma vez, por favor. | vez | café, noite | One more time: mais uma vez.
+s Até logo, Tom! | logo | noite, obrigado | In a short time: logo.
+r É de manhã. Anna diz: Bom dia! É de noite. Anna diz: Boa noite! Agora Anna vai dormir. Ela diz de novo: Boa noite! E o gato? O gato não diz nada.
+h Boa noite, Paul! Boa noite, Anna! Como vai você? Estou bem, obrigado. E você? Não muito bem. Por quê? O meu café está frio. Aqui está um café quente. Obrigada! De nada.
+
+u iam
+w o menino/os meninos; a menina/as meninas; a mamãe/as mamães; o papai/os papais; as pessoas; o rei/os reis; a princesa/as princesas; o cantor/os cantores; o palhaço/os palhaços; o herói/os heróis
+w e; ou; mas; também; muito; agora; de novo; porque
+g Ele, ela, nós | He is ele, she is ela, we is nós, they is eles. To be: eu sou, você é, ele é, ela é, nós somos, eles são. Not stands before the verb: eu não sou Paul.
+s Ele é cantor. | é | sou, são | With ele: é.
+s Ela é a minha mamãe. | Ela | Ele, Eu | A woman: ela.
+s Nós somos amigos. | somos | são, é | With nós: somos.
+s Eles são crianças. | são | é, somos | With eles: são.
+s Eu não sou Paul. | não | sim, nada | Not stands before the verb: não.
+s Você é o meu herói! | é | sou, somos | With você: é.
+s O meu papai é muito grande. | muito | não, também | Very: muito.
+s Você é Anna ou Eva? | ou | e, mas | Two choices: ou.
+r Esta é uma foto antiga. A mulher é a minha mamãe. Ela se chama Ada. O homem é o meu papai. Ele se chama Ben. O menino é o meu amigo Tom. E a menina? A menina sou eu! Eu tenho quatro anos e tenho um grande chapéu vermelho.
+h Oi! Você é o Paul? Não, eu não sou o Paul. Eu sou o Tom. Oi, Tom! Eu sou a Mia. Quem é ele? É o meu amigo Leo. Ele é cantor. Cantor? Muito bem! Cante, por favor! Não, não. O Leo só canta no banheiro.
+
+u count
+w onze; doze; treze; catorze; quinze; dezesseis; dezessete; dezoito; dezenove; vinte
+w zero; trinta; quarenta; cinquenta; sessenta; setenta; oitenta; noventa; primeiro; último
+g Onze to quinze, then dez e | Eleven to fifteen have their own words. From sixteen on you hear dez: dezesseis, dezessete. The tens end in enta, only vinte and trinta are different. Age takes to have: tenho vinte anos.
+s Eu tenho vinte anos. | vinte | doze, dois | 20 is vinte.
+s Aqui há onze pessoas. | onze | doze, um | 11 is onze.
+s A casa tem quinze portas. | quinze | cinco, cinquenta | 15 is quinze.
+s Custa trinta euros. | trinta | treze, três | 30 is trinta.
+s O meu ônibus é o número quarenta. | quarenta | catorze, quatro | 40 is quarenta.
+s Nós temos doze livros. | livros | livro, livras | More than one takes s: livros.
+s Ela tem três filhos. | tem | tenho, temos | With ela: tem.
+s O primeiro carro é vermelho. | primeiro | primeira, um | Carro is an o word: primeiro.
+r Eu acordo às sete. Tenho dois filhos e um cachorro. A minha casa é o número dezesseis. O meu ônibus é o número quarenta. O ônibus custa três euros. Eu trabalho com onze pessoas. À noite leio vinte páginas. Às dez eu durmo. E os meus problemas? Zero!
+h Oi! O seu nome, por favor? Anna Berg. E o seu número de telefone? Zero, quatro, sete, um, nove, dois. Mais uma vez, por favor. Devagar! Zero, quatro, sete. Zero, quatro, sete. Um, nove, dois. Um, nove, três. Não, dois! Obrigado. Você tem o número oitenta. Oitenta? E que número é agora? Doze.
+
+u things
+w verde; amarelo; preto; branco; marrom; cinza; rosa; roxo; dourado; a cor/as cores
+w a bolsa/as bolsas; a caneta/as canetas; a porta/as portas; a caixa/as caixas; a imagem/as imagens; a jaqueta/as jaquetas; o pente/os pentes; o lenço/os lenços; longo
+g Colours | A colour stands after the thing: uma casa branca, uma jaqueta amarela. Colours in o change to a with an a word: preto, preta. Verde, azul, cinza and rosa are the same for both. Meu goes with o words, minha with a words.
+s A minha bolsa é preta. | preta | preto, pretos | Bolsa is an a word: preta.
+s A porta é verde. | A | O, Os | Porta is an a word.
+s Esta é uma casa branca. | branca | branco, brancos | Casa is an a word: branca.
+s A caneta é azul ou preta? | ou | e, mas | Two choices: ou.
+s Eu tenho uma jaqueta amarela. | uma | um, uns | Jaqueta is an a word: uma.
+s O que há na caixa? | que | quem, como | Asking about a thing: o que.
+s Estes são os meus livros. | meus | meu, minha | More than one, livros: meus.
+s A imagem não é grande. | não | sim, nada | Not stands before the verb: não.
+r Esta é a minha bolsa. Ela é grande e marrom. O que há na bolsa? Um livro, duas canetas, um pente e onze lenços. E o que é isto? Um sanduíche! Ele é muito velho. Agora ele é verde.
+h Com licença, esta é a sua jaqueta? A jaqueta preta? Não. A minha jaqueta é azul. Esta jaqueta é azul. Não, ela é roxa. O que há na sua jaqueta? O meu telefone. De que cor é o telefone? Ele é branco. Aqui está um telefone branco. Ah! Então esta é a minha jaqueta. Mas ela é roxa! Sim, a minha mulher também diz isso.
+
+u lesson
+w escutar; escrever; abrir; fechar; apontar; olhar; desenhar; a página/as páginas; correto; o alfabeto/os alfabetos
+w o livro didático/os livros didáticos; o giz de cera; o grupo/os grupos; o parceiro/os parceiros; a lista/as listas; o quebra-cabeça/os quebra-cabeças; o adesivo/os adesivos; copiar; colorir; a linha/as linhas
+g Abra o livro! | To tell somebody what to do, the last sound changes: olhar, olhe; escutar, escute; abrir, abra; escrever, escreva. Por favor makes it friendly. Going on right now: estou desenhando.
+s Abra o livro, por favor. | Abra | Abre, Abrir | Telling somebody: abra.
+s Olhe a imagem! | Olhe | Olho, Olhar | Telling somebody: olhe.
+s Escreva o seu nome aqui. | Escreva | Escrevo, Escrever | Telling somebody: escreva.
+s Escute mais uma vez! | Escute | Escuto, Escutar | Telling somebody: escute.
+s Isto é correto? | correto | página, nome | Right: correto.
+s Nós estamos na página doze. | na | no, com | Página is an a word: na.
+s Eu estou desenhando uma casa. | desenhando | desenhar, desenho | Going on right now: estou desenhando.
+s Feche a porta, por favor. | Feche | Fecho, Fechar | Telling somebody: feche.
+r Eu sou novo aqui. A professora diz: Abra o livro! Eu abro o livro. Ela diz: Página dez! Eu olho a página dez. Ela diz: Escreva! Eu escrevo o meu nome. Muito bem, ela diz. Depois ela diz uma frase longa. Eu não entendo nada, mas digo: Sim! Agora todo mundo olha para mim. Qual é a pergunta?
+h Bom dia, pessoal! Bom dia! Hoje nós escrevemos o alfabeto. Paul, o que você está desenhando? Um cachorro. E onde está o alfabeto? O alfabeto está no cachorro. A cabeça é um O, a perna é um L. Ah! Muito bem, Paul. Como se chama o cachorro? O cachorro se chama como a senhora.
+
+u week
+w a segunda-feira/as segundas-feiras; a terça-feira/as terças-feiras; a quarta-feira/as quartas-feiras; a quinta-feira/as quintas-feiras; a sexta-feira/as sextas-feiras; o sábado/os sábados; o domingo/os domingos; o dia da semana/os dias da semana
+w o tempo; o vento/os ventos; o verão/os verões; molhado; está chovendo; está nevando; o boneco de neve/os bonecos de neve; o tempo bom
+g The days are numbers | Monday is the second day: segunda-feira, or just segunda. Then come terça, quarta, quinta and sexta. On Monday is na segunda, on Saturday no sábado. In summer is no verão. It is raining: está chovendo.
+s Hoje é segunda-feira. | é | sou, são | With a day: é.
+s Hoje está chovendo. | está | estou, estão | The weather now: está.
+s No sábado eu tenho tempo. | No | Na, Em | Sábado is an o word: no.
+s O vento é frio. | frio | fria, frios | Vento is an o word: frio.
+s Amanhã é sexta-feira. | sexta-feira | segunda-feira, domingo | The day after quinta-feira: sexta-feira.
+s No domingo nós dormimos muito. | nós | eu, ele | You and I: nós.
+s Hoje é quarta-feira? | quarta-feira | verão, vento | The day in the middle of the week: quarta-feira.
+s No verão faz calor. | No | Na, Em | Verão is an o word: no.
+r Na segunda chove. Eu bebo chá. Na terça chove. Eu leio um livro. Na quarta vem o vento. Onde está o meu chapéu? Na quinta faz frio. Na sexta neva. No sábado eu faço um boneco de neve. E no domingo? No domingo o sol está aqui. Tchau, boneco de neve!
+h Você tem tempo na segunda? Não, na segunda eu trabalho. Na terça? Na terça eu também trabalho. Na quarta? Na quarta eu aprendo português. E no sábado? No sábado eu durmo. E no domingo? No domingo eu tenho tempo! Muito bem! Nós vamos ao parque. Mas no domingo chove. Então eu também durmo no domingo.
+
+u zoo
+w o elefante/os elefantes; a girafa/as girafas; o crocodilo/os crocodilos; o pinguim/os pinguins; o golfinho/os golfinhos; a zebra/as zebras; o tigre/os tigres; o canguru/os cangurus; o camelo/os camelos; o hipopótamo/os hipopótamos
+w o tubarão/os tubarões; a coruja/as corujas; a baleia/as baleias; o polvo/os polvos; o flamingo/os flamingos; o ouriço/os ouriços; o esquilo/os esquilos; o morcego/os morcegos; o leopardo/os leopardos; o gorila/os gorilas
+g One animal, many animals | One is é, more than one são. Where something is takes está and estão: o tigre está aqui, os tigres estão aqui. For more than one, o becomes os and a becomes as. There is is há or tem.
+s O elefante é muito grande. | muito | não, também | Very: muito.
+s Onde estão os pinguins? | estão | está, estou | More than one, a place: estão.
+s A girafa não é pequena. | pequena | pequeno, pequenos | Girafa is an a word: pequena.
+s Eu vejo dois tigres. | tigres | tigre, tigresa | After dois: tigres.
+s O golfinho está na água. | na | no, com | Água is an a word: na.
+s Aqui há um crocodilo! | um | uma, uns | Crocodilo is an o word: um.
+s A zebra é preta e branca. | e | ou, mas | Black plus white: e.
+s O camelo bebe muita água. | bebe | bebo, bebem | One animal: bebe.
+r Hoje nós estamos no zoológico: a minha mamãe, o meu amigo Leo e eu. O elefante é grande e cinza. Os flamingos são rosa. A zebra é preta e branca. O gorila olha para o Leo. O Leo olha para o gorila. O gorila come uma banana. O Leo também come uma banana. A minha mamãe pergunta: Quem é o Leo?
+h Com licença, onde estão os tigres? Os tigres estão aqui à esquerda. E o crocodilo? À direita, na água. Eu vejo a água, mas não vejo um crocodilo. Ele é grande e verde. Não, aqui não há nada. Um momento. A porta está aberta! Ah, não! Aquela é a sua bolsa verde? Eu não tenho uma bolsa verde.
+
+u kiosk
+w o chocolate/os chocolates; o sanduíche/os sanduíches; o sorvete/os sorvetes; a salada/as saladas; a cola/as colas; a rosquinha/as rosquinhas; o pirulito/os pirulitos; o bolinho/os bolinhos; o croissant/os croissants; o cachorro-quente/os cachorros-quentes
+w a água mineral; o pãozinho/os pãezinhos; o vendedor/os vendedores; a fila/as filas; o dinheiro trocado; o próximo, por favor; para levar; a sacola de plástico/as sacolas de plástico; as balas; o waffle/os waffles
+g Asking for something | Name the thing and add por favor: um sanduíche, por favor. Eu queria or eu gostaria de is friendly for I want. Ask for the price with quanto custa. Vocês têm asks what there is.
+s Um sanduíche, por favor. | Um | Uma, Uns | Sanduíche is an o word: um.
+s Quanto custa o sorvete? | Quanto | Como, Quem | Asking for the price: quanto.
+s Eu queria dois croissants. | croissants | croissant, croissanta | After dois: croissants.
+s Vocês têm água mineral? | têm | tenho, temos | With vocês: têm.
+s Não, nós só temos cola. | só | muito, também | Cola and nothing more: só.
+s São quatro euros. | São | É, Sou | More than one euro: são.
+s É para levar? | para | com, em | To take away: para levar.
+s O chocolate é muito bom. | bom | boa, bem | Chocolate is an o word: bom.
+r Quiosque Sol. Nós estamos aqui todos os dias, das seis às dez. Café: dois euros. Chá: dois euros. Croissant: um euro. Sanduíche: quatro euros. Cachorro-quente: três euros. Sorvete: dois euros. Sorvete para cachorros: um euro. Novo hoje: duas rosquinhas, três euros! Obrigado e até logo!
+h O próximo, por favor! Oi! Um café, por favor. Grande ou pequeno? Grande. E um croissant, por favor. Hoje não temos croissants. Um bolinho? Não temos bolinhos. O que vocês têm? Temos rosquinhas. Bom, uma rosquinha, por favor. São cinco euros. Aqui está. Com licença! Este café é chá. Sim. Nós não temos café.

@@ -2395,3 +2395,123 @@ s Elle cueille des fleurs. | cueille | cueilles, cueillent | She picks: elle cue
 r Nous habitons dans une grande ville, au neuvième étage. Le week-end dernier, nous étions pour la première fois dans une ferme. Ma fille a vu une poule et a demandé: Où est l'œuf? Elle a attendu une heure à côté de la poule. Mon fils était assis sur le tracteur et ne voulait plus descendre. Moi, je voulais dormir, mais à quatre heures du matin, le coq a commencé à crier. À cinq heures, l'âne a répondu. À six heures, nous étions tous dans la cuisine, et il y avait des œufs frais, du pain chaud et du beurre. C'était le meilleur petit déjeuner de ma vie. Dimanche soir, nous étions de retour à la maison. C'était si calme que personne ne pouvait dormir. Seulement des voitures.
 r La promenade jusqu'à l'étang est facile et dure une heure. Elle commence à l'église. Prenez le petit sentier entre les deux champs et montez la colline. En haut, il y a un vieil arbre et une belle vue. Ne vous asseyez pas sous l'arbre: l'âne pense qu'il est à lui. Ensuite, descendez dans la vallée et passez le petit pont. Ici, vous pouvez voir des cerfs le soir. Après dix minutes, vous êtes à l'étang. L'eau est froide, mais pas profonde, et les enfants peuvent y jouer. Vous pouvez faire un pique-nique, mais ne faites pas de feu, s'il vous plaît. Et fermez le portail! Le taureau aussi aime se promener.
 h Papa, qu'est-ce que c'est? C'est un âne. Et qu'est-ce qu'il fait? Il mange de l'herbe. Et ça, qu'est-ce que c'est? C'est un taureau. Il mange aussi de l'herbe? Non, il nous regarde. Pourquoi il nous regarde? Je ne sais pas. Il arrive! Oui. Papa, le portail est fermé? Je crois. Tu crois? Viens, on rentre à la maison. On marche? Non. On court!
+
+u hello
+w bonsoir; à bientôt; voilà; de rien; excusez-moi; d'accord; bienvenue; enchanté; je ne sais pas; au secours
+w comment ça va; ça va bien; et toi; je ne comprends pas; lentement; encore une fois; la question/les questions; pas très bien; tout le monde; très bien
+g Small polite words | Bonjour is for the day, bonsoir for the evening. Bonne nuit is only for going to bed. Ça va? asks how somebody is, and ça va also answers. Voilà goes with a thing that you give.
+s Bonsoir Anna! | Bonsoir | Merci, Voilà | When you arrive in the evening: bonsoir.
+s Comment ça va? | Comment | Qui, Quoi | Asking after a person: comment.
+s Ça va bien, merci. | bien | bon, oui | Fine: bien.
+s Excusez-moi, c'est quoi? | quoi | qui, comment | Asking about a thing: quoi.
+s Voilà ton café. | Voilà | Merci, Bonsoir | Giving something: voilà.
+s Je ne comprends pas. | pas | non, oui | Not is ne before the verb and pas after it.
+s Encore une fois, s'il te plaît. | fois | café, question | One more time: encore une fois.
+s À bientôt, Tom! | bientôt | bonsoir, merci | In a short time: bientôt.
+r C'est le matin. Anna dit: Bonjour! C'est le soir. Anna dit: Bonsoir! C'est la nuit. Anna dit: Bonne nuit! Et le chat? Le chat ne dit rien.
+h Bonsoir Paul! Bonsoir Anna! Comment ça va? Ça va bien, merci. Et toi? Pas très bien. Pourquoi? Mon café est froid. Voilà un café chaud. Merci! De rien.
+
+u iam
+w le garçon/les garçons; la fille/les filles; la maman/les mamans; le papa/les papas; les gens; le roi/les rois; la princesse/les princesses; le chanteur/les chanteurs; le clown/les clowns; le héros/les héros
+w et; ou; mais; aussi; très; maintenant; encore; parce que
+g Il, elle, nous | He is il, she is elle, we is nous, and they is ils or, only for women, elles. To be: je suis, tu es, il est, elle est, nous sommes, ils sont. Not is ne and pas around the verb: je ne suis pas Paul.
+s Il est chanteur. | est | es, suis | With il: est.
+s C'est ma maman. | ma | mon, mes | Maman is a la word: ma.
+s Nous sommes amis. | sommes | sont, est | With nous: sommes.
+s Ils sont petits. | sont | est, sommes | With ils: sont.
+s Je ne suis pas Paul. | pas | non, rien | Not is ne and pas.
+s Tu es mon héros! | es | est, suis | With tu: es.
+s Mon papa est très grand. | très | pas, aussi | Very: très.
+s Tu es Anna ou Eva? | ou | et, mais | Two choices: ou.
+r C'est une vieille photo. La femme est ma maman. Elle s'appelle Ada. L'homme est mon papa. Il s'appelle Ben. Le garçon est mon ami Tom. Et la fille? La fille, c'est moi! J'ai quatre ans et j'ai un grand chapeau rouge.
+h Salut! Tu es Paul? Non, je ne suis pas Paul. Je suis Tom. Salut Tom! Je suis Mia. C'est qui? C'est mon ami Léo. Il est chanteur. Chanteur? Très bien! Chante, s'il te plaît! Non, non. Léo chante seulement dans la salle de bains.
+
+u count
+w onze; douze; treize; quatorze; quinze; seize; dix-sept; dix-huit; dix-neuf; vingt
+w zéro; trente; quarante; cinquante; soixante; soixante-dix; quatre-vingts; quatre-vingt-dix; premier; dernier
+g French counts in twenties | Up to sixty it is easy. Then 70 is sixty and ten: soixante-dix. 80 is four twenties: quatre-vingts. 90 is four twenties and ten: quatre-vingt-dix. Age takes to have: j'ai vingt ans.
+s J'ai vingt ans. | vingt | douze, deux | 20 is vingt.
+s Il y a onze personnes ici. | onze | douze, seize | 11 is onze.
+s La maison a quinze portes. | quinze | cinq, cinquante | 15 is quinze.
+s Ça coûte trente euros. | trente | treize, trois | 30 is trente.
+s Mon bus, c'est le numéro quarante. | quarante | quatorze, quatre | 40 is quarante.
+s Nous avons douze livres. | livres | livre, livret | More than one takes s: livres.
+s Elle a trois enfants. | enfants | enfant, enfante | More than one takes s: enfants.
+s La première voiture est rouge. | première | premier, une | Voiture is a la word: première.
+r Je me lève à sept heures. J'ai deux enfants et un chien. Ma maison, c'est le numéro seize. Mon bus, c'est le numéro quarante. Le bus coûte trois euros. Je travaille avec onze personnes. Le soir, je lis vingt pages. À dix heures, je dors. Et mes problèmes? Zéro!
+h Bonjour! Votre nom, s'il vous plaît? Anna Berg. Et votre numéro de téléphone? Zéro, quatre, sept, un, neuf, deux. Encore une fois, s'il vous plaît. Lentement! Zéro, quatre, sept. Zéro, quatre, sept. Un, neuf, deux. Un, neuf, trois. Non, deux! Merci. Vous avez le numéro quatre-vingts. Quatre-vingts? Et maintenant, c'est quel numéro? Douze.
+
+u things
+w vert; jaune; noir; blanc; marron; gris; rose; violet; doré; la couleur/les couleurs
+w le sac/les sacs; le stylo/les stylos; la porte/les portes; la boîte/les boîtes; l'image/les images; la veste/les vestes; le peigne/les peignes; le mouchoir/les mouchoirs; long
+g Colours | A colour stands after the thing: une maison blanche, une veste jaune. With a la word most colours add an e: vert, verte; noir, noire. Blanc becomes blanche. Mon goes with le words, ma with la words, mes with more than one.
+s Mon sac est noir. | noir | noire, noirs | Sac is a le word: noir.
+s La porte est verte. | verte | vert, verts | Porte is a la word: verte.
+s C'est une maison blanche. | blanche | blanc, blancs | Maison is a la word: blanche.
+s Le stylo est bleu ou noir? | ou | et, mais | Two choices: ou.
+s J'ai une veste jaune. | une | un, des | Veste is a la word: une.
+s Il y a quoi dans la boîte? | dans | sur, avec | Inside it: dans.
+s Ce sont mes livres. | mes | mon, ma | More than one: mes.
+s L'image n'est pas grande. | pas | non, rien | Not is ne and pas.
+r C'est mon sac. Il est grand et marron. Il y a quoi dans le sac? Un livre, deux stylos, un peigne et onze mouchoirs. Et ça, c'est quoi? Un sandwich! Il est très vieux. Maintenant, il est vert.
+h Excusez-moi, c'est votre veste? La veste noire? Non. Ma veste est bleue. Cette veste est bleue. Non, elle est violette. Il y a quoi dans votre veste? Mon téléphone. Le téléphone est de quelle couleur? Il est blanc. Voilà un téléphone blanc. Oh! Alors, c'est ma veste. Mais elle est violette! Oui, ma femme dit ça aussi.
+
+u lesson
+w écouter; écrire; ouvrir; fermer; montrer du doigt; regarder; dessiner; la page/les pages; correct; l'alphabet/les alphabets
+w le manuel/les manuels; le crayon de couleur/les crayons de couleur; le groupe/les groupes; le partenaire/les partenaires; la liste/les listes; le puzzle/les puzzles; l'autocollant/les autocollants; copier; colorier; la ligne/les lignes
+g Ouvre le livre! | To tell a friend what to do, use the tu form without tu: écris, ouvre, regarde. The er verbs lose their s: tu regardes, but regarde! S'il te plaît makes it friendly.
+s Ouvre le livre, s'il te plaît. | Ouvre | Ouvrir, Ouvrez | Telling a friend: ouvre.
+s Regarde l'image! | Regarde | Regarder, Regardez | Telling a friend: regarde.
+s Écris ton nom ici. | Écris | Écrire, Écrit | Telling a friend: écris.
+s Écoute encore une fois! | Écoute | Écouter, Écoutez | Telling a friend: écoute.
+s C'est correct? | correct | page, nom | Right: correct.
+s Nous sommes à la page douze. | à | en, de | With a page: à la page.
+s Je dessine une maison. | dessine | dessines, dessiner | With je: dessine.
+s Ferme la porte, s'il te plaît. | Ferme | Fermer, Fermez | Telling a friend: ferme.
+r Je suis nouveau ici. La professeure dit: Ouvre le livre! J'ouvre le livre. Elle dit: Page dix! Je regarde la page dix. Elle dit: Écris! J'écris mon nom. Très bien, dit-elle. Puis elle dit une longue phrase. Je ne comprends rien, mais je dis: Oui! Maintenant, tout le monde me regarde. C'est quoi, la question?
+h Bonjour tout le monde! Bonjour! Aujourd'hui, nous écrivons l'alphabet. Paul, tu dessines quoi? Un chien. Et où est l'alphabet? L'alphabet est dans le chien. La tête est un O, la jambe est un L. Oh! Très bien, Paul. Comment s'appelle le chien? Le chien s'appelle comme vous.
+
+u week
+w lundi; mardi; mercredi; jeudi; vendredi; samedi; dimanche; le jour de la semaine/les jours de la semaine
+w le temps; le vent/les vents; l'été/les étés; mouillé; il pleut; il neige; le bonhomme de neige/les bonshommes de neige; le beau temps
+g Lundi, le lundi | On Monday is just lundi, without a small word. Le lundi means every Monday. Summer takes en: en été. The weather needs il: il pleut, il neige, il fait froid. The days have no capital letter.
+s Aujourd'hui, c'est lundi. | lundi | été, vent | A day of the week: lundi.
+s Il pleut aujourd'hui. | Il | Elle, Tu | The weather needs: il.
+s Samedi, j'ai le temps. | ai | as, a | With je: j'ai.
+s Le vent est froid. | froid | froide, froids | Vent is a le word: froid.
+s Demain, c'est vendredi. | vendredi | lundi, dimanche | The day after jeudi: vendredi.
+s Dimanche, nous dormons longtemps. | nous | je, tu | You and I: nous.
+s C'est mercredi aujourd'hui? | mercredi | été, vent | The day in the middle of the week: mercredi.
+s En été, il fait chaud. | En | Au, Le | With été: en.
+r Lundi, il pleut. Je bois du thé. Mardi, il pleut. Je lis un livre. Mercredi, le vent arrive. Où est mon chapeau? Jeudi, il fait froid. Vendredi, il neige. Samedi, je fais un bonhomme de neige. Et dimanche? Dimanche, le soleil est là. Au revoir, bonhomme de neige!
+h Tu as le temps lundi? Non, lundi, je travaille. Mardi? Mardi, je travaille aussi. Mercredi? Mercredi, j'apprends le français. Et samedi? Samedi, je dors. Et dimanche? Dimanche, j'ai le temps! Très bien! Nous allons au parc. Mais dimanche, il pleut. Alors, dimanche, je dors aussi.
+
+u zoo
+w l'éléphant/les éléphants; la girafe/les girafes; le crocodile/les crocodiles; le pingouin/les pingouins; le dauphin/les dauphins; le zèbre/les zèbres; le tigre/les tigres; le kangourou/les kangourous; le chameau/les chameaux; l'hippopotame/les hippopotames
+w le requin/les requins; le hibou/les hiboux; la baleine/les baleines; la pieuvre/les pieuvres; le flamant rose/les flamants roses; le hérisson/les hérissons; l'écureuil/les écureuils; la chauve-souris/les chauves-souris; le léopard/les léopards; le gorille/les gorilles
+g One animal, many animals | One is est, more than one sont: le tigre est ici, les tigres sont ici. For more than one, le and la become les. There is is il y a: il y a un crocodile. Two is deux: deux tigres.
+s L'éléphant est très grand. | très | pas, aussi | Very: très.
+s Où sont les pingouins? | sont | est, suis | More than one: sont.
+s La girafe n'est pas petite. | petite | petit, petits | Girafe is a la word: petite.
+s Je vois deux tigres. | tigres | tigre, tigresse | After deux: tigres.
+s Le dauphin est dans l'eau. | dans | sur, avec | The water is around it: dans.
+s Voilà un crocodile! | un | une, des | Crocodile is a le word: un.
+s Le zèbre est noir et blanc. | et | ou, mais | Black plus white: et.
+s Le chameau boit beaucoup d'eau. | boit | bois, boire | One animal: boit.
+r Aujourd'hui, nous sommes au zoo: ma maman, mon ami Léo et moi. L'éléphant est grand et gris. Les flamants sont roses. Le zèbre est noir et blanc. Le gorille regarde Léo. Léo regarde le gorille. Le gorille mange une banane. Léo mange aussi une banane. Ma maman demande: Qui est Léo?
+h Excusez-moi, où sont les tigres? Les tigres sont ici, à gauche. Et le crocodile? À droite, dans l'eau. Je vois l'eau, mais je ne vois pas de crocodile. Il est grand et vert. Non, il n'y a rien ici. Un moment. La porte est ouverte! Oh non! C'est votre sac vert, là? Je n'ai pas de sac vert.
+
+u kiosk
+w le chocolat/les chocolats; le sandwich/les sandwichs; la glace/les glaces; la salade/les salades; le coca/les cocas; le donut/les donuts; la sucette/les sucettes; le muffin/les muffins; le croissant/les croissants; le hot-dog/les hot-dogs
+w l'eau minérale; le petit pain/les petits pains; le vendeur/les vendeurs; la queue/les queues; la petite monnaie; au suivant; à emporter; le sac en plastique/les sacs en plastique; les bonbons; la gaufre/les gaufres
+g Asking for something | Name the thing and add s'il vous plaît: un sandwich, s'il vous plaît. Je voudrais is friendly for I want. Ask for the price with c'est combien. Vous avez asks what there is: vous avez de l'eau?
+s Un sandwich, s'il vous plaît. | Un | Une, Des | Sandwich is a le word: un.
+s C'est combien, la glace? | combien | comment, qui | Asking for the price: combien.
+s Je voudrais deux croissants. | voudrais | voudrait, voulez | With je: voudrais.
+s Vous avez de l'eau minérale? | avez | a, avons | With vous: avez.
+s Non, nous avons seulement du coca. | seulement | très, aussi | Cola and nothing more: seulement.
+s Ça fait quatre euros. | euros | euro, eurent | More than one: euros.
+s C'est à emporter? | à | en, du | To take away: à emporter.
+s Le chocolat est très bon. | bon | bien, bonne | Chocolat is a le word: bon.
+r Kiosque Soleil. Nous sommes ici tous les jours, de six à dix heures. Café: deux euros. Thé: deux euros. Croissant: un euro. Sandwich: quatre euros. Hot-dog: trois euros. Glace: deux euros. Glace pour chiens: un euro. Nouveau aujourd'hui: deux donuts, trois euros! Merci et à bientôt!
+h Au suivant! Bonjour! Un café, s'il vous plaît. Grand ou petit? Grand. Et un croissant, s'il vous plaît. Nous n'avons pas de croissants aujourd'hui. Un muffin? Nous n'avons pas de muffins. Vous avez quoi? Nous avons des donuts. Bon, un donut, s'il vous plaît. Ça fait cinq euros. Voilà. Excusez-moi! Ce café, c'est du thé. Oui. Nous n'avons pas de café.

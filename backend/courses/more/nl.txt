@@ -2395,3 +2395,123 @@ s Ze plukt bloemen. | plukt | pluk, plukken | She picks: ze plukt.
 r We wonen in een grote stad, op de negende verdieping. Vorig weekend waren we voor het eerst op een boerderij. Mijn dochter zag een kip en vroeg: Waar is het ei? Ze wachtte een uur naast de kip. Mijn zoon zat op de tractor en wilde er niet meer af. Ik wilde slapen, maar om vier uur 's morgens begon de haan te schreeuwen. Om vijf uur antwoordde de ezel. Om zes uur waren we allemaal in de keuken, en er waren verse eieren, warm brood en boter. Het was het beste ontbijt van mijn leven. Op zondagavond waren we weer thuis. Het was zo rustig dat niemand kon slapen. Alleen auto's.
 r De wandeling naar de vijver is gemakkelijk en duurt een uur. Ze begint bij de kerk. Neem het kleine pad tussen de twee akkers en ga de heuvel op. Bovenaan staat een oude boom en is er een mooi uitzicht. Ga niet onder de boom zitten: de ezel denkt dat hij van hem is. Ga dan naar beneden het dal in en over de kleine brug. Hier kunt u 's avonds herten zien. Na tien minuten bent u bij de vijver. Het water is koud, maar niet diep, en kinderen kunnen erin spelen. U mag picknicken, maar maak alstublieft geen vuur. En doe de poort dicht! De stier wandelt ook graag.
 h Papa, wat is dat? Dat is een ezel. En wat doet hij? Hij eet gras. En wat is dat? Dat is een stier. Eet hij ook gras? Nee, hij kijkt naar ons. Waarom kijkt hij naar ons? Ik weet het niet. Hij komt eraan! Ja. Papa, is de poort dicht? Ik denk het. Je denkt het? Kom, we gaan naar huis. Gaan we wandelen? Nee. We gaan rennen!
+
+u hello
+w goedenavond; tot gauw; alsjeblieft, voor jou; graag gedaan; pardon; oké; welkom; aangenaam; ik weet het niet; hulp
+w hoe gaat het; met mij gaat het goed; en met jou; ik begrijp het niet; langzaam; nog een keer; de vraag/de vragen; niet zo goed; iedereen; heel goed
+g Small polite words | Goedemorgen, goedemiddag, goedenavond are for meeting somebody. Goedenacht and welterusten are only for going to bed. Hoe gaat het? asks how somebody is. Graag gedaan answers dank je.
+s Goedenavond, Anna! | Goedenavond | Welterusten, Alsjeblieft | When you arrive in the evening: goedenavond.
+s Hoe gaat het? | Hoe | Wat, Wie | Asking after a person: hoe.
+s Het gaat goed, dank je. | goed | hallo, ja | Fine: goed.
+s Pardon, wat is dit? | wat | wie, hoe | Asking about a thing: wat.
+s Hier is je koffie. | is | ben, bent | One thing: is.
+s Ik begrijp het niet. | niet | nee, geen | Not, at the end: niet.
+s Nog een keer, alsjeblieft. | keer | koffie, vraag | One more time: nog een keer.
+s Tot gauw, Tom! | gauw | avond, keer | In a short time: gauw.
+r Het is ochtend. Anna zegt: Goedemorgen! Het is avond. Anna zegt: Goedenavond! Het is nacht. Anna zegt: Goedenacht! En de kat? De kat zegt niets.
+h Goedenavond, Paul! Goedenavond, Anna! Hoe gaat het? Het gaat goed, dank je. En met jou? Niet zo goed. Waarom? Mijn koffie is koud. Hier is warme koffie. Dank je! Graag gedaan.
+
+u iam
+w de jongen/de jongens; het meisje/de meisjes; de mama/de mama's; de papa/de papa's; de mensen; de koning/de koningen; de prinses/de prinsessen; de zanger/de zangers; de clown/de clowns; de held/de helden
+w en; of; maar; ook; heel; nu; weer; omdat
+g Hij, zij, wij | He is hij, she is zij or ze, we is wij or we, and they is zij or ze again. To be: ik ben, jij bent, hij is, zij is, wij zijn, zij zijn. Not is niet: ik ben niet Paul.
+s Hij is zanger. | is | ben, zijn | With hij: is.
+s Zij is mijn mama. | Zij | Hij, Wij | A woman: zij.
+s Wij zijn vrienden. | zijn | is, ben | With wij: zijn.
+s Zij zijn kinderen. | zijn | is, bent | They are: zij zijn.
+s Ik ben niet Paul. | niet | nee, geen | Not, before a name: niet.
+s Jij bent mijn held! | Jij | Hij, Wij | The person you talk to: jij.
+s Mijn papa is heel groot. | heel | niet, ook | Very: heel.
+s Ben jij Anna of Eva? | of | en, maar | Two choices: of.
+r Dit is een oude foto. De vrouw is mijn mama. Zij heet Ada. De man is mijn papa. Hij heet Ben. De jongen is mijn vriend Tom. En het meisje? Het meisje ben ik! Ik ben vier jaar oud en ik heb een grote rode hoed.
+h Hallo! Ben jij Paul? Nee, ik ben niet Paul. Ik ben Tom. Hallo, Tom! Ik ben Mia. Wie is dit? Dit is mijn vriend Leo. Hij is zanger. Zanger? Heel goed! Zing, alsjeblieft! Nee, nee. Leo zingt alleen in de badkamer.
+
+u count
+w elf; twaalf; dertien; veertien; vijftien; zestien; zeventien; achttien; negentien; twintig
+w nul; dertig; veertig; vijftig; zestig; zeventig; tachtig; negentig; eerste; laatste
+g Tien and tig | Thirteen to nineteen end in tien, thirty to ninety in tig: veertien is 14, veertig is 40. Eighty is tachtig, with a t in front. From 21 on, the small number comes first: eenentwintig.
+s Ik ben twintig jaar oud. | twintig | twaalf, twee | 20 is twintig.
+s Er zijn hier elf mensen. | elf | twaalf, zeventien | 11 is elf.
+s Het huis heeft vijftien deuren. | vijftien | vijftig, vijf | 15 ends in tien: vijftien.
+s Het kost dertig euro. | dertig | dertien, drie | 30 ends in tig: dertig.
+s Mijn bus heeft nummer veertig. | veertig | veertien, vier | 40 ends in tig: veertig.
+s Wij hebben twaalf boeken. | boeken | boek, boeks | More than one: boeken.
+s Zij heeft drie kinderen. | kinderen | kind, kinds | More than one child: kinderen.
+s De eerste auto is rood. | eerste | een, elf | Number one in the row: eerste.
+r Ik sta om zeven uur op. Ik heb twee kinderen en een hond. Mijn huis heeft nummer zestien. Mijn bus heeft nummer veertig. De bus kost drie euro. Ik werk met elf mensen. 's Avonds lees ik twintig bladzijden. Om tien uur slaap ik. En mijn problemen? Nul!
+h Hallo! Uw naam, alstublieft? Anna Berg. En uw telefoonnummer? Nul, vier, zeven, een, negen, twee. Nog een keer, alstublieft. Langzaam! Nul, vier, zeven. Nul, vier, zeven. Een, negen, twee. Een, negen, drie. Nee, twee! Dank u. U hebt nummer tachtig. Tachtig? En welk nummer is het nu? Twaalf.
+
+u things
+w groen; geel; zwart; wit; bruin; grijs; roze; paars; gouden; de kleur/de kleuren
+w de tas/de tassen; de pen/de pennen; de deur/de deuren; de doos/de dozen; de afbeelding/de afbeeldingen; de jas/de jassen; de kam/de kammen; het zakdoekje/de zakdoekjes; lang
+g Colours | After is a colour has no ending: de deur is groen. Before a noun it mostly takes e: een gele jas. With een and a het word there is no e: een wit huis. This is dit for het words and deze for de words.
+s Mijn tas is zwart. | zwart | zwarte, zwarten | After is, no ending: zwart.
+s De deur is groen. | De | Het, Een | Deur is a de word.
+s Dit is een wit huis. | wit | witte, witten | With een and a het word: wit.
+s Is de pen blauw of zwart? | of | en, maar | Two choices: of.
+s Ik heb een gele jas. | gele | geel, gelen | Before a de word: gele.
+s Wat zit er in de doos? | Wat | Wie, Hoe | Asking about a thing: wat.
+s Dit zijn mijn boeken. | zijn | is, ben | More than one: zijn.
+s De afbeelding is niet groot. | niet | nee, geen | Not, before groot: niet.
+r Dit is mijn tas. Hij is groot en bruin. Wat zit er in de tas? Een boek, twee pennen, een kam en elf zakdoekjes. En wat is dit? Een sandwich! Hij is heel oud. Nu is hij groen.
+h Pardon, is dit uw jas? De zwarte jas? Nee. Mijn jas is blauw. Deze jas is blauw. Nee, hij is paars. Wat zit er in uw jas? Mijn telefoon. Welke kleur heeft de telefoon? Hij is wit. Hier is een witte telefoon. O! Dan is dit mijn jas. Maar hij is paars! Ja, dat zegt mijn vrouw ook.
+
+u lesson
+w luisteren; schrijven; opendoen; dichtdoen; wijzen; kijken; tekenen; de bladzijde/de bladzijden; juist; het alfabet/de alfabetten
+w het leerboek/de leerboeken; het krijtje/de krijtjes; de groep/de groepen; de partner/de partners; de lijst/de lijsten; de puzzel/de puzzels; de sticker/de stickers; overschrijven; inkleuren; de lijn/de lijnen
+g Doe het boek open! | To tell somebody what to do, use the short verb: schrijf, kijk, luister. Some verbs split in two: opendoen, doe het boek open. Alsjeblieft makes it friendly.
+s Doe het boek open, alsjeblieft. | Doe | Doet, Doen | Telling somebody: doe.
+s Kijk naar de afbeelding! | Kijk | Kijkt, Kijken | Telling somebody: kijk.
+s Schrijf hier je naam. | Schrijf | Schrijft, Schrijven | Telling somebody: schrijf.
+s Luister nog een keer! | Luister | Luistert, Luisteren | Telling somebody: luister.
+s Is dit juist? | juist | tas, naam | Correct: juist.
+s Wij zijn op bladzijde twaalf. | op | in, om | With a page: op.
+s Ik teken een huis. | teken | tekent, tekenen | With ik: teken.
+s Doe de deur dicht, alsjeblieft. | dicht | open, naar | Close the door: dicht.
+r Ik ben nieuw hier. De lerares zegt: Doe het boek open! Ik doe het boek open. Zij zegt: Bladzijde tien! Ik kijk op bladzijde tien. Zij zegt: Schrijf! Ik schrijf mijn naam. Heel goed, zegt zij. Dan zegt zij een lange zin. Ik begrijp niets, maar ik zeg: Ja! Nu kijkt iedereen naar mij. Wat is de vraag?
+h Goedemorgen, allemaal! Goedemorgen! Vandaag schrijven wij het alfabet. Paul, wat teken je? Een hond. En waar is het alfabet? Het alfabet zit in de hond. Het hoofd is een O, de poot is een L. O! Heel goed, Paul. Hoe heet de hond? De hond heet net als u.
+
+u week
+w de maandag/de maandagen; de dinsdag/de dinsdagen; de woensdag/de woensdagen; de donderdag/de donderdagen; de vrijdag/de vrijdagen; de zaterdag/de zaterdagen; de zondag/de zondagen; de weekdag/de weekdagen
+w het weer; de wind/de winden; de zomer/de zomers; nat; het regent; het sneeuwt; de sneeuwpop/de sneeuwpoppen; mooi weer
+g Op maandag, in de zomer | Days take op: op maandag. Summer takes in de: in de zomer. The weather needs het: het regent, het is koud. The verb comes second: op zondag slapen wij.
+s Vandaag is het maandag. | is | ben, zijn | With het: is.
+s Vandaag regent het. | het | hij, zij | The weather needs: het.
+s Op zaterdag heb ik tijd. | Op | In, Om | With a day: op.
+s De wind is koud. | koud | koude, kouden | After is, no ending: koud.
+s Morgen is het vrijdag. | vrijdag | maandag, zondag | The day after donderdag: vrijdag.
+s Op zondag slapen wij lang. | wij | ik, hij | You and I: wij.
+s Is het vandaag woensdag? | woensdag | zomer, wind | The day in the middle of the week: woensdag.
+s In de zomer is het heet. | In | Op, Om | With zomer: in.
+r Op maandag regent het. Ik drink thee. Op dinsdag regent het. Ik lees een boek. Op woensdag komt de wind. Waar is mijn hoed? Op donderdag is het koud. Op vrijdag sneeuwt het. Op zaterdag maak ik een sneeuwpop. En op zondag? Op zondag is de zon er. Dag, sneeuwpop!
+h Heb je maandag tijd? Nee, maandag werk ik. Dinsdag? Dinsdag werk ik ook. Woensdag? Woensdag leer ik Nederlands. En zaterdag? Zaterdag slaap ik. En zondag? Zondag heb ik tijd! Heel goed! Wij gaan naar het park. Maar zondag regent het. Dan slaap ik zondag ook.
+
+u zoo
+w de olifant/de olifanten; de giraf/de giraffen; de krokodil/de krokodillen; de pinguïn/de pinguïns; de dolfijn/de dolfijnen; de zebra/de zebra's; de tijger/de tijgers; de kangoeroe/de kangoeroes; de kameel/de kamelen; het nijlpaard/de nijlpaarden
+w de haai/de haaien; de uil/de uilen; de walvis/de walvissen; de inktvis/de inktvissen; de flamingo/de flamingo's; de egel/de egels; de eekhoorn/de eekhoorns; de vleermuis/de vleermuizen; het luipaard/de luipaarden; de gorilla/de gorilla's
+g One animal, many animals | One is is, more than one zijn: de tijger is hier, de tijgers zijn hier. For more than one, the small word is always de. With one animal the verb ends in t: ik drink, de kameel drinkt.
+s De olifant is heel groot. | De | Het, Een | Olifant is a de word, and we know which one.
+s Waar zijn de pinguïns? | zijn | is, ben | More than one: zijn.
+s De giraf is niet klein. | niet | nee, geen | Not, before klein: niet.
+s Ik zie twee tijgers. | tijgers | tijger, tijgeren | After twee: tijgers.
+s De dolfijn is in het water. | in | op, om | The water is around it: in.
+s Hier is een krokodil! | een | het, de | One, for the first time: een.
+s De zebra is zwart en wit. | en | of, maar | Black plus white: en.
+s De kameel drinkt veel water. | drinkt | drink, drinken | One animal: drinkt.
+r Vandaag zijn wij in de dierentuin: mijn mama, mijn vriend Leo en ik. De olifant is groot en grijs. De flamingo's zijn roze. De zebra is zwart en wit. De gorilla kijkt naar Leo. Leo kijkt naar de gorilla. De gorilla eet een banaan. Leo eet ook een banaan. Mijn mama vraagt: Wie is Leo?
+h Pardon, waar zijn de tijgers? De tijgers zijn hier links. En de krokodil? Rechts, in het water. Ik zie het water, maar ik zie geen krokodil. Hij is groot en groen. Nee, hier is niets. Een moment. De deur is open! O nee! Is dat uw groene tas? Ik heb geen groene tas.
+
+u kiosk
+w de chocolade; de sandwich/de sandwiches; het ijsje/de ijsjes; de salade/de salades; de cola/de cola's; de donut/de donuts; de lolly/de lolly's; de muffin/de muffins; de croissant/de croissants; de hotdog/de hotdogs
+w het mineraalwater; het broodje/de broodjes; de verkoper/de verkopers; de wachtrij/de wachtrijen; het kleingeld; de volgende, alstublieft; om mee te nemen; de plastic zak/de plastic zakken; het snoep; de wafel/de wafels
+g Asking for something | Name the thing and add alstublieft: een sandwich, alstublieft. Ik wil graag is friendly for I want. Ask for the price with wat kost. The word euro stays the same after a number: vier euro.
+s Een sandwich, alstublieft. | alstublieft | dank, ja | Asking in a friendly way: alstublieft.
+s Wat kost het ijsje? | Wat | Wie, Waar | Asking for the price: wat kost.
+s Ik wil graag twee croissants. | graag | niet, heel | I would like: ik wil graag.
+s Hebt u mineraalwater? | Hebt | Hebben, Heb | With u: hebt.
+s Nee, wij hebben alleen cola. | alleen | heel, ook | Cola and nothing more: alleen.
+s Dat is vier euro. | euro | euros, eurie | Euro stays the same after a number.
+s Is dit om mee te nemen? | Is | Ben, Zijn | With dit: is.
+s De chocolade is heel lekker. | heel | niet, of | Very: heel.
+r Kiosk Zon. Wij zijn hier elke dag, van zes tot tien. Koffie: twee euro. Thee: twee euro. Croissant: een euro. Sandwich: vier euro. Hotdog: drie euro. IJsje: twee euro. IJsje voor honden: een euro. Vandaag nieuw: twee donuts, drie euro! Dank u wel en tot gauw!
+h De volgende, alstublieft! Hallo! Een koffie, alstublieft. Groot of klein? Groot. En een croissant, alstublieft. Wij hebben vandaag geen croissants. Een muffin? Wij hebben geen muffins. Wat hebt u? Wij hebben donuts. Goed, een donut, alstublieft. Dat is vijf euro. Alstublieft. Pardon! Deze koffie is thee. Ja. Wij hebben geen koffie.

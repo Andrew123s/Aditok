@@ -3622,3 +3622,167 @@ q What is the bull doing at first? | He is looking at them | He is eating, He is
 q What do the father and the child do in the end? | They run | They have a picnic, They close the gate
 t You are spending a day in the countryside. Write what you see, what you hear and what you are doing. Four or five sentences.
 x describe
+
+level Pre-A1
+
+unit hello | Say hello
+w All day long | 🌇 good evening; 👋 see you soon; 🤲 here you are; 😊 you're welcome; 🙇 excuse me; 🆗 okay; 🎉 welcome; 🤝 nice to meet you; 🤷 I don't know; 🆘 help
+w How are you? | 💬 how are you; 🙂 I'm fine; 👉 and you; 🤔 I don't understand; 🐢 slowly; 🔁 once more; ❓ question; 😕 not so good; 👥 everyone; 👌 very good
+s Good evening, Anna!
+s How are you?
+s I am fine, thank you.
+s Excuse me, what is this?
+s Here is your coffee.
+s I do not understand.
+s Once more, please.
+s See you soon, Tom!
+r Morning, evening, night | It is morning. Anna says: Good morning! It is evening. Anna says: Good evening! It is night. Anna says: Good night! And the cat? The cat says nothing.
+q What does Anna say in the evening? | Good evening | Good morning, Goodbye
+q Who says nothing? | The cat | Anna, The dog
+h At the door | Good evening, Paul! Good evening, Anna! How are you? I am fine, thank you. And you? Not so good. Why? My coffee is cold. Here is a hot coffee. Thank you! You're welcome.
+q How is Anna? | Not so good | Very good, Fine
+q What does Paul have for Anna? | A hot coffee | Bread, Cold water
+
+unit iam | You and I
+w People | 👦 boy; 👧 girl; 🤱 mum; 🧔 dad; 👥 people; 👑 king; 👸 princess; 🧑‍🎤 singer; 🤡 clown; 🦸 hero
+w Small words | and; or; but; also; very; now; again; because
+s He is a singer.
+s She is my mum.
+s We are friends.
+s They are children.
+s I am not Paul.
+s You are my hero!
+s My dad is very big.
+s Are you Anna or Eva?
+r An old photo | This is an old photo. The woman is my mum. Her name is Ada. The man is my dad. His name is Ben. The boy is my friend Tom. And the girl? The girl is me! I am four years old, and I have a big red hat.
+q Who is Ben? | The dad | A friend, The boy
+q Who is the girl? | The writer | Ada, Tom's sister
+q How old is the girl? | Four | Two, Ten
+h At the party | Hello! Are you Paul? No, I am not Paul. I am Tom. Hello, Tom! I am Mia. Who is this? This is my friend Leo. He is a singer. A singer? Very good! Sing, please! No, no. Leo sings only in the bathroom.
+q Who is Leo? | A singer | A clown, A king
+q Where does Leo sing? | In the bathroom | At the party, In the car
+
+unit count | Count to ten
+w Eleven to twenty | eleven; twelve; thirteen; fourteen; fifteen; sixteen; seventeen; eighteen; nineteen; twenty
+w Up to ninety | 0️⃣ zero; thirty; forty; fifty; sixty; seventy; eighty; ninety; 🥇 first; 🏁 last
+s I am twenty years old.
+s There are eleven people here.
+s The house has fifteen doors.
+s It costs thirty euros.
+s My bus is number forty.
+s We have twelve books.
+s She has three children.
+s The first car is red.
+r My day in numbers | I get up at seven. I have two children and one dog. My house is number sixteen. My bus is number forty. The bus costs three euros. I work with eleven people. In the evening I read twenty pages. I sleep at ten. And my problems? Zero!
+q Which number is the house? | Sixteen | Sixty, Six
+q How much is the bus? | Three euros | Two euros, Forty euros
+q How many pages are there in the evening? | Twenty | Twelve, Eleven
+h Your number, please | Hello! Your name, please? Anna Berg. And your phone number? Zero, four, seven, one, nine, two. Once more, please. Slowly! Zero, four, seven. Zero, four, seven. One, nine, two. One, nine, three. No, two! Thank you. You are number eighty. Eighty? And which number is it now? Twelve.
+q What is the last number of Anna's phone? | Two | Three, Nine
+q Which number is Anna now? | Eighty | Eighteen, Twelve
+
+unit things | Things around you
+w Colours | 🟢 green; 🟡 yellow; ⚫ black; ⚪ white; 🟤 brown; 🐘 grey; 🌸 pink; 🟣 purple; 🏆 golden; 🎨 colour
+w In my bag and at the door | 👜 bag; 🖊️ pen; 🚪 door; 📦 box; 🖼️ picture; 🧥 jacket; 🪮 comb; 🤧 tissue; 📏 long
+s My bag is black.
+s The door is green.
+s This is a white house.
+s Is the pen blue or black?
+s I have a yellow jacket.
+s What is in the box?
+s These are my books.
+s The picture is not big.
+r My bag | This is my bag. It is big and brown. What is in the bag? One book, two pens, a comb and eleven tissues. And what is this? A sandwich! It is very old. Now it is green.
+q What colour is the bag? | Brown | Black, Green
+q How many pens are in the bag? | Two | One, Eleven
+q What is green? | The sandwich | The comb, The book
+h Is this your jacket? | Excuse me, is this your jacket? The black jacket? No. My jacket is blue. This jacket is blue. No, it is purple. What is in your jacket? My phone. What colour is the phone? It is white. Here is a white phone. Oh! Then this is my jacket. But it is purple! Yes, my wife says that too.
+q What colour is his jacket, says the man? | Blue | Black, White
+q What is in the jacket? | A phone | A pen, A book
+q Who says that the jacket is purple? | His wife | His dad, His friend
+
+unit lesson | In the lesson
+w What we do | 👂 to listen; ✍️ to write; 📂 to open; 📕 to close; 👉 to point; 👀 to look; 🎨 to draw; 📄 page; ✔️ correct; 🔤 alphabet
+w What we need | 📘 textbook; 🖍️ crayon; 👥 group; 👫 partner; 📋 list; 🧩 puzzle; ⭐ sticker; to copy; to colour; ➖ line
+s Open the book, please.
+s Look at the picture!
+s Write your name here.
+s Listen once more!
+s Is this correct?
+s We are on page twelve.
+s I am drawing a house.
+s Close the door, please.
+r My first lesson | I am new here. The teacher says: Open the book! I open the book. She says: Page ten! I look at page ten. She says: Write! I write my name. Very good, she says. Then she says a long sentence. I understand nothing, but I say: Yes! Now everyone looks at me. What is the question?
+q Which page is it? | Ten | Two, Twelve
+q What does the new pupil write? | A name | The alphabet, Numbers
+q How much of the long sentence does the pupil understand? | Nothing | Everything, One word
+h The alphabet | Good morning, everyone! Good morning! Today we write the alphabet. Paul, what are you drawing? A dog. And where is the alphabet? The alphabet is in the dog. The head is an O, the leg is an L. Oh! Very good, Paul. What is the dog's name? The dog has your name, teacher.
+q What is Paul drawing? | A dog | A house, A cat
+q What is an O? | The head | The leg, The eye
+q What is the dog called? | Like the teacher | Like Paul, Like the school
+t Write three short sentences: your name, how you are and what you see.
+
+unit week | The week and the weather
+w The days | Monday; Tuesday; Wednesday; Thursday; Friday; Saturday; Sunday; 📅 weekday
+w What the weather is like | 🌤️ weather; 💨 wind; 😎 summer; 💦 wet; ☔ it's raining; 🌨️ it's snowing; ⛄ snowman; 🌞 good weather
+s Today is Monday.
+s It is raining today.
+s I have time on Saturday.
+s The wind is cold.
+s Tomorrow is Friday.
+s We sleep a long time on Sunday.
+s Is it Wednesday today?
+s In summer it is hot.
+r Seven days | On Monday it rains. I drink tea. On Tuesday it rains. I read a book. On Wednesday the wind comes. Where is my hat? On Thursday it is cold. On Friday it snows. On Saturday I make a snowman. And on Sunday? On Sunday the sun is here. Goodbye, snowman!
+q When does the wind come? | On Wednesday | On Monday, On Friday
+q What does the writer do on Saturday? | Make a snowman | Read a book, Drink tea
+q What is the weather like on Sunday? | Sunny | Snow, Rain
+h Do you have time? | Do you have time on Monday? No, I work on Monday. On Tuesday? I work on Tuesday too. On Wednesday? On Wednesday I learn {L}. And on Saturday? On Saturday I sleep. And on Sunday? On Sunday I have time! Very good! We go to the park. But it is raining on Sunday. Then I sleep on Sunday too.
+q What happens on Wednesday? | A language lesson | Work, Sleep
+q Where can they go on Sunday? | To the park | To the cinema, To the sea
+q What happens on Sunday now? | Sleep | Work, A lesson
+t Write three short sentences about your week and the weather.
+x smalltalk
+
+unit zoo | At the zoo
+w Big animals | 🐘 elephant; 🦒 giraffe; 🐊 crocodile; 🐧 penguin; 🐬 dolphin; 🦓 zebra; 🐅 tiger; 🦘 kangaroo; 🐫 camel; 🦛 hippo
+w More animals | 🦈 shark; 🦉 owl; 🐋 whale; 🐙 octopus; 🦩 flamingo; 🦔 hedgehog; 🐿️ squirrel; 🦇 bat; 🐆 leopard; 🦍 gorilla
+s The elephant is very big.
+s Where are the penguins?
+s The giraffe is not small.
+s I see two tigers.
+s The dolphin is in the water.
+s Here is a crocodile!
+s The zebra is black and white.
+s The camel drinks a lot of water.
+r Leo at the zoo | Today we are at the zoo: my mum, my friend Leo and I. The elephant is big and grey. The flamingos are pink. The zebra is black and white. The gorilla looks at Leo. Leo looks at the gorilla. The gorilla eats a banana. Leo also eats a banana. My mum asks: Who is Leo?
+q How many people are at the zoo? | Three | Two, Four
+q What colour are the flamingos? | Pink | Grey, White
+q What do Leo and the gorilla eat? | A banana | Bread, A sandwich
+h Where is the crocodile? | Excuse me, where are the tigers? The tigers are here, on the left. And the crocodile? On the right, in the water. I see the water, but I do not see a crocodile. It is big and green. No, there is nothing here. One moment. The door is open! Oh no! Is that your green bag? I do not have a green bag.
+q Where are the tigers? | On the left | On the right, In the water
+q What does the visitor see on the right? | Only water | The crocodile, A dolphin
+q What is open? | The door | The bag, The box
+t Write three short sentences about an animal: what it is called, what colour it is and whether it is big or small.
+
+unit kiosk | At the kiosk
+w Something sweet, something salty | 🍫 chocolate; 🥪 sandwich; 🍦 ice cream; 🥗 salad; 🥤 cola; 🍩 doughnut; 🍭 lollipop; 🧁 muffin; 🥐 croissant; 🌭 hot dog
+w Buying | 🍾 mineral water; 🥖 bread roll; 🧑‍💼 seller; 🧍 queue; 🪙 small change; 👉 next, please; 🥡 to take away; 🛍️ plastic bag; 🍬 sweets; 🧇 waffle
+s A sandwich, please.
+s How much is the ice cream?
+s I would like two croissants.
+s Do you have mineral water?
+s No, we only have cola.
+s That is four euros.
+s Is this to take away?
+s The chocolate is very good.
+r Sun Kiosk | Sun Kiosk. We are here every day, from six to ten. Coffee: two euros. Tea: two euros. Croissant: one euro. Sandwich: four euros. Hot dog: three euros. Ice cream: two euros. Ice cream for dogs: one euro. New today: two doughnuts, three euros! Thank you and see you soon!
+q How much is a sandwich? | Four euros | Three euros, Two euros
+q What can a dog eat? | Ice cream | A hot dog, A doughnut
+q How many doughnuts do you get for three euros? | Two | One, Three
+h Next, please! | Next, please! Hello! A coffee, please. Big or small? Big. And a croissant, please. We have no croissants today. A muffin? We have no muffins. What do you have? We have doughnuts. Good, a doughnut, please. That is five euros. Here you are. Excuse me! This coffee is tea. Yes. We have no coffee.
+q How is the coffee? | Big | Small, Cold
+q What does the guest eat? | A doughnut | A croissant, A muffin
+q What is in the cup? | Tea | Coffee, Water
+t You are at a kiosk. Write what you say: hello, what you would like, and thank you.
+x cafe

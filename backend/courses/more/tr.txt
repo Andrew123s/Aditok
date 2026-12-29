@@ -2395,3 +2395,123 @@ s O çiçek topluyor. | topluyor | topluyorum, toplamak | She is picking: topluy
 r Büyük bir şehirde, dokuzuncu katta oturuyoruz. Geçen hafta sonu ilk kez bir çiftlikteydik. Kızım bir tavuk gördü ve sordu: Yumurta nerede? Tavuğun yanında bir saat bekledi. Oğlum traktöre oturdu ve inmek istemedi. Ben uyumak istedim, ama sabah dörtte horoz bağırmaya başladı. Saat beşte eşek cevap verdi. Saat altıda hepimiz mutfaktaydık ve taze yumurta, sıcak ekmek ve tereyağı vardı. Hayatımın en güzel kahvaltısıydı. Pazar akşamı yine evdeydik. O kadar sessizdi ki kimse uyuyamadı. Sadece arabalar vardı.
 r Gölete yürüyüş kolay ve bir saat sürüyor. Kilisede başlıyor. İki tarlanın arasındaki küçük patikadan gidin ve tepeye çıkın. Yukarıda yaşlı bir ağaç ve güzel bir manzara var. Ağacın altına oturmayın: eşek onun kendi ağacı olduğunu düşünüyor. Sonra vadiye inin ve küçük köprüden geçin. Akşamları burada geyik görebilirsiniz. On dakika sonra gölettesiniz. Su soğuk, ama derin değil ve çocuklar suda oynayabilir. Piknik yapabilirsiniz, ama lütfen ateş yakmayın. Bir de bahçe kapısını kapatın! Boğa da yürüyüşe çıkmayı seviyor.
 h Baba, o ne? O bir eşek. Ne yapıyor? Çimen yiyor. Peki o ne? O bir boğa. O da çimen mi yiyor? Hayır, bize bakıyor. Neden bize bakıyor? Bilmiyorum. Buraya geliyor! Evet. Baba, kapı kapalı mı? Sanırım. Sanırım mı? Gel, eve gidiyoruz. Yürüyor muyuz? Hayır. Koşuyoruz!
+
+u hello
+w iyi akşamlar; yakında görüşürüz; buyurun; rica ederim; affedersiniz; tamam; hoş geldiniz; memnun oldum; bilmiyorum; imdat
+w nasılsın; iyiyim; ya sen; anlamıyorum; yavaşça; bir kez daha; soru/sorular; pek iyi değil; herkes; çok iyi
+g Small polite words | Günaydın is for the morning, iyi günler for the day, iyi akşamlar for the evening. İyi geceler is only for going to bed. Nasılsın? asks how a friend is. Buyurun goes with a thing that you give.
+s İyi akşamlar, Anna! | akşamlar | geceler, günaydın | When you arrive in the evening: iyi akşamlar.
+s Nasılsın? | Nasılsın | Kimsin, Nasıl | How are you, to a friend, is one word: nasılsın.
+s İyiyim, teşekkürler. | İyiyim | İyisin, İyi | I am fine: iyiyim.
+s Affedersiniz, bu ne? | ne | kim, nasıl | Asking about a thing: ne.
+s İşte kahven. | kahven | kahvem, kahve | Your coffee ends in n: kahven.
+s Anlamıyorum. | Anlamıyorum | Anlıyorum, Anlamıyor | I do not understand: anlamıyorum.
+s Bir kez daha, lütfen. | daha | iki, ne | One more time: bir kez daha.
+s Yakında görüşürüz, Tom! | Yakında | Dün, Gece | In a short time: yakında.
+r Sabah. Anna diyor ki: Günaydın! Akşam. Anna diyor ki: İyi akşamlar! Gece. Anna diyor ki: İyi geceler! Ya kedi? Kedi hiçbir şey demiyor.
+h İyi akşamlar, Paul! İyi akşamlar, Anna! Nasılsın? İyiyim, teşekkürler. Ya sen? Pek iyi değil. Neden? Kahvem soğuk. İşte sıcak bir kahve. Teşekkürler! Rica ederim.
+
+u iam
+w erkek çocuk/erkek çocuklar; kız/kızlar; anneciğim; babacığım; insanlar; kral/krallar; prenses/prensesler; şarkıcı/şarkıcılar; palyaço/palyaçolar; kahraman/kahramanlar
+w ve; veya; ama; de; çok; şimdi; yine; çünkü
+g He, she, we | O is he, she and it. We is biz, they is onlar. The ending shows the person: ben Anna'yım, biz arkadaşız, sen kahramansın. He and she need no ending: o şarkıcı. Not is değil.
+s O bir şarkıcı. | O | Ben, Biz | He and she: o.
+s O benim annem. | annem | annen, anne | My mum ends in m: annem.
+s Biz arkadaşız. | arkadaşız | arkadaşım, arkadaşlar | We are friends: arkadaşız.
+s Onlar çocuk. | Onlar | O, Sen | More than one person: onlar.
+s Ben Paul değilim. | değilim | değil, değilsin | I am not: değilim.
+s Sen benim kahramanımsın! | Sen | O, Biz | The person you talk to: sen.
+s Babam çok büyük. | çok | değil, ama | Very: çok.
+s Sen Anna mısın, Eva mı? | mısın | mıyım, mı | Asking about you: mısın.
+r Bu eski bir fotoğraf. Kadın benim annem. Adı Ada. Adam benim babam. Adı Ben. Erkek çocuk arkadaşım Tom. Ya kız? Kız benim! Dört yaşındayım ve büyük, kırmızı bir şapkam var.
+h Merhaba! Sen Paul müsün? Hayır, ben Paul değilim. Ben Tom. Merhaba, Tom! Ben Mia. Bu kim? Bu benim arkadaşım Leo. O bir şarkıcı. Şarkıcı mı? Çok iyi! Şarkı söyle, lütfen! Hayır, hayır. Leo sadece banyoda şarkı söylüyor.
+
+u count
+w on bir; on iki; on üç; on dört; on beş; on altı; on yedi; on sekiz; on dokuz; yirmi
+w sıfır; otuz; kırk; elli; altmış; yetmiş; seksen; doksan; birinci; sonuncu
+g Ten and one | Eleven to nineteen are ten and one, ten and two: on bir, on iki. The tens have their own words. After a number the thing stays as it is: on iki kitap. For age say yaşındayım: yirmi yaşındayım.
+s Yirmi yaşındayım. | Yirmi | İki, Otuz | 20 is yirmi.
+s Burada on bir kişi var. | bir | iki, yedi | 11 is on bir.
+s Evin on beş kapısı var. | beş | elli, dört | 15 is on beş.
+s Bu otuz avro. | otuz | üç, kırk | 30 is otuz.
+s Benim otobüsüm kırk numara. | kırk | dört, on | 40 is kırk.
+s On iki kitabımız var. | kitabımız | kitaplar, kitabım | Our books, after a number: kitabımız.
+s Onun üç çocuğu var. | çocuğu | çocuğum, çocuklar | Her three children: çocuğu.
+s Birinci araba kırmızı. | Birinci | Bir, İki | Number one in the row: birinci.
+r Saat yedide kalkıyorum. İki çocuğum ve bir köpeğim var. Evim on altı numara. Otobüsüm kırk numara. Otobüs üç avro. On bir kişiyle çalışıyorum. Akşam yirmi sayfa okuyorum. Saat onda uyuyorum. Ya sorunlarım? Sıfır!
+h Merhaba! Adınız, lütfen? Anna Berg. Ya telefon numaranız? Sıfır, dört, yedi, bir, dokuz, iki. Bir kez daha, lütfen. Yavaşça! Sıfır, dört, yedi. Sıfır, dört, yedi. Bir, dokuz, iki. Bir, dokuz, üç. Hayır, iki! Teşekkürler. Numaranız seksen. Seksen mi? Peki şimdi kaç numara? On iki.
+
+u things
+w yeşil; sarı; siyah; beyaz; kahverengi; gri; pembe; mor; altın rengi; renk/renkler
+w çanta/çantalar; tükenmez/tükenmezler; kapı/kapılar; kutu/kutular; resim/resimler; ceket/ceketler; tarak/taraklar; kağıt mendil/kağıt mendiller; uzun
+g Colours | A colour never changes: siyah çanta, siyah çantalar. Before a thing, bir often stands between: beyaz bir ev. My is an ending: çantam, my bag. In is da or de: kutuda, in the box.
+s Çantam siyah. | Çantam | Çanta, Çantan | My bag ends in m: çantam.
+s Kapı yeşil. | yeşil | yeşiller, yeşilim | A colour never changes: yeşil.
+s Bu beyaz bir ev. | bir | iki, biri | A white house: beyaz bir ev.
+s Tükenmez mavi mi, siyah mı? | mı | mu, mü | After siyah the question word is: mı.
+s Sarı bir ceketim var. | var | yok, ne | I have: var.
+s Kutuda ne var? | Kutuda | Kutu, Kutular | In the box: kutuda.
+s Bunlar benim kitaplarım. | Bunlar | Bu, O | More than one here: bunlar.
+s Resim büyük değil. | değil | hayır, yok | Is not: değil.
+r Bu benim çantam. Büyük ve kahverengi. Çantada ne var? Bir kitap, iki tükenmez, bir tarak ve on bir kağıt mendil. Peki bu ne? Bir sandviç! Çok eski. Şimdi yeşil.
+h Affedersiniz, bu sizin ceketiniz mi? Siyah ceket mi? Hayır. Benim ceketim mavi. Bu ceket mavi. Hayır, bu mor. Ceketinizde ne var? Telefonum. Telefon ne renk? Beyaz. İşte beyaz bir telefon. Aa! O zaman bu benim ceketim. Ama bu mor! Evet, karım da öyle diyor.
+
+u lesson
+w dinlemek; yazmak; açmak; kapatmak; göstererek işaret etmek; bakmak; çizmek; sayfa/sayfalar; doğru; alfabe/alfabeler
+w ders kitabı/ders kitapları; mum boya/mum boyalar; grup/gruplar; eş/eşler; liste/listeler; yapboz/yapbozlar; çıkartma/çıkartmalar; kopya etmek; boyamak; çizgi/çizgiler
+g Kitabı aç! | To tell a friend what to do, take the verb without mek or mak: açmak, aç; yazmak, yaz. Politely, add ın, in, un or ün: açın, yazın. What you act on takes an ending: kitap, kitabı aç.
+s Kitabı aç, lütfen. | Kitabı | Kitap, Kitaplar | The book you open: kitabı.
+s Resme bak! | bak | bakmak, bakıyor | Telling a friend: bak.
+s Adını buraya yaz. | yaz | yazmak, yazıyor | Telling a friend: yaz.
+s Bir kez daha dinle! | dinle | dinlemek, dinliyor | Telling a friend: dinle.
+s Bu doğru mu? | mu | mı, mü | After doğru the question word is: mu.
+s On ikinci sayfadayız. | sayfadayız | sayfa, sayfalar | We are on the page: sayfadayız.
+s Bir ev çiziyorum. | çiziyorum | çiziyorsun, çizmek | I am drawing: çiziyorum.
+s Kapıyı kapat, lütfen. | Kapıyı | Kapı, Kapılar | The door you close: kapıyı.
+r Burada yeniyim. Öğretmen diyor ki: Kitabı aç! Kitabı açıyorum. Diyor ki: Onuncu sayfa! Onuncu sayfaya bakıyorum. Diyor ki: Yaz! Adımı yazıyorum. Çok iyi, diyor. Sonra uzun bir cümle söylüyor. Hiçbir şey anlamıyorum ama diyorum ki: Evet! Şimdi herkes bana bakıyor. Soru ne?
+h Herkese günaydın! Günaydın! Bugün alfabeyi yazıyoruz. Paul, ne çiziyorsun? Bir köpek. Peki alfabe nerede? Alfabe köpeğin içinde. Başı bir O, bacağı bir L. Aa! Çok iyi, Paul. Köpeğin adı ne? Köpeğin adı sizin adınız, öğretmenim.
+
+u week
+w pazartesi; salı; çarşamba; perşembe; cuma; cumartesi; pazar; haftanın günü/haftanın günleri
+w hava; rüzgar/rüzgarlar; yaz mevsimi/yaz mevsimleri; ıslak; yağmur yağıyor; kar yağıyor; kardan adam/kardan adamlar; güzel hava
+g Pazartesi, yazın | On Monday is just pazartesi or pazartesi günü. In summer is yazın. Rain and snow fall: yağmur yağıyor, kar yağıyor. The verb comes last: Cumartesi zamanım var.
+s Bugün pazartesi. | Bugün | Yarın, Dün | This day: bugün.
+s Bugün yağmur yağıyor. | yağıyor | geliyor, oluyor | Rain falls: yağıyor.
+s Cumartesi zamanım var. | zamanım | zaman, zamanın | My time ends in m: zamanım.
+s Rüzgar soğuk. | soğuk | yaz, pazar | Not warm: soğuk.
+s Yarın cuma. | cuma | pazartesi, pazar | The day after perşembe: cuma.
+s Pazar günü uzun uyuyoruz. | uyuyoruz | uyuyorum, uyuyor | You and I: uyuyoruz.
+s Bugün çarşamba mı? | mı | mu, mü | After çarşamba the question word is: mı.
+s Yazın hava sıcak. | Yazın | Yaz, Yazlar | In summer: yazın.
+r Pazartesi yağmur yağıyor. Çay içiyorum. Salı yağmur yağıyor. Kitap okuyorum. Çarşamba rüzgar geliyor. Şapkam nerede? Perşembe hava soğuk. Cuma kar yağıyor. Cumartesi kardan adam yapıyorum. Ya pazar? Pazar güneş burada. Hoşça kal, kardan adam!
+h Pazartesi zamanın var mı? Hayır, pazartesi çalışıyorum. Salı? Salı da çalışıyorum. Çarşamba? Çarşamba Türkçe öğreniyorum. Ya cumartesi? Cumartesi uyuyorum. Ya pazar? Pazar zamanım var! Çok iyi! Parka gidiyoruz. Ama pazar yağmur yağıyor. O zaman pazar da uyuyorum.
+
+u zoo
+w fil/filler; zürafa/zürafalar; timsah/timsahlar; penguen/penguenler; yunus/yunuslar; zebra/zebralar; kaplan/kaplanlar; kanguru/kangurular; deve/develer; su aygırı/su aygırları
+w köpek balığı/köpek balıkları; baykuş/baykuşlar; balina/balinalar; ahtapot/ahtapotlar; flamingo/flamingolar; kirpi/kirpiler; sincap/sincaplar; yarasa/yarasalar; leopar/leoparlar; goril/goriller
+g One animal, many animals | For more than one, add lar or ler: kaplanlar, filler. After a number there is no lar or ler: iki kaplan. In the water is suda. Not is değil, after the word: küçük değil.
+s Fil çok büyük. | çok | değil, ama | Very: çok.
+s Penguenler nerede? | Penguenler | Penguen, Penguenim | More than one: penguenler.
+s Zürafa küçük değil. | değil | hayır, yok | Is not: değil.
+s İki kaplan görüyorum. | kaplan | kaplanlar, kaplanım | After a number, no lar: kaplan.
+s Yunus suda. | suda | su, sular | In the water: suda.
+s Burada bir timsah var! | var | yok, ne | There is: var.
+s Zebra siyah ve beyaz. | ve | veya, ama | Black plus white: ve.
+s Deve çok su içiyor. | içiyor | içiyorum, içmek | One animal: içiyor.
+r Bugün hayvanat bahçesindeyiz: annem, arkadaşım Leo ve ben. Fil büyük ve gri. Flamingolar pembe. Zebra siyah ve beyaz. Goril Leo'ya bakıyor. Leo gorile bakıyor. Goril muz yiyor. Leo da muz yiyor. Annem soruyor: Leo hangisi?
+h Affedersiniz, kaplanlar nerede? Kaplanlar burada, solda. Ya timsah? Sağda, suda. Suyu görüyorum ama timsah görmüyorum. Büyük ve yeşil. Hayır, burada hiçbir şey yok. Bir dakika. Kapı açık! Olamaz! Şu yeşil çanta sizin mi? Benim yeşil çantam yok.
+
+u kiosk
+w çikolata/çikolatalar; sandviç/sandviçler; dondurma/dondurmalar; salata/salatalar; kola/kolalar; donat/donatlar; lolipop/lolipoplar; kek/kekler; kruvasan/kruvasanlar; sosisli sandviç/sosisli sandviçler
+w maden suyu; küçük ekmek/küçük ekmekler; satıcı/satıcılar; sıra/sıralar; bozuk para; sıradaki, lütfen; paket olsun; plastik poşet/plastik poşetler; şekerlemeler; gofret/gofretler
+g Asking for something | Name the thing and add lütfen: bir sandviç, lütfen. İstiyorum is I want. Ask for the price with ne kadar at the end. Var mı asks what there is, var says there is, yok says there is none.
+s Bir sandviç, lütfen. | lütfen | evet, teşekkürler | Asking in a friendly way: lütfen.
+s Dondurma ne kadar? | kadar | kim, var | Asking for the price: ne kadar.
+s İki kruvasan istiyorum. | istiyorum | istiyorsun, istiyor | I want: istiyorum.
+s Maden suyu var mı? | mı | mu, mü | After var the question word is: mı.
+s Hayır, sadece kola var. | sadece | çok, ama | Cola and nothing more: sadece.
+s Dört avro. | avro | avrolar, avrom | After a number, the word stays as it is: avro.
+s Paket mi olsun? | mi | mı, mu | After paket the question word is: mi.
+s Çikolata çok güzel. | çok | değil, ama | Very: çok.
+r Güneş Büfe. Her gün buradayız, altıdan ona kadar. Kahve: iki avro. Çay: iki avro. Kruvasan: bir avro. Sandviç: dört avro. Sosisli sandviç: üç avro. Dondurma: iki avro. Köpekler için dondurma: bir avro. Bugün yeni: iki donat, üç avro! Teşekkürler ve yakında görüşürüz!
+h Sıradaki, lütfen! Merhaba! Bir kahve, lütfen. Büyük mü, küçük mü? Büyük. Bir de kruvasan, lütfen. Bugün kruvasan yok. Kek? Kek yok. Ne var? Donat var. Tamam, bir donat, lütfen. Beş avro. Buyurun. Affedersiniz! Bu kahve değil, çay. Evet. Kahvemiz yok.

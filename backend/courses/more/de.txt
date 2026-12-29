@@ -2395,3 +2395,123 @@ s Sie pflückt Blumen. | pflückt | pflücken, pflücke | She picks: sie pflück
 r Wir wohnen in einer großen Stadt, im neunten Stock. Letztes Wochenende waren wir zum ersten Mal auf einem Bauernhof. Meine Tochter sah ein Huhn und fragte: Wo ist das Ei? Sie wartete eine Stunde neben dem Huhn. Mein Sohn saß auf dem Traktor und wollte nicht mehr herunter. Ich wollte schlafen, aber um vier Uhr morgens begann der Hahn zu schreien. Um fünf antwortete der Esel. Um sechs waren wir alle in der Küche, und es gab frische Eier, warmes Brot und Butter. Es war das beste Frühstück meines Lebens. Am Sonntagabend waren wir wieder zu Hause. Es war so ruhig, dass niemand schlafen konnte. Nur Autos.
 r Der Weg zum Teich ist leicht und dauert eine Stunde. Er beginnt an der Kirche. Nehmen Sie den kleinen Pfad zwischen den zwei Feldern und gehen Sie den Hügel hinauf. Oben gibt es einen alten Baum und eine schöne Aussicht. Setzen Sie sich nicht unter den Baum: Der Esel denkt, es ist seiner. Gehen Sie dann hinunter ins Tal und über die kleine Brücke. Hier sehen Sie abends Rehe. Nach zehn Minuten sind Sie am Teich. Das Wasser ist kalt, aber nicht tief, und Kinder können darin spielen. Sie dürfen ein Picknick machen, aber machen Sie bitte kein Feuer. Und schließen Sie das Tor! Der Stier geht auch gern spazieren.
 h Papa, was ist das? Das ist ein Esel. Und was macht er? Er frisst Gras. Und was ist das? Das ist ein Stier. Frisst er auch Gras? Nein, er schaut uns an. Warum schaut er uns an? Ich weiß es nicht. Er kommt! Ja. Papa, ist das Tor zu? Ich glaube schon. Du glaubst? Komm, wir gehen nach Hause. Gehen wir? Nein. Wir rennen!
+
+u hello
+w guten Abend; bis bald; bitte schön; gern geschehen; Entschuldigung; okay; willkommen; freut mich; ich weiß nicht; Hilfe
+w wie geht es dir; mir geht es gut; und dir; ich verstehe nicht; langsam; noch einmal; die Frage/die Fragen; nicht so gut; alle; sehr gut
+g Small polite words | Guten Morgen, guten Tag, guten Abend: these are for meeting. Gute Nacht is only for going to bed. Wie geht es dir? asks how a friend is. Bitte schön goes with a thing that you give.
+s Guten Abend, Anna! | Abend | Nacht, Bitte | When you arrive in the evening: guten Abend.
+s Wie geht es dir? | geht | ist, bin | How are you: wie geht es dir.
+s Mir geht es gut, danke. | gut | bitte, ja | Fine: gut.
+s Entschuldigung, was ist das? | was | wer, wie | Asking about a thing: was.
+s Hier ist dein Kaffee. | ist | bin, bist | One thing: ist.
+s Ich verstehe nicht. | nicht | nein, kein | Not, after the verb: nicht.
+s Noch einmal, bitte. | einmal | eins, zwei | One more time: noch einmal.
+s Bis bald, Tom! | bald | Abend, morgen | In a short time: bald.
+r Es ist Morgen. Anna sagt: Guten Morgen! Es ist Abend. Anna sagt: Guten Abend! Es ist Nacht. Anna sagt: Gute Nacht! Und die Katze? Die Katze sagt nichts.
+h Guten Abend, Paul! Guten Abend, Anna! Wie geht es dir? Mir geht es gut, danke. Und dir? Nicht so gut. Warum? Mein Kaffee ist kalt. Hier ist ein heißer Kaffee. Danke! Gern geschehen.
+
+u iam
+w der Junge/die Jungen; das Mädchen/die Mädchen; die Mama/die Mamas; der Papa/die Papas; die Leute; der König/die Könige; die Prinzessin/die Prinzessinnen; der Sänger/die Sänger; der Clown/die Clowns; der Held/die Helden
+w und; oder; aber; auch; sehr; jetzt; wieder; weil
+g Er, sie, wir | He is er, she is sie, we is wir, and they is sie again. To be: ich bin, du bist, er ist, sie ist, wir sind, sie sind. Not is nicht: ich bin nicht Paul.
+s Er ist Sänger. | ist | bin, sind | With er: ist.
+s Sie ist meine Mama. | Sie | Er, Wir | A woman: sie.
+s Wir sind Freunde. | sind | ist, bin | With wir: sind.
+s Sie sind Kinder. | sind | ist, bist | They are: sie sind.
+s Ich bin nicht Paul. | nicht | nein, kein | Not, before a name: nicht.
+s Du bist mein Held! | Du | Er, Wir | The person you talk to: du.
+s Mein Papa ist sehr groß. | sehr | nicht, auch | Very: sehr.
+s Bist du Anna oder Eva? | oder | und, aber | Two choices: oder.
+r Das ist ein altes Foto. Die Frau ist meine Mama. Sie heißt Ada. Der Mann ist mein Papa. Er heißt Ben. Der Junge ist mein Freund Tom. Und das Mädchen? Das Mädchen bin ich! Ich bin vier Jahre alt, und ich habe einen großen roten Hut.
+h Hallo! Bist du Paul? Nein, ich bin nicht Paul. Ich bin Tom. Hallo, Tom! Ich bin Mia. Wer ist das? Das ist mein Freund Leo. Er ist Sänger. Sänger? Sehr gut! Sing, bitte! Nein, nein. Leo singt nur im Bad.
+
+u count
+w elf; zwölf; dreizehn; vierzehn; fünfzehn; sechzehn; siebzehn; achtzehn; neunzehn; zwanzig
+w null; dreißig; vierzig; fünfzig; sechzig; siebzig; achtzig; neunzig; erste; letzte
+g Zehn and zig | Thirteen to nineteen end in zehn, thirty to ninety in zig: vierzehn is 14, vierzig is 40. Only dreißig has ß. From 21 on, the small number comes first: einundzwanzig, one and twenty.
+s Ich bin zwanzig Jahre alt. | zwanzig | zwölf, zwei | 20 is zwanzig.
+s Hier sind elf Leute. | elf | zwölf, siebzehn | 11 is elf.
+s Das Haus hat fünfzehn Türen. | fünfzehn | fünfzig, fünf | 15 ends in zehn: fünfzehn.
+s Das kostet dreißig Euro. | dreißig | dreizehn, drei | 30 is dreißig.
+s Mein Bus hat die Nummer vierzig. | vierzig | vierzehn, vier | 40 ends in zig: vierzig.
+s Wir haben zwölf Bücher. | Bücher | Buch, Buchs | More than one: Bücher.
+s Sie hat drei Kinder. | Kinder | Kind, Kinds | More than one child: Kinder.
+s Das erste Auto ist rot. | erste | eins, elf | Number one in the row: erste.
+r Ich stehe um sieben auf. Ich habe zwei Kinder und einen Hund. Mein Haus hat die Nummer sechzehn. Mein Bus hat die Nummer vierzig. Der Bus kostet drei Euro. Ich arbeite mit elf Leuten. Am Abend lese ich zwanzig Seiten. Um zehn schlafe ich. Und meine Probleme? Null!
+h Hallo! Ihr Name, bitte? Anna Berg. Und Ihre Telefonnummer? Null, vier, sieben, eins, neun, zwei. Noch einmal, bitte. Langsam! Null, vier, sieben. Null, vier, sieben. Eins, neun, zwei. Eins, neun, drei. Nein, zwei! Danke. Sie haben die Nummer achtzig. Achtzig? Und welche Nummer ist jetzt dran? Zwölf.
+
+u things
+w grün; gelb; schwarz; weiß; braun; grau; rosa; lila; golden; die Farbe/die Farben
+w die Tasche/die Taschen; der Kugelschreiber/die Kugelschreiber; die Tür/die Türen; die Schachtel/die Schachteln; das Bild/die Bilder; die Jacke/die Jacken; der Kamm/die Kämme; das Taschentuch/die Taschentücher; lang
+g Colours | After ist a colour has no ending: die Tür ist grün. Before a noun it has one: ein weißes Haus, eine gelbe Jacke. Mein goes with der and das words, meine with die words and with more than one.
+s Meine Tasche ist schwarz. | Meine | Mein, Ich | Tasche is a die word: meine.
+s Die Tür ist grün. | grün | grüne, grünes | After ist, no ending: grün.
+s Das ist ein weißes Haus. | ein | eine, einen | Haus is a das word: ein.
+s Ist der Kugelschreiber blau oder schwarz? | oder | und, aber | Two choices: oder.
+s Ich habe eine gelbe Jacke. | eine | ein, einen | Jacke is a die word: eine.
+s Was ist in der Schachtel? | Was | Wer, Wie | Asking about a thing: was.
+s Das sind meine Bücher. | sind | ist, bin | More than one: sind.
+s Das Bild ist nicht groß. | nicht | nein, kein | Not, before groß: nicht.
+r Das ist meine Tasche. Sie ist groß und braun. Was ist in der Tasche? Ein Buch, zwei Kugelschreiber, ein Kamm und elf Taschentücher. Und was ist das? Ein Sandwich! Es ist sehr alt. Jetzt ist es grün.
+h Entschuldigung, ist das Ihre Jacke? Die schwarze Jacke? Nein. Meine Jacke ist blau. Diese Jacke ist blau. Nein, sie ist lila. Was ist in Ihrer Jacke? Mein Handy. Welche Farbe hat das Handy? Es ist weiß. Hier ist ein weißes Handy. Oh! Dann ist das meine Jacke. Aber sie ist lila! Ja, das sagt meine Frau auch.
+
+u lesson
+w zuhören; schreiben; aufmachen; zumachen; zeigen auf; schauen; zeichnen; die Seite/die Seiten; richtig; das Alphabet/die Alphabete
+w das Lehrbuch/die Lehrbücher; der Wachsmalstift/die Wachsmalstifte; die Gruppe/die Gruppen; der Partner/die Partner; die Liste/die Listen; das Puzzle/die Puzzles; der Aufkleber/die Aufkleber; abschreiben; ausmalen; die Linie/die Linien
+g Mach das Buch auf! | To tell a friend what to do, use the verb without st: schreib, hör, mach. Some verbs split in two: aufmachen, mach das Buch auf. Bitte makes it friendly.
+s Mach das Buch auf, bitte. | Mach | Machst, Machen | Telling a friend: mach.
+s Schau das Bild an! | das | der, die | Bild is a das word.
+s Schreib deinen Namen hier. | Schreib | Schreibst, Schreiben | Telling a friend: schreib.
+s Hör noch einmal zu! | Hör | Hörst, Hören | Telling a friend: hör.
+s Ist das richtig? | richtig | Seite, Bild | Correct: richtig.
+s Wir sind auf Seite zwölf. | auf | in, um | With a page: auf.
+s Ich zeichne ein Haus. | zeichne | zeichnest, zeichnen | With ich: zeichne.
+s Mach die Tür zu, bitte. | zu | auf, an | Close the door: zu.
+r Ich bin neu hier. Die Lehrerin sagt: Mach das Buch auf! Ich mache das Buch auf. Sie sagt: Seite zehn! Ich schaue auf Seite zehn. Sie sagt: Schreib! Ich schreibe meinen Namen. Sehr gut, sagt sie. Dann sagt sie einen langen Satz. Ich verstehe nichts, aber ich sage: Ja! Jetzt schauen alle mich an. Was ist die Frage?
+h Guten Morgen, alle zusammen! Guten Morgen! Heute schreiben wir das Alphabet. Paul, was zeichnest du? Einen Hund. Und wo ist das Alphabet? Das Alphabet ist im Hund. Der Kopf ist ein O, das Bein ist ein L. Oh! Sehr gut, Paul. Wie heißt der Hund? Der Hund heißt wie Sie.
+
+u week
+w der Montag/die Montage; der Dienstag/die Dienstage; der Mittwoch/die Mittwoche; der Donnerstag/die Donnerstage; der Freitag/die Freitage; der Samstag/die Samstage; der Sonntag/die Sonntage; der Wochentag/die Wochentage
+w das Wetter; der Wind/die Winde; der Sommer/die Sommer; nass; es regnet; es schneit; der Schneemann/die Schneemänner; gutes Wetter
+g Am Montag, im Sommer | Days take am: am Montag. Summer takes im: im Sommer. The weather needs es: es regnet, es ist kalt. The verb comes second: am Sonntag schlafen wir.
+s Heute ist Montag. | ist | bin, sind | With heute: ist.
+s Heute regnet es. | es | er, sie | The weather needs: es.
+s Am Samstag habe ich Zeit. | Am | Im, Um | With a day: am.
+s Der Wind ist kalt. | kalt | kalte, kalter | After ist, no ending: kalt.
+s Morgen ist Freitag. | Freitag | Montag, Sonntag | The day after Donnerstag: Freitag.
+s Am Sonntag schlafen wir lange. | wir | ich, er | You and I: wir.
+s Ist heute Mittwoch? | Mittwoch | Sommer, Wind | The day in the middle of the week: Mittwoch.
+s Im Sommer ist es heiß. | Im | Am, Um | With Sommer: im.
+r Am Montag regnet es. Ich trinke Tee. Am Dienstag regnet es. Ich lese ein Buch. Am Mittwoch kommt der Wind. Wo ist mein Hut? Am Donnerstag ist es kalt. Am Freitag schneit es. Am Samstag mache ich einen Schneemann. Und am Sonntag? Am Sonntag ist die Sonne da. Tschüss, Schneemann!
+h Hast du am Montag Zeit? Nein, am Montag arbeite ich. Am Dienstag? Am Dienstag arbeite ich auch. Am Mittwoch? Am Mittwoch lerne ich Deutsch. Und am Samstag? Am Samstag schlafe ich. Und am Sonntag? Am Sonntag habe ich Zeit! Sehr gut! Wir gehen in den Park. Aber am Sonntag regnet es. Dann schlafe ich am Sonntag auch.
+
+u zoo
+w der Elefant/die Elefanten; die Giraffe/die Giraffen; das Krokodil/die Krokodile; der Pinguin/die Pinguine; der Delfin/die Delfine; das Zebra/die Zebras; der Tiger/die Tiger; das Känguru/die Kängurus; das Kamel/die Kamele; das Nilpferd/die Nilpferde
+w der Hai/die Haie; die Eule/die Eulen; der Wal/die Wale; der Tintenfisch/die Tintenfische; der Flamingo/die Flamingos; der Igel/die Igel; das Eichhörnchen/die Eichhörnchen; die Fledermaus/die Fledermäuse; der Leopard/die Leoparden; der Gorilla/die Gorillas
+g One animal, many animals | One is ist, more than one sind: der Tiger ist hier, die Tiger sind hier. For more than one, the small word is always die. With one animal the verb ends in t: ich trinke, das Kamel trinkt.
+s Der Elefant ist sehr groß. | Der | Die, Das | Elefant is a der word.
+s Wo sind die Pinguine? | sind | ist, bin | More than one: sind.
+s Die Giraffe ist nicht klein. | Die | Der, Das | Giraffe is a die word.
+s Ich sehe zwei Tiger. | sehe | sieht, sehen | With ich: sehe.
+s Der Delfin ist im Wasser. | im | am, auf | The water is around it: im.
+s Hier ist ein Krokodil! | ein | eine, einen | Krokodil is a das word: ein.
+s Das Zebra ist schwarz und weiß. | und | oder, aber | Black plus white: und.
+s Das Kamel trinkt viel Wasser. | trinkt | trinke, trinken | One animal: trinkt.
+r Heute sind wir im Zoo: meine Mama, mein Freund Leo und ich. Der Elefant ist groß und grau. Die Flamingos sind rosa. Das Zebra ist schwarz und weiß. Der Gorilla schaut Leo an. Leo schaut den Gorilla an. Der Gorilla isst eine Banane. Leo isst auch eine Banane. Meine Mama fragt: Wer ist Leo?
+h Entschuldigung, wo sind die Tiger? Die Tiger sind hier links. Und das Krokodil? Rechts, im Wasser. Ich sehe das Wasser, aber ich sehe kein Krokodil. Es ist groß und grün. Nein, hier ist nichts. Einen Moment. Die Tür ist offen! Oh nein! Ist das Ihre grüne Tasche? Ich habe keine grüne Tasche.
+
+u kiosk
+w die Schokolade/die Schokoladen; das Sandwich/die Sandwiches; das Eis; der Salat/die Salate; die Cola/die Colas; der Donut/die Donuts; der Lutscher/die Lutscher; der Muffin/die Muffins; das Croissant/die Croissants; der Hotdog/die Hotdogs
+w das Mineralwasser; das Brötchen/die Brötchen; der Verkäufer/die Verkäufer; die Schlange/die Schlangen; das Kleingeld; der Nächste, bitte; zum Mitnehmen; die Plastiktüte/die Plastiktüten; die Süßigkeiten; die Waffel/die Waffeln
+g Asking for something | Name the thing and add bitte: ein Sandwich, bitte. Ich möchte is friendly for I want. Ask for the price with was kostet. The word Euro stays the same: vier Euro.
+s Ein Sandwich, bitte. | Ein | Eine, Einen | Sandwich is a das word: ein.
+s Was kostet das Eis? | Was | Wer, Wo | Asking for the price: was kostet.
+s Ich möchte zwei Croissants. | möchte | möchten, möchtest | With ich: möchte.
+s Haben Sie Mineralwasser? | Haben | Hat, Habe | With the polite Sie: haben.
+s Nein, wir haben nur Cola. | nur | sehr, auch | Cola and nothing more: nur.
+s Das macht vier Euro. | Euro | Euros, Eure | Euro stays the same after a number.
+s Ist das zum Mitnehmen? | Ist | Bin, Sind | With das: ist.
+s Die Schokolade ist sehr gut. | Die | Der, Das | Schokolade is a die word.
+r Kiosk Sonne. Wir sind jeden Tag hier, von sechs bis zehn. Kaffee: zwei Euro. Tee: zwei Euro. Croissant: ein Euro. Sandwich: vier Euro. Hotdog: drei Euro. Eis: zwei Euro. Eis für Hunde: ein Euro. Heute neu: zwei Donuts, drei Euro! Danke und bis bald!
+h Der Nächste, bitte! Hallo! Einen Kaffee, bitte. Groß oder klein? Groß. Und ein Croissant, bitte. Wir haben heute keine Croissants. Einen Muffin? Wir haben keine Muffins. Was haben Sie? Wir haben Donuts. Gut, einen Donut, bitte. Das macht fünf Euro. Bitte schön. Entschuldigung! Dieser Kaffee ist Tee. Ja. Wir haben keinen Kaffee.

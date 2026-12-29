@@ -69,7 +69,7 @@ class Learning {
     for (final MapEntry(:key, :value) in {
       for (final k in const ['goal', 'daily_minutes', 'goal_date', 'variety'])
         if (body.containsKey(k)) k: body[k],
-      'first_unit': ?first,
+      if (first != null) 'start': _course.units[first].id,
     }.entries) {
       _store.run('update enrolment set $key = ? where id = ?', [value, here]);
     }
@@ -77,13 +77,36 @@ class Learning {
   }
 
   /// The record for this course. Every language has its own.
-  Row get enrolment =>
-      _store.row(
-        'select id, course_id, goal, daily_minutes, first_unit, goal_date from enrolment '
-        'where course_id = ?',
-        [_course.id],
-      ) ??
-      (throw const Refusal(409, 'not_enrolled'));
+  Row get enrolment {
+    final here = _store.row(
+      'select id, course_id, goal, daily_minutes, first_unit, goal_date, start from enrolment '
+      'where course_id = ?',
+      [_course.id],
+    );
+    if (here == null) throw const Refusal(409, 'not_enrolled');
+    final String? start = here.remove('start');
+    if (start == null) {
+      final first = here['first_unit'] = _moved(here['first_unit']);
+      _store.run('update enrolment set start = ? where id = ?', [
+        _course.units[first].id,
+        here['id'],
+      ]);
+    } else {
+      here['first_unit'] = max(0, _course.units.indexWhere((u) => u.id == start));
+    }
+    return here;
+  }
+
+  /// Where a position from version 0.11.0 or older is now: four units came at the end of Pre-A1 and
+  /// seven at the end of A1, which had twelve units in German and eleven elsewhere.
+  int _moved(int old) {
+    final more = switch (old) {
+      < 4 => 0,
+      _ when old < (_course.tongue.code == 'de' ? 16 : 15) => 4,
+      _ => 11,
+    };
+    return min(old + more, _course.units.length - 1);
+  }
 
   /// The unit to work on: the first from the starting point with a lesson left to finish. At the
   /// end of the course it is the last one.
@@ -451,7 +474,10 @@ class Learning {
         : asked.isEmpty
         ? enrolment['first_unit'] as int
         : min(asked.keys.reduce(max) + 1, _course.units.length - 1);
-    _store.run('update enrolment set first_unit = ? where id = ?', [first, enrolment['id']]);
+    _store.run('update enrolment set start = ? where id = ?', [
+      _course.units[first].id,
+      enrolment['id'],
+    ]);
     return {
       'first_unit': first,
       'title': _course.units[first].title,
