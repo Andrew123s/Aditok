@@ -1725,3 +1725,107 @@ s Gülümseyen çocuk benim oğlum. | oğlum | oğul, oğlu | My son: oğlum.
 r İlk gün yeni öğretmenimizi bekliyorduk. Saat sekizde beyaz sakallı, kısa boylu bir adam içeri girdi. Üstünde eski bir ceket, elinde bir kova vardı. Okulu temizleyen adam olduğunu sandık. Biri dedi ki: Çöp kutusu orada. Gülümsedi, çöp kutusunu boşalttı ve en arkadaki sandalyeye oturdu. Biz yüksek sesle konuşuyor, kâğıt atıyorduk. On dakika sonra kalktı, öne gitti ve tahtaya adını yazdı: Bay Lang, Tarih. Birden herkes sustu. Günaydın, dedi. Şimdi kimin terbiyeli, kimin tembel, kimin cesur olduğunu biliyorum. Ona kapıda yardım eden kız ilk iyi notu aldı. Yılın en güzel dersiydi.
 r Bu, kuzenimin düğününde benim ailem. Soldaki uzun boylu kadın annem. Mavi bir elbise giyiyor ve ciddi görünüyor ama beş dakika sonra masanın üstünde dans ediyordu. Yanındaki kel adam babam. Eskiden bukleleri vardı ve buna kimse inanmıyor. Aynı gömleği giyen iki çocuk yeğenlerim. Onlar ikiz ama biri sakin, öteki hiç yerinde durmaz. Masanın altındaki hangisi, tahmin edin. Büyük şapkalı yaşlı hanım büyük teyzem Rosa. Doksan yaşında, çok akıllı ve biraz kaba. Geline dedi ki: Güzelsin ama ayakkabıların çok küçük. Peki ben neredeyim? Ben fotoğrafı çeken kişiyim.
 h Lütfen yardım edin, büyükbabamı bulamıyorum! Sakin olun. Nasıl görünüyor? Uzun boylu ve ince, beyaz bıyığı var. Kaç yaşında? Seksen iki. Üstünde ne var? Kahverengi bir şapka ve kırmızı bir atkı. Sakin biri mi? Hayır! Çok neşeli, herkesle konuşur. Onu en son nerede gördünüz? Peynirlerin yanında. O zaman oradan başlayalım. Affedersiniz, kırmızı atkılı yaşlı bir adam gördünüz mü? Şu komik olanı mı? Evet, kasanın arkasında. Kasanın arkasında mı? Arkadaşıma peynirin nasıl kesileceğini anlatıyor. Dede! Buradasın! Ah, çocuğum. Neredeydin? Bir saattir seni arıyorum.
+
+u clothes
+w palto/paltolar; kazak/kazaklar; atkı/atkılar; eldiven/eldivenler; çorap/çoraplar; çizme/çizmeler; kemer/kemerler; cep/cepler; düğme/düğmeler; fermuar/fermuarlar; mayo/mayolar; pijama/pijamalar
+w deneme kabini/deneme kabinleri; ayna/aynalar; indirimli satış/indirimli satışlar; yün; ipek; çizgili; düz renkli; daracık; bol; üstünde denemek; birine yakışmak; uyumlu olmak
+w çamaşır makinesi/çamaşır makineleri; ütü/ütüler; askı/askılar; kirli çamaşır; dikiş dikmek; yıkamak; örgü örmek; katlamak; giyinmek; soyunmak; yırtık; şık
+g This one or that one? | Bu, şu and o point to a thing, hangi asks which one. With them the noun takes an ending when it is the object: bu paltoyu. What suits you: sana yakışıyor.
+s Bu paltoyu deneyebilir miyim? | paltoyu | palto, paltoda | One certain coat as the object: paltoyu.
+s Bu çizmeler çok dar. | çok | daha, en | Too tight: çok dar.
+s Yeşil atkı sana yakışıyor. | sana | seni, sen | To suit somebody: sana.
+s Bir çift kalın eldiven arıyorum. | çift | çiftler, iki | A pair, no plural after a number: bir çift.
+s Hangi kazağı beğendin, bunu mu, şunu mu? | Hangi | Ne, Kim | Which one: hangi.
+s O hep siyah giyer. | giyer | giyerim, giymek | Always, and she: giyer.
+s Bunun daha küçük bedeni var mı? | daha | en, çok | Smaller: daha küçük.
+s İkisini de alıyorum. | de | ki, mi | Both of them: ikisini de.
+g On and off | Giymek is to put on, çıkarmak to take off. Olmak is about the size: olmuyor. Yakışmak is about the look.
+s Bu akşam ne giyeceksin? | giyeceksin | giydin, giyecek | A plan of yours: giyeceksin.
+s Paltonu giy, hava soğuk! | giy | giyer, giymek | Telling a friend: the bare verb.
+s Islak çoraplarını çıkardı. | çıkardı | çıkarmak, çıkarır | Over and done: çıkardı.
+s Pantolonum artık bana olmuyor. | artık | hâlâ, henüz | No longer: artık.
+s Gömleği ütülemeyi unuttun. | ütülemeyi | ütülemek, ütülüyor | After unutmak: ütülemeyi.
+s Bu ayakkabılar elbiseye uyuyor. | elbiseye | elbise, elbiseyi | To match something: elbiseye.
+s Düğün için şık bir şeye ihtiyacım var. | şeye | şey, şeyi | To need: bir şeye ihtiyacım var.
+s Düğme bu sabah koptu. | koptu | kopmak, koparır | Over and done: koptu.
+r Pazartesi günü indirimden kırmızı bir palto aldım. Yarı fiyatınaydı ve bana çok yakışıyordu. Salı günü onu işe giydim. Otobüste aynı paltoyu giyen bir kadın gördüm. Birbirimize gülümsedik. Ofise iş arkadaşım Hana girdi, onun üstünde de kırmızı bir palto vardı! Öğle yemeğinde artık dört kişiydik. İtfaiyecilere benziyorduk. Çarşamba günü yine eski kahverengi paltomu giydim. Hana da aynı şeyi düşünmüş, diğerleri de. Ama o akşam hava karanlıktı, yağmur yağıyordu ve küçük oğlum yüz çocukla birlikte okulun önünde bekliyordu. Geldiğimde beni görmedi. Anne, dedi sonra, lütfen kırmızıyı giy. Kırmızıyla seni her zaman bulurum. Şimdi onu her gün giyiyorum, başka kimde olduğu da umurumda değil.
+r Sevgili Nora, iki hafta sonra bizi dağlarda ziyaret edeceksin. Kızım her gün ne zaman geleceğini soruyor! Bavuluna ne koyman gerektiğini sormuştun. Nisanda burada hava her saat değişir. Sabah eldiven gerekir, öğlen tişört. Lütfen iyi çizmeler getir, çünkü çok yürümek istiyoruz. Kot pantolon yağmurda iyi değil: çok yavaş kuruyor. Palto getirmene gerek yok, benimkini giyebilirsin. Biraz eski ama sıcak tutuyor. Cumartesi günü amcamın doğum gününe davetliyiz. Orada kimse kravat takmaz, onun için şık bir şey alma. Çamaşır makinemiz var, yani üç kazak yeter. Bir şey daha: mayonu getir! Evin arkasında bir göl var. Su çok soğuk ama sonra sıcak çorba var. Sevgiler, Greta
+h Nasıl, oldu mu? Bilmiyorum. Bir dakika gelebilir misiniz? Ah! Ne oldu? Pantolon çok kısa. Moda böyle. Çok da dar. Oturamıyorum. O zaman oturmayın. Daha büyüğü var mı? Bir bakayım. Buyurun, bir beden büyük. Teşekkürler. Bu da fazla bol. Kemer takabilirsiniz. Uzun da. Hım. Size bir şey sorabilir miyim? Tabii. Önce hangi bedeni denediniz? Bunu, kırk dört. O erkek çocuk bedeni. Şimdi de kadın bedeni aldınız. Erkek pantolonları şu tarafta. Yani çok şişman değil miyim? Hayır, sadece yanlış reyondasınız!
+
+u weather
+w bulut/bulutlar; sis; gök gürültüsü/gök gürültüleri; şimşek/şimşekler; buz/buzlar; derece/dereceler; güneş ışığı; gökkuşağı/gökkuşakları; su birikintisi/su birikintileri; dolu yağışı; bulutlu; güneşli
+w ilkbahar; sonbahar; kış; mevsim/mevsimler; yaprak/yapraklar; ağaç çiçeği/ağaç çiçekleri; çiçek açmak; parlamak; kar yağmak; yağmur yağmak; rüzgâr esmek; hava kararmak
+w şemsiye/şemsiyeler; güneş gözlüğü/güneş gözlükleri; güneş kremi/güneş kremleri; termometre/termometreler; gölge/gölgeler; ılıklık; hava durumu; kaygan; nemli; serin; rüzgârlı; fırtınalı
+g It is raining | Rain and snow fall: yağmur yağıyor, kar yağıyor. Beri says since when: sabahtan beri. Tomorrow takes acak or ecek.
+s Yağmur yağıyor, şemsiye al. | yağıyor | yağar, yağmak | Just now: yağıyor.
+s Güneş yine parlıyor. | parlıyor | parlamak, parladı | Just now: parlıyor.
+s Yarın hava bulutlu olacak. | olacak | oldu, olmak | What is to come: olacak.
+s Bu sabahtan beri kar yağıyor. | beri | önce, kadar | It began then and goes on: beri.
+s Sonbaharda yapraklar sararır. | Sonbaharda | Sonbahar, Sonbahara | In autumn: da at the end.
+s Senin ülkende hava nasıl? | nasıl | ne, hangi | What is it like: nasıl.
+s Hava eksi beş derece. | derece | dereceler, derecede | No plural after a number: beş derece.
+s En çok ilkbaharı severim. | En | Daha, Çok | Most of all: en çok.
+g Although, because of, so that | Although is made with sa da: soğuk olsa da. Yüzünden is because of something bad. O kadar … ki shows how strong it was.
+s Hava soğuk olsa da yüzmeye gittik. | olsa | olur, oldu | Although it was: olsa da.
+s Fırtına yüzünden evde kaldık. | yüzünden | için, göre | Because of something bad: yüzünden.
+s O kadar sisliydi ki hiçbir şey görmedik. | ki | de, mi | So … that: o kadar … ki.
+s Kışın hava erken kararır. | erken | geç, önce | Early: erken.
+s Birden yağmur yağmaya başladı. | yağmaya | yağmak, yağmayı | To begin to: maya or meye with başlamak.
+s Dikkatli sür, yol kaygan! | Dikkatli | Dikkat, Dikkatsiz | How to drive: dikkatli.
+s Hava ne kadar sıcaksa o kadar çok içmelisin. | kadar | gibi, için | The more … the more: ne kadar, o kadar.
+s Umarım hava böyle kalır. | kalır | kaldı, kalmak | A hope: kalır.
+r Ocak ayında bir sabah pencereyi açtım ve hiçbir şey duymadım. Araba yok, kuş yok. Her yer beyazdı. Bütün gece kar yağmıştı ve kar kapımız kadar yüksekti. Radyoda otobüslerin çalışmadığını ve okulların kapalı olduğunu söylediler. Çocuklarım sevinçle bağırdı. Eşimle birbirimize baktık, çünkü ikimiz de işe gitmek zorundaydık. Ama araba artık yoktu. Yani vardı ama onu göremiyorduk. Biz de evde kaldık. Bir kardan adam yaptık ve ona eşimin kravatını verdik. Hiç kimseyle konuşmayan yandaki yaşlı adam büyük bir çaydanlıkla dışarı çıktı. Akşam bütün sokak onun çaydanlığının etrafındaydı. Ertesi gün kar suya dönüştü ve otobüsler yine çalıştı. Ama o günden beri bize günaydın diyor.
+r İyi akşamlar, işte hafta sonu hava durumu. Bu gece hava soğuk ve açık olacak, kuzeyde iki, güneyde altı derece. Cumartesi sabahı nehirlerin yanında sis olacak, onun için lütfen dikkatli sürün. Daha sonra güneş çıkacak ve öğleden sonra hava on beş derece olacak. Yürüyüş için güzel bir zaman! Akşam batıdan bulutlar gelecek. Pazar günü hemen her yerde yağmur yağacak, dağlarda kar bile yağacak. Deniz kenarında kuvvetli bir rüzgâr esecek. Şemsiyenizi alın ama sıkı tutun! Pazartesiden itibaren hava yine ısınacak. Çarşambaya kadar yirmi derece ve bol güneş bekliyoruz. İlk ağaçlar çiçek açacak, alerjisi olanlar da haplarını hazırlasın. Size iyi bir hafta sonu diliyoruz!
+h Pencereden baksana! Ne var? Güneş parlıyor. Pikniğimizi yapıyoruz! Ama hava durumunda saat üçte yağmur yağacak diyorlar. Hava durumu hep yanlış. Geçen sefer de öyle dedin. Ne olmuş? Arabada oturup ıslak sandviç yedik. Çok eğlenceliydi! Senin için. Ben bir hafta hasta yattım. Tamam, o zaman şemsiye alalım. Bir de battaniye. Kalın kazaklar da. Büyük çadırı da. Çadır mı? İki saat için mi? Ne olur ne olmaz. Onu kurmak için yirmi dakika lazım. O zaman hemen çıkalım. Dur, o neydi? Ne? O ses. Ah. Gök gürültüsü. Saat on biri on geçiyor. Sana hava durumu hep yanlış demiştim!
+
+u animals
+w inek/inekler; at/atlar; domuz/domuzlar; koyun/koyunlar; keçi/keçiler; tavuk/tavuklar; ördek/ördekler; kaz/kazlar; çiftçi/çiftçiler; çayır/çayırlar; ahır/ahırlar; süt sağmak
+w kuş/kuşlar; fare/fareler; tilki/tilkiler; ayı/ayılar; aslan/aslanlar; maymun/maymunlar; yılan/yılanlar; kurbağa/kurbağalar; karınca/karıncalar; örümcek/örümcekler; sivrisinek/sivrisinekler; vahşi
+w kafes/kafesler; tasma/tasmalar; veteriner/veterinerler; kürk/kürkler; kuyruk/kuyruklar; kanat/kanatlar; havlamak; ısırmak; tırmalamak; uçmak; evcil; karnı aç
+g Where and where to | Da says where, a says where to: masanın altında, masanın altına. No plural after a number: iki kedi. What one certain animal gets takes an ending: tavuklara yem.
+s Köpek dışarı çıkmak istiyor. | çıkmak | çıkıyor, çıktı | After want: çıkmak istiyor.
+s Korkma, o ısırmaz. | Korkma | Korkmaz, Korkmak | Telling a friend not to: ma at the end.
+s İki kedimiz ve bir kuşumuz var. | var | yok, olmak | We have: var.
+s Fare masanın altına koştu. | altına | altında, altından | A movement to a place: altına.
+s Ata kim bakacak? | Ata | At, Atı | To look after somebody: ata bakmak.
+s Filler asla unutmaz. | asla | hep, bazen | Never: asla.
+s Kedi kazağımın üstünde uyuyor. | üstünde | üstüne, üstünü | A place, where: üstünde.
+s Tavuklara yem verdin mi? | mi | mı, mu | The question word follows the last vowel: mi.
+g Wishes and comparing | Isterdi is a wish. Dan and den compare: senden çok. Sız and siz mean without. The verb with an stands before the noun: çalan tilki.
+s Oğlum bir köpek isterdi. | isterdi | istedi, istemek | A wish: isterdi.
+s Veteriner ona iğne yaptı. | ona | onu, onun | Done to her: ona.
+s Küvette bir örümcek var! | Küvette | Küvet, Küvete | Where it is: küvette.
+s Bir inek günde yüz litre su içer. | günde | gün, günü | Per day: günde.
+s O senden çok korkuyor. | senden | sana, seni | More than you: senden çok.
+s Kuş pencereden uçtu. | pencereden | pencere, pencerede | Out of: den at the end.
+s Arılar olmasaydı elma da olmazdı. | olmazdı | olmaz, olmadı | Not so in fact: olmazdı.
+s Kazı çalan tilki bu. | çalan | çaldı, çalmak | The fox that stole: çalan.
+r Her sabah saat yedide bahçemize gri bir kedi gelirdi. Zayıftı ve karnı hep açtı, onun için ona süt verir, Luna derdik. Evi yok sanıyorduk. Kışın bazen mutfağımızda, fırının yanındaki sandalyede uyurdu. Bir gün Luna boynunda küçük bir mektupla geldi. Şöyle yazıyordu: Sevgili tanımadığımız dostlar, kedimiz Minka gittikçe şişmanlıyor. Ona siz de yemek veriyor musunuz? Berger ailesi, dokuz numara. Şaşırdık ve cevap yazdık: Evet, veriyoruz. Özür dileriz! Mektubu boynuna bağladık. Ertesi gün bir cevap getirdi, ama yazı başka birinindi. Şöyle yazıyordu: Minka kim? Luna kim? Bu, Biber Bey. Saat sekizde benimle kahvaltı eder. Şimdi üç aile birbirini tanıyor. Bir plan yaptık, kedi artık yalnız bir kahvaltı alıyor. Bundan hiç memnun değil.
+r Adım Jonas, çiftçiyim. Saat dört buçukta kalkarım, hafta sonu da, çünkü inekler hafta sonunun ne olduğunu bilmez. Önce onları sağarım. Kırk ineğimiz var ve her birinin bir adı var. Sonra domuzlara yem verir, tavukları dışarı bırakırım. Saat yedide karımla kahvaltı ederim. O şehirde bir ofiste çalışıyor. Saat dokuzda sık sık bir okul sınıfı bizi ziyaret eder. Çocuklar sütün sıcak olmasına hep şaşırır. Bir çocuk bana kahverengi ineğin kakaoyu nerede yaptığını sordu. Öğleden sonra tarlada çalışır ya da bir şey tamir ederim. Her zaman bozuk bir şey vardır. Akşam inekleri bir kez daha sağarım. Çok kazanmıyorum ve altı yıldır tatil yapmadık. Bir ofiste çalışmak ister miydim? Karım bir kez beni bir günlüğüne yanında götürdü. Orası çok temizdi. Ama sabah beni gördüğüne sevinen kimse yoktu.
+h Sıradaki, lütfen! Bakalım kim gelmiş? Bu Bruno. Günaydın Bruno. Nesi var? İki gündür hiçbir şey yemedi. Hım. Su içiyor mu? Evet, çok. Kaç yaşında? On bir. Bu kadar büyük bir köpek için çok. Dişlerine bir bakayım. Isırır mı? Hayır ama şarkı söylemeyi sever. Şarkı mı? Duyacaksınız. Dişleri iyi. Karnı çok sert. En son ne yedi? Her zamanki yemeğini. Belki bir de çorap. Bir çorap mı? Ya da iki. Kaç numara? Kırk beş. Anlıyorum. Röntgen çekeceğiz. Tehlikeli mi? Çabuk olursak değil. Yanında kalabilir miyim? Tabii. Bir dahaki sefere çoraplarınızı dolapta tutun. Dolaptaydılar. Kapıları açabiliyor.
+
+u chores
+w süpürge/süpürgeler; kova/kovalar; sünger/süngerler; bez/bezler; elektrikli süpürge/elektrikli süpürgeler; bulaşık makinesi/bulaşık makineleri; çamaşır tozu; çöp kutusu/çöp kutuları; toz; dağınıklık; yerleri silmek; durulamak
+w kitaplık/kitaplıklar; çekmece/çekmeceler; halı/halılar; battaniye/battaniyeler; yastık/yastıklar; çarşaf/çarşaflar; havlu/havlular; sabun/sabunlar; raf/raflar; merdiven/merdivenler; tavan/tavanlar; basamaklar
+w ev işi/ev işleri; sıra sende; yarım saat; çiçekleri sulamak; yatağı toplamak; sofrayı kurmak; çöpü çıkarmak; çamaşır asmak; yardım etmek; eksik olmak; odayı havalandırmak; tertemiz
+g Who does what | Sıra kimde asks whose turn it is. What one certain job is done to takes an ending: yatağı, çöpü, sofrayı. While is ken at the end of the verb.
+s Bulaşık yıkama sırası kimde? | kimde | kim, kimi | Whose turn: kimde.
+s Yatağı çoktan topladım. | Yatağı | Yatak, Yatakta | This certain bed as the object: yatağı.
+s Çöpü çıkarabilir misin? | misin | mısın, musun | The question word follows the last vowel: misin.
+s Havlular üst çekmecede. | çekmecede | çekmece, çekmeceye | Where they are: de at the end.
+s O yemek yaparken ben sofrayı kurdum. | yaparken | yapınca, yapmak | While he was doing it: yaparken.
+s Ütü yapmaktan nefret ediyorum. | yapmaktan | yapmak, yapmayı | To hate: tan with nefret etmek.
+s Tabakları rafa koy lütfen. | rafa | raf, rafta | Where to: rafa.
+s Merdivenleri her cumartesi temizleriz. | her | bütün, hiç | Every, with one Saturday: her.
+g Has to be done | Gerekiyor with mek or mesi says what has to be done. Yardım etmek takes a or e for the person. Kimse, nobody, takes a verb that says no.
+s Halının temizlenmesi gerekiyor. | gerekiyor | gerek, gerekli | It has to be done: gerekiyor.
+s Çamaşır asmama yardım ediyor. | yardım | yardımcı, yardımı | To help: yardım etmek.
+s Sonra yaparım. | yaparım | yapar, yapmak | You decide just now: yaparım.
+s Çiçekleri kimse sulamadı. | sulamadı | suladı, sulamak | Kimse takes a verb that says no: sulamadı.
+s Herkes yardım ederse daha çabuk bitiririz. | ederse | eder, ederken | If: se at the end.
+s Elektrikli süpürge korkunç bir ses çıkarıyor. | korkunç | korkmuş, korku | It describes the noise: korkunç.
+s Çocukların yardım etmesine izin veriyor. | izin | izni, izinli | To allow: izin vermek.
+s Temizlik yapmaktansa yemek yaparım. | yapmaktansa | yapmaktan, yapmak | Rather than doing: yapmaktansa.
+r Annem bir haftalığına hastaneye gitmek zorunda kalınca bir liste yazdı: pazartesi çamaşır, salı alışveriş, çarşamba banyo ve devamı. Onu buzdolabına yapıştırdı. Bunu başarırız, dedi babam. Pazartesi her şeyi birlikte yıkadı ve o günden beri hepimizin pembe gömlekleri var. Salı günü ablam ucuz diye sekiz kilo patates aldı. Çarşamba günü ben banyoyu tabak beziyle temizledim. Perşembe günü listeye kimse bakmadı. Cuma günü temiz fincan kalmamıştı, kahveyi kâselerden içtik. Cumartesi günü konuştuk. Sonra sabahtan akşama kadar çalıştık ve sonunda her yer toplanmıştı. Pazar günü annem eve geldi. Etrafına baktı ve dedi ki: Güzel olmuş. Sonra koridordaki büyük dolabı açtı. Ona bunu yapmamasını söylemeyi unutmuştuk. Gelecek yıl iki haftalığına hastaneye gitmek istiyormuş. O zaman doğru dürüst öğreniriz.
+r Herkese merhaba! Burada dört kişi yaşıyoruz ve son haftalarda mutfak yüzünden sorunlar oldu. Bu yüzden bir plan yaptım. Lütfen cumadan önce okuyun. Kim pazartesi ve perşembe yemek yapıyor, çünkü bunu en iyi o yapıyor. Yemek yapmayan bulaşığı yıkıyor. Pavel çöpü her akşam çıkarıyor, ayda bir değil. Ben banyoyu temizliyorum, ama ancak kimse duşta saç bırakmazsa. Ada çiçekleri suluyor. Ada, ikisi öldü bile, lütfen benimle konuş! Koridoru cumartesi günleri on birde hep birlikte temizliyoruz. Müzikle yalnızca yarım saat sürüyor. Bir şeyi unutan, diğerlerine dondurma alıyor. Planı beğenmiyorsanız daha iyisini yapın. Leo. Not: Yoğurdumu kim yedi? Üstünde adım yazıyordu. Kırmızı harflerle!
+h On dakika sonra geliyorlar! Kim? Annemle babam! Bugün mü? Sana salı günü söyledim. Ah. Elektrikli süpürge nerede? Bırak, buna zaman yok. Sen mutfağı al, ben salonu. Kirli tabakları nereye koyayım? Fırına. Fırına mı? Fırına kimse bakmaz. Ya çamaşırlar? Koltuğun arkasına. Koltuğun arkasında zaten bir şey var. Ne? Geçen haftanın çamaşırları. O zaman onları küvete koy ve perdeyi kapat. Bitti! Burası çok güzel görünüyor. İyi bir takımız. Kapı çalıyor. Merhaba anne! Merhaba baba! Buyurun! Ne kadar düzenli bir ev! Teşekkürler. Size bir kek getirdim ama hâlâ soğuk. Onu on dakika fırına koyuvereyim.

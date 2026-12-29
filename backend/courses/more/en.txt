@@ -1492,3 +1492,95 @@ s laugh | laughs, laughing | Several people: laugh, without s.
 s wearing | wears, wear | She has it on now: is wearing.
 s was | is, were | It was so then, one person: was.
 s smiling | smile, smiles | He is doing it now: is smiling.
+
+u clothes
+w coat/coats; jumper/jumpers; scarf/scarves; glove/gloves; sock/socks; boot/boots; belt/belts; pocket/pockets; button/buttons; zip/zips; swimsuit/swimsuits; pyjamas
+w changing room/changing rooms; mirror/mirrors; sale/sales; wool; silk; striped; plain; tight; loose; to try on; to suit; to match
+w washing machine/washing machines; iron/irons; hanger/hangers; laundry; to sew; to wash; to knit; to fold; to get dressed; to get undressed; torn; elegant
+g This one or that one? | This and these are near, that and those are further away. One and ones save saying the word again. A pair of goes with things that come in twos.
+s on | in, up | To see if it fits: try on.
+s These | This, That | Several boots, near: these.
+s suits | suit, suiting | The scarf is one: it suits.
+s of | from, with | A pair of gloves.
+s one | ones, it | One jumper, not named again: one.
+s wears | wear, wearing | Always, and she: wears.
+s smaller | small, smallest | Less big than this: smaller.
+s both | two, all | The two of them: both of them.
+g On and off | Put on and take off are the two movements, wear is the time between. Fit is about size, suit about looks, go with about two things together.
+s wearing | wear, wears | A plan for tonight: are you wearing.
+s Put | Puts, Putting | Telling somebody: the plain verb.
+s off | on, out | The opposite of put on: take off.
+s fit | suit, fits | About the size, after do not: fit.
+s to | for, of | Forget to do something.
+s with | to, by | To match: go well with.
+s something | anything, some | You know that you need it: something.
+s came | come, comes | This morning is over: came off.
+
+u weather
+w cloud/clouds; fog; thunder; lightning; ice; degree/degrees; sunshine; rainbow/rainbows; puddle/puddles; hail; cloudy; sunny
+w spring; autumn; winter; season/seasons; leaf/leaves; blossom/blossoms; to bloom; to shine; to snow; to rain; to blow; to get dark
+w umbrella/umbrellas; sunglasses; sun cream; thermometer/thermometers; shade; warmth; weather report/weather reports; slippery; damp; cool; windy; stormy
+g It is raining | Weather needs it: it rains, it is cold. Now takes is …ing, tomorrow takes will, and since this morning takes has been …ing.
+s raining | rains, rain | Just now: it is raining.
+s shining | shine, shines | Just now: is shining.
+s will | is, was | Tomorrow: will be.
+s since | for, from | It began then and goes on: since.
+s In | On, At | With seasons: in autumn.
+s like | as, how | What is it like?
+s is | are, has | Temperature: it is minus five.
+s best | better, well | More than all others: best.
+g Although, because of, so that | Although joins two halves that do not fit together. Because of stands before a noun. So … that shows how strong it was.
+s Although | Because, If | Cold, but still: although.
+s of | from, for | Before a noun: because of.
+s that | than, what | So foggy that.
+s gets | get, getting | It becomes: it gets dark.
+s began | begin, begun | Suddenly, and over: began.
+s carefully | careful, care | How to drive: ly.
+s hotter | hot, hottest | The hotter, the more.
+s stays | stay, staying | The weather is one: stays.
+
+u animals
+w cow/cows; horse/horses; pig/pigs; sheep/sheep; goat/goats; chicken/chickens; duck/ducks; goose/geese; farmer/farmers; meadow/meadows; stable/stables; to milk
+w bird/birds; mouse/mice; fox/foxes; bear/bears; lion/lions; monkey/monkeys; snake/snakes; frog/frogs; ant/ants; spider/spiders; mosquito/mosquitoes; wild
+w cage/cages; lead/leads; vet/vets; fur; tail/tails; wing/wings; to bark; to bite; to scratch; to fly; tame; hungry
+g What animals do | One animal takes an s: she bites, a cow drinks. Not needs does: she does not bite. Out of, under and on say where.
+s to | for, at | Wants to do something.
+s bite | bites, biting | After does not, the plain verb.
+s have | has, having | We have.
+s under | between, over | It is below the table now.
+s after | for, on | To take care of: look after.
+s forget | forgets, forgetting | Elephants are several: forget.
+s sleeping | sleep, sleeps | Just now: is sleeping.
+s yet | already, still | At the end of a question: yet.
+g Wishes and comparing | Would like is a polite wish. More … than compares. Without … there would be says what is not so. That or who starts the second half.
+s would | will, does | A wish: would like.
+s her | she, hers | Given to her.
+s There | It, Here | Something exists: there is.
+s a | the, per | Each day: a day.
+s than | then, as | More … than.
+s flew | fly, flown | From fly, and over: flew.
+s would | will, are | Not so in fact: there would be.
+s that | who, what | An animal, the one that did it.
+
+u chores
+w broom/brooms; bucket/buckets; sponge/sponges; cloth/cloths; vacuum cleaner/vacuum cleaners; dishwasher/dishwashers; washing powder; bin/bins; dust; mess; to wipe; to rinse
+w bookcase/bookcases; drawer/drawers; carpet/carpets; blanket/blankets; pillow/pillows; sheet/sheets; towel/towels; soap/soaps; shelf/shelves; ladder/ladders; ceiling/ceilings; stairs
+w chore/chores; turn/turns; half an hour; to water the plants; to make the bed; to set the table; to take out the rubbish; to hang up the washing; to help; to be missing; to air the room; spotless
+g Make, do, take | You make the bed but do the washing, and you take the rubbish out. Whose asks who something belongs to. After hate and like comes …ing.
+s Whose | Who, Which | Of which person: whose turn.
+s made | make, done | From make: have made.
+s Could | Did, Are | A polite request: could you.
+s in | on, at | Inside the drawer: in.
+s While | Until, After | At the same time: while.
+s ironing | iron, ironed | Hate doing something.
+s on | in, at | On top of the shelf: on.
+s every | all, each | Again and again: every Saturday.
+g Has to be done | Needs to be cleaned says what has to happen, not who does it. Help and let take the plain verb: she helps me hang, he lets them help.
+s cleaned | clean, cleaning | To be and the third form: cleaned.
+s me | I, my | Help somebody: me.
+s will | am, have | You decide just now: I will.
+s watered | water, watering | After has: watered.
+s sooner | soon, soonest | Before we would alone: sooner.
+s terrible | terribly, terror | It describes the noise: terrible.
+s lets | let, letting | He lets them.
+s rather | better, more | A stronger wish: would rather.

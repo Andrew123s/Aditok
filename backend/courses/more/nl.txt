@@ -1725,3 +1725,107 @@ s De jongen die glimlacht, is mijn zoon. | glimlacht | glimlachen, glimlach | On
 r Op de eerste dag wachtten we op onze nieuwe leraar. Om acht uur kwam er een kleine man met een witte baard binnen. Hij droeg een oude jas en had een emmer in zijn hand. We dachten dat hij de school schoonmaakte. Iemand zei: De prullenbak staat daar. Hij glimlachte, leegde de prullenbak en ging op de laatste stoel zitten. We praatten hard en gooiden met papier. Na tien minuten stond hij op, liep naar voren en schreef zijn naam op het bord: meneer Lang, Geschiedenis. Plotseling was het heel stil. Goedemorgen, zei hij. Nu weet ik wie beleefd is, wie lui is en wie dapper is. Het meisje dat hem met de deur had geholpen, kreeg het eerste goede cijfer. Het was de beste les van het jaar.
 r Dit is mijn familie op de bruiloft van mijn nicht. De lange vrouw links is mijn moeder. Ze draagt een blauwe jurk en kijkt ernstig, maar vijf minuten later danste ze op de tafel. De kale man naast haar is mijn vader. Vroeger had hij krullen, en niemand gelooft het. De twee jongens met hetzelfde overhemd zijn mijn neefjes. Ze zijn een tweeling, maar de ene is rustig en de andere zit nooit stil. Raad maar wie er onder de tafel zit. De oude dame met de grote hoed is mijn oudtante Rosa. Ze is negentig, heel slim en een beetje onbeleefd. Ze zei tegen de bruid: Je bent knap, maar je schoenen zijn te klein. En waar ben ik? Ik ben degene die de foto heeft gemaakt.
 h Help me alstublieft, ik kan mijn opa niet vinden! Blijf rustig. Hoe ziet hij eruit? Hij is lang en slank, en hij heeft een witte snor. Hoe oud is hij? Tweeëntachtig. En wat draagt hij? Een bruine hoed en een rode sjaal. Is hij een rustig mens? Nee! Hij is heel vrolijk en praat met iedereen. Waar hebt u hem het laatst gezien? Bij de kaas. Dan beginnen we daar. Pardon, hebt u een oude man met een rode sjaal gezien? Die grappige? Ja, hij staat achter de kassa. Achter de kassa? Hij legt mijn collega uit hoe je kaas snijdt. Opa! Daar ben je! Ach, mijn kind. Waar was je nou? Ik zoek je al een uur.
+
+u clothes
+w de jas/de jassen; de trui/de truien; de sjaal/de sjaals; de handschoen/de handschoenen; de sok/de sokken; de laars/de laarzen; de riem/de riemen; de broekzak/de broekzakken; de knoop/de knopen; de rits/de ritsen; het badpak/de badpakken; de pyjama/de pyjama's
+w het pashokje/de pashokjes; de spiegel/de spiegels; de uitverkoop; de wol; de zijde; gestreept; effen; strak; wijd; passen in de winkel; iemand goed staan; bij elkaar passen
+w de wasmachine/de wasmachines; het strijkijzer/de strijkijzers; de kleerhanger/de kleerhangers; de vuile was; naaien; wassen; breien; opvouwen; zich aankleden; zich uitkleden; gescheurd; elegant
+g This one or that one? | Deze and die go with de-words, dit and dat with het-words. What suits you: die sjaal staat je goed.
+s Kan ik deze jas passen? | deze | dit, dat | De jas, near: deze.
+s Deze laarzen zijn te strak. | te | veel, heel | Too tight: te strak.
+s De groene sjaal staat je goed. | staat | sta, staan | The scarf is one: hij staat.
+s Ik zoek een paar warme handschoenen. | warme | warm, warmer | Several: warme.
+s Welke trui vind je mooier, deze of die? | Welke | Welk, Wie | De trui: welke.
+s Ze draagt altijd zwart. | draagt | draag, dragen | She wears: ze draagt.
+s Heeft u deze in een kleinere maat? | kleinere | kleiner, klein | Before de maat: kleinere.
+s Ik neem ze allebei. | allebei | alles, elk | The two of them: allebei.
+g On and off | Aantrekken and uittrekken split: the small part goes to the end. Passen is about the size, staan about the look.
+s Wat trek je vanavond aan? | aan | uit, op | To put on: aantrekken.
+s Trek je jas aan, het is koud! | Trek | Trekt, Trekken | Telling a friend: trek.
+s Hij heeft zijn natte sokken uitgetrokken. | uitgetrokken | aangetrokken, uittrekken | He took them off: uitgetrokken.
+s Mijn broek past me niet meer. | meer | veel, nog | No longer: niet meer.
+s Je bent vergeten het overhemd te strijken. | te | om, voor | After vergeten: te and the verb.
+s Deze schoenen passen goed bij de jurk. | bij | met, op | To go well with: passen bij.
+s Ik heb iets elegants nodig voor een bruiloft. | elegants | elegant, elegante | After iets: an s at the end.
+s Vanochtend is de knoop eraf gevallen. | is | heeft, was | With vallen: is gevallen.
+r Op maandag kocht ik in de uitverkoop een rode jas. Hij was voor de halve prijs en hij stond me heel goed. Op dinsdag trok ik hem aan naar mijn werk. In de bus zag ik een vrouw met dezelfde jas. We lachten naar elkaar. Op kantoor kwam mijn collega Hana binnen, en zij had ook een rode jas aan! Bij de lunch waren we al met zijn vieren. We leken wel de brandweer. Op woensdag trok ik mijn oude bruine jas weer aan. Hana had hetzelfde idee, en de anderen ook. Maar die avond was het donker en het regende, en mijn zoontje stond met honderd andere kinderen voor de school te wachten. Toen ik kwam, zag hij me niet. Mama, zei hij later, trek alsjeblieft de rode aan. Met de rode kan ik je altijd vinden. Nu draag ik hem elke dag, en het maakt me niet uit wie er nog meer een heeft.
+r Lieve Nora, over twee weken kom je bij ons op bezoek in de bergen. Mijn dochter vraagt elke dag wanneer je aankomt! Je vroeg wat je moet inpakken. In april is het weer hier elk uur anders. 's Ochtends heb je handschoenen nodig en 's middags een T-shirt. Neem goede laarzen mee, want we willen veel wandelen. Een spijkerbroek is niet goed in de regen: die droogt heel langzaam. Je hoeft geen jas mee te nemen, je mag de mijne hebben. Hij is een beetje oud, maar warm. Zaterdag zijn we uitgenodigd voor de verjaardag van mijn oom. Daar draagt niemand een stropdas, dus pak niets elegants in. We hebben een wasmachine, dus drie truien zijn genoeg. En nog iets: neem je badpak mee! Achter het huis is een meer. Het water is heel koud, maar daarna is er warme soep. Liefs, Greta
+h En, past hij? Ik weet het niet. Kunt u even komen? O! Wat is er? De broek is heel kort. Dat is modern. En heel strak. Ik kan niet zitten. Dan gaat u niet zitten. Heeft u hem ook een maat groter? Ik zal even kijken. Hier, een maat groter. Dank u. Deze is nu te wijd. U kunt een riem dragen. En te lang. Hm. Mag ik u iets vragen? Natuurlijk. Welke maat heeft u eerst gepast? Deze, vierenveertig. Dat is de maat voor jongens. En nu heeft u die voor dames. De herenbroeken hangen daar. Dus ik ben niet te dik? Nee, u bent alleen op de verkeerde afdeling!
+
+u weather
+w de wolk/de wolken; de mist; de donder; de bliksem; het ijs; de graad/de graden; de zonneschijn; de regenboog/de regenbogen; de plas/de plassen; de hagel; bewolkt; zonnig
+w de lente; de herfst; de winter; het seizoen/de seizoenen; het blad/de bladeren; de bloesem/de bloesems; bloeien; schijnen; sneeuwen; regenen; waaien; donker worden
+w de paraplu/de paraplu's; de zonnebril/de zonnebrillen; de zonnebrandcrème/de zonnebrandcrèmes; de thermometer/de thermometers; de schaduw/de schaduwen; de warmte; het weerbericht/de weerberichten; spekglad; vochtig; koel; winderig; stormachtig
+g It is raining | Weather needs het: het regent, het sneeuwt, het is koud. Al sinds with the present says that it began earlier and goes on.
+s Het regent, dus neem een paraplu mee. | regent | regenen, geregend | It rains: het regent.
+s De zon schijnt weer. | schijnt | schijnen, schijn | The sun is one: ze schijnt.
+s Morgen wordt het bewolkt. | wordt | word, worden | What is to come: het wordt.
+s Het sneeuwt al sinds vanochtend. | sinds | voor, tijdens | It began then and goes on: sinds.
+s In de herfst worden de bladeren geel. | In | Op, Aan | With seasons: in de herfst.
+s Wat voor weer is het in jouw land? | voor | van, over | What kind of: wat voor.
+s Het is vijf graden onder nul. | onder | boven, naast | Below zero: onder nul.
+s Ik vind de lente het mooist. | mooist | mooi, mooier | Most of all: het mooist.
+g Although, because of, so that | Hoewel sends the verb to the end, door stands before a noun. Zo … dat shows how strong something was.
+s Hoewel het koud was, zijn we gaan zwemmen. | Hoewel | Omdat, Als | Although: hoewel.
+s Door de storm zijn we thuisgebleven. | Door | Omdat, Hoewel | The reason, before a noun: door.
+s Het was zo mistig dat we niets zagen. | dat | die, omdat | So … that: zo … dat.
+s In de winter wordt het vroeg donker. | wordt | worden, is | It gets dark: het wordt donker.
+s Plotseling begon het te regenen. | te | om, aan | To begin to: beginnen te.
+s Rijd voorzichtig, de weg is glad! | voorzichtig | voorzichtige, voorzichtigheid | How to drive: voorzichtig, no ending.
+s Hoe warmer het is, hoe meer je moet drinken. | warmer | warm, warmst | The more … the more: hoe with the comparing form.
+s Hopelijk blijft het weer zo. | blijft | blijven, bleef | It stays: het blijft.
+r Op een ochtend in januari deed ik het raam open en hoorde ik niets. Geen auto's, geen vogels. Alles was wit. Het had de hele nacht gesneeuwd, en de sneeuw was zo hoog als onze deur. Op de radio zeiden ze dat er geen bussen reden en dat de scholen dicht waren. Mijn kinderen schreeuwden van blijdschap. Mijn man en ik keken elkaar aan, want we moesten allebei werken. Maar de auto was er niet meer. Nou ja, hij was er wel, maar we konden hem niet zien. Dus bleven we thuis. We maakten een sneeuwpop en gaven hem de stropdas van mijn man. De oude man van hiernaast, die nooit met iemand praat, kwam met een grote pot thee naar buiten. 's Avonds stond de hele straat om zijn pot heen. De volgende dag werd de sneeuw water, en de bussen reden weer. Maar sindsdien zegt hij goedemorgen.
+r Goedenavond, hier is het weer voor het weekend. Vannacht wordt het koud en helder, met twee graden in het noorden en zes in het zuiden. Zaterdagochtend is er mist bij de rivieren, dus rijd alstublieft voorzichtig. Later komt de zon tevoorschijn, en 's middags wordt het vijftien graden. Dat is een goed moment voor een wandeling! 's Avonds komen er wolken uit het westen. Zondag regent het bijna overal, en in de bergen sneeuwt het zelfs. Aan zee waait een harde wind. Neem uw paraplu mee, maar houd hem goed vast! Vanaf maandag wordt het weer warmer. Woensdag verwachten we twintig graden en veel zonneschijn. De eerste bomen gaan bloeien, en mensen met een allergie kunnen hun tabletten beter klaarleggen. Wij wensen u een fijn weekend!
+h Kijk eens uit het raam! Wat is er? De zon schijnt. We gaan picknicken! Maar het weerbericht zegt dat het om drie uur gaat regenen. Het weerbericht klopt nooit. Dat zei je de vorige keer ook. En? We zaten in de auto en aten natte boterhammen. Dat was leuk! Voor jou. Ik was een week ziek. Goed, dan nemen we paraplu's mee. En een deken. En warme truien. En de grote tent. De tent? Voor twee uur? Voor de zekerheid. We hebben twintig minuten nodig om hem op te zetten. Dan moeten we nu gaan. Wacht, wat was dat? Wat? Dat geluid. O. Donder. Het is tien over elf. Ik zei toch dat het weerbericht nooit klopt!
+
+u animals
+w de koe/de koeien; het paard/de paarden; het varken/de varkens; het schaap/de schapen; de geit/de geiten; de kip/de kippen; de eend/de eenden; de gans/de ganzen; de boer/de boeren; de wei/de weiden; de stal/de stallen; melken
+w de vogel/de vogels; de muis/de muizen; de vos/de vossen; de beer/de beren; de leeuw/de leeuwen; de aap/de apen; de slang/de slangen; de kikker/de kikkers; de mier/de mieren; de spin/de spinnen; de mug/de muggen; in het wild
+w de kooi/de kooien; de hondenlijn/de hondenlijnen; de dierenarts/de dierenartsen; de vacht/de vachten; de staart/de staarten; de vleugel/de vleugels; blaffen; bijten; krabben; vliegen; tam; hongerig
+g What animals do | One animal takes a t: de hond wil is an exception, ze bijt, hij slaapt. Several take en. Geen means not any, niet turns round a verb.
+s De hond wil naar buiten. | naar | in, op | To go out: naar buiten.
+s Wees niet bang, ze bijt niet. | Wees | Ben, Is | Telling a friend how to be: wees.
+s We hebben twee katten en een vogel. | een | de, het | Not said which one: een vogel.
+s De muis rende onder de tafel. | onder | boven, tussen | Below: onder.
+s Wie zorgt er voor het paard? | voor | om, aan | To look after: zorgen voor.
+s Olifanten vergeten nooit. | vergeten | vergeet, vergat | Several elephants: vergeten.
+s De kat slaapt op mijn trui. | slaapt | slapen, slaap | One cat: hij slaapt.
+s Heb je de kippen al gevoerd? | gevoerd | voeren, voerde | After heb: gevoerd.
+g Wishes and comparing | Zou graag willen is a polite wish. Meer … dan compares. Zonder … zouden er … zijn says what is not so. Die starts the second half after a de-word.
+s Mijn zoon zou graag een hond willen. | zou | zal, wil | A wish: zou graag willen.
+s De dierenarts heeft haar een prik gegeven. | haar | zij, zijn | Given to her: haar.
+s Er zit een spin in het bad! | Er | Het, Daar | There is: er zit.
+s Een koe drinkt honderd liter per dag. | per | in, voor | Each day: per dag.
+s Hij is banger dan jij. | dan | als, dat | More than: dan.
+s De vogel is uit het raam gevlogen. | is | heeft, wordt | A movement: is gevlogen.
+s Zonder bijen zouden er geen appels zijn. | zouden | zullen, zijn | There would be: er zouden zijn.
+s Dit is de vos die de gans heeft gestolen. | die | dat, wie | De vos: die.
+r Elke ochtend om zeven uur kwam er een grijze kat in onze tuin. Ze was mager en had altijd honger, dus gaven we haar melk en noemden we haar Luna. We dachten dat ze geen huis had. In de winter sliep ze soms in onze keuken, op de stoel naast de oven. Op een dag kwam Luna met een kleine brief om haar nek. Daarin stond: Lieve onbekende vrienden, onze kat Minka wordt steeds dikker. Geven jullie haar ook eten? Familie Berger, nummer negen. We waren verrast en schreven terug: Ja, dat doen we. Het spijt ons! We bonden de brief om haar nek. De volgende dag bracht ze een antwoord, maar in een ander handschrift. Daarin stond: Wie is Minka? En wie is Luna? Dit is meneer Peper. Hij ontbijt om acht uur met mij. Nu kennen de drie gezinnen elkaar. We hebben een plan gemaakt, en de kat krijgt nog maar één ontbijt. Ze is er niet blij mee.
+r Ik heet Jonas en ik ben boer. Ik sta om halfvijf op, ook in het weekend, want koeien weten niet wat een weekend is. Eerst melk ik ze. We hebben er veertig, en ze hebben allemaal een naam. Daarna voer ik de varkens en laat ik de kippen naar buiten. Om zeven uur ontbijt ik met mijn vrouw. Zij werkt op een kantoor in de stad. Om negen uur komt er vaak een schoolklas op bezoek. De kinderen zijn altijd verbaasd dat melk warm is. Een jongen vroeg me waar de bruine koe de chocolademelk maakt. 's Middags werk ik op het land of repareer ik iets. Er is altijd wel iets kapot. 's Avonds melk ik de koeien nog een keer. Ik verdien niet veel, en we zijn al zes jaar niet op vakantie geweest. Zou ik graag op een kantoor werken? Mijn vrouw nam me een keer een dag mee. Het was er heel schoon. Maar niemand was daar blij om mij 's ochtends te zien.
+h De volgende, alstublieft! Wie hebben we hier? Dit is Bruno. Goedemorgen, Bruno. Wat is er met hem? Hij heeft al twee dagen niets gegeten. Hm. Drinkt hij? Ja, veel. Hoe oud is hij? Elf. Dat is oud voor zo'n grote hond. Ik kijk even naar zijn tanden. Bijt hij? Nee, maar hij zingt graag. Zingt hij? U zult het horen. Zijn tanden zijn goed. Zijn buik is heel hard. Wat heeft hij het laatst gegeten? Zijn gewone eten. En misschien een sok. Een sok? Of twee. In welke maat? Vijfenveertig. Ik begrijp het. We maken een foto van zijn buik. Is het gevaarlijk? Niet als we snel zijn. Mag ik bij hem blijven? Natuurlijk. En laat uw sokken de volgende keer in de kast. Ze lagen in de kast. Hij kan deuren openmaken.
+
+u chores
+w de bezem/de bezems; de emmer/de emmers; de spons/de sponzen; het doekje/de doekjes; de stofzuiger/de stofzuigers; de vaatwasser/de vaatwassers; het waspoeder; de prullenbak/de prullenbakken; het stof; de rommel; afvegen; afspoelen
+w de boekenkast/de boekenkasten; de la/de lades; het tapijt/de tapijten; de deken/de dekens; het kussen/de kussens; het laken/de lakens; de handdoek/de handdoeken; de zeep; de plank/de planken; de ladder/de ladders; het plafond/de plafonds; de trap/de trappen
+w het huishoudelijke klusje/de huishoudelijke klusjes; de beurt/de beurten; een halfuur; de planten water geven; het bed opmaken; de tafel dekken; het vuilnis buitenzetten; de was ophangen; helpen; ontbreken; de kamer luchten; brandschoon
+g Put, stand, lie | Zetten and leggen say that you put something somewhere, staan and liggen say where it is. Many jobs split: ik zet het vuilnis buiten.
+s Wie is er aan de beurt om af te wassen? | beurt | keer, tijd | Whose turn: aan de beurt.
+s Ik heb het bed al opgemaakt. | al | nog, pas | Already: al.
+s Zou je het vuilnis kunnen buitenzetten? | Zou | Zal, Zult | A polite request: zou je kunnen.
+s De handdoeken liggen in de bovenste la. | liggen | leggen, ligt | Where they are: liggen.
+s Terwijl hij kookte, dekte ik de tafel. | Terwijl | Voordat, Toen | At the same time: terwijl.
+s Ik heb een hekel aan strijken. | aan | van, voor | To hate: een hekel hebben aan.
+s Zet de borden op de plank, alsjeblieft. | Zet | Sta, Zetten | To put something upright: zetten.
+s We maken elke zaterdag de trap schoon. | elke | elk, alle | De zaterdag: elke.
+g Has to be done | Moet … worden says what has to be done, not by whom. Helpen takes a second verb, laten a plain verb without te.
+s Het tapijt moet schoongemaakt worden. | worden | zijn, hebben | It must be done: schoongemaakt worden.
+s Ze helpt me de was ophangen. | me | ik, mijn | Help somebody: me.
+s Ik doe het straks. | het | hem, er | It, the thing to do: het.
+s Niemand heeft de bloemen water gegeven. | Niemand | Niets, Iemand | Nobody: niemand.
+s Als iedereen helpt, zijn we sneller klaar. | iedereen | alles, allen | Everybody, with helpt: iedereen.
+s De stofzuiger maakt een verschrikkelijk lawaai. | verschrikkelijk | verschrikkelijke, verschrikt | Het lawaai, with een: no e at the end.
+s Hij laat de kinderen helpen. | laat | laten, laast | He lets: hij laat.
+s Ik kook liever dan dat ik schoonmaak. | liever | graag, beter | I would rather: liever.
+r Toen mijn moeder een week naar het ziekenhuis moest, schreef ze een lijst: maandag de was, dinsdag boodschappen, woensdag de badkamer, enzovoort. Ze plakte hem op de koelkast. Dat lukt ons wel, zei mijn vader. Maandag waste hij alles bij elkaar, en sindsdien hebben we allemaal roze overhemden. Dinsdag kocht mijn zus acht kilo aardappelen, omdat ze goedkoop waren. Woensdag maakte ik de badkamer schoon met het doekje voor de borden. Donderdag keek niemand op de lijst. Vrijdag waren er geen schone kopjes meer, en dronken we koffie uit kommen. Zaterdag hebben we gepraat. Daarna werkten we van 's ochtends tot 's avonds, en eindelijk was alles netjes. Zondag kwam mama thuis. Ze keek rond en zei: Het ziet er mooi uit. Toen deed ze de grote kast in de gang open. We waren vergeten te zeggen dat ze dat niet moest doen. Volgend jaar wil ze twee weken naar het ziekenhuis, zegt ze. Dan leren we het echt.
+r Hallo allemaal! We wonen hier met zijn vieren, en de laatste weken waren er problemen door de keuken. Daarom heb ik een plan gemaakt. Lees het alsjeblieft voor vrijdag. Kim kookt op maandag en donderdag, omdat zij het het best kan. Wie niet heeft gekookt, wast af. Pavel zet elke avond het vuilnis buiten, niet één keer per maand. Ik maak de badkamer schoon, maar alleen als niemand haren in de douche laat liggen. Ada geeft de planten water. Ada, er zijn er al twee dood, praat alsjeblieft met me! De gang maken we zaterdags om elf uur met zijn allen schoon. Met muziek duurt het maar een halfuur. Wie iets vergeet, koopt ijs voor de anderen. Als jullie het plan niet goed vinden, maak dan een beter. Leo. PS: Wie heeft mijn yoghurt opgegeten? Mijn naam stond erop. In rode letters!
+h Ze komen over tien minuten! Wie? Mijn ouders! Vandaag? Dat heb ik je dinsdag gezegd. O. Waar is de stofzuiger? Laat maar, daar is geen tijd voor. Jij neemt de keuken en ik de woonkamer. Waar moet ik de vieze borden zetten? In de oven. In de oven? Niemand kijkt in de oven. En de was? Achter de bank. Er ligt al iets achter de bank. Wat dan? De was van vorige week. Leg die dan in het bad en doe het gordijn dicht. Klaar! Het ziet er hier heel mooi uit. We zijn een goed team. De bel gaat. Dag mama! Dag papa! Kom binnen! Wat een netjes appartement! Dank je. Ik heb een taart voor jullie meegebracht, maar hij is nog koud. Ik zet hem even tien minuten in de oven.

@@ -1725,3 +1725,107 @@ s Ten kluk, který se usmívá, je můj syn. | usmívá | usmívají, usmívat |
 r První den jsme čekali na nového učitele. V osm hodin vešel malý muž s bílými vousy. Měl na sobě starou bundu a v ruce kbelík. Mysleli jsme si, že tu uklízí. Někdo řekl: Koš je tamhle. Usmál se, vysypal koš a sedl si na poslední židli. Mluvili jsme nahlas a házeli papíry. Po deseti minutách vstal, šel dopředu a napsal na tabuli své jméno: pan Lang, dějepis. Najednou bylo úplné ticho. Dobré ráno, řekl. Teď vím, kdo je zdvořilý, kdo je líný a kdo je statečný. Dívka, která mu pomohla s dveřmi, dostala první dobrou známku. Byla to nejlepší hodina roku.
 r Tohle je moje rodina na svatbě mé sestřenice. Ta vysoká žena vlevo je moje maminka. Má modré šaty a vypadá vážně, ale o pět minut později tančila na stole. Ten plešatý muž vedle ní je můj táta. Dřív měl kudrny a nikdo tomu nevěří. Ti dva kluci ve stejné košili jsou moji synovci. Jsou to dvojčata, ale jeden je klidný a druhý nikdy nesedí. Hádejte, který je pod stolem. Ta stará paní s velkým kloboukem je moje prateta Rosa. Je jí devadesát, je velmi chytrá a trochu drzá. Řekla nevěstě: Jsi hezká, ale máš moc malé boty. A kde jsem já? Já jsem ten člověk, který fotil.
 h Prosím vás, pomozte mi, nemůžu najít dědečka! Buďte v klidu. Jak vypadá? Je vysoký a štíhlý a má bílý knír. Kolik mu je? Osmdesát dva. A co má na sobě? Hnědý klobouk a červenou šálu. Je to klidný člověk? Ne! Je moc veselý a mluví s každým. Kde jste ho viděl naposledy? U sýrů. Tak začneme tam. Promiňte, neviděla jste starého pána s červenou šálou? Toho legračního? Ano, je za pokladnou. Za pokladnou? Vysvětluje mé kolegyni, jak se krájí sýr. Dědo! Tady jsi! Ach, moje dítě. Kde jsi byl? Hledám tě už hodinu.
+
+u clothes
+w kabát/kabáty; svetr/svetry; šála/šály; rukavice/rukavice; ponožka/ponožky; vysoká bota/vysoké boty; pásek/pásky; kapsa/kapsy; knoflík/knoflíky; zip/zipy; plavky; pyžamo/pyžama
+w zkušební kabinka/zkušební kabinky; zrcadlo/zrcadla; výprodej/výprodeje; vlna; hedvábí; pruhovaný; jednobarevný; těsný; volný jako svetr; zkoušet si; slušet; hodit se k sobě
+w pračka/pračky; žehlička/žehličky; ramínko/ramínka; prádlo; šít; prát; plést; skládat oblečení; oblékat se; svlékat se; roztržený; elegantní
+g This one or that one? | Tento, tato, toto point to a thing near by, který asks which one. What suits you takes ti: ta šála ti sluší.
+s Můžu si zkusit tento kabát? | tento | tato, tohoto | Ten kabát, not alive: tento.
+s Tyhle boty jsou moc těsné. | těsné | těsný, těsná | Several shoes: těsné.
+s Ta zelená šála ti sluší. | ti | tě, ty | To suit takes the third case: ti.
+s Hledám teplé rukavice. | teplé | teplý, teplých | Several gloves, fourth case: teplé.
+s Který svetr se ti líbí, tenhle, nebo tamten? | Který | Která, Kterého | Ten svetr: který.
+s Pořád nosí černou. | nosí | nese, nosit | Again and again: nosí.
+s Máte to v menší velikosti? | menší | malé, nejmenší | Less big than this: menší.
+s Vezmu si oboje. | Vezmu | Vezme, Vzít | I will take: vezmu si.
+g On and off | Vzít si na sebe is to put on, sundat si to take off, nosit to wear. Být and slušet are about size and look.
+s Co si vezmeš dnes večer na sebe? | sebe | sobě, se | To put on: vzít si na sebe.
+s Vezmi si kabát, je zima! | Vezmi | Vezmeš, Vzít | Telling a friend: vezmi.
+s Sundal si mokré ponožky. | si | se, mu | Off his own feet: sundal si.
+s Kalhoty už mi nejsou. | už | ještě, teď | No longer: už ne.
+s Zapomněl jsi vyžehlit košili. | vyžehlit | vyžehlil, žehlíš | After zapomenout, the plain verb.
+s Tyhle boty se hodí k těm šatům. | k | s, na | To go well with: hodit se k.
+s Potřebuji něco elegantního na svatbu. | elegantního | elegantní, elegantnímu | After něco: the ending ého or ího.
+s Dnes ráno se mi utrhl knoflík. | se | si, je | It came off by itself: utrhl se.
+r V pondělí jsem si ve výprodeji koupila červený kabát. Stál polovinu a moc mi slušel. V úterý jsem si ho vzala do práce. V autobuse jsem viděla ženu se stejným kabátem. Usmály jsme se na sebe. Do kanceláře přišla moje kolegyně Hana a měla taky červený kabát! Na obědě jsme už byly čtyři. Vypadaly jsme jako hasiči. Ve středu jsem si zase vzala svůj starý hnědý kabát. Hana měla stejný nápad a ostatní taky. Ale ten večer byla tma a pršelo a můj malý syn čekal před školou se stovkou dalších dětí. Když jsem přišla, neviděl mě. Mami, řekl mi později, vezmi si prosím ten červený. V červeném tě vždycky najdu. Teď ho nosím každý den a je mi jedno, kdo další ho má.
+r Milá Noro, za dva týdny k nám přijedeš do hor. Moje dcera se každý den ptá, kdy dorazíš! Ptala ses, co si máš zabalit. V dubnu je tady počasí každou hodinu jiné. Ráno potřebuješ rukavice a v poledne tričko. Vezmi si prosím dobré boty, protože chceme hodně chodit. Džíny nejsou do deště dobré: schnou moc pomalu. Kabát si brát nemusíš, můžeš mít můj. Je trochu starý, ale teplý. V sobotu jsme pozvaní na narozeniny mého strýce. Nikdo tam nenosí kravatu, takže nebal nic elegantního. Máme pračku, takže tři svetry stačí. A ještě něco: vezmi si plavky! Za domem je jezero. Voda je moc studená, ale potom je horká polévka. Měj se hezky, Greta
+h Tak co, sedí vám? Nevím. Můžete sem na chvíli? Ach! Co se děje? Ty kalhoty jsou moc krátké. Jsou moderní. A moc těsné. Nemůžu si sednout. Tak si nesedejte. Máte je ve větší velikosti? Podívám se. Tady, o číslo větší. Děkuji. Tyhle jsou zase moc široké. Můžete si vzít pásek. A moc dlouhé. Hm. Můžu se vás na něco zeptat? Jistě. Jakou velikost jste si zkoušel první? Tuhle, čtyřicet čtyři. To je velikost pro kluky. A teď máte tu pro dámy. Pánské kalhoty jsou támhle. Takže nejsem moc tlustý? Ne, jste jenom ve špatném oddělení!
+
+u weather
+w mrak/mraky; mlha/mlhy; hrom/hromy; blesk/blesky; led; stupeň/stupně; sluneční svit; duha/duhy; louže/louže; krupobití; zataženo; slunečný
+w jaro; podzim; zima; roční období/roční období; list/listy; květ/květy; kvést; svítit; sněžit; pršet; foukat; stmívat se
+w deštník/deštníky; sluneční brýle; opalovací krém/opalovací krémy; teploměr/teploměry; stín/stíny; teplo; předpověď počasí/předpovědi počasí; kluzký; vlhký; chladný; větrný; bouřlivý
+g It is raining | The weather has no subject: prší, sněží, je zima. Od rána sněží says that it began earlier and goes on.
+s Prší, tak si vezmi deštník. | Prší | Pršet, Pršelo | Just now: prší.
+s Slunce už zase svítí. | svítí | svítit, svítíš | The sun is one: svítí.
+s Zítra bude zataženo. | bude | budou, bylo | What is to come: bude.
+s Od rána sněží. | Od | Do, Za | It began then and goes on: od rána.
+s Na podzim listy žloutnou. | Na | V, O | Na podzim, but v zimě.
+s Jaké je u vás počasí? | Jaké | Jaký, Jak | To počasí: jaké.
+s Je minus pět stupňů. | stupňů | stupně, stupeň | After five and more: stupňů.
+s Nejraději mám jaro. | Nejraději | Raději, Rád | Most of all: nejraději.
+g Although, because of, so that | I když joins two halves that do not fit together. Kvůli stands before a noun in the third case. Taková … že shows how strong it was.
+s I když byla zima, šli jsme plavat. | když | že, proto | Although: i když.
+s Kvůli bouřce jsme zůstali doma. | bouřce | bouřka, bouřku | After kvůli, the third case: bouřce.
+s Byla taková mlha, že jsme nic neviděli. | že | aby, který | So … that: taková, že.
+s V zimě se brzy stmívá. | se | si, je | It gets dark: stmívá se.
+s Najednou začalo pršet. | začalo | začal, začít | Weather in the past ends in o: začalo.
+s Jeďte opatrně, silnice klouže! | opatrně | opatrný, opatrné | How to drive: opatrně.
+s Čím je tepleji, tím víc bychom měli pít. | Čím | Co, Jak | The more … the more: čím, tím.
+s Doufám, že počasí takové zůstane. | zůstane | zůstat, zůstalo | A hope about later: zůstane.
+r Jednou ráno v lednu jsem otevřela okno a nic jsem neslyšela. Žádná auta, žádní ptáci. Všechno bylo bílé. Celou noc sněžilo a sníh byl tak vysoký jako naše dveře. V rádiu říkali, že autobusy nejezdí a že školy jsou zavřené. Moje děti křičely radostí. Podívali jsme se s manželem na sebe, protože jsme oba museli do práce. Ale auto už tam nebylo. Tedy bylo, ale neviděli jsme ho. Tak jsme zůstali doma. Postavili jsme sněhuláka a dali jsme mu manželovu kravatu. Starý pán odvedle, který s nikým nikdy nemluví, vyšel ven s velkou konvicí čaje. Večer stála kolem jeho konvice celá ulice. Druhý den se sníh změnil ve vodu a autobusy zase jezdily. Ale od té doby říká dobré ráno.
+r Dobrý večer, tady je počasí na víkend. Dnes v noci bude zima a jasno, dva stupně na severu a šest na jihu. V sobotu ráno bude u řek mlha, takže prosím jezděte opatrně. Později vyjde slunce a odpoledne bude patnáct stupňů. To je dobrá chvíle na procházku! Večer přijdou mraky ze západu. V neděli bude skoro všude pršet a na horách bude dokonce sněžit. U moře bude foukat silný vítr. Vezměte si deštník, ale dobře ho držte! Od pondělí se zase oteplí. Ve středu čekáme dvacet stupňů a hodně slunce. První stromy pokvetou a lidé s alergií by si měli připravit tablety. Přejeme vám hezký víkend!
+h Podívej se z okna! Co je? Svítí slunce. Uděláme si piknik! Ale předpověď říká, že ve tři bude pršet. Předpověď se vždycky mýlí. To jsi říkal i minule. No a? Seděli jsme v autě a jedli mokré chleby. To byla legrace! Pro tebe. Já jsem byla týden nemocná. No dobře, tak vezmeme deštníky. A deku. A teplé svetry. A velký stan. Stan? Na dvě hodiny? Pro jistotu. Potřebujeme dvacet minut, abychom ho postavili. Tak bychom měli jít hned. Počkej, co to bylo? Co? Ten zvuk. Ach. Hrom. Je jedenáct hodin deset minut. Říkal jsem ti, že se předpověď vždycky mýlí!
+
+u animals
+w kráva/krávy; kůň/koně; prase/prasata; ovce/ovce; koza/kozy; slepice/slepice; kachna/kachny; husa/husy; sedlák/sedláci; louka/louky; stáj/stáje; dojit
+w pták/ptáci; myš/myši; liška/lišky; medvěd/medvědi; lev/lvi; opice/opice; had/hadi; žába/žáby; mravenec/mravenci; pavouk/pavouci; komár/komáři; divoký
+w klec/klece; vodítko pro psa/vodítka pro psa; veterinář/veterináři; srst; ocas/ocasy; křídlo/křídla; štěkat; kousat; škrábat; létat; ochočený; hladový
+g Animals and cases | A living masculine word changes in the fourth case: máme psa, máme ptáka. After o and na the endings change again: o koně, na svetru.
+s Pes chce ven. | ven | venku, vně | Where to, out: ven.
+s Neboj se, nekouše. | Neboj | Nebojíš, Nebát | Telling a friend not to: neboj se.
+s Máme dvě kočky a ptáka. | ptáka | pták, ptáku | Alive and masculine, fourth case: ptáka.
+s Myš běžela pod stůl. | stůl | stolem, stolu | Where to, fourth case: pod stůl.
+s Kdo se postará o koně? | o | na, za | To look after: postarat se o.
+s Sloni nikdy nezapomínají. | nikdy | nikdo, nic | Never: nikdy, and the verb says no too.
+s Kočka spí na mém svetru. | svetru | svetr, svetrem | Where, after na: svetru.
+s Už jsi dal slepicím najíst? | slepicím | slepice, slepic | Given to them, third case: slepicím.
+g Wishes and comparing | Chtěl by is a wish. Víc … než compares. Bez takes the second case, and nebyla by says what is not so. Která starts the second half.
+s Můj syn by chtěl psa. | by | bude, je | A wish: by chtěl.
+s Veterinářka jí dala injekci. | jí | ji, ona | Given to her, third case: jí.
+s Ve vaně je pavouk! | vaně | vana, vanu | Where, after ve: vaně.
+s Kráva vypije sto litrů denně. | denně | den, denní | Every day: denně.
+s Bojí se víc než ty. | než | jak, že | More than: víc než.
+s Pták vyletěl z okna. | z | od, do | Out of: z.
+s Bez včel by nebyla žádná jablka. | včel | včely, včelám | After bez, the second case: včel.
+s To je ta liška, která ukradla husu. | která | který, kterou | The fox did it: která.
+r Každé ráno v sedm chodila do naší zahrady šedá kočka. Byla hubená a měla pořád hlad, tak jsme jí dávali mléko a říkali jí Luna. Mysleli jsme, že nemá domov. V zimě někdy spala v naší kuchyni, na židli vedle trouby. Jednoho dne přišla Luna s malým dopisem na krku. Stálo v něm: Milí neznámí přátelé, naše kočka Minka je čím dál tlustší. Dáváte jí taky jídlo? Rodina Bergerova, číslo devět. Překvapilo nás to a odepsali jsme: Ano, dáváme. Omlouváme se! Dopis jsme jí uvázali na krk. Druhý den přinesla odpověď, ale psanou jinou rukou. Stálo v ní: Kdo je Minka? A kdo je Luna? Tohle je pan Pepřík. V osm se mnou snídá. Teď se ty tři rodiny znají. Udělali jsme plán a kočka dostane jenom jednu snídani. Radost z toho nemá.
+r Jmenuji se Jonas a jsem sedlák. Vstávám v půl páté, i o víkendu, protože krávy nevědí, co je víkend. Nejdřív je podojím. Máme jich čtyřicet a každá má jméno. Potom dám najíst prasatům a pustím ven slepice. V sedm snídám s manželkou. Ona pracuje v kanceláři ve městě. V devět k nám často přijde školní třída. Děti vždycky překvapí, že je mléko teplé. Jeden kluk se mě zeptal, kde hnědá kráva dělá kakao. Odpoledne pracuji na poli nebo něco opravuji. Pořád je něco rozbité. Večer krávy podojím ještě jednou. Moc nevydělávám a už šest let jsme neměli dovolenou. Chtěl bych pracovat v kanceláři? Manželka mě tam jednou vzala na celý den. Bylo tam moc čisto. Ale nikdo tam neměl radost, že mě ráno vidí.
+h Další, prosím! Kohopak tu máme? To je Bruno. Dobré ráno, Bruno. Co mu je? Dva dny nic nejedl. Hm. Pije? Ano, hodně. Kolik mu je? Jedenáct. To je na tak velkého psa hodně. Podívám se mu na zuby. Kouše? Ne, ale rád zpívá. Zpívá? Uslyšíte to. Zuby má v pořádku. Břicho má moc tvrdé. Co jedl naposled? Svoje normální jídlo. A možná ponožku. Ponožku? Nebo dvě. Jakou velikost? Čtyřicet pět. Rozumím. Uděláme rentgen. Je to nebezpečné? Ne, když budeme rychlí. Můžu s ním zůstat? Jistě. A příště nechte ponožky ve skříni. Byly ve skříni. Umí otevírat dveře.
+
+u chores
+w koště/košťata; kbelík/kbelíky; houba na nádobí/houby na nádobí; hadr/hadry; vysavač/vysavače; myčka/myčky; prací prášek/prací prášky; odpadkový koš/odpadkové koše; prach; nepořádek; utírat; oplachovat
+w knihovna v pokoji/knihovny v pokoji; šuplík/šuplíky; koberec/koberce; deka/deky; polštář/polštáře; prostěradlo/prostěradla; ručník/ručníky; mýdlo/mýdla; police/police; žebřík/žebříky; strop/stropy; schody
+w práce v domácnosti/práce v domácnosti; být na řadě; půl hodiny; zalévat květiny; ustlat postel; prostřít stůl; vynést odpadky; pověsit prádlo; pomáhat; chybět; vyvětrat pokoj; naprosto čistý
+g Done and being done | Czech has pairs of verbs: umývat nádobí is the work, umýt nádobí is the finished job. Na řadě says whose turn it is.
+s Kdo je na řadě s nádobím? | řadě | řada, řadu | Whose turn: na řadě.
+s Už jsem ustlal postel. | Už | Ještě, Nikdy | Already: už.
+s Mohl bys vynést odpadky? | bys | by, bych | A polite request to a friend: mohl bys.
+s Ručníky jsou v horní zásuvce. | zásuvce | zásuvka, zásuvku | Where, after v: zásuvce.
+s Zatímco vařil, já jsem prostřela stůl. | Zatímco | Dokud, Protože | At the same time: zatímco.
+s Nesnáším žehlení. | žehlení | žehlit, žehlím | The work as a noun: žehlení.
+s Dej talíře na polici, prosím. | polici | police, policí | Where to, fourth case: polici.
+s Každou sobotu uklízíme schody. | Každou | Každá, Každý | Every Saturday, fourth case: každou.
+g Has to be done | Je potřeba with a verb says what has to be done. Pomáhat takes the third case. Nechat takes the plain verb.
+s Koberec je potřeba vyčistit. | potřeba | potřebuje, potřebný | It has to be done: je potřeba.
+s Pomáhá mi věšet prádlo. | mi | mě, já | Pomáhat takes the third case: mi.
+s Udělám to později. | to | ten, tomu | It, the thing to do: to.
+s Nikdo nezalil květiny. | Nikdo | Nic, Někdo | Nobody: nikdo, and the verb says no too.
+s Když pomůžou všichni, budeme hotoví dřív. | všichni | všechno, všechny | Everybody: všichni.
+s Vysavač dělá hrozný hluk. | hrozný | hrozná, hrozně | Ten hluk: hrozný.
+s Nechá si od dětí pomoct. | dětí | děti, dětem | After od, the second case: dětí.
+s Radši vařím, než uklízím. | Radši | Rád, Nejradši | I would rather: radši.
+r Když musela maminka na týden do nemocnice, napsala seznam: v pondělí prádlo, v úterý nákup, ve středu koupelna a tak dále. Nalepila ho na ledničku. To zvládneme, řekl tatínek. V pondělí vypral všechno dohromady a od té doby máme všichni růžové košile. V úterý koupila sestra osm kilo brambor, protože byly levné. Ve středu jsem umyl koupelnu hadrem na talíře. Ve čtvrtek se na seznam nikdo nepodíval. V pátek už nebyly žádné čisté hrnky a kávu jsme pili z misek. V sobotu jsme si promluvili. Pak jsme pracovali od rána do večera a konečně bylo všude uklizeno. V neděli přišla maminka domů. Rozhlédla se a řekla: Je to tu hezké. Pak otevřela velkou skříň na chodbě. Zapomněli jsme jí říct, aby to nedělala. Příští rok chce do nemocnice na dva týdny, říká. Pak se to naučíme pořádně.
+r Ahoj všichni! Bydlíme tu čtyři a poslední týdny byly problémy kvůli kuchyni. Proto jsem udělal plán. Přečtěte si ho prosím do pátku. Kim vaří v pondělí a ve čtvrtek, protože to umí nejlíp. Kdo nevařil, umyje nádobí. Pavel vynáší odpadky každý večer, ne jednou za měsíc. Já umyju koupelnu, ale jenom když nikdo nenechá vlasy ve sprše. Ada zalévá květiny. Ado, dvě už jsou mrtvé, prosím, mluv se mnou! Chodbu uklízíme všichni společně v sobotu v jedenáct. S hudbou to trvá jenom půl hodiny. Kdo na něco zapomene, koupí ostatním zmrzlinu. Jestli se vám plán nelíbí, udělejte lepší. Leo. PS: Kdo snědl můj jogurt? Bylo na něm moje jméno. Červenými písmeny!
+h Přijdou za deset minut! Kdo? Moji rodiče! Dneska? Říkala jsem ti to v úterý. Ach. Kde je vysavač? Nech ho, na to není čas. Ty si vezmi kuchyň a já obývák. Kam mám dát špinavé talíře? Do trouby. Do trouby? Do trouby se nikdo nepodívá. A prádlo? Za gauč. Za gaučem už něco je. Co? Prádlo z minulého týdne. Tak ho dej do vany a zatáhni závěs. Hotovo! Vypadá to tu moc hezky. Jsme dobrý tým. Někdo zvoní. Ahoj, mami! Ahoj, tati! Pojďte dál! To je ale uklizený byt! Díky. Přivezla jsem vám koláč, ale je ještě studený. Dám ho jenom na deset minut do trouby.

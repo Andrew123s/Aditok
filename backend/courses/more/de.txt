@@ -1725,3 +1725,107 @@ s Der Junge, der lächelt, ist mein Sohn. | lächelt | lächeln, lächelst | One
 r Am ersten Tag warteten wir auf unseren neuen Lehrer. Um acht Uhr kam ein kleiner Mann mit einem weißen Bart herein. Er trug eine alte Jacke und hatte einen Eimer in der Hand. Wir dachten, er macht die Schule sauber. Jemand sagte: Der Mülleimer steht da drüben. Er lächelte, leerte den Mülleimer und setzte sich auf den letzten Stuhl. Wir redeten laut und warfen mit Papier. Nach zehn Minuten stand er auf, ging nach vorn und schrieb seinen Namen an die Tafel: Herr Lang, Geschichte. Plötzlich war es sehr still. Guten Morgen, sagte er. Jetzt weiß ich, wer höflich ist, wer faul ist und wer mutig ist. Das Mädchen, das ihm mit der Tür geholfen hatte, bekam die erste gute Note. Es war die beste Stunde des Jahres.
 r Das ist meine Familie auf der Hochzeit von meiner Cousine. Die große Frau links ist meine Mutter. Sie trägt ein blaues Kleid und sieht ernst aus, aber fünf Minuten später tanzte sie auf dem Tisch. Der Mann ohne Haare neben ihr ist mein Vater. Früher hatte er Locken, und niemand glaubt es. Die zwei Jungen mit dem gleichen Hemd sind meine Neffen. Sie sind Zwillinge, aber der eine ist ruhig, und der andere sitzt nie still. Ihr könnt raten, wer unter dem Tisch ist. Die alte Dame mit dem großen Hut ist meine Großtante Rosa. Sie ist neunzig, sehr klug und ein bisschen frech. Sie sagte zur Braut: Du bist hübsch, aber deine Schuhe sind zu klein. Und wo bin ich? Ich bin die Person, die das Foto gemacht hat.
 h Achtung, bitte helfen Sie mir, ich finde meinen Großvater nicht! Bleiben Sie ruhig. Wie sieht er aus? Er ist groß und schlank, und er hat einen weißen Schnurrbart. Wie alt ist er? Zweiundachtzig. Und was trägt er? Einen braunen Hut und einen roten Schal. Ist er ein ruhiger Mensch? Nein! Er ist sehr fröhlich und spricht mit allen. Wo haben Sie ihn zuletzt gesehen? Beim Käse. Dann fangen wir dort an. Entschuldigung, haben Sie einen alten Mann mit einem roten Schal gesehen? Den lustigen? Ja, er steht hinter der Kasse. Hinter der Kasse? Er erklärt meinem Kollegen, wie man Käse schneidet. Opa! Da bist du ja! Ah, mein Kind. Wo warst du denn? Ich suche dich seit einer Stunde.
+
+u clothes
+w der Mantel/die Mäntel; der Pullover/die Pullover; der Schal/die Schals; der Handschuh/die Handschuhe; die Socke/die Socken; der Stiefel/die Stiefel; der Gürtel/die Gürtel; die Hosentasche/die Hosentaschen; der Knopf/die Knöpfe; der Reißverschluss/die Reißverschlüsse; der Badeanzug/die Badeanzüge; der Schlafanzug/die Schlafanzüge
+w die Umkleidekabine/die Umkleidekabinen; der Spiegel/die Spiegel; der Schlussverkauf/die Schlussverkäufe; die Wolle; die Seide; gestreift; einfarbig; eng anliegend; weit; anprobieren; jemandem stehen; zusammenpassen
+w die Waschmaschine/die Waschmaschinen; das Bügeleisen/die Bügeleisen; der Kleiderbügel/die Kleiderbügel; die Wäsche; nähen; waschen; stricken; falten; sich anziehen; sich ausziehen; zerrissen; elegant
+g This one or that one? | Dieser, diese, dieses points to one thing, welcher asks which one. Both end like der, die, das. What suits you takes dir: Der Schal steht dir.
+s Kann ich diesen Mantel anprobieren? | diesen | dieser, diesem | Der Mantel, fourth case: diesen.
+s Diese Stiefel sind zu eng. | zu | viel, ganz | Too tight: zu eng.
+s Der grüne Schal steht dir. | dir | dich, du | To suit takes the third case: dir.
+s Ich suche ein Paar warme Handschuhe. | warme | warmen, warmer | Several, with no article: warme.
+s Welcher Pullover gefällt dir, dieser oder der da? | Welcher | Welche, Welches | Der Pullover: welcher.
+s Sie trägt immer Schwarz. | trägt | tragt, tragen | Tragen changes its vowel: sie trägt.
+s Haben Sie das in einer kleineren Größe? | kleineren | kleiner, kleinere | After in einer the ending is en.
+s Ich nehme beide. | beide | beides, beiden | Both boots, both coats: beide.
+g On and off | Anziehen and ausziehen split: the small part goes to the end. Passen is about the size, stehen about the look.
+s Was ziehst du heute Abend an? | an | aus, auf | To put on: anziehen.
+s Zieh deinen Mantel an, es ist kalt! | Zieh | Ziehst, Ziehen | Telling a friend: zieh.
+s Er hat seine nassen Socken ausgezogen. | ausgezogen | angezogen, ausziehen | He took them off: ausgezogen.
+s Meine Hose passt mir nicht mehr. | passt | passen, passe | One pair is one Hose: sie passt.
+s Du hast vergessen, das Hemd zu bügeln. | zu | für, um | After vergessen: zu and the verb.
+s Diese Schuhe passen gut zu dem Kleid. | zu | mit, bei | To go well with: passen zu.
+s Ich brauche etwas Elegantes für eine Hochzeit. | Elegantes | elegant, Elegante | After etwas: a capital letter and es.
+s Heute Morgen ist der Knopf abgegangen. | ist | hat, war | It came off: ist abgegangen.
+r Am Montag habe ich im Schlussverkauf einen roten Mantel gekauft. Er kostete nur die Hälfte und stand mir sehr gut. Am Dienstag habe ich ihn zur Arbeit angezogen. Im Bus sah ich eine Frau mit dem gleichen Mantel. Wir haben gelächelt. Im Büro kam meine Kollegin Hana herein, und sie trug auch einen roten Mantel! Beim Mittagessen waren wir schon vier. Wir sahen aus wie die Feuerwehr. Am Mittwoch habe ich wieder meinen alten braunen Mantel angezogen. Hana hatte die gleiche Idee, und die anderen auch. Aber an diesem Abend war es dunkel und es regnete, und mein kleiner Sohn wartete mit hundert anderen Kindern vor der Schule. Als ich kam, sah er mich nicht. Mama, sagte er später, zieh bitte den roten an. Mit dem roten finde ich dich immer. Jetzt trage ich ihn jeden Tag, und es ist mir egal, wer noch einen hat.
+r Liebe Nora, in zwei Wochen besuchst du uns in den Bergen. Meine Tochter fragt jeden Tag, wann du ankommst! Du hast gefragt, was du einpacken sollst. Im April ist das Wetter hier jede Stunde anders. Morgens braucht man Handschuhe, mittags ein T-Shirt. Bring bitte gute Stiefel mit, denn wir wollen viel wandern. Jeans sind bei Regen nicht gut: Sie trocknen sehr langsam. Einen Mantel musst du nicht mitbringen, du kannst meinen haben. Er ist ein bisschen alt, aber warm. Am Samstag sind wir zum Geburtstag von meinem Onkel eingeladen. Dort trägt niemand eine Krawatte, also pack nichts Elegantes ein. Wir haben eine Waschmaschine, drei Pullover sind also genug. Und noch etwas: Bring deinen Badeanzug mit! Hinter dem Haus ist ein See. Das Wasser ist sehr kalt, aber danach gibt es heiße Suppe. Liebe Grüße, Greta
+h Und, passt sie? Ich weiß nicht. Können Sie mal kommen? Oh! Was ist denn? Die Hose ist sehr kurz. Das ist modern. Und sehr eng. Ich kann mich nicht setzen. Dann setzen Sie sich nicht. Haben Sie die auch größer? Ich sehe mal nach. Hier, eine Größe mehr. Danke. Die ist jetzt zu weit. Sie könnten einen Gürtel tragen. Und zu lang. Hm. Darf ich Sie etwas fragen? Natürlich. Welche Größe haben Sie zuerst anprobiert? Die hier, vierundvierzig. Das ist die Größe für Jungen. Und jetzt haben Sie die für Damen. Die Herrenhosen sind da drüben. Ich bin also nicht zu dick? Nein, Sie sind nur in der falschen Abteilung!
+
+u weather
+w die Wolke/die Wolken; der Nebel; der Donner; der Blitz/die Blitze; das Eis; der Grad/die Grad; der Sonnenschein; der Regenbogen/die Regenbögen; die Pfütze/die Pfützen; der Hagel; bewölkt; sonnig
+w der Frühling; der Herbst; der Winter; die Jahreszeit/die Jahreszeiten; das Blatt/die Blätter; die Blüte/die Blüten; blühen; scheinen; schneien; regnen; wehen; dunkel werden
+w der Regenschirm/die Regenschirme; die Sonnenbrille/die Sonnenbrillen; die Sonnencreme/die Sonnencremes; das Thermometer/die Thermometer; der Schatten; die Wärme; der Wetterbericht/die Wetterberichte; rutschig; feucht; kühl; windig; stürmisch
+g It is raining | Weather needs es: es regnet, es schneit, es ist kalt. With wird the weather is still to come, with seit it began earlier and goes on.
+s Es regnet, also nimm einen Regenschirm mit. | regnet | regnen, geregnet | It rains: es regnet.
+s Die Sonne scheint wieder. | scheint | scheinen, schein | The sun is one: sie scheint.
+s Morgen wird es bewölkt sein. | wird | werden, war | What is to come: es wird.
+s Es schneit seit heute Morgen. | seit | vor, ab | It began then and goes on: seit.
+s Im Herbst werden die Blätter gelb. | Im | Am, Um | With seasons: im.
+s Wie ist das Wetter in deinem Land? | Wie | Was, Wo | What is it like: wie.
+s Es sind minus fünf Grad. | sind | ist, hat | Five degrees are several: es sind.
+s Am liebsten mag ich den Frühling. | liebsten | lieber, gern | Most of all: am liebsten.
+g Although, because of, so that | Obwohl sends the verb to the end, wegen stands before a noun. So … dass shows how strong something was.
+s Obwohl es kalt war, sind wir schwimmen gegangen. | Obwohl | Weil, Wenn | Although: obwohl.
+s Wegen des Sturms sind wir zu Hause geblieben. | Wegen | Weil, Trotz | Before a noun: wegen.
+s Es war so neblig, dass wir nichts gesehen haben. | dass | das, weil | So … dass.
+s Im Winter wird es früh dunkel. | wird | ist, werden | It gets dark: es wird dunkel.
+s Plötzlich fing es an zu regnen. | an | auf, ab | To begin: anfangen, it splits.
+s Fahr vorsichtig, die Straße ist glatt! | vorsichtig | Vorsicht, vorsichtige | How to drive: vorsichtig, no ending.
+s Je heißer es ist, desto mehr sollte man trinken. | desto | als, so | Je … desto.
+s Hoffentlich bleibt das Wetter so. | bleibt | bleiben, blieb | It stays: es bleibt.
+r An einem Morgen im Januar öffnete ich das Fenster und hörte nichts. Keine Autos, keine Vögel. Alles war weiß. Es hatte die ganze Nacht geschneit, und der Schnee war so hoch wie unsere Tür. Im Radio sagten sie, dass keine Busse fahren und dass die Schulen geschlossen sind. Meine Kinder schrien vor Freude. Mein Mann und ich sahen uns an, denn wir mussten beide arbeiten. Aber das Auto war nicht mehr da. Na ja, es war da, aber wir konnten es nicht sehen. Also blieben wir zu Hause. Wir bauten einen Schneemann und gaben ihm die Krawatte von meinem Mann. Der alte Mann von nebenan, der nie mit jemandem spricht, kam mit einer großen Kanne Tee heraus. Am Abend stand die ganze Straße um seine Kanne. Am nächsten Tag wurde der Schnee zu Wasser, und die Busse fuhren wieder. Aber seitdem sagt er Guten Morgen.
+r Guten Abend, hier ist das Wetter für das Wochenende. Heute Nacht wird es kalt und klar, mit zwei Grad im Norden und sechs im Süden. Am Samstagmorgen gibt es Nebel an den Flüssen, also fahren Sie bitte vorsichtig. Später kommt die Sonne heraus, und am Nachmittag werden es fünfzehn Grad. Das ist eine gute Zeit für einen Spaziergang! Am Abend kommen Wolken aus dem Westen. Am Sonntag regnet es fast überall, und in den Bergen schneit es sogar. Am Meer weht ein starker Wind. Nehmen Sie Ihren Regenschirm mit, aber halten Sie ihn gut fest! Ab Montag wird es wieder wärmer. Bis Mittwoch erwarten wir zwanzig Grad und viel Sonnenschein. Die ersten Bäume blühen dann, und wer eine Allergie hat, sollte seine Tabletten bereithalten. Wir wünschen Ihnen ein schönes Wochenende!
+h Schau mal aus dem Fenster! Was ist denn? Die Sonne scheint. Wir machen unser Picknick! Aber im Wetterbericht sagen sie, dass es um drei regnet. Der Wetterbericht ist immer falsch. Das hast du letztes Mal auch gesagt. Und? Wir saßen im Auto und aßen nasse Brote. Das war lustig! Für dich. Ich war eine Woche krank. Na gut, dann nehmen wir Regenschirme mit. Und eine Decke. Und warme Pullover. Und das große Zelt. Das Zelt? Für zwei Stunden? Für alle Fälle. Wir brauchen zwanzig Minuten, um es aufzubauen. Dann sollten wir jetzt gehen. Warte, was war das? Was? Dieses Geräusch. Oh. Donner. Es ist zehn nach elf. Ich habe dir gesagt, dass der Wetterbericht immer falsch ist!
+
+u animals
+w die Kuh/die Kühe; das Pferd/die Pferde; das Schwein/die Schweine; das Schaf/die Schafe; die Ziege/die Ziegen; das Huhn/die Hühner; die Ente/die Enten; die Gans/die Gänse; der Bauer/die Bauern; die Wiese/die Wiesen; der Stall/die Ställe; melken
+w der Vogel/die Vögel; die Maus/die Mäuse; der Fuchs/die Füchse; der Bär/die Bären; der Löwe/die Löwen; der Affe/die Affen; die Schlange/die Schlangen; der Frosch/die Frösche; die Ameise/die Ameisen; die Spinne/die Spinnen; die Mücke/die Mücken; wild
+w der Käfig/die Käfige; die Leine/die Leinen; der Tierarzt/die Tierärzte; das Fell/die Felle; der Schwanz/die Schwänze; der Flügel/die Flügel; bellen; beißen; kratzen; fliegen; zahm; hungrig
+g Where and where to | Auf, in and unter take the third case for a place and the fourth for a movement: Die Katze schläft auf dem Bett. Die Maus läuft unter den Tisch.
+s Der Hund will nach draußen. | nach | zu, in | To go out: nach draußen.
+s Hab keine Angst, sie beißt nicht. | keine | nicht, kein | No fear, die Angst: keine.
+s Wir haben zwei Katzen und einen Vogel. | einen | ein, eine | Der Vogel, fourth case: einen.
+s Die Maus lief unter den Tisch. | den | dem, der | It moved there: unter den Tisch.
+s Wer kümmert sich um das Pferd? | um | für, auf | To look after: sich kümmern um.
+s Elefanten vergessen nie. | vergessen | vergisst, vergesst | Several elephants: vergessen.
+s Die Katze schläft auf meinem Pullover. | meinem | meinen, mein | A place, where: auf meinem.
+s Hast du die Hühner schon gefüttert? | gefüttert | füttern, fütterte | After hast: gefüttert.
+g Wishes, comparing, that one who | Hätte gern is a wish. Als compares, ohne means without and takes the fourth case. Der, die, das can start a second half: der Fuchs, der …
+s Mein Sohn hätte gern einen Hund. | hätte | hat, wäre | A wish: er hätte gern.
+s Die Tierärztin hat ihr eine Spritze gegeben. | ihr | sie, ihm | Given to her: ihr.
+s In der Badewanne sitzt eine Spinne! | der | die, den | Where it sits: in der.
+s Eine Kuh trinkt hundert Liter am Tag. | am | im, zum | Per day: am Tag.
+s Er hat mehr Angst als du. | als | wie, dass | More than: mehr als.
+s Der Vogel ist aus dem Fenster geflogen. | ist | hat, wird | A movement: ist geflogen.
+s Ohne Bienen gäbe es keine Äpfel. | gäbe | gibt, gab | There would be: es gäbe.
+s Das ist der Fuchs, der die Gans gestohlen hat. | der | den, dass | The fox did it: der.
+r Jeden Morgen um sieben kam eine graue Katze in unseren Garten. Sie war dünn und immer hungrig, also gaben wir ihr Milch und nannten sie Luna. Wir dachten, dass sie kein Zuhause hat. Im Winter schlief sie manchmal in unserer Küche, auf dem Stuhl neben dem Ofen. Eines Tages kam Luna mit einem kleinen Brief am Hals. Darin stand: Liebe unbekannte Freunde, unsere Katze Minka wird immer dicker. Geben Sie ihr auch Futter? Familie Berger, Nummer neun. Wir waren überrascht und schrieben zurück: Ja, das tun wir. Es tut uns leid! Wir banden ihr den Brief um den Hals. Am nächsten Tag brachte sie eine Antwort, aber in einer anderen Handschrift. Darin stand: Wer ist Minka? Und wer ist Luna? Das ist Herr Pfeffer. Er frühstückt um acht mit mir. Jetzt kennen sich die drei Familien. Wir haben einen Plan gemacht, und die Katze bekommt nur noch ein Frühstück. Sie ist nicht glücklich darüber.
+r Ich heiße Jonas und bin Bauer. Ich stehe um halb fünf auf, auch am Wochenende, denn Kühe wissen nicht, was ein Wochenende ist. Zuerst melke ich sie. Wir haben vierzig, und jede hat einen Namen. Dann füttere ich die Schweine und lasse die Hühner hinaus. Um sieben frühstücke ich mit meiner Frau. Sie arbeitet in einem Büro in der Stadt. Um neun besucht uns oft eine Schulklasse. Die Kinder sind immer überrascht, dass Milch warm ist. Ein Junge hat mich gefragt, wo die braune Kuh den Kakao macht. Am Nachmittag arbeite ich auf dem Feld oder repariere etwas. Irgendetwas ist immer kaputt. Am Abend melke ich die Kühe noch einmal. Ich verdiene nicht viel, und wir hatten seit sechs Jahren keinen Urlaub. Würde ich gern in einem Büro arbeiten? Meine Frau hat mich einmal für einen Tag mitgenommen. Es war sehr sauber. Aber niemand hat sich dort gefreut, mich am Morgen zu sehen.
+h Der Nächste, bitte! Wen haben wir denn hier? Das ist Bruno. Guten Morgen, Bruno. Was fehlt ihm denn? Er hat seit zwei Tagen nichts gefressen. Hm. Trinkt er? Ja, viel. Wie alt ist er? Elf. Das ist alt für so einen großen Hund. Ich sehe mir mal seine Zähne an. Beißt er? Nein, aber er singt gern. Er singt? Sie werden es hören. Die Zähne sind in Ordnung. Sein Bauch ist sehr hart. Was hat er zuletzt gefressen? Sein normales Futter. Und vielleicht eine Socke. Eine Socke? Oder zwei. In welcher Größe? Fünfundvierzig. Ich verstehe. Wir machen ein Röntgenbild. Ist es gefährlich? Nicht, wenn wir schnell sind. Kann ich bei ihm bleiben? Natürlich. Und lassen Sie Ihre Socken das nächste Mal im Schrank. Sie waren im Schrank. Er kann Türen öffnen.
+
+u chores
+w der Besen/die Besen; der Putzeimer/die Putzeimer; der Schwamm/die Schwämme; der Lappen/die Lappen; der Staubsauger/die Staubsauger; die Spülmaschine/die Spülmaschinen; das Waschpulver; der Mülleimer/die Mülleimer; der Staub; die Unordnung; wischen; abspülen
+w das Bücherregal/die Bücherregale; die Schublade/die Schubladen; der Teppich/die Teppiche; die Decke/die Decken; das Kissen/die Kissen; das Laken/die Laken; das Handtuch/die Handtücher; die Seife/die Seifen; das Brett/die Bretter; die Leiter/die Leitern; die Zimmerdecke/die Zimmerdecken; die Treppe/die Treppen
+w die Aufgabe im Haushalt/die Aufgaben im Haushalt; an der Reihe sein; eine halbe Stunde; die Blumen gießen; das Bett machen; den Tisch decken; den Müll rausbringen; die Wäsche aufhängen; helfen; fehlen; das Zimmer lüften; blitzsauber
+g Put, stand, lie | Stellen, legen and hängen say where to, with the fourth case. Stehen, liegen and hängen say where, with the third.
+s Wer ist mit dem Abwaschen dran? | dran | an, daran | Whose turn: dran sein.
+s Ich habe das Bett schon gemacht. | schon | noch, erst | Already: schon.
+s Könntest du den Müll rausbringen? | Könntest | Konntest, Kannst | A polite request: könntest du.
+s Die Handtücher liegen in der oberen Schublade. | liegen | legen, liegt | Where they are: liegen.
+s Während er kochte, deckte ich den Tisch. | Während | Bevor, Als | At the same time: während.
+s Ich hasse Bügeln. | Bügeln | bügle, gebügelt | The verb as a noun, with a capital.
+s Stell die Teller bitte ins Regal. | ins | im, am | Where to: ins Regal.
+s Wir putzen jeden Samstag die Treppe. | jeden | jeder, jedem | Every Saturday, fourth case: jeden.
+g Has to be done | Muss … werden says what has to be done, not by whom. Helfen and lassen take a second verb without zu.
+s Der Teppich muss gereinigt werden. | werden | sein, haben | It must be done: gereinigt werden.
+s Sie hilft mir, die Wäsche aufzuhängen. | mir | mich, ich | Helfen takes the third case: mir.
+s Ich mache es später. | es | er, ihn | It, the thing to do: es.
+s Niemand hat die Blumen gegossen. | gegossen | gegießt, gießen | From gießen: gegossen.
+s Wenn alle helfen, sind wir schneller fertig. | alle | alles, jeder | Everybody, with helfen: alle.
+s Der Staubsauger macht schrecklichen Lärm. | schrecklichen | schrecklicher, schreckliche | Der Lärm, fourth case: en.
+s Er lässt sich von den Kindern helfen. | lässt | lasst, lassen | He lets: er lässt.
+s Ich koche lieber, als dass ich putze. | lieber | gern, besser | I would rather: lieber.
+r Als meine Mutter für eine Woche ins Krankenhaus musste, schrieb sie eine Liste: Montag Wäsche, Dienstag Einkauf, Mittwoch Bad und so weiter. Sie klebte sie an den Kühlschrank. Das schaffen wir, sagte mein Vater. Am Montag wusch er alles zusammen, und seitdem haben wir alle rosa Hemden. Am Dienstag kaufte meine Schwester acht Kilo Kartoffeln, weil sie billig waren. Am Mittwoch putzte ich das Bad mit dem Lappen für die Teller. Am Donnerstag sah niemand auf die Liste. Am Freitag gab es keine sauberen Tassen mehr, und wir tranken Kaffee aus Schüsseln. Am Samstag haben wir geredet. Dann arbeiteten wir von morgens bis abends, und endlich war alles ordentlich. Am Sonntag kam Mama nach Hause. Sie sah sich um und sagte: Schön sieht es aus. Dann öffnete sie den großen Schrank im Flur. Wir hatten vergessen, ihr zu sagen, dass sie das nicht tun soll. Nächstes Jahr will sie zwei Wochen ins Krankenhaus, sagt sie. Dann lernen wir es richtig.
+r Hallo zusammen! Wir wohnen hier zu viert, und in den letzten Wochen gab es Ärger wegen der Küche. Deshalb habe ich einen Plan gemacht. Bitte lest ihn vor Freitag. Kim kocht montags und donnerstags, weil sie es am besten kann. Wer nicht gekocht hat, spült ab. Pavel bringt jeden Abend den Müll raus, nicht einmal im Monat. Ich putze das Bad, aber nur, wenn niemand Haare in der Dusche lässt. Ada gießt die Pflanzen. Ada, zwei sind schon tot, bitte sprich mit mir! Den Flur putzen wir samstags um elf alle zusammen. Mit Musik dauert es nur eine halbe Stunde. Wer etwas vergisst, kauft Eis für die anderen. Wenn euch der Plan nicht gefällt, macht einen besseren. Leo. PS: Wer hat meinen Joghurt gegessen? Mein Name stand darauf. In roten Buchstaben!
+h Sie kommen in zehn Minuten! Wer? Meine Eltern! Heute? Ich habe es dir am Dienstag gesagt. Oh. Wo ist der Staubsauger? Lass ihn, dafür ist keine Zeit. Du nimmst die Küche und ich das Wohnzimmer. Wohin mit den schmutzigen Tellern? In den Ofen. In den Ofen? In den Ofen schaut niemand. Und die Wäsche? Hinter das Sofa. Hinter dem Sofa liegt schon etwas. Was denn? Die Wäsche von letzter Woche. Dann leg sie in die Badewanne und mach den Vorhang zu. Fertig! Hier sieht es sehr schön aus. Wir sind ein gutes Team. Es klingelt. Hallo, Mama! Hallo, Papa! Kommt herein! Was für eine ordentliche Wohnung! Danke. Ich habe euch einen Kuchen mitgebracht, aber er ist noch kalt. Ich stelle ihn kurz für zehn Minuten in den Ofen.

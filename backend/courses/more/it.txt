@@ -1725,3 +1725,107 @@ s Il ragazzo che sorride è mio figlio. | sorride | sorridono, sorridere | One b
 r Il primo giorno aspettavamo il nostro nuovo insegnante. Alle otto è entrato un uomo basso con la barba bianca. Portava una vecchia giacca e aveva un secchio in mano. Pensavamo che facesse le pulizie. Qualcuno ha detto: Il cestino è là. Lui ha sorriso, ha vuotato il cestino e si è seduto sull'ultima sedia. Noi parlavamo forte e tiravamo la carta. Dopo dieci minuti si è alzato, è andato davanti e ha scritto il suo nome alla lavagna: signor Lang, Storia. All'improvviso c'era un gran silenzio. Buongiorno, ha detto. Adesso so chi è educato, chi è pigro e chi è coraggioso. La ragazza che lo aveva aiutato con la porta ha preso il primo bel voto. È stata la lezione migliore dell'anno.
 r Questa è la mia famiglia al matrimonio di mia cugina. La donna alta a sinistra è mia madre. Porta un vestito blu e sembra seria, ma cinque minuti dopo ballava sul tavolo. L'uomo calvo accanto a lei è mio padre. Una volta aveva i ricci, e nessuno ci crede. I due ragazzi con la stessa camicia sono i miei nipoti. Sono gemelli, ma uno è calmo e l'altro non sta mai fermo. Indovinate chi è sotto il tavolo. La vecchia signora con il grande cappello è la mia prozia Rosa. Ha novant'anni, è molto intelligente e un po' maleducata. Ha detto alla sposa: Sei carina, ma le tue scarpe sono troppo piccole. E io dove sono? Io sono la persona che ha fatto la foto.
 h Per favore, mi aiuti, non trovo mio nonno! Stia calmo. Com'è suo nonno? È alto e magro, e ha i baffi bianchi. Quanti anni ha? Ottantadue. E che cosa porta? Un cappello marrone e una sciarpa rossa. È una persona tranquilla? No! È molto allegro e parla con tutti. Dove l'ha visto l'ultima volta? Vicino al formaggio. Allora cominciamo da lì. Scusi, ha visto un uomo anziano con una sciarpa rossa? Quello simpatico? Sì, è dietro la cassa. Dietro la cassa? Sta spiegando al mio collega come si taglia il formaggio. Nonno! Eccoti! Ah, ragazzo mio. Dov'eri? Ti cerco da un'ora.
+
+u clothes
+w il cappotto/i cappotti; il maglione/i maglioni; la sciarpa/le sciarpe; il guanto/i guanti; il calzino/i calzini; lo stivale/gli stivali; la cintura/le cinture; la tasca/le tasche; il bottone/i bottoni; la cerniera/le cerniere; il costume da bagno/i costumi da bagno; il pigiama/i pigiami
+w il camerino/i camerini; lo specchio/gli specchi; i saldi; la lana; la seta; a righe; a tinta unita; attillato; ampio; provarsi un vestito; stare bene a qualcuno; abbinarsi
+w la lavatrice/le lavatrici; il ferro da stiro/i ferri da stiro; la gruccia/le grucce; il bucato; cucire; lavare; lavorare a maglia; piegare; vestirsi; spogliarsi; strappato; elegante
+g This one or that one? | Questo and questa are near, quello and quella further away. What suits you goes to you: ti sta bene.
+s Posso provare questo cappotto? | questo | questa, questi | Il cappotto: questo.
+s Questi stivali sono troppo stretti. | stretti | stretto, strette | Gli stivali: stretti.
+s La sciarpa verde ti sta bene. | ti | tu, te | It suits you: ti sta bene.
+s Cerco un paio di guanti caldi. | di | da, con | A pair of: un paio di.
+s Quale maglione ti piace, questo o quello? | Quale | Quali, Chi | Which one: quale.
+s Si veste sempre di nero. | di | in, con | Dressed in a colour: di nero.
+s Ce l'ha in una taglia più piccola? | piccola | piccolo, piccole | La taglia: piccola.
+s Li prendo tutti e due. | Li | Lo, Le | Both coats, them: li.
+g On and off | Mettersi is to put on, togliersi to take off, portare to wear. Stare is about size and look.
+s Che cosa ti metti stasera? | ti | si, mi | You put on yourself: ti metti.
+s Mettiti il cappotto, fa freddo! | Mettiti | Metti, Mettersi | Telling a friend: mettiti.
+s Si è tolto i calzini bagnati. | tolto | togliere, toglie | From togliere: tolto.
+s I miei pantaloni non mi vanno più. | più | mai, niente | No longer: non … più.
+s Hai dimenticato di stirare la camicia. | di | a, per | To forget to: dimenticare di.
+s Queste scarpe stanno bene con il vestito. | stanno | sta, stiamo | Several shoes: stanno.
+s Ho bisogno di qualcosa di elegante per un matrimonio. | bisogno | voglia, fame | To need: avere bisogno di.
+s Il bottone si è staccato stamattina. | è | ha, era | With si: si è staccato.
+r Lunedì ho comprato un cappotto rosso ai saldi. Costava la metà e mi stava molto bene. Martedì l'ho messo per andare al lavoro. Sull'autobus ho visto una donna con lo stesso cappotto. Ci siamo sorrise. In ufficio è entrata la mia collega Hana, e anche lei portava un cappotto rosso! A pranzo eravamo già in quattro. Sembravamo i vigili del fuoco. Mercoledì ho rimesso il mio vecchio cappotto marrone. Hana ha avuto la stessa idea, e anche le altre. Ma quella sera era buio e pioveva, e il mio bambino aspettava davanti alla scuola con altri cento bambini. Quando sono arrivata, non mi ha vista. Mamma, mi ha detto più tardi, metti quello rosso, per favore. Con quello rosso ti trovo sempre. Adesso lo porto tutti i giorni, e non mi importa chi altro ce l'ha.
+r Cara Nora, fra due settimane vieni a trovarci in montagna. Mia figlia chiede ogni giorno quando arrivi! Mi hai chiesto che cosa devi mettere in valigia. In aprile qui il tempo cambia ogni ora. La mattina servono i guanti, a mezzogiorno una maglietta. Porta dei buoni stivali, per favore, perché vogliamo camminare molto. I jeans non vanno bene con la pioggia: si asciugano molto lentamente. Non devi portare un cappotto, puoi usare il mio. È un po' vecchio, ma caldo. Sabato siamo invitati al compleanno di mio zio. Lì nessuno porta la cravatta, quindi non mettere in valigia niente di elegante. Abbiamo la lavatrice, quindi tre maglioni bastano. E ancora una cosa: porta il costume da bagno! Dietro la casa c'è un lago. L'acqua è molto fredda, ma dopo c'è la zuppa calda. Un abbraccio, Greta
+h Come le stanno? Non lo so. Può venire un momento? Oh! Che cosa c'è? I pantaloni sono molto corti. Sono moderni. E molto stretti. Non riesco a sedermi. Allora non si sieda. Li ha in una taglia più grande? Vado a vedere. Ecco, una taglia in più. Grazie. Adesso sono troppo larghi. Potrebbe mettere una cintura. E troppo lunghi. Hm. Posso farle una domanda? Certo. Che taglia ha provato per prima? Questa, la quarantaquattro. Quella è la taglia per ragazzi. E adesso ha quella da donna. I pantaloni da uomo sono laggiù. Allora non sono troppo grasso? No, è solo nel reparto sbagliato!
+
+u weather
+w la nuvola/le nuvole; la nebbia; il tuono/i tuoni; il fulmine/i fulmini; il ghiaccio; il grado/i gradi; la luce del sole; l'arcobaleno/gli arcobaleni; la pozzanghera/le pozzanghere; la grandine; nuvoloso; soleggiato
+w la primavera; l'autunno; l'inverno; la stagione/le stagioni; la foglia/le foglie; il fiore d'albero/i fiori d'albero; fiorire; splendere; nevicare; piovere; soffiare; fare buio
+w l'ombrello/gli ombrelli; gli occhiali da sole; la crema solare/le creme solari; il termometro/i termometri; l'ombra/le ombre; il tepore; le previsioni del tempo; scivoloso; umido; fa fresco; ventoso; tempestoso
+g It is raining | The weather has no subject: piove, nevica, fa freddo. Da with the present says that it began earlier and goes on.
+s Piove, quindi prendi un ombrello. | Piove | Piovere, Pioggia | It rains: piove.
+s Il sole splende di nuovo. | splende | splendono, splendere | The sun is one: splende.
+s Domani sarà nuvoloso. | sarà | era, è | What is to come: sarà.
+s Nevica da stamattina. | da | per, di | It began then and goes on: da.
+s In autunno le foglie diventano gialle. | gialle | gialli, gialla | Le foglie: gialle.
+s Che tempo fa nel tuo paese? | fa | è, sta | The weather: che tempo fa?
+s Ci sono cinque gradi sotto zero. | sotto | sopra, senza | Below zero: sotto zero.
+s La primavera è la stagione che mi piace di più. | più | molto, meglio | The one I like most: di più.
+g Although, because of, so that | Anche se joins two halves that do not fit together. Per stands before a noun. Così … che shows how strong it was.
+s Anche se faceva freddo, siamo andati a nuotare. | se | che, per | Although: anche se.
+s Siamo rimasti a casa per il temporale. | per | perché, da | The reason, before a noun: per.
+s La nebbia era così fitta che non abbiamo visto niente. | così | molto, troppo | So … that: così … che.
+s In inverno fa buio presto. | presto | subito, veloce | Early: presto.
+s All'improvviso ha cominciato a piovere. | a | di, per | To begin to: cominciare a.
+s Guida con prudenza, la strada è scivolosa! | prudenza | prudente, prudenti | Carefully: con prudenza.
+s Più fa caldo, più bisogna bere. | Più | Molto, Tanto | The more … the more: più … più.
+s Spero che il tempo resti così. | resti | resta, restare | After spero che: resti.
+r Una mattina di gennaio ho aperto la finestra e non ho sentito niente. Niente macchine, niente uccelli. Era tutto bianco. Aveva nevicato tutta la notte, e la neve era alta come la nostra porta. Alla radio hanno detto che gli autobus non circolavano e che le scuole erano chiuse. I miei figli hanno gridato di gioia. Io e mio marito ci siamo guardati, perché dovevamo lavorare tutti e due. Ma la macchina non c'era più. Cioè, c'era, ma non riuscivamo a vederla. Così siamo rimasti a casa. Abbiamo fatto un pupazzo di neve e gli abbiamo dato la cravatta di mio marito. L'anziano signore accanto, che non parla mai con nessuno, è uscito con una grande teiera. La sera tutta la strada stava intorno alla sua teiera. Il giorno dopo la neve è diventata acqua e gli autobus circolavano di nuovo. Ma da allora lui ci dice buongiorno.
+r Buonasera, ecco il tempo per il fine settimana. Stanotte farà freddo e il cielo sarà sereno, con due gradi al nord e sei al sud. Sabato mattina ci sarà nebbia vicino ai fiumi, quindi guidate con prudenza. Più tardi uscirà il sole, e il pomeriggio ci saranno quindici gradi. È un buon momento per una passeggiata! La sera arriveranno nuvole da ovest. Domenica pioverà quasi dappertutto, e in montagna nevicherà perfino. Al mare soffierà un vento forte. Prendete l'ombrello, ma tenetelo bene! Da lunedì farà di nuovo più caldo. Per mercoledì aspettiamo venti gradi e molto sole. Fioriranno i primi alberi, e chi ha un'allergia dovrebbe tenere pronte le compresse. Vi auguriamo un buon fine settimana!
+h Guarda dalla finestra! Che cosa c'è? C'è il sole. Facciamo il nostro picnic! Ma le previsioni dicono che alle tre piove. Le previsioni sbagliano sempre. L'hai detto anche l'ultima volta. E allora? Abbiamo mangiato panini bagnati in macchina. È stato divertente! Per te. Io sono stato malato una settimana. Va bene, allora prendiamo gli ombrelli. E una coperta. E dei maglioni caldi. E la tenda grande. La tenda? Per due ore? Non si sa mai. Ci vogliono venti minuti per montarla. Allora dobbiamo partire adesso. Aspetta, che cos'era? Che cosa? Quel rumore. Oh. Un tuono. Sono le undici e dieci. Te l'avevo detto che le previsioni sbagliano sempre!
+
+u animals
+w la mucca/le mucche; il cavallo/i cavalli; il maiale/i maiali; la pecora/le pecore; la capra/le capre; la gallina/le galline; l'anatra/le anatre; l'oca/le oche; il contadino/i contadini; il prato/i prati; la stalla/le stalle; mungere
+w l'uccello/gli uccelli; il topo/i topi; la volpe/le volpi; l'orso/gli orsi; il leone/i leoni; la scimmia/le scimmie; il serpente/i serpenti; la rana/le rane; la formica/le formiche; il ragno/i ragni; la zanzara/le zanzare; selvatico
+w la gabbia/le gabbie; il guinzaglio/i guinzagli; il veterinario/i veterinari; il pelo/i peli; la coda dell'animale/le code degli animali; l'ala/le ali; abbaiare; mordere; graffiare; volare; addomesticato; affamato
+g What animals do | One animal: morde, dorme. Several: mordono, dormono. Telling a friend not to do something takes non and the plain verb: non avere paura.
+s Il cane vuole uscire. | vuole | voglio, vogliono | The dog is one: vuole.
+s Non avere paura, non morde. | avere | hai, abbia | Telling a friend not to: non avere.
+s Abbiamo due gatti e un uccello. | un | uno, una | L'uccello: un.
+s Il topo è corso sotto il tavolo. | sotto | sopra, dentro | Below: sotto.
+s Chi si occuperà del cavallo? | del | di, al | Occuparsi di, and di with il makes del.
+s Gli elefanti non dimenticano mai. | mai | niente, nessuno | Never: non … mai.
+s Il gatto sta dormendo sul mio maglione. | dormendo | dormire, dormito | Just now: sta dormendo.
+s Hai già dato da mangiare alle galline? | dato | dare, dai | After hai: dato.
+g Wishes and comparing | Vorrebbe is a polite wish. Più … di compares. Senza … non ci sarebbero says what is not so. Che starts the second half.
+s Mio figlio vorrebbe avere un cane. | vorrebbe | vuoi, volere | A wish: vorrebbe.
+s La veterinaria le ha fatto una puntura. | le | la, lei | Done to her: le.
+s C'è un ragno nella vasca! | nella | nel, nello | In with la makes nella.
+s Una mucca beve cento litri al giorno. | al | in, per | Per day: al giorno.
+s Ha più paura di te. | di | che, come | More than you: più … di te.
+s L'uccello è volato fuori dalla finestra. | dalla | dal, della | Da with la makes dalla.
+s Senza le api non ci sarebbero mele. | sarebbero | sono, erano | There would not be: non ci sarebbero.
+s Questa è la volpe che ha rubato l'oca. | che | chi, cui | The one that did it: che.
+r Ogni mattina alle sette una gatta grigia veniva nel nostro giardino. Era magra e aveva sempre fame, così le davamo del latte e la chiamavamo Luna. Pensavamo che non avesse una casa. In inverno a volte dormiva nella nostra cucina, sulla sedia vicino al forno. Un giorno Luna è arrivata con una piccola lettera al collo. Diceva: Cari amici sconosciuti, la nostra gatta Minka diventa sempre più grassa. Le date da mangiare anche voi? Famiglia Berger, numero nove. Eravamo sorpresi e abbiamo risposto: Sì. Ci dispiace! Le abbiamo legato la lettera al collo. Il giorno dopo ha portato una risposta, ma con un'altra scrittura. Diceva: Chi è Minka? E chi è Luna? Questo è il signor Pepe. Fa colazione con me alle otto. Adesso le tre famiglie si conoscono. Abbiamo fatto un piano, e la gatta riceve solo una colazione. Non ne è contenta.
+r Mi chiamo Jonas e faccio il contadino. Mi alzo alle quattro e mezza, anche nel fine settimana, perché le mucche non sanno che cos'è un fine settimana. Prima le mungo. Ne abbiamo quaranta, e ognuna ha un nome. Poi do da mangiare ai maiali e faccio uscire le galline. Alle sette faccio colazione con mia moglie. Lei lavora in un ufficio in città. Alle nove spesso viene a trovarci una classe. I bambini si stupiscono sempre che il latte sia caldo. Un bambino mi ha chiesto dove la mucca marrone fa il cacao. Il pomeriggio lavoro nei campi o riparo qualcosa. C'è sempre qualcosa di rotto. La sera mungo di nuovo le mucche. Non guadagno molto, e non andiamo in vacanza da sei anni. Mi piacerebbe lavorare in un ufficio? Una volta mia moglie mi ha portato con sé per un giorno. Era molto pulito. Ma lì nessuno era contento di vedermi la mattina.
+h Il prossimo, prego! Chi abbiamo qui? Questo è Bruno. Buongiorno, Bruno. Che cos'ha? Non mangia niente da due giorni. Hm. Beve? Sì, molto. Quanti anni ha? Undici. Sono tanti per un cane così grande. Gli guardo un po' i denti. Morde? No, ma gli piace cantare. Cantare? Lo sentirà. I denti sono a posto. La pancia è molto dura. Che cosa ha mangiato per ultimo? Il suo cibo normale. E forse un calzino. Un calzino? O due. Di che misura? Quarantacinque. Capisco. Facciamo una radiografia. È pericoloso? No, se facciamo in fretta. Posso restare con lui? Certo. E la prossima volta tenga i calzini nell'armadio. Erano nell'armadio. Sa aprire le porte.
+
+u chores
+w la scopa/le scope; il secchio/i secchi; la spugna/le spugne; lo straccio/gli stracci; l'aspirapolvere/gli aspirapolvere; la lavastoviglie/le lavastoviglie; il detersivo/i detersivi; la pattumiera/le pattumiere; la polvere; il disordine; pulire con lo straccio; sciacquare
+w la libreria di casa/le librerie di casa; il cassetto/i cassetti; il tappeto/i tappeti; la coperta/le coperte; il cuscino/i cuscini; il lenzuolo/le lenzuola; l'asciugamano/gli asciugamani; il sapone/i saponi; lo scaffale/gli scaffali; la scala a pioli/le scale a pioli; il soffitto/i soffitti; le scale
+w la faccenda di casa/le faccende di casa; il turno/i turni; mezz'ora; annaffiare le piante; rifare il letto; apparecchiare la tavola; portare fuori la spazzatura; stendere il bucato; aiutare; mancare; arieggiare la stanza; pulitissimo
+g Who does what | Tocca a says whose turn it is. Many jobs have their own words: rifare il letto, apparecchiare la tavola, lavare i piatti.
+s A chi tocca lavare i piatti? | chi | che, cui | Whose turn: a chi tocca.
+s Ho già rifatto il letto. | rifatto | rifare, rifaccio | After ho: rifatto.
+s Potresti portare fuori la spazzatura? | Potresti | Può, Potere | A polite request: potresti.
+s Gli asciugamani sono nel cassetto in alto. | nel | nella, sul | In with il makes nel.
+s Mentre lui cucinava, io ho apparecchiato la tavola. | Mentre | Durante, Finché | At the same time: mentre.
+s Odio stirare. | stirare | stiro, stirato | After odiare, the plain verb.
+s Metti i piatti sullo scaffale, per favore. | sullo | sul, sulla | Su with lo makes sullo.
+s Puliamo le scale ogni sabato. | ogni | tutti, ognuno | Every, with one Saturday: ogni.
+g Has to be done | Bisogna with a verb says what has to be done. Aiutare takes a before a verb. Farsi aiutare is to let others help.
+s Bisogna pulire il tappeto. | Bisogna | Bisogno, Deve | It has to be done: bisogna.
+s Mi aiuta a stendere il bucato. | a | di, per | To help to: aiutare a.
+s Lo farò più tardi. | farò | faccio, fare | Later: lo farò.
+s Nessuno ha annaffiato i fiori. | Nessuno | Niente, Qualcuno | Nobody: nessuno.
+s Se tutti aiutano, finiremo prima. | tutti | tutto, ogni | Everybody: tutti.
+s L'aspirapolvere fa un rumore terribile. | fa | fanno, fare | It makes: fa.
+s Si fa aiutare dai bambini. | dai | dei, ai | Helped by them: da with i makes dai.
+s Preferisco cucinare piuttosto che pulire. | piuttosto | meglio, tanto | Rather than: piuttosto che.
+r Quando mia madre è dovuta andare in ospedale per una settimana, ha scritto una lista: lunedì il bucato, martedì la spesa, mercoledì il bagno e così via. L'ha attaccata al frigorifero. Ce la facciamo, ha detto mio padre. Lunedì ha lavato tutto insieme, e da allora abbiamo tutti le camicie rosa. Martedì mia sorella ha comprato otto chili di patate, perché costavano poco. Mercoledì io ho pulito il bagno con lo straccio per i piatti. Giovedì nessuno ha guardato la lista. Venerdì non c'erano più tazze pulite, e abbiamo bevuto il caffè nelle ciotole. Sabato abbiamo parlato. Poi abbiamo lavorato dalla mattina alla sera, e finalmente era tutto in ordine. Domenica è tornata la mamma. Si è guardata intorno e ha detto: È proprio bello. Poi ha aperto il grande armadio nel corridoio. Avevamo dimenticato di dirle di non farlo. L'anno prossimo vuole andare in ospedale per due settimane, dice. Così impariamo davvero.
+r Ciao a tutti! Qui viviamo in quattro, e nelle ultime settimane ci sono stati problemi per la cucina. Per questo ho fatto un piano. Leggetelo prima di venerdì, per favore. Kim cucina il lunedì e il giovedì, perché è la più brava. Chi non ha cucinato lava i piatti. Pavel porta fuori la spazzatura ogni sera, non una volta al mese. Io pulisco il bagno, ma solo se nessuno lascia capelli nella doccia. Ada annaffia le piante. Ada, due sono già morte, ti prego, parla con me! Il corridoio lo puliamo tutti insieme il sabato alle undici. Con la musica ci vuole solo mezz'ora. Chi dimentica qualcosa compra il gelato per gli altri. Se il piano non vi piace, fatene uno migliore. Leo. PS: Chi ha mangiato il mio yogurt? C'era sopra il mio nome. In lettere rosse!
+h Arrivano fra dieci minuti! Chi? I miei genitori! Oggi? Te l'ho detto martedì. Oh. Dov'è l'aspirapolvere? Lascia stare, non c'è tempo. Tu prendi la cucina e io il soggiorno. Dove metto i piatti sporchi? Nel forno. Nel forno? Nessuno guarda nel forno. E il bucato? Dietro il divano. Dietro il divano c'è già qualcosa. Che cosa? Il bucato della settimana scorsa. Allora mettilo nella vasca e chiudi la tenda. Fatto! Qui è molto bello. Siamo una bella squadra. Suonano. Ciao, mamma! Ciao, papà! Entrate! Che appartamento ordinato! Grazie. Vi ho portato una torta, ma è ancora fredda. La metto solo dieci minuti nel forno.

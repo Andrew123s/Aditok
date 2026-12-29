@@ -2631,3 +2631,151 @@ h Lost in the shop | Attention, please help me, I cannot find my grandfather! St
 q What is the grandfather wearing? | A red scarf | A white hat, A brown coat
 q Where did they find him? | Behind the till | At the entrance, In the street
 q What does the grandfather think? | That the other person was lost | That the cheese is too expensive, That the shop is closed
+
+unit clothes | What to wear
+w Clothes | coat; jumper; scarf; glove; sock; boot; belt; pocket; button; zip; swimsuit; pyjamas
+w In the clothes shop | changing room; mirror; sale; wool; silk; striped; plain; tight; loose; to try on; to suit; to match
+w Looking after clothes | washing machine; iron; hanger; laundry; to sew; to wash; to knit; to fold; to get dressed; to get undressed; torn; elegant
+s Can I try on this coat?
+s These boots are too tight.
+s The green scarf suits you.
+s I am looking for a pair of warm gloves.
+s Which jumper do you like, this one or that one?
+s She always wears black.
+s Do you have it in a smaller size?
+s I will take both of them.
+s What are you wearing tonight?
+s Put on your coat, it is cold!
+s He took off his wet socks.
+s My trousers do not fit me any more.
+s You have forgotten to iron the shirt.
+s These shoes go well with the dress.
+s I need something elegant for a wedding.
+s The button came off this morning.
+r The red coat | On Monday I bought a red coat in the sale. It was half price, and it suited me very well. On Tuesday I wore it to work. On the bus I saw a woman with the same coat. We smiled. In the office my colleague Hana came in, and she was wearing a red coat too! At lunch there were four of us. We looked like the fire brigade. On Wednesday I put on my old brown coat again. Hana had the same idea, and the others too. But that evening it was dark and it was raining, and my little son was waiting in front of the school with a hundred other children. When I came, he did not see me. Mum, he said later, please wear the red one. With the red one I can always find you. Now I wear it every day, and I do not mind who else has one.
+q Why did she buy the coat on Monday? | It was cheap | It was brown, It was a present
+q What happened at work? | Several people had the same coat | Nobody liked the coat, The coat was stolen
+q What was the problem on Wednesday evening? | Her son did not see her | She lost her coat, The school was closed
+q Why does she wear the red coat now? | It helps her son | It is the warmest one, Her colleagues like it
+r What do I pack? | Dear Nora, in two weeks you are coming to visit us in the mountains. My daughter asks every day when you will arrive! You asked me what you should pack. In April the weather here changes every hour. In the morning you need gloves, at noon a T-shirt. Please bring good boots, because we want to walk a lot. Jeans are not good in the rain: they dry very slowly. You do not have to bring a coat, you can have mine. It is a bit old, but warm. On Saturday we are invited to my uncle's birthday. Nobody there wears a tie, so do not pack anything elegant. We have a washing machine, so three jumpers are enough. And one more thing: bring your swimsuit! There is a lake behind the house. The water is very cold, but afterwards there is hot soup. Love, Greta
+q Why are jeans a bad idea? | They stay wet for a long time | They are too elegant, They are too warm
+q What can Nora borrow? | A coat | A pair of boots, A swimsuit
+q What should she wear to the birthday? | Normal clothes | A tie, A long dress
+q What do they eat after swimming? | Soup | Cake, Fish
+h In the changing room | How does it fit? I do not know. Can you come here for a moment? Oh! What is wrong? The trousers are very short. They are modern. And very tight. I cannot sit down. Then do not sit down. Do you have them in a bigger size? I will have a look. Here, one size bigger. Thank you. These are too loose now. You could wear a belt. And too long. Hm. May I ask you something? Of course. Which size did you try on first? This one, forty-four. That is the size for boys. And now you have the one for ladies. The men's trousers are over there. So I am not too fat? No, you are only in the wrong department!
+q What is wrong with the first trousers? | They are short and tight | They are old and dirty, They are loose and long
+q What does the shop assistant suggest for the second pair? | A belt | Other shoes, A different colour
+q What was the real problem? | He was in the wrong part of the shop | He was too fat, The shop was closing
+t You are going to a party at the weekend. Write to a friend: say what you want to wear, what you still need, and ask what your friend will wear. Five or six sentences.
+x clothes
+
+unit weather | Weather and seasons
+w The weather | cloud; fog; thunder; lightning; ice; degree; sunshine; rainbow; puddle; hail; cloudy; sunny
+w The seasons | spring; autumn; winter; season; leaf; blossom; to bloom; to shine; to snow; to rain; to blow; to get dark
+w What you need, how it feels | umbrella; sunglasses; sun cream; thermometer; shade; warmth; weather report; slippery; damp; cool; windy; stormy
+s It is raining, so take an umbrella.
+s The sun is shining again.
+s Tomorrow it will be cloudy.
+s It has been snowing since this morning.
+s In autumn the leaves turn yellow.
+s What is the weather like in your country?
+s It is minus five degrees.
+s I like spring best.
+s Although it was cold, we went swimming.
+s We stayed at home because of the storm.
+s It was so foggy that we saw nothing.
+s It gets dark early in winter.
+s Suddenly it began to rain.
+s Drive carefully, the road is slippery!
+s The hotter it is, the more you should drink.
+s I hope the weather stays like this.
+r The snow day | One morning in January I opened the window and heard nothing. No cars, no birds. Everything was white. It had snowed all night, and the snow was as high as our door. The radio said that no buses were running and that the schools were closed. My children shouted for joy. My husband and I looked at each other, because we both had to work. But the car was not there any more. Well, it was there, but we could not see it. So we stayed at home. We built a snowman and gave him my husband's tie. The old man from next door, who never speaks to anybody, came out with a big pot of tea. By the evening the whole street was standing around his pot. The next day the snow turned to water, and the buses were running again. But since then he says good morning.
+q Why was it so quiet? | A lot of snow had fallen | It was still night, It was a holiday
+q Why did the parents not go to work? | The car was under the snow | They were ill, They had a day off
+q What did the neighbour bring? | Something hot to drink | A tie, A snowman
+q What changed after that day? | The neighbour greets people | The buses run later, The children go to another school
+r The weather for the weekend | Good evening, here is the weather for the weekend. Tonight it will be cold and clear, with two degrees in the north and six in the south. On Saturday morning there will be fog by the rivers, so please drive carefully. Later the sun will come out, and in the afternoon it will be fifteen degrees. That is a good time for a walk! In the evening clouds will come from the west. On Sunday it will rain in most places, and in the mountains it will even snow. A strong wind will blow by the sea. Take your umbrella, but hold on to it! From Monday it will get warmer again. By Wednesday we expect twenty degrees and a lot of sunshine. The first trees will bloom, and people with an allergy should have their tablets ready. We wish you a nice weekend!
+q Where will there be fog on Saturday? | By the rivers | In the mountains, By the sea
+q When is the best time to go for a walk? | On Saturday afternoon | On Sunday morning, On Saturday evening
+q What will happen in the mountains on Sunday? | It will snow | It will be sunny, It will be foggy
+q Who should be careful from Wednesday? | People with an allergy | People with a car, People by the sea
+h The picnic | Look out of the window! What is it? The sun is shining. We are having our picnic! But the weather report says that it will rain at three. The weather report is always wrong. Last time you said that too. And? We sat in the car and ate wet sandwiches. That was fun! For you. I was ill for a week. All right, then we will take umbrellas. And a blanket. And warm jumpers. And the big tent. The tent? For two hours? Just in case. We need twenty minutes to put it up. Then we should go now. Wait, what was that? What? That noise. Oh. Thunder. It is ten past eleven. I told you that the weather report is always wrong!
+q What does the weather report say? | Rain in the afternoon | Snow in the evening, Sun all day
+q What happened last time? | They ate in the car | They forgot the food, They lost the tent
+q Who was right in the end? | Neither of them | The person who trusted the report, The person who wanted the tent
+t Write to a friend in another country about the weather where you live. Say what it is like now, which season you like best and what you do in bad weather. Five or six sentences.
+x smalltalk
+
+unit animals | Animals around us
+w On the farm | cow; horse; pig; sheep; goat; chicken; duck; goose; farmer; meadow; stable; to milk
+w Wild and small | bird; mouse; fox; bear; lion; monkey; snake; frog; ant; spider; mosquito; wild
+w Living with an animal | cage; lead; vet; fur; tail; wing; to bark; to bite; to scratch; to fly; tame; hungry
+s The dog wants to go out.
+s Do not be afraid, she does not bite.
+s We have two cats and a bird.
+s The mouse ran under the table.
+s Who will look after the horse?
+s Elephants never forget.
+s The cat is sleeping on my jumper.
+s Have you fed the chickens yet?
+s My son would like to have a dog.
+s The vet gave her an injection.
+s There is a spider in the bath!
+s A cow drinks a hundred litres a day.
+s He is more afraid than you are.
+s The bird flew out of the window.
+s Without bees there would be no apples.
+s This is the fox that stole the goose.
+r The cat with three names | Every morning at seven a grey cat came into our garden. She was thin and always hungry, so we gave her milk and called her Luna. We thought that she had no home. In winter she sometimes slept in our kitchen, on the chair by the oven. One day Luna came with a small letter on her neck. It said: Dear unknown friends, our cat Minka is getting fatter and fatter. Do you give her food too? The Berger family, number nine. We were surprised and wrote back: Yes, we do. We are sorry! We tied our letter to her neck. The next day she brought an answer, but in another handwriting. It said: Who is Minka? And who is Luna? This is Mr Pepper. He has breakfast with me at eight. Now the three families know each other. We have made a plan, and the cat gets only one breakfast. She is not happy about it.
+q What did the family think at first? | The cat had no home | The cat was ill, The cat was very old
+q What did the first letter ask? | If the cat got food somewhere else | If the family wanted a cat, If the cat could stay
+q What did they learn from the second letter? | There was a third home | The cat had died, The cat had moved
+q What has changed for the cat? | She gets less to eat | She has a new name, She sleeps outside
+r A day on the farm | My name is Jonas and I am a farmer. I get up at half past four, at weekends too, because cows do not know what a weekend is. First I milk them. We have forty, and every one has a name. Then I feed the pigs and let the chickens out. At seven I have breakfast with my wife. She works in an office in town. At nine a school class often visits us. The children are always surprised that milk is warm. One boy asked me where the brown cow makes the cocoa. In the afternoon I work in the fields or repair something. There is always something broken. In the evening I milk the cows again. I do not earn much, and we have not had a holiday for six years. Would I like to work in an office? My wife once took me with her for a day. It was very clean. But nobody there was happy to see me in the morning.
+q Why does Jonas get up early on Sundays too? | The animals need him | He goes to the market, His wife starts work early
+q What surprises the children? | The milk is warm | The cows have names, The farm is so clean
+q What did the boy believe about brown cows? | They give cocoa | They are older, They do not give milk
+q What does Jonas miss in an office? | Somebody who is happy to see him | A higher salary, Fresh air
+h At the vet's | Next, please! Who do we have here? This is Bruno. Good morning, Bruno. What is wrong with him? He has not eaten anything for two days. Hm. Is he drinking? Yes, a lot. How old is he? Eleven. That is old for such a big dog. Let me look at his teeth. Will he bite? No, but he likes to sing. To sing? You will hear it. His teeth are fine. His stomach is very hard. What did he eat last? His normal food. And maybe one sock. One sock? Or two. Of which size? Forty-five. I see. We will take an X-ray. Is it dangerous? Not if we act quickly. Can I stay with him? Of course. And next time keep your socks in the cupboard. They were in the cupboard. He can open doors.
+q What is Bruno's problem? | He is not eating | He is not drinking, He bites people
+q What is probably in his stomach? | Clothes | A bone, A ball
+q What do we learn at the end? | The dog can open the cupboard | The dog has to stay for a week, The owner has a second dog
+t Write about an animal that you know or would like to have. Say what it looks like, what it does all day and why you like it. Five or six sentences.
+x describe
+
+unit chores | Housework
+w Cleaning up | broom; bucket; sponge; cloth; vacuum cleaner; dishwasher; washing powder; bin; dust; mess; to wipe; to rinse
+w Things in the house | bookcase; drawer; carpet; blanket; pillow; sheet; towel; soap; shelf; ladder; ceiling; stairs
+w Who does what | chore; turn; half an hour; to water the plants; to make the bed; to set the table; to take out the rubbish; to hang up the washing; to help; to be missing; to air the room; spotless
+s Whose turn is it to wash up?
+s I have already made the bed.
+s Could you take out the rubbish?
+s The towels are in the top drawer.
+s While he was cooking, I set the table.
+s I hate ironing.
+s Put the plates on the shelf, please.
+s We clean the stairs every Saturday.
+s The carpet needs to be cleaned.
+s She helps me hang up the washing.
+s I will do it later.
+s Nobody has watered the flowers.
+s If everybody helps, we will be ready sooner.
+s The vacuum cleaner makes a terrible noise.
+s He lets the children help him.
+s I would rather cook than clean.
+r The week without Mum | When my mother had to go to hospital for a week, she wrote a list: Monday washing, Tuesday shopping, Wednesday bathroom, and so on. She stuck it on the fridge. We can do this, said my father. On Monday he washed everything together, and since then we all have pink shirts. On Tuesday my sister bought eight kilos of potatoes, because they were cheap. On Wednesday I cleaned the bathroom with the cloth for the plates. On Thursday nobody looked at the list. On Friday there were no more clean cups, and we drank coffee from bowls. On Saturday we had a talk. Then we worked from morning till evening, and at last everything was tidy. On Sunday Mum came home. She looked around and said: It looks nice. Then she opened the big cupboard in the hall. We had forgotten to tell her not to. Next year she wants to go to hospital for two weeks, she says. Then we will learn it properly.
+q What happened on Monday? | The clothes got a new colour | The washing machine broke, The list disappeared
+q What did the sister buy too much of? | Potatoes | Coffee, Shirts
+q Where had they put the mess? | In the cupboard | Under the bed, In the cellar
+q What do Mum's last words mean? | She is making a joke | She is very angry, She is still ill
+r Who does what? | Hello, everybody! Four of us live here, and in the last weeks there has been trouble because of the kitchen. That is why I have made a plan. Please read it before Friday. Kim cooks on Mondays and Thursdays, because she is the best at it. The person who has not cooked washes up. Pavel takes out the rubbish every evening, not once a month. I will clean the bathroom, but only if nobody leaves hair in the shower. Ada waters the plants. Ada, two of them are already dead, please talk to me! We all clean the hall together on Saturdays at eleven. With music it takes only half an hour. Anyone who forgets something buys ice cream for the others. If you do not like the plan, make a better one. Leo. PS: Who has eaten my yoghurt? It had my name on it. In red letters!
+q Why did Leo write a plan? | There were problems in the kitchen | A new person moved in, He is moving out
+q What must Pavel change? | He must take out the rubbish more often | He must cook better, He must get up earlier
+q What happens if somebody forgets something? | That person buys ice cream | That person cleans the hall alone, That person must move out
+q What makes Leo angry at the end? | Somebody took his food | The music is too loud, The plants are dead
+h Before the visit | They are coming in ten minutes! Who? My parents! Today? I told you on Tuesday. Oh. Where is the vacuum cleaner? Leave it, there is no time. You take the kitchen, and I will take the living room. Where shall I put the dirty plates? In the oven. In the oven? Nobody looks in the oven. And the washing? Behind the sofa. There is already something behind the sofa. What? The washing from last week. Then put it in the bath and close the curtain. Done! It looks very nice here. We are a good team. The bell is ringing. Hello, Mum! Hello, Dad! Come in! What a tidy flat! Thank you. I have brought you a cake, but it is still cold. I will just put it in the oven for ten minutes.
+q When did they learn about the visit? | On Tuesday | Yesterday, Ten minutes ago
+q Where are the dirty plates? | In the oven | In the bath, Behind the sofa
+q What will happen next? | The mother will find the plates | The father will clean the flat, The visitors will go home
+t You live with two other people. Write a message about the housework: say what is not going well, make a plan for the week and ask what the others think. Five or six sentences.
+x flat

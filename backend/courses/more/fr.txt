@@ -1725,3 +1725,107 @@ s Le garçon qui sourit est mon fils. | sourit | sourient, sourire | One boy: il
 r Le premier jour, nous attendions notre nouveau professeur. À huit heures, un petit homme avec une barbe blanche est entré. Il portait une vieille veste et un seau. Nous pensions qu'il faisait le ménage de l'école. Quelqu'un a dit : La poubelle est là-bas. Il a souri, il a vidé la poubelle et il s'est assis sur la dernière chaise. Nous parlions fort et nous lancions du papier. Après dix minutes, il s'est levé, il est allé devant et il a écrit son nom au tableau : Monsieur Lang, histoire. Soudain, il n'y avait plus aucun bruit. Bonjour, a-t-il dit. Maintenant, je sais qui est poli, qui est paresseux et qui est courageux. La fille qui l'avait aidé avec la porte a eu la première bonne note. C'était le meilleur cours de l'année.
 r Voici ma famille au mariage de ma cousine. La grande femme à gauche est ma mère. Elle porte une robe bleue et elle a l'air sérieuse, mais cinq minutes plus tard, elle dansait sur la table. L'homme chauve à côté d'elle est mon père. Avant, il avait des boucles, et personne ne le croit. Les deux garçons avec la même chemise sont mes neveux. Ils sont jumeaux, mais l'un est calme et l'autre ne reste jamais assis. Devinez lequel est sous la table. La vieille dame avec le grand chapeau est ma grand-tante Rosa. Elle a quatre-vingt-dix ans, elle est très intelligente et un peu impolie. Elle a dit à la mariée : Tu es jolie, mais tes chaussures sont trop petites. Et moi, où suis-je? Je suis la personne qui a pris la photo.
 h Aidez-moi, s'il vous plaît, je ne trouve pas mon grand-père! Restez calme. Comment est-il? Il est grand et mince, et il a une moustache blanche. Quel âge a-t-il? Quatre-vingt-deux ans. Et qu'est-ce qu'il porte? Un chapeau brun et une écharpe rouge. C'est une personne calme? Non! Il est très joyeux et il parle à tout le monde. Où l'avez-vous vu la dernière fois? Près du fromage. Alors commençons là. Excusez-moi, vous avez vu un vieil homme avec une écharpe rouge? Celui qui est drôle? Oui, il est derrière la caisse. Derrière la caisse? Il explique à mon collègue comment couper le fromage. Papi! Te voilà! Ah, mon enfant. Où étais-tu? Je te cherche depuis une heure.
+
+u clothes
+w le manteau/les manteaux; le pull/les pulls; l'écharpe/les écharpes; le gant/les gants; la chaussette/les chaussettes; la botte/les bottes; la ceinture/les ceintures; la poche/les poches; le bouton/les boutons; la fermeture éclair/les fermetures éclair; le maillot de bain/les maillots de bain; le pyjama/les pyjamas
+w la cabine d'essayage/les cabines d'essayage; le miroir/les miroirs; les soldes; la laine; la soie; à rayures; uni; serré; ample; essayer un vêtement; aller bien à quelqu'un; être assorti
+w la machine à laver/les machines à laver; le fer à repasser/les fers à repasser; le cintre/les cintres; le linge; coudre; laver; tricoter; plier; s'habiller; se déshabiller; déchiré; élégant
+g This one or that one? | Ce, cet, cette, ces point to a thing; celui-ci and celle-ci stand alone. What suits you goes to you: le vert te va bien.
+s Je peux essayer ce manteau? | ce | cet, cette | Le manteau: ce.
+s Ces bottes sont trop serrées. | serrées | serrés, serré | Les bottes, feminine and several: serrées.
+s L'écharpe verte te va bien. | te | tu, toi | It suits you: te va bien.
+s Je cherche une paire de gants chauds. | de | des, en | A pair of: une paire de.
+s Quel pull préfères-tu, celui-ci ou celui-là? | Quel | Quelle, Quels | Le pull: quel.
+s Elle porte toujours du noir. | porte | portent, portes | She wears: elle porte.
+s Vous l'avez dans une taille plus petite? | petite | petit, petites | La taille: petite.
+s Je prends les deux. | prends | prend, prendre | I take: je prends.
+g On and off | Mettre is to put on, enlever to take off, porter to wear. Aller à is about size and look: ce pantalon ne me va plus.
+s Qu'est-ce que tu mets ce soir? | mets | met, mettre | You put on: tu mets.
+s Mets ton manteau, il fait froid! | ton | ta, tes | Le manteau: ton.
+s Il a enlevé ses chaussettes mouillées. | enlevé | enlever, enlève | After a: enlevé.
+s Mon pantalon ne me va plus. | plus | pas, jamais | No longer: ne … plus.
+s Tu as oublié de repasser la chemise. | de | à, pour | To forget to: oublier de.
+s Ces chaussures vont bien avec la robe. | vont | va, vais | Several shoes: elles vont.
+s J'ai besoin de quelque chose d'élégant pour un mariage. | besoin | envie, faim | To need: avoir besoin de.
+s Le bouton est tombé ce matin. | est | a, était | With tomber: est tombé.
+r Lundi, j'ai acheté un manteau rouge en solde. Il était à moitié prix et il m'allait très bien. Mardi, je l'ai mis pour aller au travail. Dans le bus, j'ai vu une femme avec le même manteau. Nous avons souri. Au bureau, ma collègue Hana est entrée, et elle portait aussi un manteau rouge! À midi, nous étions quatre. On aurait dit les pompiers. Mercredi, j'ai remis mon vieux manteau marron. Hana a eu la même idée, et les autres aussi. Mais ce soir-là, il faisait noir, il pleuvait, et mon petit garçon m'attendait devant l'école avec cent autres enfants. Quand je suis arrivée, il ne m'a pas vue. Maman, m'a-t-il dit plus tard, mets le rouge, s'il te plaît. Avec le rouge, je te trouve toujours. Maintenant, je le porte tous les jours, et ça m'est égal si d'autres ont le même.
+r Chère Nora, dans deux semaines, tu viens nous voir à la montagne. Ma fille demande tous les jours quand tu arrives! Tu m'as demandé ce qu'il faut mettre dans ta valise. En avril, ici, le temps change toutes les heures. Le matin, il faut des gants, et à midi un tee-shirt. Apporte de bonnes bottes, parce que nous voulons beaucoup marcher. Les jeans ne sont pas pratiques sous la pluie: ils sèchent très lentement. Tu n'as pas besoin d'apporter un manteau, tu peux prendre le mien. Il est un peu vieux, mais chaud. Samedi, nous sommes invités à l'anniversaire de mon oncle. Là-bas, personne ne porte de cravate, alors ne prends rien d'élégant. Nous avons une machine à laver, donc trois pulls suffisent. Et encore une chose: apporte ton maillot de bain! Il y a un lac derrière la maison. L'eau est très froide, mais après, il y a de la soupe chaude. Bises, Greta
+h Alors, il vous va? Je ne sais pas. Vous pouvez venir un moment? Oh! Qu'est-ce qu'il y a? Le pantalon est très court. C'est moderne. Et très serré. Je ne peux pas m'asseoir. Alors ne vous asseyez pas. Vous l'avez en plus grand? Je vais voir. Voilà, une taille de plus. Merci. Celui-ci est trop large maintenant. Vous pourriez mettre une ceinture. Et trop long. Hum. Je peux vous poser une question? Bien sûr. Quelle taille avez-vous essayée d'abord? Celle-ci, quarante-quatre. C'est la taille pour garçons. Et maintenant, vous avez celle pour dames. Les pantalons pour hommes sont là-bas. Alors, je ne suis pas trop gros? Non, vous êtes seulement dans le mauvais rayon!
+
+u weather
+w le nuage/les nuages; le brouillard; le tonnerre; l'éclair/les éclairs; la glace; le degré/les degrés; le soleil; l'arc-en-ciel/les arcs-en-ciel; la flaque/les flaques; la grêle; nuageux; ensoleillé
+w le printemps; l'automne; l'hiver; la saison/les saisons; la feuille/les feuilles; la fleur d'arbre/les fleurs d'arbre; fleurir; briller; neiger; pleuvoir; souffler fort; faire nuit
+w le parapluie/les parapluies; les lunettes de soleil; la crème solaire/les crèmes solaires; le thermomètre/les thermomètres; l'ombre/les ombres; la douceur; la météo; glissant; humide; il fait frais; il y a du vent; orageux
+g It is raining | The weather takes il: il pleut, il neige, il fait froid. Depuis with the present says that it began earlier and goes on.
+s Il pleut, alors prends un parapluie. | pleut | pluie, pleuvoir | It rains: il pleut.
+s Le soleil brille de nouveau. | brille | brillent, briller | The sun is one: il brille.
+s Demain, le ciel sera nuageux. | sera | était, est | What is to come: sera.
+s Il neige depuis ce matin. | depuis | pendant, dès | It began then and goes on: depuis.
+s En automne, les feuilles jaunissent. | En | Au, Dans | En automne, but au printemps.
+s Quel temps fait-il dans ton pays? | Quel | Quelle, Comment | Le temps: quel.
+s Il fait moins cinq. | fait | est, a | Temperature: il fait.
+s C'est le printemps que je préfère. | que | qui, dont | It is the spring that I prefer: que.
+g Although, because of, so that | Bien que takes a special form: il fasse. À cause de stands before a noun. Tellement … que shows how strong it was.
+s Même s'il faisait froid, nous nous sommes baignés. | Même | Parce, Comme | Even if, although: même si.
+s Nous sommes restés à la maison à cause de la tempête. | cause | raison, parce | Before a noun: à cause de.
+s Il y avait tellement de brouillard que nous n'avons rien vu. | que | qui, comme | Tellement … que.
+s En hiver, il fait nuit tôt. | tôt | bientôt, vite | Early: tôt.
+s Tout à coup, il a commencé à pleuvoir. | à | pour, en | To begin to: commencer à.
+s Roulez prudemment, la route est glissante! | prudemment | prudent, prudence | How to drive: prudemment.
+s Plus il fait chaud, plus il faut boire. | Plus | Très, Aussi | The more … the more: plus … plus.
+s J'espère que le temps restera comme ça. | restera | rester, resté | A hope about later: restera.
+r Un matin de janvier, j'ai ouvert la fenêtre et je n'ai rien entendu. Pas de voitures, pas d'oiseaux. Tout était blanc. Il avait neigé toute la nuit, et la neige était aussi haute que notre porte. À la radio, ils ont dit que les bus ne roulaient pas et que les écoles étaient fermées. Mes enfants ont crié de joie. Mon mari et moi, nous nous sommes regardés, parce que nous devions travailler tous les deux. Mais la voiture n'était plus là. Enfin, elle était là, mais nous ne pouvions pas la voir. Alors nous sommes restés à la maison. Nous avons fait un bonhomme de neige et nous lui avons donné la cravate de mon mari. Le vieux monsieur d'à côté, qui ne parle jamais à personne, est sorti avec une grande théière. Le soir, toute la rue était autour de sa théière. Le lendemain, la neige est devenue de l'eau, et les bus roulaient de nouveau. Mais depuis, il dit bonjour.
+r Bonsoir, voici le temps pour le week-end. Cette nuit, il fera froid et clair, avec deux degrés dans le nord et six dans le sud. Samedi matin, il y aura du brouillard près des rivières, alors roulez prudemment. Plus tard, le soleil sortira, et l'après-midi il fera quinze degrés. C'est un bon moment pour une promenade! Le soir, des nuages arriveront de l'ouest. Dimanche, il pleuvra presque partout, et en montagne il neigera même. Un vent fort soufflera au bord de la mer. Prenez votre parapluie, mais tenez-le bien! À partir de lundi, il fera de nouveau plus chaud. Pour mercredi, nous attendons vingt degrés et beaucoup de soleil. Les premiers arbres seront en fleurs, et les personnes qui ont une allergie devraient préparer leurs comprimés. Nous vous souhaitons un bon week-end!
+h Regarde par la fenêtre! Qu'est-ce qu'il y a? Le soleil brille. On fait notre pique-nique! Mais la météo dit qu'il va pleuvoir à trois heures. La météo se trompe toujours. Tu as dit la même chose la dernière fois. Et alors? Nous avons mangé des sandwichs mouillés dans la voiture. C'était amusant! Pour toi. Moi, j'ai été malade une semaine. Bon, alors prenons des parapluies. Et une couverture. Et des pulls chauds. Et la grande tente. La tente? Pour deux heures? On ne sait jamais. Il nous faut vingt minutes pour la monter. Alors il faut partir maintenant. Attends, c'était quoi, ça? Quoi? Ce bruit. Oh. Le tonnerre. Il est onze heures dix. Je t'ai bien dit que la météo se trompe toujours!
+
+u animals
+w la vache/les vaches; le cheval/les chevaux; le cochon/les cochons; le mouton/les moutons; la chèvre/les chèvres; la poule/les poules; le canard/les canards; l'oie/les oies; le fermier/les fermiers; le pré/les prés; l'étable/les étables; traire
+w l'oiseau/les oiseaux; la souris/les souris; le renard/les renards; l'ours/les ours; le lion/les lions; le singe/les singes; le serpent/les serpents; la grenouille/les grenouilles; la fourmi/les fourmis; l'araignée/les araignées; le moustique/les moustiques; sauvage
+w la cage/les cages; la laisse/les laisses; le vétérinaire/les vétérinaires; le poil/les poils; la queue/les queues; l'aile/les ailes; aboyer; mordre; griffer; voler dans le ciel; apprivoisé; affamé
+g What animals do | One animal: il mord, elle dort. Several: ils mordent, elles dorment. Ne … pas and ne … jamais stand around the verb.
+s Le chien veut sortir. | veut | veux, veulent | The dog is one: il veut.
+s N'aie pas peur, elle ne mord pas. | peur | faim, mal | To be afraid: avoir peur.
+s Nous avons deux chats et un oiseau. | un | une, des | Un oiseau.
+s La souris a couru sous la table. | sous | sur, dans | Below: sous.
+s Qui va s'occuper du cheval? | du | de, au | S'occuper de, and de with le makes du.
+s Les éléphants n'oublient jamais. | jamais | rien, personne | Never: ne … jamais.
+s Le chat dort sur mon pull. | dort | dorment, dormir | One cat: il dort.
+s Tu as déjà donné à manger aux poules? | aux | au, des | À with les makes aux.
+g Wishes and comparing | Aimerait is a polite wish. Plus … que compares. Sans … il n'y aurait pas says what is not so. Qui starts a second half when it does something.
+s Mon fils aimerait avoir un chien. | aimerait | aime, aimer | A wish: il aimerait.
+s La vétérinaire lui a fait une piqûre. | lui | la, le | To her or to him: lui.
+s Il y a une araignée dans la baignoire! | a | est, ont | There is: il y a.
+s Une vache boit cent litres par jour. | par | pour, en | Per day: par jour.
+s Il a plus peur que toi. | que | de, comme | More than: plus … que.
+s L'oiseau s'est envolé par la fenêtre. | envolé | envoler, envole | After s'est: envolé.
+s Sans les abeilles, il n'y aurait pas de pommes. | aurait | a, avait | There would not be: il n'y aurait pas.
+s C'est le renard qui a volé l'oie. | qui | que, dont | The fox did it: qui.
+r Tous les matins à sept heures, une chatte grise venait dans notre jardin. Elle était maigre et avait toujours faim, alors nous lui donnions du lait et nous l'appelions Luna. Nous pensions qu'elle n'avait pas de maison. En hiver, elle dormait parfois dans notre cuisine, sur la chaise près du four. Un jour, Luna est venue avec une petite lettre au cou. Elle disait: Chers amis inconnus, notre chatte Minka devient de plus en plus grosse. Vous lui donnez aussi à manger? La famille Berger, numéro neuf. Nous étions surpris et nous avons répondu: Oui. Nous sommes désolés! Nous avons attaché notre lettre à son cou. Le lendemain, elle a apporté une réponse, mais dans une autre écriture. Elle disait: Qui est Minka? Et qui est Luna? C'est Monsieur Poivre. Il prend le petit déjeuner avec moi à huit heures. Maintenant, les trois familles se connaissent. Nous avons fait un plan, et la chatte n'a plus qu'un petit déjeuner. Elle n'en est pas contente.
+r Je m'appelle Jonas et je suis fermier. Je me lève à quatre heures et demie, le week-end aussi, parce que les vaches ne savent pas ce qu'est un week-end. D'abord, je les trais. Nous en avons quarante, et chacune a un nom. Ensuite, je donne à manger aux cochons et je fais sortir les poules. À sept heures, je prends le petit déjeuner avec ma femme. Elle travaille dans un bureau en ville. À neuf heures, une classe vient souvent nous voir. Les enfants sont toujours surpris que le lait soit chaud. Un garçon m'a demandé où la vache marron fait le cacao. L'après-midi, je travaille dans les champs ou je répare quelque chose. Il y a toujours quelque chose de cassé. Le soir, je trais encore une fois les vaches. Je ne gagne pas beaucoup, et nous n'avons pas eu de vacances depuis six ans. Est-ce que j'aimerais travailler dans un bureau? Ma femme m'a emmené une fois pour une journée. C'était très propre. Mais là-bas, personne n'était content de me voir le matin.
+h Au suivant, s'il vous plaît! Qui avons-nous là? C'est Bruno. Bonjour, Bruno. Qu'est-ce qu'il a? Il n'a rien mangé depuis deux jours. Hum. Est-ce qu'il boit? Oui, beaucoup. Quel âge a-t-il? Onze ans. C'est vieux pour un si grand chien. Je vais regarder ses dents. Il mord? Non, mais il aime chanter. Chanter? Vous allez l'entendre. Ses dents vont bien. Son ventre est très dur. Qu'est-ce qu'il a mangé en dernier? Sa nourriture normale. Et peut-être une chaussette. Une chaussette? Ou deux. De quelle taille? Quarante-cinq. Je vois. Nous allons faire une radio. C'est dangereux? Pas si nous faisons vite. Je peux rester avec lui? Bien sûr. Et la prochaine fois, laissez vos chaussettes dans l'armoire. Elles étaient dans l'armoire. Il sait ouvrir les portes.
+
+u chores
+w le balai/les balais; le seau/les seaux; l'éponge/les éponges; le chiffon/les chiffons; l'aspirateur/les aspirateurs; le lave-vaisselle/les lave-vaisselle; la lessive/les lessives; la poubelle/les poubelles; la poussière; le désordre; essuyer; rincer
+w la bibliothèque du salon/les bibliothèques du salon; le tiroir/les tiroirs; le tapis/les tapis; la couverture/les couvertures; l'oreiller/les oreillers; le drap/les draps; la serviette de bain/les serviettes de bain; le savon/les savons; l'étagère/les étagères; l'échelle/les échelles; le plafond/les plafonds; l'escalier/les escaliers
+w la tâche ménagère/les tâches ménagères; à qui le tour; une demi-heure; arroser les plantes; faire le lit; mettre la table; sortir la poubelle; étendre le linge; aider; manquer; aérer la chambre; impeccable
+g Who does what | Faire is in many jobs: faire la vaisselle, faire le lit, faire le ménage. C'est à … de says whose turn it is.
+s C'est à qui de faire la vaisselle? | qui | que, quoi | Whose turn: à qui.
+s J'ai déjà fait le lit. | déjà | encore, jamais | Already: déjà.
+s Tu pourrais sortir la poubelle? | pourrais | peut, pouvoir | A polite request: tu pourrais.
+s Les serviettes sont dans le tiroir du haut. | dans | sur, chez | Inside: dans.
+s Pendant qu'il cuisinait, j'ai mis la table. | Pendant | Avant, Depuis | At the same time: pendant que.
+s Je déteste repasser. | repasser | repasse, repassé | After détester, the plain verb.
+s Mets les assiettes sur l'étagère, s'il te plaît. | sur | sous, dans | On top: sur.
+s Nous nettoyons l'escalier tous les samedis. | tous | tout, toutes | Every Saturday: tous les samedis.
+g Has to be done | Il faut with a verb says what has to be done. Aider takes à before a verb. Laisser takes the plain verb.
+s Il faut nettoyer le tapis. | faut | doit, fait | It has to be done: il faut.
+s Elle m'aide à étendre le linge. | à | de, pour | To help to: aider à.
+s Je le ferai plus tard. | ferai | fais, faire | Later: je ferai.
+s Personne n'a arrosé les fleurs. | Personne | Rien, Quelqu'un | Nobody: personne ne.
+s Si tout le monde aide, nous aurons fini plus vite. | Si | Quand, Que | If: si.
+s L'aspirateur fait un bruit terrible. | un | une, du | Le bruit: un.
+s Il laisse les enfants l'aider. | laisse | laissent, laisser | He lets: il laisse.
+s J'aime mieux cuisiner que faire le ménage. | mieux | bien, meilleur | To like more: aimer mieux.
+r Quand ma mère a dû aller à l'hôpital pour une semaine, elle a écrit une liste: lundi le linge, mardi les courses, mercredi la salle de bains, et ainsi de suite. Elle l'a collée sur le frigo. On va y arriver, a dit mon père. Lundi, il a tout lavé ensemble, et depuis, nous avons tous des chemises roses. Mardi, ma sœur a acheté huit kilos de pommes de terre, parce qu'elles n'étaient pas chères. Mercredi, j'ai nettoyé la salle de bains avec le chiffon pour les assiettes. Jeudi, personne n'a regardé la liste. Vendredi, il n'y avait plus de tasses propres, et nous avons bu le café dans des bols. Samedi, nous avons parlé. Ensuite, nous avons travaillé du matin au soir, et enfin tout était en ordre. Dimanche, maman est rentrée. Elle a regardé autour d'elle et a dit: C'est joli. Puis elle a ouvert le grand placard du couloir. Nous avions oublié de lui dire de ne pas le faire. L'année prochaine, elle veut aller deux semaines à l'hôpital, dit-elle. Comme ça, nous apprendrons vraiment.
+r Salut tout le monde! Nous sommes quatre à habiter ici, et ces dernières semaines, il y a eu des problèmes à cause de la cuisine. C'est pour ça que j'ai fait un plan. Lisez-le avant vendredi, s'il vous plaît. Kim cuisine le lundi et le jeudi, parce que c'est elle qui le fait le mieux. Celui qui n'a pas cuisiné fait la vaisselle. Pavel sort la poubelle tous les soirs, pas une fois par mois. Moi, je nettoie la salle de bains, mais seulement si personne ne laisse de cheveux dans la douche. Ada arrose les plantes. Ada, deux sont déjà mortes, parle-moi, s'il te plaît! Nous nettoyons tous ensemble le couloir le samedi à onze heures. Avec de la musique, ça ne dure qu'une demi-heure. Celui qui oublie quelque chose achète des glaces pour les autres. Si le plan ne vous plaît pas, faites-en un meilleur. Leo. PS: Qui a mangé mon yaourt? Il y avait mon nom dessus. En lettres rouges!
+h Ils arrivent dans dix minutes! Qui? Mes parents! Aujourd'hui? Je te l'ai dit mardi. Oh. Où est l'aspirateur? Laisse, on n'a pas le temps. Tu prends la cuisine, et moi le salon. Où je mets les assiettes sales? Dans le four. Dans le four? Personne ne regarde dans le four. Et le linge? Derrière le canapé. Il y a déjà quelque chose derrière le canapé. Quoi? Le linge de la semaine dernière. Alors mets-le dans la baignoire et ferme le rideau. Fini! C'est très joli ici. On forme une bonne équipe. On sonne. Bonjour, maman! Bonjour, papa! Entrez! Quel appartement bien rangé! Merci. Je vous ai apporté un gâteau, mais il est encore froid. Je vais juste le mettre dix minutes au four.

@@ -1725,3 +1725,107 @@ s O menino que está sorrindo é meu filho. | sorrindo | sorrir, sorri | Just no
 r No primeiro dia, esperávamos o nosso novo professor. Às oito horas entrou um homem baixo de barba branca. Ele usava um casaco velho e tinha um balde na mão. Pensamos que ele limpava a escola. Alguém disse: O lixo está ali. Ele sorriu, esvaziou o lixo e se sentou na última cadeira. Nós falávamos alto e jogávamos papel. Depois de dez minutos ele se levantou, foi para a frente e escreveu seu nome no quadro: senhor Lang, História. De repente não se ouvia nada. Bom dia, ele disse. Agora eu sei quem é educado, quem é preguiçoso e quem é corajoso. A menina que o tinha ajudado com a porta tirou a primeira nota boa. Foi a melhor aula do ano.
 r Esta é a minha família no casamento da minha prima. A mulher alta à esquerda é a minha mãe. Ela está usando um vestido azul e parece séria, mas cinco minutos depois estava dançando em cima da mesa. O homem careca ao lado dela é o meu pai. Antigamente ele tinha cachos, e ninguém acredita. Os dois meninos com a mesma camisa são meus sobrinhos. São gêmeos, mas um é calmo e o outro nunca fica parado. Adivinhem quem está embaixo da mesa. A senhora idosa com o chapéu grande é a minha tia-avó Rosa. Ela tem noventa anos, é muito inteligente e um pouco mal-educada. Ela disse à noiva: Você é bonita, mas seus sapatos são pequenos demais. E onde estou eu? Eu sou a pessoa que tirou a foto.
 h Por favor, me ajude, não encontro o meu avô! Fique calmo. Como ele é? Ele é alto e magro, e tem um bigode branco. Quantos anos ele tem? Oitenta e dois. E o que ele está usando? Um chapéu marrom e um cachecol vermelho. Ele é uma pessoa calma? Não! Ele é muito alegre e fala com todo mundo. Onde o senhor o viu pela última vez? Perto do queijo. Então vamos começar por lá. Com licença, a senhora viu um homem idoso com um cachecol vermelho? Aquele engraçado? Vi, ele está atrás do caixa. Atrás do caixa? Ele está explicando ao meu colega como se corta queijo. Vovô! Aí está você! Ah, meu filho. Onde você estava? Estou procurando você há uma hora.
+
+u clothes
+w o casaco/os casacos; o suéter/os suéteres; o cachecol/os cachecóis; a luva/as luvas; a meia/as meias; a bota/as botas; o cinto/os cintos; o bolso da calça/os bolsos da calça; o botão/os botões; o zíper/os zíperes; o maiô/os maiôs; o pijama/os pijamas
+w o provador/os provadores; o espelho/os espelhos; a liquidação/as liquidações; a lã; a seda; listrado; de uma cor só; justinho; folgado; provar uma roupa; ficar bem em alguém; combinar
+w a máquina de lavar/as máquinas de lavar; o ferro de passar/os ferros de passar; o cabide/os cabides; a roupa suja; costurar; lavar; fazer tricô; dobrar; vestir-se; tirar a roupa; rasgado; elegante
+g This one or that one? | Este and esta are near, esse and aquele further away. What suits you: fica bem em você.
+s Posso provar este casaco? | este | esta, estes | O casaco: este.
+s Estas botas estão apertadas demais. | apertadas | apertados, apertada | As botas: apertadas.
+s O cachecol verde fica bem em você. | em | para, com | To suit: ficar bem em.
+s Estou procurando um par de luvas quentes. | de | em, com | A pair of: um par de.
+s De qual suéter você gosta, deste ou daquele? | De | Em, A | Gostar goes with de: de qual.
+s Ela sempre usa preto. | usa | usam, usar | She wears: ela usa.
+s Você tem este num tamanho menor? | menor | pequeno, menos | Less big than this: menor.
+s Vou levar os dois. | levar | levo, leva | After vou, the plain verb.
+g On and off | Vestir and colocar are to put on, tirar to take off, usar to wear. Servir is about the size.
+s O que você vai vestir hoje à noite? | vestir | veste, vestiu | After vai, the plain verb.
+s Coloque o casaco, está frio! | está | é, faz | How it is just now: está frio.
+s Ele tirou as meias molhadas. | tirou | tirar, tiro | Over and done: tirou.
+s Minha calça não me serve mais. | mais | nunca, nada | No longer: não … mais.
+s Você esqueceu de passar a camisa. | de | a, por | To forget to: esquecer de.
+s Estes sapatos combinam com o vestido. | combinam | combina, combinar | Several shoes: combinam.
+s Preciso de alguma coisa elegante para um casamento. | de | por, a | To need: precisar de.
+s O botão caiu hoje de manhã. | caiu | cai, cair | Over and done: caiu.
+r Na segunda-feira comprei um casaco vermelho na liquidação. Estava pela metade do preço e ficava muito bem em mim. Na terça fui trabalhar com ele. No ônibus vi uma mulher com o mesmo casaco. Nós sorrimos. No escritório entrou minha colega Hana, e ela também estava de casaco vermelho! No almoço já éramos quatro. Parecíamos os bombeiros. Na quarta coloquei de novo meu velho casaco marrom. A Hana teve a mesma ideia, e as outras também. Mas naquela noite estava escuro e chovia, e meu filho pequeno esperava na frente da escola com outras cem crianças. Quando cheguei, ele não me viu. Mãe, disse ele mais tarde, use o vermelho, por favor. Com o vermelho eu sempre acho você. Agora uso o casaco todos os dias, e não me importa quem mais tem um.
+r Querida Nora, daqui a duas semanas você vem nos visitar nas montanhas. Minha filha pergunta todos os dias quando você chega! Você perguntou o que deve colocar na mala. Em abril o tempo aqui muda a cada hora. De manhã você precisa de luvas, ao meio-dia de uma camiseta. Traga boas botas, por favor, porque queremos caminhar muito. Jeans não são bons na chuva: secam muito devagar. Você não precisa trazer casaco, pode usar o meu. É um pouco velho, mas quente. No sábado fomos convidados para o aniversário do meu tio. Lá ninguém usa gravata, então não traga nada elegante. Temos máquina de lavar, por isso três suéteres são suficientes. E mais uma coisa: traga seu maiô! Tem um lago atrás da casa. A água é muito fria, mas depois tem sopa quente. Beijos, Greta
+h E aí, serviu? Não sei. Você pode vir aqui um momento? Oh! O que foi? A calça está muito curta. É moderna. E muito apertada. Não consigo me sentar. Então não se sente. Você tem num tamanho maior? Vou ver. Aqui, um tamanho maior. Obrigado. Agora está larga demais. Você podia usar um cinto. E comprida demais. Hum. Posso perguntar uma coisa? Claro. Que tamanho você provou primeiro? Este, quarenta e quatro. Esse é o tamanho para meninos. E agora você está com o de mulher. As calças masculinas ficam ali. Então não estou gordo demais? Não, você só está na seção errada!
+
+u weather
+w a nuvem/as nuvens; a neblina; o trovão/os trovões; o relâmpago/os relâmpagos; o gelo; o grau/os graus; a luz do sol; o arco-íris/os arco-íris; a poça/as poças; o granizo; nublado; ensolarado
+w a primavera; o outono; o inverno; a estação do ano/as estações do ano; a folha/as folhas; a flor da árvore/as flores da árvore; florescer; brilhar; nevar; chover; ventar; escurecer
+w o guarda-chuva/os guarda-chuvas; os óculos de sol; o protetor solar/os protetores solares; o termômetro/os termômetros; a sombra/as sombras; o calorzinho; a previsão do tempo/as previsões do tempo; escorregadio; úmido; fresquinho; com muito vento; tempestuoso
+g It is raining | The weather has no subject: chove, neva, está frio. Está nevando desde … says that it began earlier and goes on.
+s Está chovendo, então leve um guarda-chuva. | chovendo | chover, chove | Just now: está chovendo.
+s O sol está brilhando de novo. | brilhando | brilhar, brilha | Just now: está brilhando.
+s Amanhã vai ficar nublado. | vai | foi, vão | What is to come: vai ficar.
+s Está nevando desde hoje de manhã. | desde | durante, até | It began then and goes on: desde.
+s No outono as folhas ficam amarelas. | amarelas | amarelos, amarela | As folhas: amarelas.
+s Como é o tempo no seu país? | Como | Que, Quanto | What is it like: como é.
+s Está fazendo cinco graus negativos. | fazendo | fazer, feito | Just now: está fazendo.
+s A primavera é a estação de que eu mais gosto. | mais | muito, melhor | The one I like most: mais.
+g Although, because of, so that | Embora takes a special form: estivesse. Por causa de stands before a noun. Tanta … que shows how strong it was.
+s Embora estivesse frio, fomos nadar. | Embora | Porque, Se | Although: embora.
+s Ficamos em casa por causa da tempestade. | causa | isso, razão | Before a noun: por causa de.
+s Havia tanta neblina que não vimos nada. | tanta | tão, tanto | A neblina: tanta.
+s No inverno escurece cedo. | cedo | logo, rápido | Early: cedo.
+s De repente começou a chover. | a | de, por | To begin to: começar a.
+s Dirija com cuidado, a estrada está escorregadia! | cuidado | cuidar, cuidadoso | Carefully: com cuidado.
+s Quanto mais calor faz, mais devemos beber. | Quanto | Quando, Como | The more: quanto mais … mais.
+s Espero que o tempo continue assim. | continue | continua, continuar | After espero que: continue.
+r Numa manhã de janeiro abri a janela e não ouvi nada. Nenhum carro, nenhum pássaro. Tudo estava branco. Tinha nevado a noite toda, e a neve estava da altura da nossa porta. No rádio disseram que não havia ônibus e que as escolas estavam fechadas. Meus filhos gritaram de alegria. Meu marido e eu nos olhamos, porque nós dois tínhamos que trabalhar. Mas o carro não estava mais lá. Bem, estava, mas não conseguíamos ver. Então ficamos em casa. Fizemos um boneco de neve e demos a ele a gravata do meu marido. O senhor idoso do lado, que nunca fala com ninguém, saiu com um grande bule de chá. À noite, a rua inteira estava em volta do bule dele. No dia seguinte a neve virou água, e os ônibus voltaram a circular. Mas desde então ele diz bom dia.
+r Boa noite, este é o tempo para o fim de semana. Hoje à noite vai fazer frio e o céu vai ficar limpo, com dois graus no norte e seis no sul. No sábado de manhã vai haver neblina perto dos rios, então dirijam com cuidado, por favor. Mais tarde o sol vai aparecer, e à tarde vai fazer quinze graus. É uma boa hora para um passeio! À noite vão chegar nuvens do oeste. No domingo vai chover em quase todos os lugares, e nas montanhas vai até nevar. Um vento forte vai soprar perto do mar. Levem o guarda-chuva, mas segurem bem! A partir de segunda-feira vai esquentar de novo. Até quarta esperamos vinte graus e muito sol. As primeiras árvores vão florescer, e quem tem alergia deve deixar os comprimidos à mão. Desejamos a vocês um bom fim de semana!
+h Olhe pela janela! O que foi? O sol está brilhando. Vamos fazer nosso piquenique! Mas a previsão diz que vai chover às três. A previsão está sempre errada. Você também disse isso da última vez. E daí? Comemos sanduíches molhados dentro do carro. Foi divertido! Para você. Eu fiquei doente uma semana. Tudo bem, então vamos levar guarda-chuvas. E um cobertor. E suéteres quentes. E a barraca grande. A barraca? Para duas horas? Só por garantia. Precisamos de vinte minutos para montar. Então devíamos sair agora. Espere, o que foi isso? O quê? Esse barulho. Oh. Trovão. São onze e dez. Eu disse que a previsão está sempre errada!
+
+u animals
+w a vaca/as vacas; o cavalo/os cavalos; o porco/os porcos; a ovelha/as ovelhas; a cabra/as cabras; a galinha/as galinhas; o pato/os patos; o ganso/os gansos; o fazendeiro/os fazendeiros; o pasto/os pastos; o estábulo/os estábulos; ordenhar
+w o pássaro/os pássaros; o camundongo/os camundongos; a raposa/as raposas; o urso/os ursos; o leão/os leões; o macaco/os macacos; a cobra/as cobras; o sapo/os sapos; a formiga/as formigas; a aranha/as aranhas; o mosquito/os mosquitos; selvagem
+w a gaiola/as gaiolas; a coleira/as coleiras; o veterinário/os veterinários; o pelo/os pelos; o rabo/os rabos; a asa/as asas; latir; morder; arranhar; voar; manso; faminto
+g What animals do | One animal: morde, dorme. Several: mordem, dormem. Just now: está dormindo. Não precisa ter medo is there is no need to be afraid.
+s O cachorro quer sair. | quer | quero, querem | The dog is one: quer.
+s Não tenha medo, ela não morde. | tenha | tem, ter | Telling somebody not to: não tenha.
+s Temos dois gatos e um pássaro. | um | uma, uns | O pássaro: um.
+s O camundongo correu para debaixo da mesa. | debaixo | cima, dentro | Below: debaixo de.
+s Quem vai cuidar do cavalo? | do | de, ao | Cuidar de, and de with o makes do.
+s Os elefantes nunca esquecem. | nunca | nada, ninguém | Never: nunca.
+s O gato está dormindo no meu suéter. | dormindo | dormir, dormido | Just now: está dormindo.
+s Você já deu comida para as galinhas? | deu | dar, dado | Over and done: deu.
+g Wishes and comparing | Gostaria is a polite wish. Mais … do que compares. Sem … não haveria says what is not so. Que starts the second half.
+s Meu filho gostaria de ter um cachorro. | gostaria | gosta, gostar | A wish: gostaria.
+s A veterinária deu uma injeção nela. | nela | ela, dela | Em with ela makes nela.
+s Tem uma aranha na banheira! | Tem | Está, São | There is, in Brazil: tem.
+s Uma vaca bebe cem litros por dia. | por | em, para | Per day: por dia.
+s Ele tem mais medo do que você. | do | de, o | More than: mais … do que.
+s O pássaro voou pela janela. | pela | pelo, para | Por with a makes pela.
+s Sem as abelhas não haveria maçãs. | haveria | há, havia | There would not be: não haveria.
+s Esta é a raposa que roubou o ganso. | que | quem, qual | The one that did it: que.
+r Todas as manhãs, às sete, uma gata cinza vinha ao nosso jardim. Ela era magra e estava sempre com fome, então dávamos leite e a chamávamos de Luna. Pensávamos que ela não tinha casa. No inverno ela às vezes dormia na nossa cozinha, na cadeira perto do forno. Um dia a Luna veio com uma pequena carta no pescoço. Dizia: Queridos amigos desconhecidos, nossa gata Minka está cada vez mais gorda. Vocês também dão comida para ela? Família Berger, número nove. Ficamos surpresos e respondemos: Damos, sim. Desculpem! Amarramos a carta no pescoço dela. No dia seguinte ela trouxe uma resposta, mas com outra letra. Dizia: Quem é Minka? E quem é Luna? Este é o Senhor Pimenta. Ele toma café da manhã comigo às oito. Agora as três famílias se conhecem. Fizemos um plano, e a gata só ganha um café da manhã. Ela não está feliz com isso.
+r Meu nome é Jonas e sou fazendeiro. Acordo às quatro e meia, também nos fins de semana, porque as vacas não sabem o que é um fim de semana. Primeiro ordenho as vacas. Temos quarenta, e cada uma tem um nome. Depois dou comida para os porcos e solto as galinhas. Às sete tomo café da manhã com minha mulher. Ela trabalha num escritório na cidade. Às nove uma turma da escola vem muitas vezes nos visitar. As crianças sempre se surpreendem porque o leite é quente. Um menino me perguntou onde a vaca marrom faz o chocolate. À tarde trabalho no campo ou conserto alguma coisa. Sempre tem alguma coisa quebrada. À noite ordenho as vacas de novo. Não ganho muito, e não temos férias há seis anos. Eu gostaria de trabalhar num escritório? Uma vez minha mulher me levou com ela por um dia. Era tudo muito limpo. Mas ninguém lá ficou feliz em me ver de manhã.
+h O próximo, por favor! Quem temos aqui? Este é o Bruno. Bom dia, Bruno. O que ele tem? Ele não come nada há dois dias. Hum. Ele bebe? Bebe, muito. Quantos anos ele tem? Onze. É bastante para um cachorro tão grande. Vou olhar os dentes dele. Ele morde? Não, mas gosta de cantar. De cantar? O senhor vai ouvir. Os dentes estão bons. A barriga está muito dura. O que ele comeu por último? A comida normal dele. E talvez uma meia. Uma meia? Ou duas. De que tamanho? Quarenta e cinco. Entendo. Vamos fazer uma radiografia. É perigoso? Não, se formos rápidos. Posso ficar com ele? Claro. E da próxima vez deixe suas meias no armário. Elas estavam no armário. Ele sabe abrir portas.
+
+u chores
+w a vassoura/as vassouras; o balde/os baldes; a esponja/as esponjas; o pano/os panos; o aspirador de pó/os aspiradores de pó; a lava-louças/as lava-louças; o sabão em pó; a lixeira/as lixeiras; a poeira; a bagunça; passar um pano; enxaguar
+w a estante/as estantes; a gaveta/as gavetas; o tapete/os tapetes; o cobertor/os cobertores; o travesseiro/os travesseiros; o lençol/os lençóis; a toalha/as toalhas; o sabonete/os sabonetes; a prateleira/as prateleiras; a escada de mão/as escadas de mão; o teto/os tetos; o degrau/os degraus
+w a tarefa de casa/as tarefas de casa; ser a vez de alguém; meia hora; regar as plantas; arrumar a cama; pôr a mesa; levar o lixo para fora; estender a roupa; ajudar; faltar; arejar o quarto; brilhando de limpo
+g Who does what | É a vez de says whose turn it is. Many jobs have their own words: arrumar a cama, pôr a mesa, lavar a louça.
+s De quem é a vez de lavar a louça? | quem | que, qual | Whose turn: de quem é a vez.
+s Já arrumei a cama. | Já | Ainda, Nunca | Already: já.
+s Você poderia levar o lixo para fora? | poderia | podem, poder | A polite request: você poderia.
+s As toalhas estão na gaveta de cima. | na | no, da | Em with a makes na.
+s Enquanto ele cozinhava, eu pus a mesa. | Enquanto | Durante, Até | At the same time: enquanto.
+s Detesto passar roupa. | passar | passo, passado | After detestar, the plain verb.
+s Coloque os pratos na prateleira, por favor. | Coloque | Colocar, Coloca-se | A polite request: coloque.
+s Limpamos a escada todos os sábados. | todos | tudo, todas | Every Saturday: todos os sábados.
+g Has to be done | Precisa ser … says what has to be done, not by whom. Ajudar takes a before a verb. Deixar takes the plain verb.
+s O tapete precisa ser limpo. | ser | estar, ter | It has to be done: precisa ser limpo.
+s Ela me ajuda a estender a roupa. | a | de, para | To help to: ajudar a.
+s Vou fazer isso mais tarde. | isso | esse, este | That thing, not named: isso.
+s Ninguém regou as flores. | Ninguém | Nada, Alguém | Nobody: ninguém.
+s Se todos ajudarem, vamos terminar mais cedo. | ajudarem | ajudam, ajudar | After se, for later: ajudarem.
+s O aspirador faz um barulho terrível. | faz | fazem, fazer | It makes: faz.
+s Ele deixa as crianças ajudarem. | deixa | deixam, deixar | He lets: ele deixa.
+s Prefiro cozinhar a limpar. | Prefiro | Prefere, Preferir | I would rather: prefiro.
+r Quando minha mãe teve que ir para o hospital por uma semana, ela escreveu uma lista: segunda roupa, terça compras, quarta banheiro, e assim por diante. Colou a lista na geladeira. Nós conseguimos, disse meu pai. Na segunda ele lavou tudo junto, e desde então todos temos camisas cor-de-rosa. Na terça minha irmã comprou oito quilos de batata, porque estava barata. Na quarta eu limpei o banheiro com o pano dos pratos. Na quinta ninguém olhou para a lista. Na sexta não havia mais xícaras limpas, e tomamos café em tigelas. No sábado conversamos. Depois trabalhamos da manhã até a noite, e finalmente estava tudo arrumado. No domingo a mãe voltou para casa. Ela olhou em volta e disse: Está bonito. Depois abriu o armário grande do corredor. Tínhamos esquecido de dizer a ela para não fazer isso. No ano que vem ela quer ir para o hospital por duas semanas, diz ela. Aí vamos aprender direito.
+r Oi, pessoal! Moramos aqui em quatro, e nas últimas semanas houve problemas por causa da cozinha. Por isso fiz um plano. Leiam antes de sexta-feira, por favor. A Kim cozinha às segundas e quintas, porque é quem faz isso melhor. Quem não cozinhou lava a louça. O Pavel leva o lixo para fora todas as noites, não uma vez por mês. Eu limpo o banheiro, mas só se ninguém deixar cabelo no chuveiro. A Ada rega as plantas. Ada, duas já morreram, por favor, fale comigo! O corredor nós limpamos todos juntos aos sábados, às onze. Com música só demora meia hora. Quem esquecer alguma coisa compra sorvete para os outros. Se vocês não gostarem do plano, façam um melhor. Leo. PS: Quem comeu meu iogurte? Tinha meu nome nele. Em letras vermelhas!
+h Eles chegam em dez minutos! Quem? Meus pais! Hoje? Eu disse a você na terça. Oh. Onde está o aspirador? Deixe, não dá tempo. Você fica com a cozinha e eu com a sala. Onde coloco os pratos sujos? No forno. No forno? Ninguém olha no forno. E a roupa? Atrás do sofá. Já tem alguma coisa atrás do sofá. O quê? A roupa da semana passada. Então coloque na banheira e feche a cortina. Pronto! Aqui está muito bonito. Somos um bom time. A campainha está tocando. Oi, mãe! Oi, pai! Entrem! Que apartamento arrumado! Obrigado. Eu trouxe um bolo para vocês, mas ainda está frio. Vou só colocar dez minutos no forno.
