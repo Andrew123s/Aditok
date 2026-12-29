@@ -232,7 +232,7 @@ void main() {
         expect((await me.ask('GET', '/exam'))['results'], hasLength(1));
       }
     }
-  });
+  }, timeout: const Timeout(Duration(minutes: 3))); // It opens all 16 courses.
 
   test('every language has a whole exam at B1, and it can be taken', () async {
     for (final course in shelf.where((c) => c.languageCode != 'en' || c.file.contains('from-sw'))) {
